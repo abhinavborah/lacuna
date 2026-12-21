@@ -1,0 +1,252 @@
+"use client";
+import { useEffect, useId, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { toast } from "sonner";
+import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
+import { Button } from "@/components/ui/button";
+import { Checkbox } from "@/components/ui/checkbox";
+import { Label } from "@/components/ui/label";
+import { Spinner } from "@/components/ui/spinner";
+import { Textarea } from "@/components/ui/textarea";
+import { ACTION_LABEL, checkDraft, DraftSchema, renderLetter, type ClaimFile, type Draft, type DraftSection, type Item } from "@/contract";
+import { api } from "@/lib/api";
+
+const SELECT = "h-8 w-full rounded-lg border border-input bg-transparent px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
+
+const emptySection = (i: Item): DraftSection => ({
+  itemId: i.id,
+  itemName: i.name,
+  reason: i.reason?.text ?? "",
+  reasonSource: i.reason?.entryId ?? null,
+  provisionId: null,
+  provisionQuote: "",
+  provisionFits: false,
+});
+
+/** Falls back to the reasons in the file when the draft route fails. Never invents a reason. */
+async function loadDraft(claim: ClaimFile, items: Item[]): Promise<{ draft: Draft; note: string | null }> {
+  const fallback = (note: string) => ({ draft: { claimId: claim.id, sections: items.map(emptySection), reviewNotice: "" }, note });
+  try {
+    const res = await api("/api/draft", { claimId: claim.id, itemIds: items.map((i) => i.id) });
+    const parsed = DraftSchema.safeParse(await res.json());
+    if (!parsed.success) return fallback("The draft was not usable. Starting from the reasons in the file.");
+    const have = new Map(parsed.data.sections.map((s) => [s.itemId, s]));
+    return { draft: { ...parsed.data, sections: items.map((i) => have.get(i.id) ?? emptySection(i)) }, note: null };
+  } catch {
+    return fallback("The draft could not be loaded. Starting from the reasons in the file.");
+  }
+}
+
+export function LetterEditor({ claim, items, onClose, onOpenEntry }: { claim: ClaimFile; items: Item[]; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
+  const [loaded, setLoaded] = useState<{ draft: Draft; note: string | null } | null>(null);
+  useEffect(() => {
+    let live = true;
+    loadDraft(claim, items).then((r) => live && setLoaded(r));
+    return () => {
+      live = false;
+    };
+    // Load once per editor. The parent keys the editor by its item list.
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!loaded)
+    return (
+      <p className="flex items-center gap-2 text-sm text-muted-foreground">
+        <Spinner /> Loading the draft
+      </p>
+    );
+  return <Form claim={claim} initial={loaded.draft} note={loaded.note} onClose={onClose} onOpenEntry={onOpenEntry} />;
+}
+
+function Form({ claim, initial, note, onClose, onOpenEntry }: { claim: ClaimFile; initial: Draft; note: string | null; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
+  const router = useRouter();
+  const uid = useId();
+  const [sections, setSections] = useState(initial.sections);
+  const [included, setIncluded] = useState(() => new Set(initial.sections.map((s) => s.itemId)));
+  const [notice, setNotice] = useState(initial.reviewNotice);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [leaving, setLeaving] = useState(false);
+  const quoteBox = useRef<Record<string, HTMLElement | null>>({});
+  const [start] = useState(() => JSON.stringify([initial.sections, [...included], initial.reviewNotice]));
+
+  const draft: Draft = { claimId: claim.id, sections: sections.filter((s) => included.has(s.itemId)), reviewNotice: notice };
+  const problems = checkDraft(draft, claim);
+  const dirty = JSON.stringify([sections, [...included], notice]) !== start;
+
+  useEffect(() => {
+    if (!dirty) return;
+    const warn = (e: BeforeUnloadEvent) => e.preventDefault();
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [dirty]);
+
+  const patch = (itemId: string, p: Partial<DraftSection>) => setSections((all) => all.map((s) => (s.itemId === itemId ? { ...s, ...p } : s)));
+  const toggle = (itemId: string, on: boolean) =>
+    setIncluded((cur) => {
+      const next = new Set(cur);
+      if (on) next.add(itemId);
+      else next.delete(itemId);
+      return next;
+    });
+
+  function editReason(s: DraftSection, text: string) {
+    const o = initial.sections.find((x) => x.itemId === s.itemId);
+    patch(s.itemId, { reason: text, reasonSource: !text.trim() ? null : o && text === o.reason ? o.reasonSource : "supervisor" });
+  }
+  // A changed quote or provision needs a new check by the person.
+  const changeQuote = (itemId: string, provisionQuote: string) => patch(itemId, { provisionQuote, provisionFits: false });
+
+  function takeSelection(itemId: string) {
+    const sel = window.getSelection();
+    const box = quoteBox.current[itemId];
+    const text = sel?.toString().trim();
+    if (text && box && box.contains(sel!.anchorNode) && box.contains(sel!.focusNode)) changeQuote(itemId, text);
+    else toast.message("Select words in the provision text first.");
+  }
+
+  async function approve() {
+    setBusy(true);
+    setError(null);
+    try {
+      await api("/api/decisions", { claimId: claim.id, itemIds: draft.sections.map((s) => s.itemId), action: "approve_letter", note: "", draft });
+      toast.success("Letter approved and recorded. Nothing was sent.");
+      router.refresh();
+      onClose();
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "The letter was not saved.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="flex flex-col gap-5">
+      <div className="flex items-center justify-between gap-2">
+        <h3 className="font-heading text-base font-semibold">Write the letter</h3>
+        <Button variant="ghost" size="sm" onClick={() => (dirty ? setLeaving(true) : onClose())}>
+          Back
+        </Button>
+      </div>
+      {note && <p className="text-sm text-muted-foreground">{note}</p>}
+
+      <ul className="divide-y divide-border border-y">
+        {sections.map((s) => {
+          const on = included.has(s.itemId);
+          const id = `${uid}-${s.itemId}`;
+          const provision = claim.policy.provisions.find((p) => p.id === s.provisionId);
+          return (
+            <li key={s.itemId} className="flex flex-col gap-3 py-4">
+              <div className="flex items-center gap-2">
+                <Checkbox id={`${id}-in`} checked={on} onCheckedChange={(v) => toggle(s.itemId, v)} />
+                <Label htmlFor={`${id}-in`} className="font-medium">
+                  {s.itemName}
+                </Label>
+              </div>
+              {on && (
+                <>
+                  <div className="flex flex-col gap-1.5">
+                    <Label htmlFor={`${id}-reason`}>Reason</Label>
+                    <Textarea id={`${id}-reason`} rows={3} value={s.reason} onChange={(e) => editReason(s, e.target.value)} aria-invalid={!s.reason.trim()} />
+                    <p className="text-xs text-muted-foreground">
+                      {s.reasonSource === null ? (
+                        "No entry gives a reason. Type one."
+                      ) : s.reasonSource === "supervisor" ? (
+                        "Typed by you"
+                      ) : (
+                        <>
+                          From entry{" "}
+                          <button type="button" className="rounded-sm text-primary underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50" onClick={() => onOpenEntry(s.reasonSource!)}>
+                            {s.reasonSource}
+                          </button>
+                        </>
+                      )}
+                    </p>
+                  </div>
+                  <div className="flex flex-col gap-1.5">
+                    <Label htmlFor={`${id}-prov`}>Policy provision</Label>
+                    <select id={`${id}-prov`} className={SELECT} value={s.provisionId ?? ""} onChange={(e) => patch(s.itemId, { provisionId: e.target.value || null, provisionQuote: "", provisionFits: false })}>
+                      <option value="">Choose a provision</option>
+                      {claim.policy.provisions.map((p) => (
+                        <option key={p.id} value={p.id}>
+                          {p.section}, {p.title}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                  {provision && (
+                    <div className="flex flex-col gap-2">
+                      <p ref={(el) => void (quoteBox.current[s.itemId] = el)} className="rounded-lg bg-sand px-3 py-2 text-sm leading-relaxed">
+                        {provision.text}
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        <Button type="button" variant="outline" size="sm" onMouseDown={(e) => e.preventDefault()} onClick={() => takeSelection(s.itemId)}>
+                          Use selected words
+                        </Button>
+                        <Button type="button" variant="outline" size="sm" onClick={() => changeQuote(s.itemId, provision.text)}>
+                          Use the whole provision
+                        </Button>
+                      </div>
+                      <Label htmlFor={`${id}-quote`}>Quote, word for word</Label>
+                      <Textarea id={`${id}-quote`} rows={2} value={s.provisionQuote} onChange={(e) => changeQuote(s.itemId, e.target.value)} />
+                      <div className="flex items-center gap-2">
+                        <Checkbox id={`${id}-fits`} checked={s.provisionFits} onCheckedChange={(v) => patch(s.itemId, { provisionFits: v })} />
+                        <Label htmlFor={`${id}-fits`}>This provision fits</Label>
+                      </div>
+                    </div>
+                  )}
+                </>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+
+      <div className="flex flex-col gap-1.5">
+        <Label htmlFor={`${uid}-notice`}>Review notice</Label>
+        <Textarea id={`${uid}-notice`} rows={2} value={notice} onChange={(e) => setNotice(e.target.value)} aria-invalid={!notice.trim()} />
+      </div>
+
+      <div className="flex flex-col gap-1.5">
+        <h4 className="text-sm font-medium">Preview</h4>
+        <pre className="font-sans max-h-72 overflow-auto rounded-lg bg-sand px-3 py-2.5 text-sm leading-relaxed whitespace-pre-wrap">{renderLetter(draft, claim) || "The letter is empty."}</pre>
+      </div>
+
+      {problems.length > 0 && (
+        <div className="text-sm" role="status">
+          <p className="font-medium">To approve this letter, fix {problems.length === 1 ? "this" : "these"}:</p>
+          <ul className="mt-1 list-disc pl-5 text-muted-foreground">
+            {problems.map((p, i) => (
+              <li key={i}>{p.message}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {error && (
+        <p role="alert" className="text-sm text-destructive">
+          {error}
+        </p>
+      )}
+      <div className="flex flex-col gap-2">
+        <Button size="lg" disabled={problems.length > 0 || busy} onClick={approve}>
+          {busy && <Spinner />}
+          {ACTION_LABEL.approve_letter}
+        </Button>
+        <p className="text-xs text-muted-foreground">This prototype records the letter. It sends nothing.</p>
+      </div>
+
+      <AlertDialog open={leaving} onOpenChange={setLeaving}>
+        <AlertDialogContent>
+          <AlertDialogHeader>
+            <AlertDialogTitle>Leave without saving?</AlertDialogTitle>
+            <AlertDialogDescription>The text you typed in this letter is not saved. If you leave, it is lost.</AlertDialogDescription>
+          </AlertDialogHeader>
+          <AlertDialogFooter>
+            <AlertDialogCancel>Keep editing</AlertDialogCancel>
+            <AlertDialogAction variant="destructive" onClick={onClose}>
+              Discard the text
+            </AlertDialogAction>
+          </AlertDialogFooter>
+        </AlertDialogContent>
+      </AlertDialog>
+    </div>
+  );
+}
