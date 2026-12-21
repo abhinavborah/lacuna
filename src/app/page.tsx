@@ -27,6 +27,13 @@ const STEPS: Step[] = [
   { title: "A supervisor decides", body: "Pay after all, correct the claim, ask counsel or approve a letter. Each decision goes on the record. This prototype sends nothing.", quotes: [{ entry: "E12", quote: "Told PH meals with family are normal cost, not on ALE" }] },
 ];
 
+// Counts: findings 3, 7 and 14 of the exam report. The report calls them alleged violations.
+const FAULTS = [
+  ["24", "No written refusal with the reasons", "looks for each no that has no letter, and shows the words and the entry."],
+  ["29", "No notice, or a wrong one, of the time limit to sue", "asks for the last day. The letter stays locked until a person fills it in."],
+  ["11", "No word about the right to a state review", "puts the state's address and phone number in the letter, or keeps it locked."],
+];
+
 const WHO = [
   ["The model", "reads the file and copies the exact words. No quote, no row."],
   ["Code", "matches each no to a letter, counts the days and picks the list."],
@@ -51,8 +58,7 @@ export default function Landing() {
   const heroEntries = new Set([tile, heroItems.find((i) => i.tray === "needs_letter")!].flatMap((i) => i.events.map((e) => e.entryId)));
   const heroClaim = { ...hero, entries: hero.entries.filter((e) => e.kind === "letter" || heroEntries.has(e.id)) };
   const entries = exampleClaim.entries.filter((e) => SHOWN.includes(e.id)).map((e) => ({ id: e.id, when: day.format(new Date(e.date)), kind: e.kind, text: e.text }));
-  const { noletter, plain } = summary.methods;
-  const { both, onlyNoletter, onlyPlain, neither } = summary.paired;
+  const { noletter } = summary.methods;
 
   return (
     <>
@@ -69,7 +75,7 @@ export default function Landing() {
           </Link>
           <nav aria-label="Main" className="flex items-center gap-6 text-[15px] font-medium">
             <a href="#claim" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60 sm:block">How it works</a>
-            <a href="#test" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60 sm:block">The test</a>
+            <a href="#rule" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60 sm:block">Why it matters</a>
             <Link href="/worklist" className={cn(button, "h-10 bg-white px-4 text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </nav>
         </header>
@@ -98,7 +104,7 @@ export default function Landing() {
             </p>
             <div className="mt-14 grid gap-8 text-[17px] leading-relaxed text-muted-foreground md:grid-cols-2 md:gap-16">
               <p className="text-pretty">A <em className="font-serif text-lg text-foreground">lacuna</em> is a gap in a manuscript where words are missing. A letter check cannot find one, because it starts from the letters that somebody wrote.</p>
-              <p className="text-pretty">California requires each denial in writing. An exam of one insurer, adopted in May 2026, alleged 24 instances of this failure in 220 sampled files. The company agreed with 20. <a href={EXAM} className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">Read the exam</a></p>
+              <p className="text-pretty">California requires each denial in writing, with the reasons and the policy words behind them. A no on the phone leaves the family with nothing to check.</p>
             </div>
           </div>
         </section>
@@ -122,36 +128,24 @@ export default function Landing() {
           </div>
         </section>
 
-        <section id="test" className="px-5 py-20 md:px-10 md:py-28">
+        <section id="rule" className="px-5 py-20 md:px-10 md:py-28">
           <div className="mx-auto max-w-6xl">
             <div className="grid gap-x-16 gap-y-6 lg:grid-cols-2 lg:items-end">
-              <h2 className="font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">We count the gaps it leaves</h2>
-              <p className="max-w-xl text-[17px] leading-relaxed text-pretty text-muted-foreground">We hid {noletter.n} refusals in {summary.claims.length} synthetic claims that were not used to write the prompts. Then we ran Lacuna and one strong plain prompt on the same files. Each stroke is one refusal.</p>
+              <h2 className="font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">A missing letter is a fault that examiners count</h2>
+              <p className="max-w-xl text-[17px] leading-relaxed text-pretty text-muted-foreground">California read 220 claim files of one home insurer. <a href={EXAM} className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">The report</a>, adopted in May 2026, alleges these faults.</p>
             </div>
-            <div aria-hidden className="mt-14 flex h-28 justify-between md:h-40">
-              {Array.from({ length: noletter.n }, (_, i) => (
-                <span key={i} className={cn("stroke-in w-1 rounded-full md:w-2", i < both ? "bg-[#c9c4b8]" : i < both + onlyNoletter ? "bg-link" : i < both + onlyNoletter + onlyPlain ? "bg-foreground" : "border border-dashed border-amber-ink")} />
+            <dl className="mt-14 border-t">
+              {FAULTS.map(([count, fault, answer]) => (
+                <div key={fault} className="grid items-baseline gap-x-10 gap-y-2 border-b py-7 md:grid-cols-[7rem_minmax(0,1fr)_minmax(0,1fr)] md:py-9">
+                  <dt className="contents">
+                    <span className="font-serif text-6xl leading-none font-medium text-amber-ink tabular-nums md:text-7xl">{count}<span className="sr-only"> times: </span></span>
+                    <span className="font-serif text-2xl leading-snug font-medium text-balance md:text-3xl">{fault}</span>
+                  </dt>
+                  <dd className="text-[17px] leading-relaxed text-pretty text-muted-foreground"><span className="font-medium text-foreground">Lacuna</span> {answer}</dd>
+                </div>
               ))}
-            </div>
-            <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-2 text-[15px]">
-              <Key mark="bg-[#c9c4b8]">{both} found by both</Key>
-              <Key mark="bg-link">{onlyNoletter} only by Lacuna</Key>
-              {onlyPlain > 0 && <Key mark="bg-foreground">{onlyPlain} only by the plain prompt</Key>}
-              <Key mark="border border-dashed border-amber-ink">{neither} missed by both</Key>
-            </ul>
-            <div className="mt-14 grid gap-x-16 gap-y-10 lg:grid-cols-2">
-              <table className="w-full text-[15px] tabular-nums">
-                <thead><tr className="border-b text-left text-muted-foreground"><th scope="col" className="py-2.5 font-medium"><span className="sr-only">Measure</span></th><th scope="col" className="py-2.5 text-right font-medium">Lacuna</th><th scope="col" className="py-2.5 text-right font-medium">Plain prompt</th></tr></thead>
-                <tbody>
-                  {[
-                    ["Refusals found", `${noletter.found} of ${noletter.n}`, `${plain.found} of ${plain.n}`],
-                    ["False rows", noletter.falseRowCount, plain.falseRowCount],
-                    ["Model cost", `$${noletter.costUsd.toFixed(2)}`, `$${plain.costUsd.toFixed(2)}`],
-                  ].map(([k, x, y]) => <tr key={k} className="border-b"><th scope="row" className="py-3 text-left font-normal">{k}</th><td className="py-3 text-right font-semibold">{x}</td><td className="py-3 text-right font-semibold">{y}</td></tr>)}
-                </tbody>
-              </table>
-              <p className="max-w-xl text-[17px] leading-relaxed text-pretty">On this test the two are equal, and the plain prompt costs less. So the prompt is not the product. The letter check, the approval and the record are. <Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the full test</Link></p>
-            </div>
+            </dl>
+            <p className="mt-10 max-w-3xl text-[17px] leading-relaxed text-pretty">In our first test, Lacuna found {noletter.found} of {noletter.n} refusals hidden in {summary.claims.length} synthetic claims. All {noletter.quotes - noletter.badQuotes} quotes match the file word for word. <Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the full test and the plain prompt next to it</Link></p>
           </div>
         </section>
       </main>
@@ -182,10 +176,6 @@ function Painting({ src }: { src: StaticImageData }) {
       <Image src={src} alt="" sizes="(min-width: 1024px) 58vw, 100vw" className="size-full object-cover object-[50%_30%]" />
     </div>
   );
-}
-
-function Key({ mark, children }: { mark: string; children: React.ReactNode }) {
-  return <li className="flex items-center gap-2.5"><span aria-hidden className={cn("h-5 w-1.5 rounded-full", mark)} />{children}</li>;
 }
 
 /** The name across the full width. The painting shows through the letters, and one letter is a gap. */
