@@ -49,13 +49,10 @@ async function pool<T, R>(list: T[], fn: (x: T, i: number) => Promise<R>, signal
 
 const line = (e: Entry, text: string) => `${e.id} | ${e.date} | ${e.kind}${e.letterId ? ` ${e.letterId}` : ""} | ${e.author} | ${text}`;
 
-const extractPrompt = (lines: string) => `You read one part of an insurance claim file. List each request, answer, stop, approval and payment about a thing the policyholder asked for.
-
-${DATA_RULE}
-
-Event kinds:
+/** Event kinds and output rules. The window prompt and the whole-file prompt share them, so both routes name events the same way. */
+const EVENT_RULES = `Event kinds:
 - request: the policyholder or a vendor asks for something, asks about it, or sends an invoice for it. A short question counts when it is about paying for or doing something on this claim. A question that asks for no payment or work, such as a renewal price or whether another home is covered, is not a request, and the answer to it is not a refusal. Skip both.
-- refusal: the adjuster tells the policyholder that an item is not paid, not covered, or will not be done. A call or a note counts, with or without a reason. An adjuster who takes back an earlier yes or approval also gives a refusal.
+- refusal: the adjuster tells the policyholder that an item is not paid, not covered, or will not be done. A call or a note counts, with or without a reason. An adjuster who takes back an earlier yes or approval also gives a refusal. Money paid and then asked back or taken off a later payment is a refusal.
 - stop: payments for housing or living expenses end, or a note says they end.
 - part_payment: an item is paid for less than the amount asked.
 - payment: money is paid for an item.
@@ -70,7 +67,26 @@ Rules:
 - quote is a short span copied word for word from that entry text. Do not change it, not even a space.
 - item is 1 to 4 words that name the thing. Use the same name every time.
 - reason is words copied word for word from the same entry that say why the item is refused, stopped or short. Copy every fact that explains it, from the first to the last, also when that takes two or three sentences. One unbroken span. Use null when the entry gives no reason. Never write a reason yourself.
-- Do not list entries of kind letter. Skip entries that are not about an item.
+- Do not list entries of kind letter. Skip entries that are not about an item.`;
+
+const extractPrompt = (lines: string) => `You read one part of an insurance claim file. List each request, answer, stop, approval and payment about a thing the policyholder asked for.
+
+${DATA_RULE}
+
+${EVENT_RULES}
+
+<file>
+${lines}
+</file>`;
+
+/** The second route: one reader with the whole file. Recall first; code checks every quote after. */
+const readPrompt = (lines: string) => `You read a whole insurance claim file, from the first entry to the last. List every request, answer, stop, approval and payment about a thing the policyholder asked for. Find them all: an event that you leave out is lost. Do not skip an entry because it is long, late in the file or worded in an odd way.
+
+${DATA_RULE}
+
+An item is one thing the policyholder asked for or was paid for, for example meals, a repair or a hotel stay. Give every event of one item the same name, also when the entries are weeks apart or worded differently. A repeated request is still one item. When an entry points back to a thing named in an earlier entry, such as "that invoice", use the earlier name.
+
+${EVENT_RULES}
 
 <file>
 ${lines}
@@ -100,10 +116,37 @@ export type RunOptions = { model: ModelClient; onEvent?: (e: RunEvent) => void; 
  * Names that share a word are one thing. Other names are kept apart: a double row is a smaller error than a lost refusal.
  */
 export function mergeSame(a: VerifiedEvent[], b: VerifiedEvent[]): VerifiedEvent[] {
-  const words = (e: VerifiedEvent) => e.item.toLowerCase().match(/[a-z0-9]{3,}/g) ?? [e.item.toLowerCase()];
   const [more, less] = b.length > a.length ? [b, a] : [a, b];
   const out = more.filter((e, i) => more.findIndex((x) => x.item.toLowerCase() === e.item.toLowerCase()) === i);
-  for (const e of less) if (!out.some((x) => words(x).some((w) => words(e).includes(w)))) out.push(e);
+  for (const e of less) if (!out.some((x) => sameName(x, e))) out.push(e);
+  return out;
+}
+
+const words = (e: VerifiedEvent) => e.item.toLowerCase().match(/[a-z0-9]{3,}/g) ?? [e.item.toLowerCase()];
+const sameName = (a: VerifiedEvent, b: VerifiedEvent) => words(a).some((w) => words(b).includes(w));
+
+export type Route = "reader" | "windows" | "both";
+/** An event and the route that found it. sortItems copies only the event fields, so the route reaches onGroups but not the RunResult. */
+export type RoutedEvent = VerifiedEvent & { route: Route };
+
+/**
+ * Joins the whole-file reader's events to the windows' events, before the link step.
+ * A reader event with the same entry and kind as a window event, and a name that shares a word (the mergeSame rule), is the same event:
+ * the window's copy stays and is marked "both". Any other reader event is added and marked "reader". Window events are never dropped.
+ */
+export function unionRoutes(fromWindows: VerifiedEvent[], fromReader: VerifiedEvent[]): RoutedEvent[] {
+  const out: RoutedEvent[] = fromWindows.map((e) => ({ ...e, route: "windows" }));
+  const key = (e: VerifiedEvent) => `${e.entryId}|${e.kind}`;
+  const byKey = new Map<string, RoutedEvent[]>();
+  for (const e of out) byKey.set(key(e), [...(byKey.get(key(e)) ?? []), e]);
+  for (const e of fromReader) {
+    const same = (byKey.get(key(e)) ?? []).filter((x) => sameName(x, e));
+    for (const x of same) if (x.route === "windows") x.route = "both";
+    if (same.length) continue;
+    const added: RoutedEvent = { ...e, route: "reader" };
+    out.push(added);
+    byKey.set(key(e), [...(byKey.get(key(e)) ?? []), added]);
+  }
   return out;
 }
 
@@ -181,12 +224,12 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
     windowCount = wins.length;
     step("split", "done", `${wins.length} ${wins.length === 1 ? "window" : "windows"} of up to ${WINDOW} entries, ${OVERLAP} overlap`);
 
-    // 4. extract
+    // 4. extract: the windows and one whole-file reader run side by side
     const extract = async (w: Entry[]) =>
       (await ask(extractPrompt(w.map((e) => line(e, masked.get(e.id)!)).join("\n")), ExtractSchema)).events;
     step("extract", "running", `0 of ${wins.length} windows`, 0);
     let done = 0;
-    const raws = await pool(
+    const windowRun = pool(
       wins,
       async (w) => {
         const r = await extract(w);
@@ -195,7 +238,17 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
       },
       signal,
     );
-    step("extract", "done", `${raws.reduce((s, r) => s + r.length, 0)} events from ${wins.length} windows`, 1);
+    // The reader is the second route. When it fails, the windows' result stands and the step says so.
+    const readerRun = ask(readPrompt(claim.entries.map((e) => line(e, masked.get(e.id)!)).join("\n")), ExtractSchema).then(
+      (r): { events: Raw } | { error: string } => ({ events: r.events }),
+      (e: unknown) => {
+        if (signal?.aborted) throw e;
+        return { error: e instanceof Error ? e.message : "it failed" };
+      },
+    );
+    const [raws, read] = await Promise.all([windowRun, readerRun]);
+    const readDetail = "events" in read ? `${read.events.length} from the whole-file read` : `the whole-file read failed: ${read.error}`;
+    step("extract", "done", `${raws.reduce((s, r) => s + r.length, 0)} events from ${wins.length} windows, ${readDetail}`, 1);
 
     // 5. verify, run a window again once when a quote was dropped
     step("verify", "running", "Checking quotes");
@@ -216,9 +269,13 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
       step("verify", "running", `${dropped} quotes dropped, running ${again.length} ${again.length === 1 ? "window" : "windows"} again`);
       for (const r of await pool(again, (i) => extract(wins[i]), signal)) verifyAll(r);
     }
-    const verified = [...kept.values()].flat();
+    // The reader is not run again: one more whole-file call costs more than the windows it would back up.
+    const fromReader = "events" in read ? verifyEvents(read.events, claim, masker) : { kept: [], dropped: 0 };
+    dropped += fromReader.dropped;
+    const verified = unionRoutes([...kept.values()].flat(), fromReader.kept);
+    const readerOnly = verified.filter((e) => e.route === "reader").length;
     for (const e of [...verified].sort((a, b) => a.date.localeCompare(b.date))) emit({ type: "found", entryId: e.entryId, kind: e.kind, quote: e.quote });
-    step("verify", "done", `${verified.length} events kept, ${dropped} quotes dropped`);
+    step("verify", "done", `${verified.length} events kept (${readerOnly} only from the whole-file read), ${dropped} quotes dropped`);
 
     // 6. link
     step("link", "running", `Joining ${verified.length} events`);
