@@ -4,11 +4,15 @@ import { c0801 } from "./c0801";
 import { c0802 } from "./c0802";
 import { c0803 } from "./c0803";
 import { c0804 } from "./c0804";
+import { c0805 } from "./c0805";
+import { c0806 } from "./c0806";
+import { c0807 } from "./c0807";
+import { c0808 } from "./c0808";
 import type { FreshClaim, LetterKey } from "./util";
 
 export type { LetterKey } from "./util";
 
-export const fresh: FreshClaim[] = [c0801, c0802, c0803, c0804];
+export const fresh: FreshClaim[] = [c0801, c0802, c0803, c0804, c0805, c0806, c0807, c0808];
 export const claims: ClaimFile[] = fresh.map((f) => f.claim);
 export const labels: ClaimLabel[] = fresh.map((f) => f.label);
 export const letterKey: Record<string, Record<string, LetterKey>> = Object.fromEntries(fresh.map((f) => [f.claim.id, f.key]));
