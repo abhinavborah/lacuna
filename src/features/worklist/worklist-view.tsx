@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { TRAYS, TRAY_LABEL, formatDate, formatMoney, type Tray } from "@/contract";
+import { FLAG_LABEL, TRAYS, TRAY_LABEL, formatDate, formatMoney, type Tray } from "@/contract";
 import type { ClaimRecord } from "@/db/queries";
 import { TrayBadge } from "@/components/tray-badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
 import { ExportButton } from "./export-button";
-import { FLAG_LABEL, PAGE_SIZE, filterRows, rowsOf, sortRows, summarize, toCsv, trayCounts } from "./logic";
+import { PAGE_SIZE, filterRows, rowsOf, sortRows, summarize, toCsv, trayCounts } from "./logic";
 
 export type Params = { view?: string; tab?: string; q?: string; status?: string; state?: string; page?: string };
 

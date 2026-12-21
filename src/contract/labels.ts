@@ -1,4 +1,4 @@
-import type { Action, Tray } from "./types";
+import type { Action, Item, Tray } from "./types";
 
 /** Every screen uses these words. Do not write other names for the same thing. */
 export const TRAY_LABEL: Record<Tray, string> = {
@@ -19,6 +19,11 @@ export const ACTION_LABEL: Record<Action, string> = {
   send_to_counsel: "Send to counsel",
   send_to_fraud: "Send to fraud team",
   not_now: "Not now",
+};
+export const FLAG_LABEL: Record<Item["flags"][number], string> = {
+  may_be_late: "May be late",
+  ask_counsel: "Ask counsel",
+  conflict: "Conflict",
 };
 const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 2, trailingZeroDisplay: "stripIfInteger" });
 export const formatMoney = (n: number | null) => (n === null ? "Not stated" : money.format(n));

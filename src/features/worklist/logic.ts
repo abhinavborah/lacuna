@@ -1,14 +1,8 @@
 import type { ClaimRecord } from "@/db/queries";
-import { TRAYS, formatMoney, type Item, type Tray } from "@/contract";
+import { FLAG_LABEL, TRAYS, formatMoney, type Item, type Tray } from "@/contract";
 
 export type Row = { item: Item; claim: ClaimRecord["file"] };
 export type Filters = { q: string; status: string; state: string };
-
-export const FLAG_LABEL: Record<Item["flags"][number], string> = {
-  may_be_late: "May be late",
-  ask_counsel: "Ask counsel",
-  conflict: "Conflict",
-};
 
 export const PAGE_SIZE = 25;
 

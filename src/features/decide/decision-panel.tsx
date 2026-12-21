@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Spinner } from "@/components/ui/spinner";
 import { Textarea } from "@/components/ui/textarea";
-import { ACTION_LABEL, formatDate, formatMoney, NOTE_REQUIRED, type Action, type ClaimFile, type Decision, type Item } from "@/contract";
+import { FLAG_LABEL, ACTION_LABEL, formatDate, formatMoney, NOTE_REQUIRED, type Action, type ClaimFile, type Decision, type Item } from "@/contract";
 import { api } from "@/lib/api";
 import { LetterEditor } from "./letter-editor";
 
@@ -26,7 +26,6 @@ export type DecisionPanelProps = {
 };
 
 const OTHER: Action[] = ["pay_instead", "correct_claim", "reject_row", "send_to_counsel", "send_to_fraud", "not_now"];
-const FLAG_LABEL = { may_be_late: "May be late", ask_counsel: "Ask counsel", conflict: "Conflict" } as const;
 const LINK = "rounded-sm text-primary underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50";
 const WHY: Partial<Record<Action, string>> = { send_to_counsel: "Question for counsel", reject_row: "Reason for rejecting the row" };
 const EFFECT: Partial<Record<Action, string>> = {
