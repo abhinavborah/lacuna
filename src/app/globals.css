@@ -119,9 +119,11 @@
     @apply bg-background text-foreground;
   }
   html {
-    
     @apply font-sans;
+    /* The page scrollbar is the overlay in page-scrollbar.tsx. A native one takes width and shows a light strip beside dark sections. */
+    scrollbar-width: none;
   }
+  html::-webkit-scrollbar { display: none; }
 }
 @layer base {
   h1, h2, h3 { letter-spacing: -0.018em; }

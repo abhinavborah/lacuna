@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Instrument_Sans, Newsreader } from "next/font/google";
 import { ReactLenis } from "lenis/react";
+import { PageScrollbar } from "@/components/page-scrollbar";
 import seal from "@/assets/seal.webp";
 import "lenis/dist/lenis.css";
 import "./globals.css";
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <ReactLenis root options={{ allowNestedScroll: true, anchors: true }} />
         {children}
+        <PageScrollbar />
       </body>
     </html>
   );
