@@ -54,7 +54,7 @@ const extractPrompt = (lines: string) => `You read one part of an insurance clai
 ${DATA_RULE}
 
 Event kinds:
-- request: the policyholder or a vendor asks for something, asks about it, or sends an invoice for it. A short question counts.
+- request: the policyholder or a vendor asks for something, asks about it, or sends an invoice for it. A short question counts when it is about paying for or doing something on this claim. A question that asks for no payment or work, such as a renewal price or whether another home is covered, is not a request, and the answer to it is not a refusal. Skip both.
 - refusal: the adjuster tells the policyholder that an item is not paid, not covered, or will not be done. A call or a note counts, with or without a reason.
 - stop: payments for housing or living expenses end, or a note says they end.
 - part_payment: an item is paid for less than the amount asked.
