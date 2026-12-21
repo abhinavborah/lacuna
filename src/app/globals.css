@@ -205,4 +205,8 @@
 @utility page-w {
   margin-inline: auto;
   max-width: 64rem;
+  /* 10% wider on large screens. */
+  @media (width >= 90rem) {
+    max-width: 70.4rem;
+  }
 }
