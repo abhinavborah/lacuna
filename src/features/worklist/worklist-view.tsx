@@ -24,7 +24,7 @@ function href(p: Params, change: Params) {
 export function Summary({ claims }: { claims: ClaimRecord[] }) {
   const s = summarize(claims);
   return (
-      <header className="relative isolate bg-ink m-2 overflow-hidden rounded-2xl text-white md:m-3">
+      <header className="grain relative isolate bg-ink m-2 overflow-hidden rounded-2xl text-white md:m-3">
         <InkShader className="absolute inset-0 -z-20" />
         <Image
           src={fire}
