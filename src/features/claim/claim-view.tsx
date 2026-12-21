@@ -1,12 +1,14 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { ChevronDown } from "lucide-react";
 import Image from "next/image";
 import merchant from "@/assets/holbein-merchant.webp";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { formatDate, formatMoney } from "@/contract/labels";
 import type { RunResult } from "@/contract";
 import type { ClaimRecord } from "@/db/queries";
+import { cn } from "@/lib/utils";
 import { PageHeader } from "@/components/page-header";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTitle } from "@/components/ui/sheet";
@@ -21,7 +23,9 @@ function sourceLine(run: RunResult, replay: boolean) {
   if (replay) return "Replay of a saved run";
   if (run.mode === "example") return "Example result, written by hand";
   const s = run.stats;
-  return [run.model, formatDate(run.finishedAt), `${s.droppedQuotes} dropped quotes`, s.costUsd !== null && formatMoney(s.costUsd)].filter(Boolean).join(", ");
+  // The model id has hyphens, so it must not wrap.
+  const parts = [<span key="m" className="whitespace-nowrap">{run.model}</span>, formatDate(run.finishedAt), `${s.droppedQuotes} dropped quotes`, s.costUsd !== null && formatMoney(s.costUsd)].filter(Boolean);
+  return parts.map((x, i) => (i === 0 ? x : <span key={i}>, {x}</span>));
 }
 
 export function ClaimView({ record }: { record: ClaimRecord }) {
@@ -33,6 +37,8 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
   const [query, setQuery] = useState("");
   const [focus, setFocus] = useState<EntryFocus | null>(null);
   const [fileOpen, setFileOpen] = useState(false);
+  // Below md the list starts closed, so the open item and its action show first.
+  const [listOpen, setListOpen] = useState(false);
 
   const wanted = params.get("item");
   const selected = items.find((i) => i.id === wanted) ?? items.find((i) => i.tray === "needs_letter") ?? items[0] ?? null;
@@ -40,7 +46,10 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
   const select = (id: string) => {
     router.replace(`${path}?item=${encodeURIComponent(id)}`, { scroll: false });
     // Below the wide layout the open item sits under the list.
-    if (matchMedia("(max-width: 767px)").matches) detail.current?.scrollIntoView({ block: "start", behavior: "instant" });
+    if (matchMedia("(max-width: 767px)").matches) {
+      setListOpen(false);
+      requestAnimationFrame(() => detail.current?.scrollIntoView({ block: "start", behavior: "instant" }));
+    }
   };
   const openEntry = (entryId: string, quote: string | null) => {
     setQuery("");
@@ -79,11 +88,26 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
           {run ? (
             <div className="grid items-start gap-6 md:grid-cols-[15rem_minmax(0,1fr)] 2xl:grid-cols-[18rem_minmax(0,1fr)]">
               <section aria-label="Items" className="min-w-0 md:-ml-3">
-                <ItemList items={items} selectedId={selected?.id ?? null} onSelect={select} />
-                <p className="mt-4 border-t px-3 pt-3 text-xs leading-relaxed text-muted-foreground tabular-nums" role="status">
-                  Days are counted to {formatDate(file.runDate)}. {state.phase === "finished" && !running ? "Finished. " : ""}
-                  {sourceLine(run, state.replay && state.phase === "finished")}
-                </p>
+                <button
+                  type="button"
+                  aria-expanded={listOpen}
+                  aria-controls="item-list"
+                  onClick={() => setListOpen((o) => !o)}
+                  className="flex min-h-11 w-full items-center justify-between gap-3 rounded-lg border bg-card px-3 py-2 text-left outline-none focus-visible:ring-3 focus-visible:ring-ring/50 md:hidden"
+                >
+                  <span className="min-w-0">
+                    <span className="block text-xs text-muted-foreground">{items.length} items, tap to change</span>
+                    <span className="block truncate font-medium">{selected?.name ?? "Choose an item"}</span>
+                  </span>
+                  <ChevronDown aria-hidden className={cn("size-4 shrink-0 transition-transform motion-reduce:transition-none", listOpen && "rotate-180")} />
+                </button>
+                <div id="item-list" className={cn("mt-2 md:mt-0 md:block", listOpen ? "block" : "hidden")}>
+                  <ItemList items={items} selectedId={selected?.id ?? null} onSelect={select} />
+                  <p className="mt-4 border-t px-3 pt-3 text-xs leading-relaxed text-muted-foreground tabular-nums" role="status">
+                    Days are counted to {formatDate(file.runDate)}, a date set by the synthetic file, not today. {state.phase === "finished" && !running ? "Finished. " : ""}
+                    {sourceLine(run, state.replay && state.phase === "finished")}
+                  </p>
+                </div>
               </section>
               <div ref={detail} className="min-w-0 scroll-mt-4 rounded-xl border bg-card shadow-(--shadow-sheet)">
                 <DecisionPanel claim={file} runId={run.id} items={items} decisions={decisions} selectedItemId={selected?.id ?? null} onSelectItem={select} onOpenEntry={(id) => openEntry(id, quoteOf(id))} />

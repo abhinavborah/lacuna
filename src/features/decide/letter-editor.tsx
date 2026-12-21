@@ -7,9 +7,10 @@ import { SelectBox } from "@/components/select-box";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Label } from "@/components/ui/label";
+import { Skeleton } from "@/components/ui/skeleton";
 import { Spinner } from "@/components/ui/spinner";
 import { Textarea } from "@/components/ui/textarea";
-import { ACTION_LABEL, checkDraft, DraftSchema, openingLine, renderLetter, type ClaimFile, type Draft, type DraftSection, type Item } from "@/contract";
+import { ACTION_LABEL, checkDraft, DraftSchema, type GateProblem, openingLine, renderLetter, type ClaimFile, type Draft, type DraftSection, type Item } from "@/contract";
 import { api } from "@/lib/api";
 
 const emptySection = (i: Item): DraftSection => ({
@@ -50,14 +51,36 @@ export function LetterEditor({ claim, items, startWith, seen, onClose, onOpenEnt
     };
     // Load once per editor. The parent keys the editor by its item list.
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  const wait = useRef<HTMLDivElement>(null);
+  // The button that opened the editor is gone, so keyboard focus waits here until the draft is in.
+  useEffect(() => wait.current?.focus(), []);
   if (!loaded)
     return (
-      <p className="flex items-center gap-2 text-sm text-muted-foreground">
-        <Spinner /> Loading the draft
-      </p>
+      <div ref={wait} tabIndex={-1} aria-busy="true" role="status" className="flex flex-col gap-4 outline-none" aria-label="Loading the draft">
+        <h3 className="text-base font-semibold">Write the letter</h3>
+        <Skeleton className="h-5 w-2/3" />
+        <Skeleton className="h-20 w-full" />
+        <Skeleton className="h-8 w-full" />
+        <span className="sr-only">Loading the draft</span>
+      </div>
     );
   return <Form claim={claim} startWith={startWith} seen={seen} initial={loaded.draft} note={loaded.note} onClose={onClose} onOpenEntry={onOpenEntry} />;
 }
+
+const GO = "rounded-sm text-left underline underline-offset-2 outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50";
+const ERR = "text-xs text-destructive";
+const TEXT: Record<GateProblem["code"], string> = {
+  no_items: "Tick at least one item.",
+  no_reason: "Type a reason for this item.",
+  no_provision: "Choose a policy provision, then add the quote.",
+  quote_not_in_policy: "This quote is not in the policy text. Select words in the provision.",
+  no_application: "Say how the provision applies.",
+  not_confirmed: "Confirm that the provision fits.",
+  no_notice: "Add the review notice.",
+  notice_not_filled: "Fill in the empty field in brackets.",
+  no_time_limit: "Add the time limit to sue.",
+  time_limit_not_filled: "Fill in the last day to sue.",
+};
 
 function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: { claim: ClaimFile; startWith: string; seen: Seen; initial: Draft; note: string | null; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
   const router = useRouter();
@@ -69,13 +92,48 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [leaving, setLeaving] = useState(false);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const [touched, setTouched] = useState<Set<string>>(() => new Set());
+  const [tried, setTried] = useState(false);
   const quoteBox = useRef<Record<string, HTMLElement | null>>({});
   const [start] = useState(() => JSON.stringify([initial.sections, [...included], initial.reviewNotice, initial.timeLimit]));
 
   const draft: Draft = { claimId: claim.id, sections: sections.filter((s) => included.has(s.itemId)), reviewNotice: notice, timeLimit: limit };
   const problems = checkDraft(draft, claim);
+  const blocked = problems.length > 0;
+  const showing = (fid: string) => tried || touched.has(fid);
+  const touch = (fid: string) => setTouched((t) => (t.has(fid) ? t : new Set(t).add(fid)));
+  // The id of the field a problem is about, so the list below can take the person there.
+  const fieldOf = (p: GateProblem, provisionChosen: boolean) => {
+    const base = p.itemId ? `${uid}-${p.itemId}` : uid;
+    switch (p.code) {
+      case "no_reason": return `${base}-reason`;
+      case "no_provision": return provisionChosen ? `${base}-quote` : `${base}-prov`;
+      case "quote_not_in_policy": return `${base}-quote`;
+      case "no_application": return `${base}-app`;
+      case "not_confirmed": return `${base}-fits`;
+      case "no_notice": case "notice_not_filled": return `${uid}-notice`;
+      case "no_time_limit": case "time_limit_not_filled": return `${uid}-limit`;
+      default: return null;
+    }
+  };
+  const fieldFor = (p: GateProblem) => fieldOf(p, !!sections.find((x) => x.itemId === p.itemId)?.provisionId);
+  const goTo = (fid: string | null) => {
+    const el = fid ? document.getElementById(fid) : null;
+    el?.scrollIntoView({ block: "center", behavior: "instant" });
+    el?.focus();
+  };
+  /** The short message under one field, shown after the person has left it or tried to approve. */
+  const err = (fid: string) => {
+    const hit = showing(fid) ? problems.find((p) => fieldFor(p) === fid) : undefined;
+    return hit ? TEXT[hit.code] : null;
+  };
+  /** Props that tie a field to its message. */
+  const bad = (fid: string) => ({ "aria-invalid": err(fid) !== null || undefined, "aria-describedby": err(fid) ? `${fid}-err` : undefined, onBlur: () => touch(fid) });
+  const fieldError = (fid: string) => (err(fid) ? <p id={`${fid}-err`} className={ERR}>{err(fid)}</p> : null);
   const dirty = JSON.stringify([sections, [...included], notice, limit]) !== start;
 
+  useEffect(() => heading.current?.focus(), []);
   useEffect(() => {
     if (!dirty) return;
     const warn = (e: BeforeUnloadEvent) => e.preventDefault();
@@ -107,6 +165,14 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
     else toast.message("Select words in the provision text first.");
   }
 
+  // The button stays focusable while the letter is blocked, so its description can be read. A click then shows what is missing.
+  function tryApprove() {
+    if (busy) return;
+    if (!blocked) return void approve();
+    setTried(true);
+    goTo(fieldFor(problems[0]));
+  }
+
   async function approve() {
     setBusy(true);
     setError(null);
@@ -125,7 +191,7 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
   return (
     <div className="flex flex-col gap-5">
       <div className="flex items-center justify-between gap-2">
-        <h3 className="text-base font-semibold">Write the letter</h3>
+        <h3 ref={heading} tabIndex={-1} className="text-base font-semibold outline-none">Write the letter</h3>
         <Button variant="ghost" size="sm" onClick={() => (dirty ? setLeaving(true) : onClose())}>
           Back
         </Button>
@@ -149,7 +215,8 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
                 <>
                   <div className="flex flex-col gap-1.5">
                     <Label htmlFor={`${id}-reason`}>Reason</Label>
-                    <Textarea id={`${id}-reason`} rows={3} value={s.reason} onChange={(e) => editReason(s, e.target.value)} aria-invalid={!s.reason.trim()} />
+                    <Textarea id={`${id}-reason`} rows={3} value={s.reason} onChange={(e) => editReason(s, e.target.value)} {...bad(`${id}-reason`)} />
+                    {fieldError(`${id}-reason`)}
                     <p className="text-xs text-muted-foreground">
                       {s.reasonSource === null ? (
                         "No entry gives a reason. Type one."
@@ -167,7 +234,7 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
                   </div>
                   <div className="flex flex-col gap-1.5">
                     <Label htmlFor={`${id}-prov`}>Policy provision</Label>
-                    <SelectBox id={`${id}-prov`} className="w-full" value={s.provisionId ?? ""} onChange={(e) => patch(s.itemId, { provisionId: e.target.value || null, provisionQuote: "", application: "", provisionFits: false })}>
+                    <SelectBox id={`${id}-prov`} className="w-full" {...bad(`${id}-prov`)} value={s.provisionId ?? ""} onChange={(e) => patch(s.itemId, { provisionId: e.target.value || null, provisionQuote: "", application: "", provisionFits: false })}>
                       <option value="">Choose a provision</option>
                       {claim.policy.provisions.map((p) => (
                         <option key={p.id} value={p.id}>
@@ -175,6 +242,7 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
                         </option>
                       ))}
                     </SelectBox>
+                    {fieldError(`${id}-prov`)}
                   </div>
                   {provision && (
                     <div className="flex flex-col gap-2">
@@ -190,13 +258,16 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
                         </Button>
                       </div>
                       <Label htmlFor={`${id}-quote`}>Quote, word for word</Label>
-                      <Textarea id={`${id}-quote`} rows={2} value={s.provisionQuote} onChange={(e) => changeQuote(s.itemId, e.target.value)} />
+                      <Textarea id={`${id}-quote`} rows={2} value={s.provisionQuote} onChange={(e) => changeQuote(s.itemId, e.target.value)} {...bad(`${id}-quote`)} />
+                      {fieldError(`${id}-quote`)}
                       <Label htmlFor={`${id}-app`}>How it applies</Label>
-                      <Textarea id={`${id}-app`} rows={2} value={s.application} onChange={(e) => patch(s.itemId, { application: e.target.value })} aria-invalid={!s.application.trim()} />
+                      <Textarea id={`${id}-app`} rows={2} value={s.application} onChange={(e) => patch(s.itemId, { application: e.target.value })} {...bad(`${id}-app`)} />
+                      {fieldError(`${id}-app`)}
                       <div className="flex items-center gap-2">
-                        <Checkbox id={`${id}-fits`} checked={s.provisionFits} onCheckedChange={(v) => patch(s.itemId, { provisionFits: v })} />
+                        <Checkbox id={`${id}-fits`} checked={s.provisionFits} onCheckedChange={(v) => patch(s.itemId, { provisionFits: v })} aria-describedby={err(`${id}-fits`) ? `${id}-fits-err` : undefined} />
                         <Label htmlFor={`${id}-fits`}>This provision fits</Label>
                       </div>
+                      {fieldError(`${id}-fits`)}
                     </div>
                   )}
                 </>
@@ -208,11 +279,13 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
 
       <div className="flex flex-col gap-1.5">
         <Label htmlFor={`${uid}-notice`}>Review notice</Label>
-        <Textarea id={`${uid}-notice`} rows={2} value={notice} onChange={(e) => setNotice(e.target.value)} aria-invalid={!notice.trim()} />
+        <Textarea id={`${uid}-notice`} rows={2} value={notice} onChange={(e) => setNotice(e.target.value)} {...bad(`${uid}-notice`)} />
+        {fieldError(`${uid}-notice`)}
       </div>
       <div className="flex flex-col gap-1.5">
         <Label htmlFor={`${uid}-limit`}>Time limit to sue</Label>
-        <Textarea id={`${uid}-limit`} rows={2} value={limit} onChange={(e) => setLimit(e.target.value)} aria-invalid={!limit.trim() || limit.includes("[")} />
+        <Textarea id={`${uid}-limit`} rows={2} value={limit} onChange={(e) => setLimit(e.target.value)} {...bad(`${uid}-limit`)} />
+        {fieldError(`${uid}-limit`)}
         <p className="text-xs text-muted-foreground">Take the date from the policy and the law. Lacuna does not guess it.</p>
       </div>
 
@@ -226,12 +299,16 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
         </div>
       </div>
 
-      {problems.length > 0 && (
-        <div className="text-sm" role="status">
+      {blocked && (
+        <div id={`${uid}-problems`} className="text-sm">
           <p className="font-medium">To approve this letter, fix {problems.length === 1 ? "this" : "these"}:</p>
           <ul className="mt-1 list-disc pl-5 text-muted-foreground">
             {problems.map((p, i) => (
-              <li key={i}>{p.message}</li>
+              <li key={i}>
+                <button type="button" className={GO} onClick={() => (setTried(true), goTo(fieldFor(p)))}>
+                  {p.message}
+                </button>
+              </li>
             ))}
           </ul>
         </div>
@@ -242,7 +319,7 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
         </p>
       )}
       <div className="flex flex-col gap-2">
-        <Button size="lg" className="w-fit" disabled={problems.length > 0 || busy} onClick={approve}>
+        <Button size="lg" className="w-fit aria-disabled:cursor-not-allowed aria-disabled:opacity-50" aria-disabled={blocked || busy} aria-describedby={blocked ? `${uid}-problems` : undefined} onClick={tryApprove}>
           {busy && <Spinner />}
           {ACTION_LABEL.approve_letter}
         </Button>
