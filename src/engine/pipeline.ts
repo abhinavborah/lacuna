@@ -49,7 +49,7 @@ async function pool<T, R>(list: T[], fn: (x: T, i: number) => Promise<R>, signal
 
 const line = (e: Entry, text: string) => `${e.id} | ${e.date} | ${e.kind}${e.letterId ? ` ${e.letterId}` : ""} | ${e.author} | ${text}`;
 
-const extractPrompt = (lines: string) => `You read one part of an insurance claim file. List each request, answer, stop and payment about a thing the policyholder asked for.
+const extractPrompt = (lines: string) => `You read one part of an insurance claim file. List each request, answer, stop, approval and payment about a thing the policyholder asked for.
 
 ${DATA_RULE}
 
@@ -58,7 +58,8 @@ Event kinds:
 - refusal: the adjuster tells the policyholder that an item is not paid, not covered, or will not be done. A call or a note counts, with or without a reason.
 - stop: payments for housing or living expenses end, or a note says they end.
 - part_payment: an item is paid for less than the amount asked.
-- payment: an item is paid.
+- payment: money is paid for an item.
+- approval: the adjuster says yes to an item, for example "the fence is fine at $860", but no money is paid in this entry. An approval is not a payment.
 - withdrawal: the policyholder drops the request.
 - pending: the adjuster says only that the item will be looked at. No answer yet.
 

@@ -6,6 +6,7 @@ export const KIND_LABEL: Record<ClaimEvent["kind"], string> = {
   stop: "Stop",
   part_payment: "Part payment",
   payment: "Payment",
+  approval: "Approval",
   withdrawal: "Withdrawal",
   pending: "Pending",
 };

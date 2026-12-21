@@ -19,6 +19,31 @@ export function statedAmount(text: string): number | undefined {
 }
 
 /**
+ * The reason spans of the "no" events (refusal, stop, part payment) after the last payment or approval, and of every stop, in date order.
+ * The latest entry with a "no" decides: when it gives no reason, a reason given before it was taken back, and the item has none.
+ * Going back from there, every entry whose "no" gives a reason adds its span, up to the first one that gives none.
+ */
+export function reasonSpans(sorted: VerifiedEvent[]): { text: string; entryId: string }[] {
+  const tail: VerifiedEvent[] = [];
+  let yes = false;
+  for (let i = sorted.length - 1; i >= 0; i--) {
+    const k = sorted[i].kind;
+    // A payment or approval takes back a refusal or part payment before it. Not a stop: a payment after a stop is often the last one for the time before it.
+    if (k === "payment" || k === "approval") yes = true;
+    else if (k === "stop" || (!yes && (k === "refusal" || k === "part_payment"))) tail.push(sorted[i]);
+  }
+  const out: { text: string; entryId: string }[] = [];
+  // One entry can hold two "no" events of the item. It gives a reason when one of them does.
+  for (const id of new Set(tail.map((e) => e.entryId))) {
+    const texts = [...new Set(tail.filter((e) => e.entryId === id && e.reason).map((e) => e.reason!))];
+    if (!texts.length) break;
+    out.unshift(...texts.map((text) => ({ text, entryId: id })));
+  }
+  // A span inside a longer span adds nothing.
+  return out.filter((r, i) => !out.some((o, j) => j !== i && o.text.includes(r.text) && (o.text !== r.text || j < i)));
+}
+
+/**
  * Code sets the tray, amounts, days, flags, repeat count and whatHappened.
  * The model only names the kind of each event, groups the events and links the letters. Dates and amounts are checked here.
  */
@@ -60,10 +85,17 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
     const withdrawal = of("withdrawal")[0];
     const short = of("part_payment").length > 0 || (payment !== undefined && paid !== null && open! > 0);
     const reasonLinks = g.links.filter((l) => l.reason !== null);
-    // A refusal that comes after a payment or a withdrawal means the file disagrees with itself. So does a stop after a withdrawal.
-    const conflict = [payment, withdrawal].some((c) => c && refusal && c.date < refusal.date) || Boolean(withdrawal && stop && withdrawal.date < stop.date);
-    // A letter that is older than the refusal cannot be the answer to it.
-    const no = refusal ?? stop;
+    // The latest dated decision wins. A refusal after an approval or payment, or a stop after an approval, makes the item open again ("turned").
+    // A stop after a payment is the normal end of living expenses that were paid until then, so it is not turned.
+    const lastYes = events.findLastIndex((e) => e.kind === "payment" || e.kind === "approval");
+    const lastNo = lastYes < 0 ? -1 : events.findLastIndex((e, i) => i > lastYes && (e.kind === "refusal" || (e.kind === "stop" && events[lastYes].kind === "approval")));
+    const turned = lastNo >= 0;
+    const yes = lastYes >= 0 ? events[lastYes] : undefined;
+    const yesWord = yes?.kind === "payment" && entry.get(yes.entryId)!.e.kind === "payment" ? "Paid" : "Approved";
+    // A refusal or a stop after a withdrawal means the file disagrees with itself.
+    const conflict = Boolean(withdrawal && [refusal, stop].some((c) => c && withdrawal.date < c.date));
+    // A letter that is older than the refusal cannot be the answer to it. For a turned item, that is the refusal after the yes.
+    const no = turned ? events[lastNo] : (refusal ?? stop);
     const early = no !== undefined && reasonLinks.length > 0 && reasonLinks.every((l) => entry.get(l.entryId)!.e.date < no.date);
 
     let tray: Tray;
@@ -77,33 +109,34 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
     } else if (conflict) {
       tray = "cannot_tell";
       flags.push("conflict");
-      what = `The file disagrees, ${from(refusal)}`;
+      what = `The file disagrees, ${from(refusal ?? stop)}`;
     } else if (withdrawal) {
       tray = "closed";
       what = `Withdrawn, ${from(withdrawal)}`;
-    } else if (payment && !short && !stop) {
+    } else if (yes && !turned && !short && !stop) {
       const full = asked !== null && paid !== null;
       // Refused, then paid, and the file does not show that it was all paid. A person must look.
       tray = refusal && !full ? "cannot_tell" : "closed";
-      const word = entry.get(payment.entryId)!.e.kind === "payment" ? "Paid" : "Approved";
-      what = full ? `Paid in full, ${from(payment)}` : refusal ? `Refused, then ${word.toLowerCase()}, ${from(payment)}. The amounts are not stated` : `${word}, ${from(payment)}`;
+      what = full ? `Paid in full, ${from(yes)}` : refusal ? `Refused, then ${yesWord.toLowerCase()}, ${from(yes)}. The amounts are not stated` : `${yesWord}, ${from(yes)}`;
     } else if (early) {
       tray = "cannot_tell";
       flags.push("conflict");
-      what = `Letter ${reasonLinks[0].letterId} is older than the ${refusal ? "refusal" : "stop"}, ${from(no)}`;
+      what = `Letter ${reasonLinks[0].letterId} is older than the ${no!.kind === "stop" ? "stop" : "refusal"}, ${from(no)}`;
     } else if (stop || refusal || short || g.links.length) {
       tray = reasonLinks.length ? "letter_sent" : "needs_letter";
       const link = reasonLinks[0] ?? g.links[0];
       const via = (e: ClaimEvent) => VIA[entry.get(e.entryId)!.e.kind] ?? "in the file";
       what = link
         ? `Refused in letter ${link.letterId}${reasonLinks.length ? "" : " with no reason"}, ${shortDate(entry.get(link.entryId)!.e.date)}`
-        : stop
-          ? `Stopped, ${from(stop)}`
-          : paid !== null && asked !== null
-            ? `Paid ${formatMoney(paid)} of ${formatMoney(asked)}`
-            : refusal
-              ? `Refused ${via(refusal)}, ${from(refusal)}`
-              : `Part paid, ${from(of("part_payment")[0] ?? payment)}`;
+        : turned
+          ? `${no!.kind === "stop" ? "Stopped" : `Refused ${via(no!)}`}, ${from(no)}, after it was ${yesWord.toLowerCase()}`
+          : stop
+            ? `Stopped, ${from(stop)}`
+            : paid !== null && asked !== null
+              ? `Paid ${formatMoney(paid)} of ${formatMoney(asked)}`
+              : refusal
+                ? `Refused ${via(refusal)}, ${from(refusal)}`
+                : `Part paid, ${from(of("part_payment")[0] ?? payment)}`;
     } else {
       tray = "cannot_tell";
       what = `No answer after ${from(last)}`;
@@ -112,17 +145,16 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
     const first = of("request")[0] ?? stop ?? of("part_payment")[0] ?? refusal ?? events[0];
     const age = first && tray !== "closed" ? days(first.date, claim.runDate) : null;
     if (tray === "needs_letter") {
+      if (turned) flags.push("turned");
       if (age !== null && age > LATE_DAYS) flags.push("may_be_late", "ask_counsel");
       if (stop && !flags.includes("ask_counsel")) flags.push("ask_counsel");
     }
 
-    // A refusal that was followed by a payment was taken back, so its reason does not explain what is still open.
-    const lastPaid = paidEvents.at(-1)?.date ?? "";
-    const reasonEvent = sorted.find((e) => e.reason && !(e.kind === "refusal" && e.date < lastPaid) && (e.kind === "refusal" || e.kind === "stop" || e.kind === "part_payment"));
+    const spans = reasonSpans(sorted);
     const reason = reasonLinks[0]
       ? { text: reasonLinks[0].reason!, entryId: reasonLinks[0].entryId }
-      : reasonEvent
-        ? { text: reasonEvent.reason!, entryId: reasonEvent.entryId }
+      : spans.length
+        ? { text: spans.map((r) => r.text).join(" "), entryId: spans.at(-1)!.entryId }
         : null;
 
     let id = slug(g.name);

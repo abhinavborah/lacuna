@@ -24,6 +24,7 @@ export const FLAG_LABEL: Record<Item["flags"][number], string> = {
   may_be_late: "May be late",
   ask_counsel: "Ask counsel",
   conflict: "Conflict",
+  turned: "Decision changed",
 };
 const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 2, trailingZeroDisplay: "stripIfInteger" });
 export const formatMoney = (n: number | null) => (n === null ? "Not stated" : money.format(n));

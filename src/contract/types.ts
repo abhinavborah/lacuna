@@ -39,7 +39,7 @@ export const ClaimFileSchema = z
   .refine((c) => new Set(c.entries.map((e) => e.id)).size === c.entries.length, "Entry ids must be unique");
 
 export const EventSchema = z.object({
-  kind: z.enum(["request", "refusal", "stop", "part_payment", "payment", "withdrawal", "pending"]),
+  kind: z.enum(["request", "refusal", "stop", "part_payment", "payment", "approval", "withdrawal", "pending"]),
   entryId: z.string(),
   date: isoDate,
   /** Word for word from the entry. */
@@ -81,7 +81,7 @@ export const ItemSchema = z.object({
   amountOpen: z.number().nullable(),
   /** From the request, or from the stop or part payment when there is no request. */
   days: z.number().int().nullable(),
-  flags: z.array(z.enum(["may_be_late", "ask_counsel", "conflict"])),
+  flags: z.array(z.enum(["may_be_late", "ask_counsel", "conflict", "turned"])),
   /** How often the file repeats the same request. Repeats never make a second row. */
   repeatCount: z.number().int().min(1),
   /** Null when no entry gives a reason. The model never writes one. */
