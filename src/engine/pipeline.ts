@@ -92,7 +92,8 @@ ${events}
 ${letters || "(none)"}
 </letters>`;
 
-export type RunOptions = { model: ModelClient; onEvent?: (e: RunEvent) => void; signal?: AbortSignal };
+/** onGroups gets the joined items with each event's reason, before the sort. An eval saves them to sort again with no model call. */
+export type RunOptions = { model: ModelClient; onEvent?: (e: RunEvent) => void; signal?: AbortSignal; onGroups?: (groups: Group[]) => void };
 
 /**
  * Two windows can find the same quote, and one quote can refuse two things ("no on the shed and the fence").
@@ -222,6 +223,7 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
     // 6. link
     step("link", "running", `Joining ${verified.length} events`);
     const groups = verified.length ? await link(verified, letters) : [];
+    opts.onGroups?.(groups);
     step("link", "done", `${groups.length} ${groups.length === 1 ? "item" : "items"}`);
 
     // 7. sort

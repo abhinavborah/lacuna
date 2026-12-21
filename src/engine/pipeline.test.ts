@@ -4,6 +4,7 @@ import { exampleClaim } from "@/data/example";
 import { exampleRun } from "@/runs/example";
 import { fakeModel, type FakeEvent } from "./fake-model";
 import { runClaim, windows } from "./pipeline";
+import type { Group } from "./sort";
 
 const ev = (kind: string, entryId: string, quote: string, item: string, reason?: string): FakeEvent => ({ kind, entryId, quote, item, reason });
 const exampleEvents: FakeEvent[] = [
@@ -63,6 +64,14 @@ describe("runClaim on the example claim", () => {
     const lines = prompts.find((p) => p.includes("<events>"))!.split("\n");
     expect(lines.find((l) => l.startsWith("E55 | "))).toContain("| entry: Please replace the 2 mattresses. They still smell of smoke. Cost is $2,380.");
     expect(lines.find((l) => l.startsWith("E4 | "))).not.toContain("entry:");
+  });
+
+  it("hands the joined groups with their reasons to onGroups", async () => {
+    const { client } = fakeModel({ events: (ids) => pick(ids, exampleEvents), links: letter });
+    let groups: Group[] = [];
+    await runClaim(exampleClaim, { model: client, onGroups: (g) => (groups = g) });
+    expect(groups.flatMap((g) => g.events)).toHaveLength(exampleEvents.length);
+    expect(groups.find((g) => g.name === "Housing payments")!.events.find((e) => e.kind === "stop")!.reason).toBe("Vendor says home cleared.");
   });
 
   it("keeps token counts null when the model gives none", async () => {
