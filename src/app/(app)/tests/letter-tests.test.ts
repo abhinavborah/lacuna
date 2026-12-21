@@ -10,10 +10,10 @@ describe("letter tests", () => {
     expect(sum(first.data.plain.ready)).toBe(345);
     expect(sum(first.data.lacuna.ready)).toBe(316);
   });
-  it("says who did better and the p value", () => {
+  it("says who did better and whether chance could explain it", () => {
     const h = letterHeadline(first);
-    expect(h).toContain("345 letters ready");
-    expect(h).toContain("p = 0.033");
-    expect(h).toContain("plain prompt did better");
+    expect(h).toContain("plain prompt gave more ready letters");
+    expect(h).toContain("Lacuna 316, plain prompt 345");
+    expect(h).toContain("unlikely to be chance");
   });
 });

@@ -16,11 +16,11 @@ type Side = {
   minutes: number;
 };
 export type LetterSummary = { lacuna: Side; plain: Side; paired: { readyByClaim: { lacuna: Record<string, number>; plain: Record<string, number> }; diffs: number[]; p: number } };
-export type LetterTest = { id: string; title: string; data: LetterSummary };
+export type LetterTest = { id: string; label: string; title: string; data: LetterSummary };
 
 /** Newest first. A folder that does not exist yet is skipped, so a new test needs no code change. */
 const FOLDERS = ["letters-fresh2", "letters-fresh"];
-const TITLES: Record<string, string> = { "letters-fresh2": "Set 2", "letters-fresh": "Test" };
+const LABELS: Record<string, string> = { "letters-fresh2": "Set 2", "letters-fresh": "Test" };
 
 function read(dir: string): LetterSummary | null {
   if (dir === "letters-fresh") return fresh as unknown as LetterSummary;
@@ -38,7 +38,7 @@ export function letterTests(): LetterTest[] {
     const data = read(dir);
     if (!data) return [];
     const n = Object.keys(data.paired.readyByClaim.lacuna).length;
-    return [{ id: dir, title: `${TITLES[dir]} on ${n} new synthetic claims`, data }];
+    return [{ id: dir, label: LABELS[dir], title: `${LABELS[dir]} on ${n} new synthetic claims`, data }];
   });
 }
 
