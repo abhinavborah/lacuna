@@ -45,13 +45,13 @@ export function DecisionPanel({ claim, runId, items, decisions, selectedItemId, 
   const [writing, setWriting] = useState(false);
   const item = items.find((i) => i.id === selectedItemId) ?? null;
   const seen: Seen = { runId, lastDecisionId: decisions.at(-1)?.id ?? null };
-  // The letter covers every item that needs one, and the selected item.
-  const forLetter = items.filter((i) => i.tray === "needs_letter" || i.id === item?.id);
+  // The letter starts with the selected item. Every other item that needs a letter can be added.
+  const forLetter = item ? [item, ...items.filter((i) => i.tray === "needs_letter" && i.id !== item.id)] : [];
 
-  if (writing)
+  if (writing && item)
     return (
       <div className="p-4">
-        <LetterEditor key={forLetter.map((i) => i.id).join()} claim={claim} items={forLetter} seen={seen} onClose={() => setWriting(false)} onOpenEntry={onOpenEntry} />
+        <LetterEditor key={forLetter.map((i) => i.id).join()} claim={claim} items={forLetter} startWith={item.id} seen={seen} onClose={() => setWriting(false)} onOpenEntry={onOpenEntry} />
       </div>
     );
   if (!item)

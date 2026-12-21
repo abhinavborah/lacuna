@@ -40,7 +40,7 @@ async function loadDraft(claim: ClaimFile, items: Item[]): Promise<{ draft: Draf
 
 export type Seen = { runId: string; lastDecisionId: string | null };
 
-export function LetterEditor({ claim, items, seen, onClose, onOpenEntry }: { claim: ClaimFile; items: Item[]; seen: Seen; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
+export function LetterEditor({ claim, items, startWith, seen, onClose, onOpenEntry }: { claim: ClaimFile; items: Item[]; /** The item that is ticked at the start. The others can be added. */ startWith: string; seen: Seen; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
   const [loaded, setLoaded] = useState<{ draft: Draft; note: string | null } | null>(null);
   useEffect(() => {
     let live = true;
@@ -56,14 +56,14 @@ export function LetterEditor({ claim, items, seen, onClose, onOpenEntry }: { cla
         <Spinner /> Loading the draft
       </p>
     );
-  return <Form claim={claim} seen={seen} initial={loaded.draft} note={loaded.note} onClose={onClose} onOpenEntry={onOpenEntry} />;
+  return <Form claim={claim} startWith={startWith} seen={seen} initial={loaded.draft} note={loaded.note} onClose={onClose} onOpenEntry={onOpenEntry} />;
 }
 
-function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: ClaimFile; seen: Seen; initial: Draft; note: string | null; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
+function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: { claim: ClaimFile; startWith: string; seen: Seen; initial: Draft; note: string | null; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
   const router = useRouter();
   const uid = useId();
   const [sections, setSections] = useState(initial.sections);
-  const [included, setIncluded] = useState(() => new Set(initial.sections.map((s) => s.itemId)));
+  const [included, setIncluded] = useState(() => new Set([startWith]));
   const [notice, setNotice] = useState(initial.reviewNotice);
   const [limit, setLimit] = useState(initial.timeLimit);
   const [busy, setBusy] = useState(false);
