@@ -126,7 +126,7 @@ export default function Page() {
             <li>Both methods used the same model, {summary.model}, through the claude command, on the same masked files.</li>
             <li>The plain prompt reads the whole file in one call. It was told what an unwritten refusal is and was not given the answer key.</li>
             <li>A refusal counts as found when its item shares an entry id with the key, or has the same name or an alias. One row takes one key item.</li>
-            <li>The claim files are synthetic. An AI worker wrote them and did not see the prompts. There is no insurer data.</li>
+            <li>The claim files are synthetic. Claude wrote them, separately from the prompts under test. No insurer data was used.</li>
             <li>One pass, {summary.n} items in {claims.length} claims. The ranges are wide for a sample this small.</li>
             <li>Both methods scored near the top, so these files may be too easy to separate them. Longer or messier files could give another result.</li>
             <li>Costs use the engine price per token. The plain prompt is one call per claim, so it is cheaper and faster.</li>

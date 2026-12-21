@@ -14,6 +14,6 @@ export function headline(nl: Side, plain: Side, p: number): string {
         ? "The plain prompt found as many as NoLetter."
         : p < 0.05
           ? "The gap is larger than chance alone would usually give."
-          : "The gap is small enough that chance could explain it.";
+          : "This test shows no real difference between them: chance could explain the gap.";
   return `${a} ${verdict}`;
 }

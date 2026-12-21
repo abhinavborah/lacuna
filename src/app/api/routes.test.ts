@@ -23,6 +23,7 @@ afterEach(() => {
 describe("POST /api/run", () => {
   it("replays the newest saved run in 6 seconds with no model and no access code", async () => {
     process.env.ACCESS_CODE = "secret";
+    const saved = (await getClaim("C-0412"))!.run!;
     vi.useFakeTimers();
     const res = await runPOST(post("/api/run", { claimId: "C-0412", mode: "replay" }));
     expect(res.status).toBe(200);
@@ -35,8 +36,8 @@ describe("POST /api/run", () => {
     const events: RunEvent[] = await p;
     expect(events[0]).toMatchObject({ type: "start", replay: true });
     expect(events.filter((e) => e.type === "step" && e.status === "done")).toHaveLength(7);
-    expect(events.filter((e) => e.type === "found")).toHaveLength(14);
-    expect(events.at(-1)).toMatchObject({ type: "finish", result: { claimId: "C-0412", mode: "example" } });
+    expect(events.filter((e) => e.type === "found")).toHaveLength(saved.items.flatMap((i) => i.events).length);
+    expect(events.at(-1)).toMatchObject({ type: "finish", result: { claimId: "C-0412", id: saved.id } });
   });
 
   it("answers 404 for an unknown claim and 400 for a bad body", async () => {
@@ -69,10 +70,11 @@ describe("POST /api/run", () => {
   }, 30_000);
 
   it("does not save a failed run", async () => {
+    const before = (await getClaim("C-0412"))!.run!.id;
     model = { mode: "cli", model: "fake", generate: () => Promise.reject(new Error("boom")) };
     const events = await lines(await runPOST(post("/api/run", { claimId: "C-0412", mode: "live" })));
     expect(events.some((e) => e.type === "error")).toBe(true);
-    expect((await getClaim("C-0412"))!.run!.mode).toBe("example");
+    expect((await getClaim("C-0412"))!.run!.id).toBe(before);
   });
 
   it("stops the model call when the client goes away", async () => {
