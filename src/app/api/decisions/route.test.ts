@@ -15,8 +15,9 @@ async function goodDraft(): Promise<Draft> {
   const p = file.policy.provisions[0];
   return {
     claimId: "C-0412",
-    sections: [{ itemId: "meals", itemName: item.name, opening: openingLine(item), reason: "Meals with family are normal cost.", reasonSource: "E12", provisionId: p.id, provisionQuote: p.text.slice(0, 20), provisionFits: true }],
+    sections: [{ itemId: "meals", itemName: item.name, opening: openingLine(item), reason: "Meals with family are normal cost.", reasonSource: "E12", provisionId: p.id, provisionQuote: p.text.slice(0, 20), application: "Normal meals are not an increase in cost.", provisionFits: true }],
     reviewNotice: "You can ask us to review this decision.",
+    timeLimit: "The last day for a lawsuit is 1 March 2029.",
   };
 }
 

@@ -47,7 +47,9 @@ const sentence = (s: string) => {
   return t && t[0].toUpperCase() + t.slice(1) + (/[.!?]$/.test(t) ? "" : ".");
 };
 
-export type GateProblem = { itemId: string | null; code: "no_items" | "no_reason" | "no_provision" | "quote_not_in_policy" | "not_confirmed" | "no_notice" | "notice_not_filled"; message: string };
+export type GateProblem = { itemId: string | null; code: "no_items" | "no_reason" | "no_provision" | "quote_not_in_policy" | "no_application" | "not_confirmed" | "no_notice" | "notice_not_filled" | "no_time_limit" | "time_limit_not_filled"; message: string };
+
+const OPEN_FIELD = /\[[^\]]*\]/;
 
 /** A letter can go out only when this returns no problems. The server runs it again. */
 export function checkDraft(draft: Draft, claim: ClaimFile): GateProblem[] {
@@ -59,10 +61,13 @@ export function checkDraft(draft: Draft, claim: ClaimFile): GateProblem[] {
     const provision = claim.policy.provisions.find((p) => p.id === s.provisionId);
     if (!provision || !s.provisionQuote.trim()) add("no_provision", `${s.itemName}: choose a policy provision`);
     else if (!provision.text.includes(s.provisionQuote.trim())) add("quote_not_in_policy", `${s.itemName}: the quote is not in the policy`);
+    if (!s.application.trim()) add("no_application", `${s.itemName}: say how the provision applies`);
     if (!s.provisionFits) add("not_confirmed", `${s.itemName}: confirm that the provision fits`);
   }
   if (!draft.reviewNotice.trim()) problems.push({ itemId: null, code: "no_notice", message: "The review notice is missing" });
-  if (/\[[^\]]*\]/.test(draft.reviewNotice)) problems.push({ itemId: null, code: "notice_not_filled", message: "The review notice still has an empty field in brackets" });
+  if (OPEN_FIELD.test(draft.reviewNotice)) problems.push({ itemId: null, code: "notice_not_filled", message: "The review notice still has an empty field in brackets" });
+  if (!draft.timeLimit.trim()) problems.push({ itemId: null, code: "no_time_limit", message: "The time limit to sue is missing" });
+  if (OPEN_FIELD.test(draft.timeLimit)) problems.push({ itemId: null, code: "time_limit_not_filled", message: "Fill in the last day to sue" });
   return problems;
 }
 
@@ -70,9 +75,9 @@ export function renderLetter(draft: Draft, claim: ClaimFile): string {
   const parts = draft.sections.map((s) => {
     const p = claim.policy.provisions.find((x) => x.id === s.provisionId);
     const provision = p ? ` ${p.section}, ${p.title} says: "${s.provisionQuote.trim().replace(/\.$/, "")}."` : "";
-    return `${s.opening} ${sentence(s.reason)}${provision}`;
+    return [`${s.opening} ${sentence(s.reason)}${provision}`.trim(), sentence(s.application)].filter(Boolean).join(" ");
   });
-  return [...parts, draft.reviewNotice.trim()].filter(Boolean).join("\n\n");
+  return [...parts, draft.reviewNotice.trim(), draft.timeLimit.trim()].filter(Boolean).join("\n\n");
 }
 
 /**
