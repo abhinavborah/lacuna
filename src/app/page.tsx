@@ -63,34 +63,31 @@ export default function Landing() {
   return (
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:m-2 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground">Skip to content</a>
-      <div className="relative isolate px-5 pb-20 text-white md:px-10 md:pb-28">
-        <div aria-hidden className="grain hero-fade absolute inset-x-0 top-0 bottom-0 -z-10 overflow-hidden bg-ink">
-          <Image src={fire} alt="" priority sizes="100vw" className="drift size-full object-cover object-[55%_35%]" />
-          <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgb(23_24_28/0.8),rgb(23_24_28/0.62)_45%,rgb(23_24_28/0.05)_80%)]" />
-        </div>
+      <div className="bg-linear-to-b from-muted from-75% to-background px-5 pb-20 md:px-10 md:pb-28">
         <header className="mx-auto flex max-w-7xl items-center justify-between gap-4 py-5">
-          <Link href="/" className="group/logo flex items-center gap-2.5 rounded-md font-serif text-2xl font-medium outline-none focus-visible:ring-3 focus-visible:ring-white/60">
+          <Link href="/" className="group/logo flex items-center gap-2.5 rounded-md font-serif text-2xl font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/60">
             <Image src={seal} alt="" unoptimized className="size-10 transition-transform duration-300 ease-out group-hover/logo:-rotate-12" />
             Lacuna
           </Link>
           <nav aria-label="Main" className="flex items-center gap-6 text-[15px] font-medium">
-            <a href="#claim" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60 sm:block">How it works</a>
-            <a href="#rule" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60 sm:block">Why it matters</a>
-            <Link href="/worklist" className={cn(button, "h-10 bg-white px-4 text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
+            <a href="#claim" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/60 sm:block">How it works</a>
+            <a href="#rule" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/60 sm:block">Why it matters</a>
+            <Link href="/worklist" className={cn(button, "h-10 bg-primary px-4 text-primary-foreground")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </nav>
         </header>
         <div id="main" className="mx-auto max-w-7xl">
-          <div className="rise grid items-end gap-x-16 gap-y-6 pt-10 pb-10 md:pt-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
-            <h1 className="font-serif text-5xl leading-[1.03] font-medium tracking-[-0.02em] text-balance md:text-6xl xl:text-7xl">Find the refusals that never got a letter</h1>
-            <div>
-              <p className="max-w-xl text-lg leading-relaxed text-pretty">Lacuna reads an insurance claim file, finds each time the adjuster said no, and shows which ones nobody put in writing.</p>
-              <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
-                <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
-                <Link href={`/claims/${hero.id}?item=${HERO_ITEM}`} className="inline-flex h-11 items-center rounded-md text-[15px] font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60">Open this claim</Link>
-              </div>
+          <div className="rise flex flex-col items-center pt-8 pb-9 text-center md:pt-9 md:pb-10">
+            <h1 className="max-w-4xl font-serif text-[2.75rem] leading-[1.05] font-medium tracking-[-0.02em] text-balance md:text-6xl xl:text-7xl">Find the <PenMark>missing</PenMark> denial letters in insurance claims</h1>
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-balance text-foreground/75 md:text-xl md:leading-relaxed">Lacuna reads the claim file, shows refusals to pay that <strong className="font-medium text-foreground">nobody put in writing</strong>, and drafts the letters for you to approve.</p>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
+              <Link href="/worklist" className={cn(button, "bg-primary text-primary-foreground")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
+              <Link href={`/claims/${hero.id}?item=${HERO_ITEM}`} className="inline-flex h-11 items-center rounded-md text-[15px] font-medium underline underline-offset-4 outline-none hover:decoration-2 focus-visible:ring-3 focus-visible:ring-ring/60">See an example claim</Link>
             </div>
           </div>
-          <HeroDemo entryCount={hero.entries.length} claim={heroClaim} items={heroItems} itemId={HERO_ITEM} letter={renderLetter(draft, hero)} provision={`${wear.section}, ${wear.title}`} />
+          <div className="grain relative isolate -mx-3 overflow-hidden rounded-2xl p-3 sm:mx-0 md:p-6 xl:-mx-8 xl:px-8">
+            <Image src={fire} alt="" priority sizes="(min-width: 1280px) 84rem, 100vw" className="drift absolute inset-0 -z-10 size-full object-cover object-[55%_35%]" />
+            <HeroDemo entryCount={hero.entries.length} claim={heroClaim} items={heroItems} itemId={HERO_ITEM} letter={renderLetter(draft, hero)} provision={`${wear.section}, ${wear.title}`} />
+          </div>
         </div>
       </div>
 
@@ -175,6 +172,18 @@ function Painting({ src }: { src: StaticImageData }) {
     <div aria-hidden className="absolute inset-x-0 top-0 -z-10 h-[28rem] mask-b-from-55% sm:h-[36rem] lg:inset-y-0 lg:left-auto lg:h-full lg:w-[58%] lg:mask-b-from-100% lg:mask-l-from-60%">
       <Image src={src} alt="" sizes="(min-width: 1024px) 58vw, 100vw" className="size-full object-cover object-[50%_30%]" />
     </div>
+  );
+}
+
+/** The brick colour means "no letter" in the app. The stroke is drawn once, like a reviewer's pen. */
+function PenMark({ children }: { children: string }) {
+  return (
+    <em className="relative inline-block text-amber-ink">
+      {children}
+      <svg aria-hidden viewBox="0 0 200 12" preserveAspectRatio="none" className="absolute inset-x-0 top-[90%] h-[0.16em] w-full overflow-visible">
+        <path d="M2 4 C 50 8, 120 11, 198 7" pathLength={1} fill="none" stroke="currentColor" strokeWidth={3} strokeLinecap="round" vectorEffect="non-scaling-stroke" className="pen" />
+      </svg>
+    </em>
   );
 }
 
