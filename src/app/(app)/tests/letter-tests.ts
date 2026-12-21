@@ -20,7 +20,8 @@ export type LetterTest = { id: string; label: string; title: string; data: Lette
 
 /** Newest first. A folder that does not exist yet is skipped, so a new test needs no code change. */
 const FOLDERS = ["letters-fresh2", "letters-fresh"];
-const LABELS: Record<string, string> = { "letters-fresh2": "Set 2", "letters-fresh": "Test" };
+/** Added to the tab name when two tests have the same size. */
+const SET: Record<string, string> = { "letters-fresh2": ", set 2", "letters-fresh": "" };
 
 function read(dir: string): LetterSummary | null {
   if (dir === "letters-fresh") return fresh as unknown as LetterSummary;
@@ -38,7 +39,7 @@ export function letterTests(): LetterTest[] {
     const data = read(dir);
     if (!data) return [];
     const n = Object.keys(data.paired.readyByClaim.lacuna).length;
-    return [{ id: dir, label: LABELS[dir], title: `${LABELS[dir]} on ${n} new synthetic claims`, data }];
+    return [{ id: dir, label: `${n} new claims${SET[dir]}`, title: `Test on ${n} new synthetic claims${SET[dir]}`, data }];
   });
 }
 

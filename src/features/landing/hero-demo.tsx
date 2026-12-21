@@ -30,11 +30,20 @@ const none = () => {};
 /** The claim page itself, playing one item from the refusal to the approved letter. The window is a picture, so nothing in it takes focus. */
 export function HeroDemo({ claim, items, itemId, letter, form, entryCount }: { entryCount: number; claim: ClaimFile; items: Item[]; itemId: string; letter: string; form: DemoForm }) {
   const [frame, setFrame] = useState(0);
-  const [playing, setPlaying] = useState(true);
+  const [playing, setPlaying] = useState(false);
   const [pointer, setPointer] = useState<{ x: number; y: number } | null>(null);
   const [click, setClick] = useState(false);
   const stage = useRef<HTMLDivElement>(null);
   const { step, other, fits } = FRAMES[frame];
+  const last = FRAMES.length - 1;
+
+  // Plays once, the first time the window is in view. It then rests on the approved letter.
+  useEffect(() => {
+    const el = stage.current!;
+    const seen = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setPlaying(true); seen.disconnect(); } }, { threshold: 0.4 });
+    seen.observe(el);
+    return () => seen.disconnect();
+  }, []);
 
   useEffect(() => {
     if (!playing || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -44,9 +53,9 @@ export function HeroDemo({ claim, items, itemId, letter, form, entryCount }: { e
       const r = stage.current!.querySelector(to === "row" ? `[data-item="${itemId}"]` : `[data-to="${to}"]`)?.getBoundingClientRect();
       if (r?.width) setPointer({ x: r.left - box.left + r.width * 0.6, y: r.top - box.top + r.height * 0.55 });
     };
-    const timers = [setTimeout(move, lead), setTimeout(() => setClick(to !== "rest"), ms - 260), setTimeout(() => { setClick(false); setFrame((frame + 1) % FRAMES.length); }, ms)];
+    const timers = [setTimeout(move, lead), setTimeout(() => setClick(to !== "rest"), ms - 260), setTimeout(() => { setClick(false); if (frame === last) setPlaying(false); else setFrame(frame + 1); }, ms)];
     return () => timers.forEach(clearTimeout);
-  }, [frame, playing, itemId]);
+  }, [frame, playing, itemId, last]);
 
   const main = items.find((i) => i.id === itemId)!;
   const item = other ? items.find((i) => i.tray === "needs_letter")! : main;
@@ -71,13 +80,13 @@ export function HeroDemo({ claim, items, itemId, letter, form, entryCount }: { e
             </li>
           ))}
         </ol>
-        <button type="button" aria-label={playing ? "Pause the demo" : "Play the demo"} onClick={() => setPlaying(!playing)} className="grid size-11 shrink-0 place-items-center rounded-full bg-ink/70 backdrop-blur-sm motion-reduce:hidden outline-none transition-colors hover:bg-ink focus-visible:ring-3 focus-visible:ring-white/60">
+        <button type="button" aria-label={playing ? "Pause the demo" : frame === last ? "Play the demo again" : "Play the demo"} onClick={() => { if (!playing && frame === last) setFrame(0); setPlaying(!playing); }} className="grid size-11 shrink-0 place-items-center rounded-full bg-ink/70 backdrop-blur-sm motion-reduce:hidden outline-none transition-colors hover:bg-ink focus-visible:ring-3 focus-visible:ring-white/60">
           {playing ? <Pause className="size-4" /> : <Play className="size-4" />}
         </button>
       </div>
 
       <p className="sr-only">A demo of the claim page. The adjuster refused the {main.name.toLowerCase()} by phone and no letter followed. A letter is written from the reason in the file and the words of the policy, and a supervisor approves it.</p>
-      <div ref={stage} inert className="relative grid h-[47rem] overflow-hidden rounded-xl bg-card text-foreground shadow-2xl ring-1 ring-black/10 select-none md:h-[45rem] md:grid-cols-[16rem_minmax(0,1fr)] lg:h-[38rem] xl:h-[36rem]">
+      <div ref={stage} inert className="relative grid h-[47rem] overflow-hidden rounded-xl bg-card text-foreground shadow-2xl ring-1 ring-black/10 select-none md:h-[34rem] md:grid-cols-[16rem_minmax(0,1fr)]">
         <div className="hidden min-h-0 overflow-hidden border-r p-3 [mask-image:linear-gradient(#000_calc(100%-3rem),transparent)] md:block">
           <p className="px-3 pt-2 font-serif text-lg leading-tight font-medium whitespace-nowrap">{claim.title}</p>
           <p className="px-3 pt-1 pb-3 text-sm text-muted-foreground">{claim.id}, {claim.state}. {entryCount} entries in the file.</p>
@@ -107,7 +116,7 @@ export function HeroDemo({ claim, items, itemId, letter, form, entryCount }: { e
               <p className="pb-2 text-sm font-medium">Preview</p>
               <div className="land paper rounded-md bg-card px-5 py-5 shadow-(--shadow-sheet) md:px-8">
                 <p className="border-b pb-3 text-xs text-muted-foreground">Claim {claim.id}. {claim.title}</p>
-                <p className="mt-4 font-serif text-sm leading-relaxed whitespace-pre-wrap md:text-[15px]">{letter}</p>
+                <p className="mt-4 font-serif text-sm leading-relaxed whitespace-pre-wrap md:text-base">{letter}</p>
               </div>
             </div>
           )}
@@ -115,17 +124,17 @@ export function HeroDemo({ claim, items, itemId, letter, form, entryCount }: { e
             <div key={step} className="rise flex flex-col gap-3 text-sm">
               {step === 0 && (
                 <>
-                  <p className="flex justify-between border-b pb-2"><span className="text-muted-foreground">Days open</span><span className="font-medium tabular-nums">{main.days}</span></p>
+                  <p className="flex justify-between border-b pb-2"><span className="text-muted-foreground">Days open</span><span className="font-medium tabular-nums">{item.days}</span></p>
                   <p className="text-amber-ink">May be late. Ask counsel.</p>
-                  <p data-to="act" className={cn("grid h-11 place-items-center rounded-lg bg-primary text-[15px] font-medium text-primary-foreground transition duration-150", click && FRAMES[frame].to === "act" && "scale-[0.97]")}>Write the letter</p>
-                  <p className="grid h-11 place-items-center rounded-lg border bg-card text-[15px] font-medium">Pay instead</p>
-                  <p className="flex h-11 items-center justify-center gap-1 text-[15px] font-medium">More <ChevronDown className="size-4" /></p>
+                  <p data-to="act" className={cn("grid h-11 place-items-center rounded-lg bg-primary text-base font-medium text-primary-foreground transition duration-150", click && FRAMES[frame].to === "act" && "scale-[0.97]")}>Write the letter</p>
+                  <p className="grid h-11 place-items-center rounded-lg border bg-card text-base font-medium">Pay instead</p>
+                  <p className="flex h-11 items-center justify-center gap-1 text-base font-medium">More <ChevronDown className="size-4" /></p>
                 </>
               )}
               {step === 1 && (
                 <>
                   {!fits && <p className="text-amber-ink">Before you can approve: tick that the provision fits.</p>}
-                  <p data-to="act" className={cn("grid h-11 place-items-center rounded-lg bg-primary text-[15px] font-medium text-primary-foreground transition duration-150", !fits && "opacity-40", click && FRAMES[frame].to === "act" && "scale-[0.97]")}>Approve letter</p>
+                  <p data-to="act" className={cn("grid h-11 place-items-center rounded-lg bg-primary text-base font-medium text-primary-foreground transition duration-150", !fits && "opacity-40", click && FRAMES[frame].to === "act" && "scale-[0.97]")}>Approve letter</p>
                   <p className="text-xs text-muted-foreground">This prototype records the letter. It sends nothing.</p>
                 </>
               )}

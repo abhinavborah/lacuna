@@ -73,7 +73,7 @@ function ItemView({ claim, seen, item, decisions, onOpenEntry, onWrite }: { clai
   const reason = item.reason && !item.events.some((e) => e.entryId === item.reason!.entryId) ? item.reason : null;
   const past = decisions.filter((d) => d.itemIds.includes(item.id)).reverse();
   return (
-    <div className="grid xl:min-h-[calc(100vh-11rem)] xl:grid-cols-[minmax(0,1fr)_19rem]">
+    <div className="grid xl:grid-cols-[minmax(0,1fr)_19rem]">
     <div className="flex min-w-0 flex-col gap-7 p-5 md:p-7">
       <div>
         <h2 className="font-serif text-3xl leading-tight font-medium">{item.name}</h2>

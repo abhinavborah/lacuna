@@ -97,6 +97,9 @@ describe("checkLines", () => {
     const r = checkLines("2027-01-01 | note | adjuster | ok\n\nnot a line\n2027-13-45 | note | adjuster | x\n2027-01-02 | fax | adjuster | x\n2027-01-02 | note | boss | x\n2027-01-02 | note | adjuster | ");
     expect(r.count).toBe(6);
     expect(r.problems.map((p) => p.line)).toEqual([3, 4, 5, 6, 7]);
+    expect(r.rows.map((x) => x.line)).toEqual([1, 3, 4, 5, 6, 7]);
+    expect(r.rows[0]).toEqual({ line: 1, date: "2027-01-01", kind: "note", author: "adjuster", text: "ok" });
+    expect(r.rows[1].problem).toBe("Use four parts: date | kind | author | text");
   });
   it("keeps a pipe inside the text", () => {
     expect(checkLines("2027-01-01 | note | adjuster | a | b").problems).toEqual([]);

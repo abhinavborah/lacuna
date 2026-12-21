@@ -4,7 +4,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useSyncExternalStore } from "react";
 import { ClipboardPaste, Compass, FlaskConical, Inbox, PanelLeftClose, ScrollText } from "lucide-react";
-import { formatDate } from "@/contract";
 import { SidebarGroup, SidebarGroupContent, SidebarGroupLabel, SidebarMenu, SidebarMenuBadge, SidebarMenuButton, SidebarMenuItem, useSidebar } from "@/components/ui/sidebar";
 import type { SideSummary } from "./summary";
 
@@ -78,9 +77,8 @@ export function ClaimsNav({ side }: { side: SummaryProp }) {
   );
 }
 
-export function SideFooter({ side, onTour }: { side: SummaryProp; onTour: () => void }) {
+export function SideFooter({ onTour }: { onTour: () => void }) {
   const { setOpenMobile, toggleSidebar } = useSidebar();
-  const run = side.lastRun;
   // A quiet dot on the first visit. It goes away once the tour has been taken.
   const [taken, setTaken] = useState(false);
   const unseen = useSyncExternalStore(() => () => {}, () => { try { return !localStorage.getItem("lacuna-tour"); } catch { return false; } }, () => false);
@@ -88,7 +86,7 @@ export function SideFooter({ side, onTour }: { side: SummaryProp; onTour: () => 
   return (
     <>
       <p className="px-2 text-xs leading-snug text-muted-foreground group-data-[collapsible=icon]:hidden">
-        Synthetic claims. {run ? (run.mode === "example" ? `Saved example run, ${formatDate(run.at)}.` : `Read by ${run.model}, ${formatDate(run.at)}.`) : "No claim read yet."}
+        Synthetic claims.
       </p>
       <SidebarMenu className="gap-0.5">
         <SidebarMenuItem>

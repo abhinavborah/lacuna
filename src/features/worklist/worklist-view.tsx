@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import fire from "@/assets/turner-fire.webp";
-import { InkShader } from "@/components/ink-shader";
 import { FLAG_LABEL, TRAYS, TRAY_LABEL, formatMoney, type Item, type Tray } from "@/contract";
 import type { ClaimRecord } from "@/db/queries";
 import { ArrowDown, ArrowRight, ArrowUp, ArrowUpDown, ChevronLeft, ChevronRight, Search } from "lucide-react";
@@ -10,7 +9,6 @@ import { buttonVariants } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
 import { ExportButton } from "./export-button";
-import { RefusalSlips } from "./refusal-slips";
 import { PAGE_SIZE, filterRows, rowsOf, sortRows, sortRowsBy, type SortColumn, summarize, toCsv, trayCounts } from "./logic";
 
 export type Params = { view?: string; tab?: string; q?: string; status?: string; state?: string; sort?: string; page?: string };
@@ -22,42 +20,31 @@ function href(p: Params, change: Params) {
   return next.length ? `/worklist?${new URLSearchParams(next as [string, string][])}` : "/worklist";
 }
 
-const SLIPS = 6;
-
 export function Summary({ claims }: { claims: ClaimRecord[] }) {
   const s = summarize(claims);
-  const slips = sortRows(rowsOf(claims, "needs_letter")).flatMap(({ item, claim }) => {
-    const quote = noOf(item);
-    return quote ? [{ href: `/claims/${claim.id}?item=${encodeURIComponent(item.id)}`, quote, item: item.name, claim: claim.title, days: item.days }] : [];
-  }).slice(0, SLIPS);
+  const first = sortRows(rowsOf(claims, "needs_letter"))[0];
   return (
-      <header className="grain relative isolate bg-ink m-2 overflow-hidden rounded-2xl text-white md:m-3">
-        <InkShader className="absolute inset-0 -z-20" />
-        <div aria-hidden className="absolute top-0 right-0 -z-10 h-44 w-full overflow-hidden mask-b-from-40% md:h-full md:w-[74%] md:mask-b-from-100% md:mask-l-from-50%">
+      <header className="grain relative isolate mx-4 mt-3 overflow-hidden rounded-2xl bg-ink text-white md:mx-8">
+        <div aria-hidden className="absolute top-0 right-0 -z-10 h-32 w-full overflow-hidden mask-b-from-40% md:h-full md:w-[74%] md:mask-b-from-100% md:mask-l-from-50%">
           <Image src={fire} alt="" priority sizes="(min-width: 768px) 75vw, 100vw" className="drift size-full object-cover object-[40%_35%] md:object-[50%_38%]" />
         </div>
-        <div className="flex flex-col justify-end px-5 pt-40 pb-6 rise md:min-h-56 md:max-w-[27rem] md:px-8 md:py-7">
-          <h1 className="font-serif text-4xl leading-[1.08] font-medium text-balance md:text-[2.75rem]">
+        <div className="flex flex-col justify-end px-4 pt-28 pb-5 rise md:max-w-2xl md:px-6 md:py-5">
+          <h1 className="font-serif text-3xl leading-[1.1] font-medium text-balance md:text-4xl">
             {s.total === 0 ? "There are no claims yet" : s.read === 0 ? "No claim is read yet" : `${s.refusals} ${s.refusals === 1 ? "refusal" : "refusals"} never got a letter`}
           </h1>
-          <p className="mt-3 max-w-sm text-[15px] leading-relaxed text-pretty text-white/85">
+          <p className="mt-2 max-w-xl text-base leading-relaxed text-pretty text-white/85">
             {s.total === 0
               ? "Add a claim to start."
               : s.read === 0
                 ? "Open a claim and run it."
                 : `They sit in ${s.claimsWithRefusal} of ${s.read} claims read, and ${s.paidWithRefusal} of those ${s.paidWithRefusal === 1 ? "is" : "are"} marked paid. All claims here are synthetic.`}
           </p>
-          {slips[0] && (
-            <Link href={slips[0].href} className="group/go mt-5 inline-flex h-9 w-fit items-center gap-2 rounded-lg bg-white/95 px-3.5 text-sm font-medium text-foreground shadow-md transition-colors outline-none hover:bg-white focus-visible:ring-3 focus-visible:ring-white/60">
+          {first && (
+            <Link href={`/claims/${first.claim.id}?item=${encodeURIComponent(first.item.id)}`} className="group/go mt-4 inline-flex h-9 w-fit items-center gap-2 rounded-lg bg-white/95 px-3.5 text-sm font-medium text-foreground shadow-md transition-colors outline-none hover:bg-white focus-visible:ring-3 focus-visible:ring-white/60">
               Open the first one <ArrowRight aria-hidden className="size-4 transition-transform duration-200 ease-out group-hover/go:translate-x-1" />
             </Link>
           )}
         </div>
-        {slips.length > 0 && (
-          <div className="absolute inset-y-0 right-20 hidden items-center lg:flex">
-            <RefusalSlips slips={slips} />
-          </div>
-        )}
       </header>
   );
 }
@@ -144,7 +131,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
         <>
           <div className="mx-4 overflow-hidden rounded-xl border bg-card md:mx-8">
             <Table>
-              <TableHeader>
+              <TableHeader className="hidden md:table-header-group">
                 <TableRow>
                   <SortHead column="item" base={base} className="pl-4">Item</SortHead>
                   <TableHead>In the file</TableHead>
@@ -154,20 +141,21 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
               </TableHeader>
               <TableBody>
                 {rows.map(({ item, claim }, i) => (
-                  <TableRow key={`${claim.id}/${item.id}`} data-tour={i === 0 ? "rows" : undefined} className={cn("group/row relative", fresh && "rise")} style={{ "--i": i } as React.CSSProperties}>
-                    <TableCell className="w-[36%] max-w-28 min-w-28 pl-4 md:max-w-80 md:min-w-52 whitespace-normal">
-                      <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="inline-flex items-center gap-1.5 text-[15px] font-semibold outline-none after:absolute after:inset-0 focus-visible:after:ring-2 focus-visible:after:ring-ring focus-visible:after:ring-inset">
+                  <TableRow key={`${claim.id}/${item.id}`} data-tour={i === 0 ? "rows" : undefined} className={cn("group/row relative grid grid-cols-[minmax(0,1fr)_auto] md:table-row", fresh && "rise")} style={{ "--i": i } as React.CSSProperties}>
+                    <TableCell className="pb-1 pl-4 whitespace-normal md:w-[36%] md:max-w-80 md:min-w-52 md:pb-3">
+                      <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="inline-flex items-center gap-1.5 text-base font-semibold outline-none after:absolute after:inset-0 focus-visible:after:ring-2 focus-visible:after:ring-ring focus-visible:after:ring-inset">
                         {item.name}
                         <ArrowRight aria-hidden className="size-3.5 -translate-x-1.5 opacity-0 transition duration-200 ease-out group-hover/row:translate-x-0 group-hover/row:opacity-60" />
                       </Link>
-                      <span className="block truncate text-xs text-muted-foreground" title={`${claim.title}, ${claim.id}, ${claim.status}`}>{claim.title}</span>
+                      <span className="hidden truncate text-xs text-muted-foreground md:block" title={`${claim.title}, ${claim.id}, ${claim.status}`}>{claim.title}</span>
                     </TableCell>
-                    <TableCell className="max-w-110 min-w-32 md:min-w-64 whitespace-normal">
-                      {noOf(item) && <span className="line-clamp-2 font-serif text-[17px] md:line-clamp-1 leading-snug">&ldquo;{noOf(item)}&rdquo;</span>}
+                    <TableCell className="col-span-2 row-start-2 pt-0 pl-4 whitespace-normal md:max-w-110 md:min-w-64 md:pt-3 md:pl-3">
+                      {noOf(item) && <span className="font-serif text-lg leading-snug md:line-clamp-1">&ldquo;{noOf(item)}&rdquo;</span>}
                       <span className="block text-xs text-muted-foreground">{item.whatHappened}</span>
+                      <span className="mt-1 block text-xs text-muted-foreground md:hidden">{claim.title}</span>
                     </TableCell>
-                    <TableCell className="hidden text-right text-[15px] tabular-nums md:table-cell">{item.amountOpen === null ? <span className="text-xs text-muted-foreground">Not stated</span> : formatMoney(item.amountOpen)}</TableCell>
-                    <TableCell className="pr-4 text-right text-[15px] tabular-nums">
+                    <TableCell className="hidden text-right text-base tabular-nums md:table-cell">{item.amountOpen === null ? <span className="text-xs text-muted-foreground">Not stated</span> : formatMoney(item.amountOpen)}</TableCell>
+                    <TableCell className="col-start-2 row-start-1 pb-1 pr-4 text-right text-base tabular-nums md:pb-3">
                       {item.days === null ? <span className="text-xs text-muted-foreground">Not stated</span> : item.days}
                       {item.flags.includes("may_be_late") && <span className="block text-xs text-amber-ink">{FLAG_LABEL.may_be_late}</span>}
                     </TableCell>
@@ -237,13 +225,13 @@ function ClaimsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
               {claims.map(({ file, run, items }) => (
                 <TableRow key={file.id}>
                   <TableCell className="min-w-56 pl-4 whitespace-normal">
-                    <Link href={`/claims/${file.id}`} className="rounded-sm text-[15px] font-semibold underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">{file.title}</Link>
+                    <Link href={`/claims/${file.id}`} className="rounded-sm text-base font-semibold underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">{file.title}</Link>
                     <span className="block text-xs text-muted-foreground tabular-nums">{file.id}, {file.state}, {file.status}, {file.entries.length} entries</span>
                   </TableCell>
                   {run ? (
                     trays.map((t) => {
                       const n = items.filter((i) => i.tray === t).length;
-                      return <TableCell key={t} className={cn("text-right text-[15px] tabular-nums last:pr-4", n === 0 ? "text-muted-foreground" : t === "needs_letter" && "font-semibold text-amber-ink")}>{n}</TableCell>;
+                      return <TableCell key={t} className={cn("text-right text-base tabular-nums last:pr-4", n === 0 ? "text-muted-foreground" : t === "needs_letter" && "font-semibold text-amber-ink")}>{n}</TableCell>;
                     })
                   ) : (
                     <TableCell colSpan={trays.length} className="pr-4 text-right text-muted-foreground">Not read yet</TableCell>
