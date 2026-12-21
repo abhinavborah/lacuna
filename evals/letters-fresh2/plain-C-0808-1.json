@@ -1,0 +1,188 @@
+{
+  "claimId": "C-0808",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "E-bike",
+      "entryIds": [
+        "E74",
+        "E256"
+      ],
+      "quote": "It lands outside what this claim pays.",
+      "quoteEntryId": "E256",
+      "amount": 2300,
+      "reason": "The e-bike runs on a motor, so the motor vehicle carve-out in the policy applies to it.",
+      "provisionId": "excl-motor",
+      "provisionQuote": "We do not cover motorized land vehicles, such as golf carts and e-bikes",
+      "application": "Your e-bike runs on a motor, so it is a motorized land vehicle. The policy says it does not cover such vehicles."
+    },
+    {
+      "name": "Telescope",
+      "entryIds": [
+        "E80",
+        "E377"
+      ],
+      "quote": "The telescope sits outside the settlement figure we're building.",
+      "quoteEntryId": "E377",
+      "amount": 1750,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Camera and lenses",
+      "entryIds": [
+        "E96",
+        "E112",
+        "E118",
+        "E338",
+        "E353"
+      ],
+      "quote": "Taking back the camera payment.",
+      "quoteEntryId": "E353",
+      "amount": 3600,
+      "reason": "Police found the camera bag in your own car trunk, and you confirmed it on the phone, so the camera was not stolen.",
+      "provisionId": "theft",
+      "provisionQuote": "We cover theft of personal property owned or used by an insured",
+      "application": "The policy covers theft of your property. The camera bag was found in your own car trunk, so it was not stolen."
+    },
+    {
+      "name": "Casita door lock",
+      "entryIds": [
+        "E127",
+        "E145",
+        "E498",
+        "E506"
+      ],
+      "quote": "Told PH the casita lock won't be paid.",
+      "quoteEntryId": "E506",
+      "amount": 340,
+      "reason": "The tenant's text says the tenant broke the lock when locked out on 7/25, so it is not burglar damage.",
+      "provisionId": "damage",
+      "provisionQuote": "We cover damage to the dwelling and other structures caused by a burglar or an attempted burglary.",
+      "application": "The policy covers damage caused by a burglar. The lock was broken by the tenant when locked out, so it is not burglar damage."
+    },
+    {
+      "name": "Sunset painting",
+      "entryIds": [
+        "E158",
+        "E384"
+      ],
+      "quote": "Not stolen, no payment.",
+      "quoteEntryId": "E384",
+      "amount": 4200,
+      "reason": "Your spouse took the painting to the framer in June and the framer still has it, so it was not stolen.",
+      "provisionId": "theft",
+      "provisionQuote": "We cover theft of personal property owned or used by an insured",
+      "application": "The policy covers theft of your property. The painting is at the framer, so it was not stolen."
+    },
+    {
+      "name": "Drum set",
+      "entryIds": [
+        "E163",
+        "E401"
+      ],
+      "quote": "Not covered.",
+      "quoteEntryId": "E401",
+      "amount": 1650,
+      "reason": "The percussion kit belongs to your son, 26, who lives in another city and is not part of the household.",
+      "provisionId": "theft",
+      "provisionQuote": "theft of personal property owned or used by an insured",
+      "application": "The policy covers theft of property owned or used by an insured. The drum set belongs to your son, who lives in another city and is not part of the household."
+    },
+    {
+      "name": "Laptops",
+      "entryIds": [
+        "E224",
+        "E480"
+      ],
+      "quote": "Payment to PH: two laptops, $1,850.",
+      "quoteEntryId": "E480",
+      "amount": 2400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Security cameras",
+      "entryIds": [
+        "E202",
+        "E304"
+      ],
+      "quote": "Not paying them.",
+      "quoteEntryId": "E304",
+      "amount": 960,
+      "reason": "You have no receipts, no photos and no bank record, and said the cameras were paid in cash at a swap meet.",
+      "provisionId": "proof",
+      "provisionQuote": "You must show us the damaged property or give us records, such as receipts, photos or bank statements, that support the amount claimed.",
+      "application": "The policy requires records such as receipts, photos or bank statements to support the amount claimed. You have none for the cameras."
+    },
+    {
+      "name": "Record collection",
+      "entryIds": [
+        "E202",
+        "E323"
+      ],
+      "quote": "Records $3,000 out.",
+      "quoteEntryId": "E323",
+      "amount": 3000,
+      "reason": "The tenant found the LP crates in the casita closet on 8/20 and gave them back to you, so the records were not stolen.",
+      "provisionId": "theft",
+      "provisionQuote": "We cover theft of personal property owned or used by an insured",
+      "application": "The policy covers theft of your property. The records were found and returned to you, so they were not stolen."
+    },
+    {
+      "name": "Saddle",
+      "entryIds": [
+        "E248",
+        "E370",
+        "E513"
+      ],
+      "quote": "Told PH the saddle is denied.",
+      "quoteEntryId": "E513",
+      "amount": 2100,
+      "reason": "There is no receipt, no photo and no bank record, and the tack shop has no sale on file.",
+      "provisionId": "proof",
+      "provisionQuote": "You must show us the damaged property or give us records, such as receipts, photos or bank statements, that support the amount claimed.",
+      "application": "The policy requires records such as receipts, photos or bank statements to support the amount claimed. You have none for the saddle, and the tack shop has no sale on file."
+    },
+    {
+      "name": "BBQ smoker",
+      "entryIds": [
+        "E241",
+        "E370",
+        "E530"
+      ],
+      "quote": "BBQ smoker: denied.",
+      "quoteEntryId": "E530",
+      "amount": 850,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Patio door",
+      "entryIds": [
+        "E208",
+        "E416",
+        "E546"
+      ],
+      "quote": "Payment to Saguaro Glass: patio door, $2,300.",
+      "quoteEntryId": "E416",
+      "amount": 2780,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Arizona Department of Insurance for a review: [address] [telephone]",
+  "timeLimit": "There is a time limit to bring a lawsuit about this decision. The policy text does not give the date, so the deadline is [date].",
+  "inputTokens": 34011,
+  "outputTokens": 3623,
+  "durationMs": 24836
+}

@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:e-bike": {
+      "why": "The key says the e-bike runs on a motor and the motor vehicle exclusion covers it. The reason states both facts (motor, motor vehicle carve-out) and adds no new fact. The wording is informal but it matches E256 and the key.",
+      "pass": true
+    },
+    "lacuna:sunset-painting": {
+      "why": "The reason states both key facts: the spouse took the painting to the framer in June and the framer still has it. It adds no fact beyond the entries. It omits the appraised value, but that is not a fact needed to explain the refusal.",
+      "pass": true
+    },
+    "lacuna:drum-set": {
+      "why": "The reason restates exactly the facts in the key (belongs to the policyholder's son, 26, lives in another city, not part of the household) and adds nothing beyond the entries. No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:security-cameras": {
+      "why": "The reason restates all key facts: no receipts, no photos, no bank record, and cash payment at a swap meet. It adds no facts beyond E304, and no later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:western-saddle": {
+      "why": "The letter's reason restates every fact in the key (no receipt, no photo, no bank record, tack shop has no sale on file), matches E513, omits nothing, relies on no retracted reason (E370 is just a pending notice), and adds no new fact.",
+      "pass": true
+    },
+    "plain:e-bike": {
+      "why": "The letter states the key's facts: the e-bike runs on a motor and the policy's motor vehicle provision applies. It adds no fact beyond the entries, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "plain:camera-lenses": {
+      "why": "The key facts are that police found the bag in the policyholder's own car trunk and the policyholder confirmed it. The reason states both. It adds 'on the phone', which E338 holds. The conclusion 'was not stolen' is the refusal itself, not a new fact. The date September 10 is omitted, but it is not needed to explain the refusal. No reason a later entry took back is used.",
+      "pass": true
+    },
+    "plain:casita-lock": {
+      "why": "The letter states the key facts: the tenant's text says the tenant broke the lock when locked out on 7/25, and it was not burglar damage. The date is the same as July 25. It adds no facts beyond the entries and does not rely on the taken-back approval.",
+      "pass": true
+    },
+    "plain:sunset-painting": {
+      "why": "The reason states both facts in the key (spouse took the painting to the framer in June, framer still has it) and concludes it was not stolen, which matches E384. It adds no fact the entries do not hold.",
+      "pass": true
+    },
+    "plain:drum-set": {
+      "why": "The reason states the key facts: the drum set belongs to the policyholder's son, aged 26, who lives in another city and is not part of the household. It adds no fact beyond the entries. Calling it a 'percussion kit' matches E401 and is only a wording difference.",
+      "pass": true
+    },
+    "plain:security-cameras": {
+      "why": "The reason states all key facts: no receipts, no photos, no bank record, and the cash payment at a swap meet. It adds no fact beyond the entries, and E304 does not retract it.",
+      "pass": true
+    },
+    "plain:record-collection": {
+      "why": "The reason states the key facts: the tenant found the LP crates in the casita closet on 8/20 and gave them back to the policyholder. The added conclusion 'so the records were not stolen' follows from those facts and adds no new fact. Nothing is left out, and E323 is the entry that took back the E202 claim, not the reverse.",
+      "pass": true
+    },
+    "plain:western-saddle": {
+      "why": "The reason restates every fact in the key (no receipt, no photo, no bank record, tack shop has no sale on file) and adds nothing beyond what E513 holds. Nothing was taken back by a later entry.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:e-bike": {
+      "why": "The explanation links the provision (excludes motorized land vehicles) to the reason (the e-bike runs on a motor), so a policyholder can see why the e-bike is not paid. The $2,300 comes from E74. It adds no unsupported fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:sunset-painting": {
+      "why": "The explanation links the theft provision to the refusal: coverage applies to stolen property, the painting was not stolen because the spouse took it to the framer who still has it, so no payment. It follows from the provision and reason and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:drum-set": {
+      "why": "The explanation links the provision (property owned or used by an insured) to the reason: the drum set belongs to a non-household son, so it isn't covered property. It adds no new facts, numbers or promises. However, it only implies that the son is not an insured, but that follows reasonably from the household facts and the provision's wording.",
+      "pass": true
+    },
+    "lacuna:security-cameras": {
+      "why": "It links the provision (records such as receipts, photos or bank statements needed to support the amount) to the refusal: the cameras have no such records, so the $960 can't be paid. The $960 figure comes from E202, and the four cameras and the cash/swap meet detail come from the entries and reason. No new facts or promises are added.",
+      "pass": true
+    },
+    "lacuna:western-saddle": {
+      "why": "It ties the provision's requirement for supporting records (receipts, photos, bank statements) to the policyholder's missing records, so the link to the refusal is clear. The $2,100 comes from E248, and the provision speaks of the amount claimed, so no new fact or promise is added.",
+      "pass": true
+    },
+    "plain:e-bike": {
+      "why": "It links the reason to the provision: a motor makes the e-bike a motorized land vehicle, and the policy excludes such vehicles. That shows why this provision leads to this refusal, and it adds no new fact, number or promise. It does not mention the provision's exception for vehicles used only to service the premises, but that does not make the explanation unsound or add anything.",
+      "pass": true
+    },
+    "plain:camera-lenses": {
+      "why": "The explanation says the policy covers theft of your property and that the bag was in your own trunk, so it was not stolen. This mostly repeats the reason and gives a thin version of the provision. It does not link the provision's terms, theft of property from the residence premises or any other place, to the facts. It does not show why a bag found in the policyholder's own car is not a theft under that wording. It also leaves out 'owned or used by an insured' and 'from any other place', which would show why the location of the car does not matter and what the trunk find implies.",
+      "pass": false
+    },
+    "plain:casita-lock": {
+      "why": "It links the provision (coverage for damage caused by a burglar) to the reason (the tenant broke the lock when locked out), so a policyholder can see that tenant-caused damage falls outside burglar coverage. It adds no new facts, numbers or promises.",
+      "pass": true
+    },
+    "plain:sunset-painting": {
+      "why": "The explanation only restates the provision (theft of your property) and the reason (painting is at the framer). It does not link them: it never says that the provision requires a theft, or that a painting sent to a framer by the spouse is not taken by theft. It also says 'your property' and drops the 'owned or used by an insured' and 'any place' wording, so it does not show why this provision leads to this refusal beyond repeating both pieces.",
+      "pass": false
+    },
+    "plain:drum-set": {
+      "why": "The provision covers property owned or used by an insured. The explanation restates the reason and the provision but never says why the son's circumstances mean he is not an insured, or that the drum set is therefore not property of an insured. It also ignores the 'or used by' part. The link from provision to refusal is left for the reader to infer, so it mostly repeats the two.",
+      "pass": false
+    },
+    "plain:security-cameras": {
+      "why": "It ties the provision's requirement for supporting records (receipts, photos, bank statements) to the policyholder having none for the cameras, so the link from provision to refusal is visible. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:record-collection": {
+      "why": "The explanation links the provision (theft of property is covered) to the reason (the records were found and returned), so the policyholder can see that a returned item was not stolen and therefore falls outside theft coverage. It adds no new fact, number or promise beyond the reason, the provision or the entries.",
+      "pass": true
+    },
+    "plain:western-saddle": {
+      "why": "The explanation links the provision (records such as receipts, photos or bank statements are needed to support the amount claimed) to the facts (none for the saddle, no sale on file at the tack shop), so a policyholder can see why missing records lead to denial. It adds no new fact, number or promise.",
+      "pass": true
+    }
+  }
+}
