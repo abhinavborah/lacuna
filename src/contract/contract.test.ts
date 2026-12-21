@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { seedClaims } from "@/data";
 import { savedRuns } from "@/runs";
-import { applyDecisions, checkDraft, ClaimFileSchema, DecisionInputSchema, RunResultSchema, type Decision, type Draft } from ".";
+import { applyDecisions, checkDraft, keepIds, ClaimFileSchema, DecisionInputSchema, RunResultSchema, type Decision, type Draft } from ".";
 
 const claim = seedClaims.find((c) => c.id === "C-0412")!;
 const draft: Draft = {
@@ -42,5 +42,19 @@ describe("decisions", () => {
   it("keeps the tray on not now", () => expect(tray([decide("not_now", "2027-03-16T01:00:00Z")])).toBe("needs_letter"));
   it("needs a note to reject", () => {
     expect(DecisionInputSchema.safeParse({ claimId: "C-0412", itemIds: ["meals"], action: "reject_row", note: " " }).success).toBe(false);
+  });
+});
+
+describe("keepIds", () => {
+  const old = savedRuns.find((r) => r.id === "example-C-0412")!.items;
+  it("keeps the old id when the name changes and the answer is the same", () => {
+    const next = old.map((i) => (i.id === "meals" ? { ...i, id: "food-at-sister", name: "Food at sister" } : i));
+    expect(keepIds(next, old).map((i) => i.id)).toEqual(old.map((i) => i.id));
+  });
+  it("never gives one id to two items", () => {
+    const meals = old.find((i) => i.id === "meals")!;
+    const other = { ...meals, events: [{ ...meals.events[0], entryId: "E1" }] };
+    const ids = keepIds([other, meals], [meals]).map((i) => i.id);
+    expect(ids).toEqual(["meals-2", "meals"]);
   });
 });

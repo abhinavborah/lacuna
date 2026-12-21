@@ -1,4 +1,4 @@
-import { RunRequestSchema, STEPS, type RunEvent, type RunResult, type StepId } from "@/contract";
+import { keepIds, RunRequestSchema, STEPS, type RunEvent, type RunResult, type StepId } from "@/contract";
 import { addRun, getClaim } from "@/db/queries";
 import { getModel, runClaim } from "@/engine";
 import { checkAccess } from "@/lib/access";
@@ -59,7 +59,8 @@ export async function POST(req: Request) {
     const model = getModel();
     if (!model) return Response.json({ error: "Live runs are not available here. Set ANTHROPIC_API_KEY on the server, or run the app on a machine with the claude command." }, { status: 503 });
     work = async (emit, signal) => {
-      const result = await runClaim(record.file, { model, onEvent: emit, signal });
+      const run = await runClaim(record.file, { model, onEvent: emit, signal });
+      const result = { ...run, items: keepIds(run.items, record.run?.items ?? []) };
       if (!result.errors.length) {
         try {
           await addRun(result);
