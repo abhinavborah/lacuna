@@ -1,54 +1,87 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useMemo, useState } from "react";
-import { SelectBox } from "@/components/select-box";
+import { useId, useMemo, useRef, useState } from "react";
+import { FileUp, FlaskConical, Info, PenLine } from "lucide-react";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
+import { Field, FieldDescription, FieldError, FieldGroup, FieldLabel, FieldLegend, FieldSet } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
-import { Label } from "@/components/ui/label";
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Spinner } from "@/components/ui/spinner";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Textarea } from "@/components/ui/textarea";
+import { MAX_CHARS, MAX_LINES } from "@/engine/parse";
 import { api, ApiError } from "@/lib/api";
+import { cn } from "@/lib/utils";
 import { SAMPLE, checkLines } from "./entries";
 
 const MAX_BYTES = 2_000_000;
+const STATES = "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split(" ");
+const STATE_ITEMS = STATES.map((s) => ({ value: s, label: s }));
+const STATUS_ITEMS = [
+  { value: "open", label: "Open" },
+  { value: "paid", label: "Paid" },
+  { value: "closed", label: "Closed" },
+];
+const EXAMPLE = "2027-02-04 | call | policyholder | Pipe burst in the kitchen wall.\n2027-02-06 | payment | system | Hotel paid, $1,120.";
+
+const today = () => new Date().toLocaleDateString("en-CA");
+
+type Tab = "paste" | "upload" | "sample";
+
 export function ImportForm() {
   const router = useRouter();
   const [form, setForm] = useState({ title: "", state: "", status: "open", lossDate: "", noticeDate: "", runDate: "" });
   const [text, setText] = useState("");
+  const [tab, setTab] = useState<Tab>("paste");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [dragging, setDragging] = useState(false);
+  const [touched, setTouched] = useState(false);
+  const fileRef = useRef<HTMLInputElement>(null);
+  const uid = useId();
 
   const { count, problems } = useMemo(() => checkLines(text), [text]);
-  const shown = problems;
-  const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => setForm((f) => ({ ...f, [k]: e.target.value }));
+  const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement>) => setForm((f) => ({ ...f, [k]: e.target.value }));
+  const runDate = form.runDate || today();
 
-  function edit(next: string) {
-    setText(next);
-  }
+  // Same rules as before, each with a reason shown next to the button.
+  const reason =
+    !form.title.trim() ? "Add a title."
+    : !form.state ? "Choose a state."
+    : !form.lossDate || !form.noticeDate ? "Add the loss date and the notice date."
+    : count === 0 ? "Add at least one entry."
+    : count > MAX_LINES ? `Use at most ${MAX_LINES} lines.`
+    : text.length > MAX_CHARS ? `Use at most ${MAX_CHARS.toLocaleString("en-US")} characters.`
+    : problems.length ? `Fix ${problems.length} ${problems.length === 1 ? "line" : "lines"} first.`
+    : null;
 
   async function readFile(file: File | undefined) {
     if (!file) return;
     if (file.size > MAX_BYTES) return setError("This file is too large. Use a file under 2 MB.");
     setError(null);
-    edit(await file.text());
+    setText(await file.text());
+    setTab("paste");
   }
 
-  function fillSample() {
+  function useSample() {
     const { lines, ...rest } = SAMPLE;
     setForm(rest);
-    edit(lines);
+    setText(lines);
     setError(null);
+    setTab("paste");
   }
 
   async function submit(e: React.SubmitEvent<HTMLFormElement>) {
     e.preventDefault();
     setError(null);
-    if (count === 0) return setError("Add at least one entry line.");
-    if (problems.length) return setError("Fix the marked lines first.");
+    setTouched(true);
+    if (reason) return;
     setBusy(true);
     try {
-      const res = await api("/api/claims", { ...form, text });
+      const res = await api("/api/claims", { ...form, runDate, text });
       const { claimId } = (await res.json()) as { claimId: string };
       router.push(`/claims/${claimId}`);
     } catch (err) {
@@ -59,86 +92,150 @@ export function ImportForm() {
   }
 
   return (
-    <form onSubmit={submit} className="grid gap-x-8 gap-y-6 px-4 pb-10 md:px-8 xl:grid-cols-[minmax(20rem,26rem)_1fr]">
-      <p className="rounded-xl border bg-muted px-4 py-3 text-sm xl:col-span-2">Use synthetic text only. Do not paste real customer data. Hiding of names and contacts is partial, and everyone who can open this site can read what you add and decide.</p>
+    <form onSubmit={submit} noValidate className="mx-auto w-full max-w-3xl px-4 pb-12 md:mx-0 md:px-8">
+      <FieldGroup className="gap-8">
+        <Alert>
+          <Info />
+          <AlertTitle>Use synthetic text only</AlertTitle>
+          <AlertDescription>Do not paste real customer data. Hiding of names and contacts is partial, and everyone who can open this site can read what you add.</AlertDescription>
+        </Alert>
 
-      <div className="grid content-start gap-5 self-start rounded-xl border bg-card p-5 sm:grid-cols-2">
-        <div className="grid gap-1.5 sm:col-span-2">
-          <Label htmlFor="title">Title</Label>
-          <Input id="title" required value={form.title} onChange={set("title")} placeholder="Pipe burst, kitchen" />
-        </div>
-        <div className="grid gap-1.5">
-          <Label htmlFor="state">State (two letters)</Label>
-          <Input id="state" required pattern="[A-Za-z]{2}" maxLength={2} value={form.state} onChange={(e) => setForm((f) => ({ ...f, state: e.target.value.toUpperCase() }))} placeholder="OH" />
-        </div>
-        <div className="grid gap-1.5">
-          <Label htmlFor="status">Status in the claim system</Label>
-          <SelectBox id="status" className="w-full" value={form.status} onChange={set("status")}>
-            <option value="open">Open</option>
-            <option value="paid">Paid</option>
-            <option value="closed">Closed</option>
-          </SelectBox>
-        </div>
-        <div className="grid gap-1.5">
-          <Label htmlFor="lossDate">Loss date</Label>
-          <Input id="lossDate" type="date" required value={form.lossDate} onChange={set("lossDate")} />
-        </div>
-        <div className="grid gap-1.5">
-          <Label htmlFor="noticeDate">Notice date</Label>
-          <Input id="noticeDate" type="date" required value={form.noticeDate} onChange={set("noticeDate")} />
-        </div>
-        <div className="grid gap-1.5 sm:col-span-2">
-          <Label htmlFor="runDate">Run date</Label>
-          <Input id="runDate" type="date" required value={form.runDate} onChange={set("runDate")} aria-describedby="runDate-help" />
-          <p id="runDate-help" className="text-xs text-muted-foreground">Days are counted up to this date.</p>
-        </div>
-      </div>
-
-      <div className="flex min-w-0 flex-col gap-2">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <Label htmlFor="file-text">Claim file, one entry per line</Label>
-          <div className="flex items-center gap-2">
-            <Button type="button" variant="outline" size="sm" onClick={fillSample}>Fill in a sample</Button>
-            <Label htmlFor="file-pick" className="inline-flex h-7 cursor-pointer items-center rounded-lg border bg-background px-2.5 text-[0.8rem] font-medium has-[:focus-visible]:ring-3 has-[:focus-visible]:ring-ring/50">
-              Choose a .txt file
-              <input id="file-pick" type="file" accept=".txt,text/plain" className="sr-only" onChange={(e) => { void readFile(e.target.files?.[0]); e.target.value = ""; }} />
-            </Label>
+        <FieldSet>
+          <FieldLegend>Claim details</FieldLegend>
+          <div className="grid gap-4 sm:grid-cols-6">
+            <Field className="sm:col-span-6" data-invalid={touched && !form.title.trim()}>
+              <FieldLabel htmlFor={`${uid}-title`}>Title</FieldLabel>
+              <Input id={`${uid}-title`} value={form.title} onChange={set("title")} placeholder="Pipe burst, kitchen" aria-invalid={touched && !form.title.trim()} />
+            </Field>
+            <Field className="sm:col-span-3">
+              <FieldLabel htmlFor={`${uid}-state`}>State</FieldLabel>
+              <Select items={STATE_ITEMS} value={form.state || null} onValueChange={(v) => setForm((f) => ({ ...f, state: v ?? "" }))}>
+                <SelectTrigger id={`${uid}-state`} className="w-full" aria-invalid={touched && !form.state}>
+                  <SelectValue placeholder="Choose a state" />
+                </SelectTrigger>
+                <SelectContent>
+                  {STATE_ITEMS.map((s) => <SelectItem key={s.value} value={s.value}>{s.label}</SelectItem>)}
+                </SelectContent>
+              </Select>
+            </Field>
+            <Field className="sm:col-span-3">
+              <FieldLabel htmlFor={`${uid}-status`}>Status in the claim system</FieldLabel>
+              <Select items={STATUS_ITEMS} value={form.status} onValueChange={(v) => setForm((f) => ({ ...f, status: v ?? "open" }))}>
+                <SelectTrigger id={`${uid}-status`} className="w-full">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  {STATUS_ITEMS.map((s) => <SelectItem key={s.value} value={s.value}>{s.label}</SelectItem>)}
+                </SelectContent>
+              </Select>
+            </Field>
+            <Field className="sm:col-span-2" data-invalid={touched && !form.lossDate}>
+              <FieldLabel htmlFor={`${uid}-loss`}>Loss date</FieldLabel>
+              <Input id={`${uid}-loss`} type="date" value={form.lossDate} onChange={set("lossDate")} aria-invalid={touched && !form.lossDate} />
+            </Field>
+            <Field className="sm:col-span-2" data-invalid={touched && !form.noticeDate}>
+              <FieldLabel htmlFor={`${uid}-notice`}>Notice date</FieldLabel>
+              <Input id={`${uid}-notice`} type="date" value={form.noticeDate} onChange={set("noticeDate")} aria-invalid={touched && !form.noticeDate} />
+            </Field>
+            <Field className="sm:col-span-2">
+              <FieldLabel htmlFor={`${uid}-run`}>Count days up to</FieldLabel>
+              <Input id={`${uid}-run`} type="date" value={runDate} onChange={set("runDate")} aria-describedby={`${uid}-run-help`} />
+            </Field>
+            <FieldDescription id={`${uid}-run-help`} className="sm:col-span-6">
+              Days are counted up to the last date. It is today unless you change it.
+            </FieldDescription>
           </div>
-        </div>
-        <p id="file-help" className="text-sm text-muted-foreground">
-          Format: <code className="font-mono text-xs">YYYY-MM-DD | kind | author | text</code>. Kinds: note, call, email, letter, payment, invoice, system. Authors: adjuster, policyholder, vendor, system. You can also drop a .txt file here.
-        </p>
-        <Textarea
-          id="file-text"
-          required
-          rows={14}
-          value={text}
-          onChange={(e) => edit(e.target.value)}
-          onDragOver={(e) => { e.preventDefault(); setDragging(true); }}
-          onDragLeave={() => setDragging(false)}
-          onDrop={(e) => { e.preventDefault(); setDragging(false); void readFile(e.dataTransfer.files[0]); }}
-          aria-describedby="file-help file-count"
-          aria-invalid={shown.length > 0}
-          spellCheck={false}
-          className={`min-h-72 flex-1 font-mono text-[13px] leading-relaxed md:text-[13px] xl:min-h-[calc(100vh-30rem)] ${dragging ? "border-ring bg-accent" : ""}`}
-          placeholder="2027-01-14 | call | adjuster | Policyholder reported the loss."
-        />
-        <p id="file-count" className="text-sm tabular-nums" aria-live="polite">
-          {count} {count === 1 ? "line" : "lines"}
-          {shown.length > 0 && <span className="text-destructive">, {shown.length} cannot be read</span>}
-        </p>
-        {shown.length > 0 && (
-          <ul className="grid gap-1 text-sm text-destructive">
-            {shown.slice(0, 10).map((p) => <li key={p.line}><span className="tabular-nums">Line {p.line}:</span> {p.message}</li>)}
-            {shown.length > 10 && <li>{shown.length - 10} more lines cannot be read.</li>}
-          </ul>
-        )}
-      </div>
+        </FieldSet>
 
-      {error && <p role="alert" className="whitespace-pre-line text-sm text-destructive xl:col-start-2">{error}</p>}
-      <div className="xl:col-start-2 xl:justify-self-end">
-        <Button type="submit" size="lg" disabled={busy}>{busy ? "Adding the claim" : "Add the claim"}</Button>
-      </div>
+        <FieldSet>
+          <div className="flex items-center justify-between gap-2">
+            <FieldLegend className="mb-0">Claim file</FieldLegend>
+            <Popover>
+              <PopoverTrigger render={<Button type="button" variant="ghost" size="sm" />}>
+                <Info data-icon="inline-start" />
+                Format
+              </PopoverTrigger>
+              <PopoverContent align="end" className="w-80 gap-2 text-sm">
+                <p>One entry per line, four parts split by <code className="font-mono">|</code>.</p>
+                <p className="font-mono text-xs">date | kind | author | text</p>
+                <p><span className="font-medium">Kind:</span> note, call, email, letter, payment, invoice, system.</p>
+                <p><span className="font-medium">Author:</span> adjuster, policyholder, vendor, system.</p>
+              </PopoverContent>
+            </Popover>
+          </div>
+
+          <Tabs value={tab} onValueChange={(v) => setTab(v as Tab)}>
+            <TabsList className="w-full sm:w-fit">
+              <TabsTrigger value="paste" className="sm:px-3"><PenLine /> Paste</TabsTrigger>
+              <TabsTrigger value="upload" className="sm:px-3"><FileUp /> Upload a .txt file</TabsTrigger>
+              <TabsTrigger value="sample" className="sm:px-3"><FlaskConical /> Use a sample</TabsTrigger>
+            </TabsList>
+
+            <TabsContent value="paste" className="grid gap-2">
+              <Textarea
+                id={`${uid}-text`}
+                aria-label="Claim file, one entry per line"
+                value={text}
+                onChange={(e) => setText(e.target.value)}
+                onDragOver={(e) => { e.preventDefault(); setDragging(true); }}
+                onDragLeave={() => setDragging(false)}
+                onDrop={(e) => { e.preventDefault(); setDragging(false); void readFile(e.dataTransfer.files[0]); }}
+                aria-describedby={`${uid}-count`}
+                aria-invalid={problems.length > 0}
+                spellCheck={false}
+                rows={8}
+                className={cn("max-h-[28rem] min-h-44 overflow-y-auto font-mono text-[13px] leading-relaxed [field-sizing:content] md:text-[13px]", dragging && "border-ring bg-accent")}
+                placeholder={EXAMPLE}
+              />
+              <p id={`${uid}-count`} className="flex flex-wrap justify-between gap-x-4 text-sm text-muted-foreground tabular-nums" aria-live="polite">
+                <span className={cn(count > MAX_LINES && "text-destructive")}>{count} of {MAX_LINES} lines</span>
+                <span>You can also drop a .txt file here.</span>
+              </p>
+              {problems.length > 0 && (
+                <FieldError>
+                  <ul className="grid gap-1">
+                    {problems.slice(0, 10).map((p) => <li key={p.line}><span className="tabular-nums">Line {p.line}:</span> {p.message}</li>)}
+                    {problems.length > 10 && <li>{problems.length - 10} more lines cannot be read.</li>}
+                  </ul>
+                </FieldError>
+              )}
+            </TabsContent>
+
+            <TabsContent value="upload">
+              <button
+                type="button"
+                onClick={() => fileRef.current?.click()}
+                onDragOver={(e) => { e.preventDefault(); setDragging(true); }}
+                onDragLeave={() => setDragging(false)}
+                onDrop={(e) => { e.preventDefault(); setDragging(false); void readFile(e.dataTransfer.files[0]); }}
+                className={cn("flex min-h-44 w-full flex-col items-center justify-center gap-2 rounded-xl border border-dashed p-6 text-center transition-colors outline-none hover:bg-muted focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50", dragging && "border-ring bg-accent")}
+              >
+                <FileUp aria-hidden className="size-6 text-muted-foreground" />
+                <span className="font-medium">{dragging ? "Drop the file to read it" : "Choose a .txt file, or drop it here"}</span>
+                <span className="text-muted-foreground">Plain text, under 2 MB. The text moves to the Paste tab so you can check it.</span>
+              </button>
+              <input ref={fileRef} type="file" accept=".txt,text/plain" className="sr-only" tabIndex={-1} aria-label="Choose a .txt file" onChange={(e) => { void readFile(e.target.files?.[0]); e.target.value = ""; }} />
+            </TabsContent>
+
+            <TabsContent value="sample" className="grid gap-3">
+              <p className="text-muted-foreground">A made-up kitchen pipe burst with 12 entries. It also fills in the claim details above.</p>
+              <pre className="overflow-x-auto rounded-lg border bg-muted/50 p-3 font-mono text-xs leading-relaxed">{SAMPLE.lines.split("\n").slice(0, 3).join("\n")}{"\n..."}</pre>
+              <div><Button type="button" variant="outline" onClick={useSample}>Use this sample</Button></div>
+            </TabsContent>
+          </Tabs>
+        </FieldSet>
+
+        {error && <FieldError className="whitespace-pre-line">{error}</FieldError>}
+
+        <div className="flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <p id={`${uid}-why`} className="text-sm text-muted-foreground" aria-live="polite">
+            {reason ?? "Adding a claim does not start a run. You open the claim next."}
+          </p>
+          <Button type="submit" size="lg" disabled={busy || !!reason} aria-describedby={`${uid}-why`} className="sm:min-w-40">
+            {busy ? <><Spinner data-icon="inline-start" /> Adding the claim</> : "Add the claim"}
+          </Button>
+        </div>
+      </FieldGroup>
     </form>
   );
 }
