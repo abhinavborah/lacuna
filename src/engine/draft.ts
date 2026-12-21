@@ -2,6 +2,7 @@ import { z } from "zod";
 import { openingLine, type ClaimFile, type Draft, type Item } from "@/contract";
 import { createMasker, findContact } from "./mask";
 import type { ModelClient } from "./model";
+import { reasonCheck } from "./reason-check";
 
 const STATES = "AL Alabama,AK Alaska,AZ Arizona,AR Arkansas,CA California,CO Colorado,CT Connecticut,DE Delaware,DC District of Columbia,FL Florida,GA Georgia,HI Hawaii,ID Idaho,IL Illinois,IN Indiana,IA Iowa,KS Kansas,KY Kentucky,LA Louisiana,ME Maine,MD Maryland,MA Massachusetts,MI Michigan,MN Minnesota,MS Mississippi,MO Missouri,MT Montana,NE Nebraska,NV Nevada,NH New Hampshire,NJ New Jersey,NM New Mexico,NY New York,NC North Carolina,ND North Dakota,OH Ohio,OK Oklahoma,OR Oregon,PA Pennsylvania,RI Rhode Island,SC South Carolina,SD South Dakota,TN Tennessee,TX Texas,UT Utah,VT Vermont,VA Virginia,WA Washington,WV West Virginia,WI Wisconsin,WY Wyoming";
 const STATE_NAME = new Map(STATES.split(",").map((s) => [s.slice(0, 2), s.slice(3)]));
@@ -42,14 +43,17 @@ const numbers = (s: string): string[] => s.match(/\d[\d,.]*\d|\d/g) ?? [];
 const PickSchema = z.object({ picks: z.array(z.object({ itemId: z.string(), provisionId: z.string().nullable(), quote: z.string(), application: z.string() })) });
 
 /**
- * The model proposes a provision, a quote and how the provision applies. It never writes a reason.
+ * First reasonCheck can add spans that code finds word for word in the file, and drop notes to staff (see reason-check.ts).
+ * Then the model proposes a provision, a quote and how the provision applies. It never writes a reason.
  * Without a reason in the file there is nothing to apply, so that text is dropped. So is a text with a number that the file and the provision do not hold.
  * A quote that is not word for word in the policy text is left empty. provisionFits is always false.
  */
-export async function draftLetter(claim: ClaimFile, items: Item[], opts: { model: ModelClient }): Promise<Draft> {
-  const draft = draftFromRules(claim, items);
-  if (!items.length) return draft;
+export async function draftLetter(claim: ClaimFile, given: Item[], opts: { model: ModelClient }): Promise<Draft> {
+  if (!given.length) return draftFromRules(claim, given);
   const masker = createMasker();
+  // Reasons first: the pick call explains the checked reason. On a failure the reasons from rules stay.
+  const items = await reasonCheck(claim, given, masker, opts.model);
+  const draft = draftFromRules(claim, items);
   const text = (id: string) => masker.mask(claim.entries.find((e) => e.id === id)?.text ?? "");
   const list = items
     .map((i) => {
@@ -82,7 +86,8 @@ ${policy}
       s.provisionQuote = pick.quote.trim() && provision.text.includes(pick.quote.trim()) ? pick.quote.trim() : "";
       const application = masker.unmask(pick.application).trim();
       const item = items.find((i) => i.id === s.itemId)!;
-      const known = numbers(`${item.name} ${item.events.map((e) => claim.entries.find((x) => x.id === e.entryId)?.text).join(" ")} ${provision.text}`);
+      // The reason can hold a checked span from a nearby entry, so its numbers are known too.
+      const known = numbers(`${item.name} ${item.events.map((e) => claim.entries.find((x) => x.id === e.entryId)?.text).join(" ")} ${s.reason} ${provision.text}`);
       if (s.reason && numbers(application).every((n) => known.includes(n))) s.application = application;
     }
   } catch {
