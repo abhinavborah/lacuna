@@ -1,9 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Image from "next/image";
-import { Check, ChevronDown, CircleCheck, ClipboardPaste, FlaskConical, Inbox, MousePointer2, Pause, Play, ScrollText } from "lucide-react";
-import seal from "@/assets/seal.webp";
+import { Check, ChevronDown, CircleCheck, MousePointer2, Pause, Play } from "lucide-react";
 import type { ClaimFile, Item } from "@/contract";
 import { ItemList } from "@/features/claim/item-list";
 import { ItemTrail } from "@/features/decide/item-trail";
@@ -25,7 +23,6 @@ const FRAMES: Frame[] = [
 ];
 /** Where the demo jumps for each step. */
 const START = [1, 2, 4];
-const NAV = [["Worklist", Inbox], ["Add a claim", ClipboardPaste], ["Record", ScrollText], ["Test results", FlaskConical]] as const;
 /** The fields of the real letter editor, filled in as the app fills them. */
 export type DemoForm = { reason: string; source: string; provision: string; quote: string; application: string; timeLimit: string };
 const none = () => {};
@@ -80,14 +77,8 @@ export function HeroDemo({ claim, items, itemId, letter, form, entryCount }: { e
       </div>
 
       <p className="sr-only">A demo of the claim page. The adjuster refused the {main.name.toLowerCase()} by phone and no letter followed. A letter is written from the reason in the file and the words of the policy, and a supervisor approves it.</p>
-      <div ref={stage} inert className="relative grid h-[47rem] overflow-hidden rounded-xl bg-card text-foreground shadow-2xl ring-1 ring-black/10 select-none md:h-[45rem] md:grid-cols-[16rem_minmax(0,1fr)] lg:h-[38rem] xl:h-[36rem] xl:grid-cols-[12rem_17rem_minmax(0,1fr)]">
-        <div className="hidden bg-muted p-3 xl:block">
-          <p className="flex items-center gap-2 px-1.5 pt-1 pb-4 font-serif text-xl font-medium"><Image src={seal} alt="" unoptimized className="size-8" />Lacuna</p>
-          {NAV.map(([label, Icon], n) => (
-            <p key={label} className={cn("flex h-9 items-center gap-2 rounded-lg px-2 text-sm", n === 0 ? "bg-secondary font-medium" : "text-muted-foreground")}><Icon className="size-4" strokeWidth={1.6} />{label}</p>
-          ))}
-        </div>
-        <div className="hidden min-h-0 overflow-hidden border-r p-3 [mask-image:linear-gradient(#000_calc(100%-3rem),transparent)] md:block xl:border-l">
+      <div ref={stage} inert className="relative grid h-[47rem] overflow-hidden rounded-xl bg-card text-foreground shadow-2xl ring-1 ring-black/10 select-none md:h-[45rem] md:grid-cols-[16rem_minmax(0,1fr)] lg:h-[38rem] xl:h-[36rem]">
+        <div className="hidden min-h-0 overflow-hidden border-r p-3 [mask-image:linear-gradient(#000_calc(100%-3rem),transparent)] md:block">
           <p className="px-3 pt-2 font-serif text-lg leading-tight font-medium whitespace-nowrap">{claim.title}</p>
           <p className="px-3 pt-1 pb-3 text-sm text-muted-foreground">{claim.id}, {claim.state}. {entryCount} entries in the file.</p>
           <ItemList items={shown} selectedId={item.id} onSelect={none} />

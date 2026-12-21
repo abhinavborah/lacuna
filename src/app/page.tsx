@@ -114,7 +114,7 @@ export default function Landing() {
           <Painting src={writer} />
           <div className="relative px-5 pt-[26rem] pb-20 sm:pt-[34rem] md:px-10 lg:flex lg:min-h-[46rem] lg:flex-col lg:justify-center lg:py-28">
             <div className="page-w w-full"><div className="lg:w-5/12">
-            <h2 className="max-w-lg font-serif text-4xl leading-[1.08] font-medium text-balance md:text-6xl">The model reads. A person answers.</h2>
+            <h2 className="max-w-lg font-serif text-4xl leading-[1.08] font-medium text-balance md:text-6xl"><span className="block">The model reads.</span> <span className="block">A person answers.</span></h2>
             <dl className="mt-10 max-w-lg divide-y divide-white/20 border-y border-white/20">
               {WHO.map(([who, what]) => (
                 <div key={who} className="grid gap-1 py-4 sm:grid-cols-[9rem_minmax(0,1fr)]">
