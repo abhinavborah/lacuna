@@ -30,7 +30,7 @@ describe("askTwice", () => {
   });
   it("stops after the second failure", async () => {
     let n = 0;
-    await expect(askTwice(schema, async () => (n++, text("bad")))).rejects.toThrow("failed twice");
+    await expect(askTwice(schema, async () => (n++, text("bad")))).rejects.toThrow("no usable answer");
     expect(n).toBe(2);
   });
   it("does not try again after an abort", async () => {

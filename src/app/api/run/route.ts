@@ -84,7 +84,9 @@ export async function POST(req: Request) {
         try {
           await work(emit, ac.signal);
         } catch (e) {
-          if (!ac.signal.aborted) emit({ type: "error", message: e instanceof Error ? e.message : "The run failed." });
+          if (ac.signal.aborted) return;
+          console.error("Run failed:", e);
+          emit({ type: "error", message: "The run failed. The server log has the detail." });
         }
         if (!ac.signal.aborted) controller.close();
       },

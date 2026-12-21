@@ -13,9 +13,10 @@ With no settings, the data goes to a local database in `.data/`.
 
 | Variable | Use |
 |---|---|
-| `DATABASE_URL` | Postgres. Run `npm run db:migrate` once. Without it, a host keeps data in memory only |
+| `DATABASE_URL` | Postgres. Run `npm run db:migrate` once. Without it, Vercel keeps data in memory and the site is read only |
 | `ANTHROPIC_API_KEY` | Live model runs on a host. Without it, a local machine uses the `claude` command |
 | `ACCESS_CODE` | Needed on a host for runs and decisions. Without it, a host is read only |
+| `NOLETTER_LOCAL` | Set to `1` to run a production build on your own machine with writes open. Never set it on a host |
 
 ## Check it
 

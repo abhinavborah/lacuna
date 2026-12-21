@@ -94,6 +94,18 @@ ${letters || "(none)"}
 export type RunOptions = { model: ModelClient; onEvent?: (e: RunEvent) => void; signal?: AbortSignal };
 
 /**
+ * Two windows can find the same quote, and one quote can refuse two things ("no on the shed and the fence").
+ * Names that share a word are one thing. Other names are kept apart: a double row is a smaller error than a lost refusal.
+ */
+export function mergeSame(a: VerifiedEvent[], b: VerifiedEvent[]): VerifiedEvent[] {
+  const words = (e: VerifiedEvent) => e.item.toLowerCase().match(/[a-z0-9]{3,}/g) ?? [e.item.toLowerCase()];
+  const [more, less] = b.length > a.length ? [b, a] : [a, b];
+  const out = more.filter((e, i) => more.findIndex((x) => x.item.toLowerCase() === e.item.toLowerCase()) === i);
+  for (const e of less) if (!out.some((x) => words(x).some((w) => words(e).includes(w)))) out.push(e);
+  return out;
+}
+
+/**
  * Steps 1 to 6 of the architecture. Emits start, step, found and error events. The caller sends "finish" after it saves the result.
  * A failed claim returns a result with errors and one item in the error tray. It does not throw, except on abort.
  */
@@ -150,7 +162,7 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
     const parsed = ClaimFileSchema.safeParse(claim);
     if (!parsed.success) throw new Error(`The claim file is not valid: ${parsed.error.issues[0].message}`);
     const letters = claim.entries.filter((e) => e.kind === "letter");
-    step("pull", "done", `${claim.entries.length} entries, ${letters.length} letters`);
+    step("pull", "done", `${claim.entries.length} entries, ${letters.length} ${letters.length === 1 ? "letter" : "letters"}`);
 
     // 2. mask
     step("mask", "running", "Hiding names and contacts");
@@ -185,11 +197,16 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
 
     // 5. verify, run a window again once when a quote was dropped
     step("verify", "running", "Checking quotes");
-    const kept = new Map<string, VerifiedEvent>();
+    const kept = new Map<string, VerifiedEvent[]>();
     const verifyAll = (raw: Raw) => {
       const r = verifyEvents(raw, claim, masker);
       dropped += r.dropped;
-      for (const e of r.kept) kept.set(`${e.entryId}|${e.kind}|${e.quote}`, e);
+      const mine = new Map<string, VerifiedEvent[]>();
+      for (const e of r.kept) {
+        const key = `${e.entryId}|${e.kind}|${e.quote}`;
+        mine.set(key, [...(mine.get(key) ?? []), e]);
+      }
+      for (const [key, evs] of mine) kept.set(key, mergeSame(kept.get(key) ?? [], evs));
       return r.dropped;
     };
     const again = raws.map((r, i) => (verifyAll(r) > 0 ? i : -1)).filter((i) => i >= 0);
@@ -197,7 +214,7 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
       step("verify", "running", `${dropped} quotes dropped, running ${again.length} ${again.length === 1 ? "window" : "windows"} again`);
       for (const r of await pool(again, (i) => extract(wins[i]), signal)) verifyAll(r);
     }
-    const verified = [...kept.values()];
+    const verified = [...kept.values()].flat();
     for (const e of [...verified].sort((a, b) => a.date.localeCompare(b.date))) emit({ type: "found", entryId: e.entryId, kind: e.kind, quote: e.quote });
     step("verify", "done", `${verified.length} events kept, ${dropped} quotes dropped`);
 

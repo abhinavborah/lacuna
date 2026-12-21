@@ -12,13 +12,21 @@ const shortDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateStri
 const VIA: Partial<Record<Entry["kind"], string>> = { call: "by phone", email: "by email", note: "in a note", letter: "in a letter" };
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "item";
 
+/** The one dollar amount in a text. Undefined when there are more, or when it is a rate such as "$60 a day". */
+export function statedAmount(text: string): number | undefined {
+  const all = [...text.matchAll(/\$(\d[\d,]*(?:\.\d{1,2})?)(\s*(?:(?:a|an|per|each)\b|\/))?/g)];
+  return all.length === 1 && !all[0][2] ? Number(all[0][1].replaceAll(",", "")) : undefined;
+}
+
 /**
  * Code sets the tray, amounts, days, flags, repeat count and whatHappened.
- * Nothing the model wrote decides a tray. It only grouped events and linked letters.
+ * The model only names the kind of each event, groups the events and links the letters. Dates and amounts are checked here.
  */
 export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
   const entry = new Map(claim.entries.map((e, i) => [e.id, { e, i }]));
   const used = new Set<string>();
+  /** How many items ask for something in this entry. With two, one amount in the text cannot be given to either. */
+  const askedIn = (id: string) => groups.filter((g) => g.events.some((e) => e.kind === "request" && e.entryId === id)).length;
   const items = groups.map((g) => build(g));
   const rank: Tray[] = ["needs_letter", "cannot_tell", "letter_sent", "closed"];
   return items.sort(
@@ -34,8 +42,12 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
     const of = (...k: ClaimEvent["kind"][]) => events.filter((e) => k.includes(e.kind));
     const amountOf = (e: ClaimEvent) => entry.get(e.entryId)!.e.amount;
 
-    const request = of("request").find((e) => amountOf(e) !== undefined);
-    const asked = request ? amountOf(request)! : null;
+    const askedOf = (e: ClaimEvent) => {
+      const from = entry.get(e.entryId)!.e;
+      return from.amount ?? statedAmount(e.quote) ?? (from.author !== "adjuster" && askedIn(e.entryId) === 1 ? statedAmount(from.text) : undefined);
+    };
+    const request = of("request").find((e) => askedOf(e) !== undefined);
+    const asked = request ? askedOf(request)! : null;
     const paidEvents = [...new Map(of("payment", "part_payment").map((e) => [e.entryId, e])).values()].filter((e) => amountOf(e) !== undefined);
     const paid = asked !== null && paidEvents.length ? paidEvents.reduce((s, e) => s + amountOf(e)!, 0) : null;
     const open = asked === null ? null : Math.max(asked - (paid ?? 0), 0);
@@ -46,8 +58,11 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
     const withdrawal = of("withdrawal")[0];
     const short = of("part_payment").length > 0 || (payment !== undefined && paid !== null && open! > 0);
     const reasonLinks = g.links.filter((l) => l.reason !== null);
-    // A refusal that comes after a payment or a withdrawal means the file disagrees with itself.
-    const conflict = [payment, withdrawal].some((c) => c && refusal && c.date < refusal.date);
+    // A refusal that comes after a payment or a withdrawal means the file disagrees with itself. So does a stop after a withdrawal.
+    const conflict = [payment, withdrawal].some((c) => c && refusal && c.date < refusal.date) || Boolean(withdrawal && stop && withdrawal.date < stop.date);
+    // A letter that is older than the refusal cannot be the answer to it.
+    const no = refusal ?? stop;
+    const early = no !== undefined && reasonLinks.length > 0 && reasonLinks.every((l) => entry.get(l.entryId)!.e.date < no.date);
 
     let tray: Tray;
     let what: string;
@@ -65,8 +80,15 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
       tray = "closed";
       what = `Withdrawn, ${from(withdrawal)}`;
     } else if (payment && !short && !stop) {
-      tray = "closed";
-      what = `Paid in full, ${from(payment)}`;
+      const full = asked !== null && paid !== null;
+      // Refused, then paid, and the file does not show that it was all paid. A person must look.
+      tray = refusal && !full ? "cannot_tell" : "closed";
+      const word = entry.get(payment.entryId)!.e.kind === "payment" ? "Paid" : "Approved";
+      what = full ? `Paid in full, ${from(payment)}` : refusal ? `Refused, then ${word.toLowerCase()}, ${from(payment)}. The amounts are not stated` : `${word}, ${from(payment)}`;
+    } else if (early) {
+      tray = "cannot_tell";
+      flags.push("conflict");
+      what = `Letter ${reasonLinks[0].letterId} is older than the ${refusal ? "refusal" : "stop"}, ${from(no)}`;
     } else if (stop || refusal || short || g.links.length) {
       tray = reasonLinks.length ? "letter_sent" : "needs_letter";
       const link = reasonLinks[0] ?? g.links[0];
@@ -75,10 +97,10 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
         ? `Refused in letter ${link.letterId}${reasonLinks.length ? "" : " with no reason"}, ${shortDate(entry.get(link.entryId)!.e.date)}`
         : stop
           ? `Stopped, ${from(stop)}`
-          : refusal
-            ? `Refused ${via(refusal)}, ${from(refusal)}`
-            : paid !== null && asked !== null
-              ? `Paid ${formatMoney(paid)} of ${formatMoney(asked)}`
+          : paid !== null && asked !== null
+            ? `Paid ${formatMoney(paid)} of ${formatMoney(asked)}`
+            : refusal
+              ? `Refused ${via(refusal)}, ${from(refusal)}`
               : `Part paid, ${from(of("part_payment")[0] ?? payment)}`;
     } else {
       tray = "cannot_tell";
@@ -92,7 +114,9 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
       if (stop && !flags.includes("ask_counsel")) flags.push("ask_counsel");
     }
 
-    const reasonEvent = sorted.find((e) => e.reason && (e.kind === "refusal" || e.kind === "stop" || e.kind === "part_payment"));
+    // A refusal that was followed by a payment was taken back, so its reason does not explain what is still open.
+    const lastPaid = paidEvents.at(-1)?.date ?? "";
+    const reasonEvent = sorted.find((e) => e.reason && !(e.kind === "refusal" && e.date < lastPaid) && (e.kind === "refusal" || e.kind === "stop" || e.kind === "part_payment"));
     const reason = reasonLinks[0]
       ? { text: reasonLinks[0].reason!, entryId: reasonLinks[0].entryId }
       : reasonEvent

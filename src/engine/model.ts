@@ -1,3 +1,4 @@
+import { onHost } from "@/lib/host";
 import "server-only";
 import { spawn } from "node:child_process";
 import { anthropic } from "@ai-sdk/anthropic";
@@ -48,7 +49,11 @@ export async function askTwice<T>(
       return { value: schema.parse(extractJson(r.text)), inputTokens: inT, outputTokens: outT };
     } catch (e) {
       if (signal?.aborted) throw e;
-      if (attempt === 1) throw new Error(`The model answer failed twice: ${e instanceof Error ? e.message.slice(0, 200) : "unknown"}`);
+      if (attempt === 1) {
+        // The detail can hold server paths or provider text, so it stays in the server log.
+        console.error("Model call failed twice:", e);
+        throw new Error("The model gave no usable answer after two tries. The server log has the detail.");
+      }
       note = "\n\nYour last answer was not valid JSON for the schema. Reply with only the JSON object.";
     }
   }
@@ -113,8 +118,8 @@ const apiClient: ModelClient = {
     ),
 };
 
-/** api when a key is set, cli on a local machine, otherwise null (live runs are not available). */
+/** api when a key is set, cli on a local machine (never on a host), otherwise null (live runs are not available). */
 export function getModel(): ModelClient | null {
   if (process.env.ANTHROPIC_API_KEY) return apiClient;
-  return process.env.VERCEL ? null : cliClient;
+  return onHost() ? null : cliClient;
 }
