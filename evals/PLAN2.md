@@ -25,3 +25,7 @@ The result is published as it is. If v2 does not win, the pack keeps the plain p
 
 ## Recorded before the first run
 - Lacuna v2 engine: commit 9044d3d (merge of engv2), 2026-12-22 about 05:15.
+
+## Addendum, 2026-12-22, before the first run
+- An independent review of engine v2 (read only, no model call, no look at set 2) found 0 blocking and 4 should-fix defects: reason order inside one entry, a stop before an approval leaking into a turned item, no prompt words for an adjuster taking back a yes, and days counted from the first request on a turned item. All four were fixed in commit 81c8aa3 (merged in ae94f76). No set 2 claim or label was read for these fixes.
+- Lacuna v2 engine for this test: commit ae94f76. This replaces 9044d3d above.
