@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { Check, ClipboardPaste, Inbox, MousePointer2, Pause, Play, ScrollText } from "lucide-react";
+import { Check, ChevronDown, CircleCheck, ClipboardPaste, FlaskConical, Inbox, MousePointer2, Pause, Play, ScrollText } from "lucide-react";
 import seal from "@/assets/seal.webp";
 import type { ClaimFile, Item } from "@/contract";
 import { ItemList } from "@/features/claim/item-list";
@@ -25,11 +25,13 @@ const FRAMES: Frame[] = [
 ];
 /** Where the demo jumps for each step. */
 const START = [1, 2, 4];
-const NAV = [["Worklist", Inbox], ["Add a claim", ClipboardPaste], ["Record", ScrollText]] as const;
+const NAV = [["Worklist", Inbox], ["Add a claim", ClipboardPaste], ["Record", ScrollText], ["Test results", FlaskConical]] as const;
+/** The fields of the real letter editor, filled in as the app fills them. */
+export type DemoForm = { reason: string; source: string; provision: string; quote: string; application: string; timeLimit: string };
 const none = () => {};
 
 /** The claim page itself, playing one item from the refusal to the approved letter. The window is a picture, so nothing in it takes focus. */
-export function HeroDemo({ claim, items, itemId, letter, provision, entryCount }: { entryCount: number; claim: ClaimFile; items: Item[]; itemId: string; letter: string; provision: string }) {
+export function HeroDemo({ claim, items, itemId, letter, form, entryCount }: { entryCount: number; claim: ClaimFile; items: Item[]; itemId: string; letter: string; form: DemoForm }) {
   const [frame, setFrame] = useState(0);
   const [playing, setPlaying] = useState(true);
   const [pointer, setPointer] = useState<{ x: number; y: number } | null>(null);
@@ -87,43 +89,59 @@ export function HeroDemo({ claim, items, itemId, letter, provision, entryCount }
         </div>
         <div className="hidden min-h-0 overflow-hidden border-r p-3 [mask-image:linear-gradient(#000_calc(100%-3rem),transparent)] md:block xl:border-l">
           <p className="px-3 pt-2 font-serif text-lg leading-tight font-medium whitespace-nowrap">{claim.title}</p>
-          <p className="px-3 pt-1 pb-3 text-sm text-muted-foreground">{entryCount} entries read</p>
+          <p className="px-3 pt-1 pb-3 text-sm text-muted-foreground">{claim.id}, {claim.state}. {entryCount} entries in the file.</p>
           <ItemList items={shown} selectedId={item.id} onSelect={none} />
         </div>
         <div className="grid min-h-0 grid-rows-[minmax(0,1fr)_auto] lg:grid-cols-[minmax(0,1fr)_16rem] lg:grid-rows-1">
-          {step === 0 ? (
+          {step === 0 && (
             <div key={item.id} className="rise overflow-hidden p-5 md:p-7">
               <p className="pb-6 font-serif text-3xl leading-tight font-medium">{item.name}</p>
               <ItemTrail claim={claim} item={item} onOpenEntry={none} />
             </div>
-          ) : (
+          )}
+          {step === 1 && (
+            <div key="form" className="rise overflow-hidden p-5 text-sm md:p-6 [mask-image:linear-gradient(#000_calc(100%-3rem),transparent)]">
+              <p className="flex justify-between border-b pb-3 font-medium">Write the letter<span className="font-normal text-muted-foreground">Back</span></p>
+              <p className="mt-3 flex items-center gap-2 font-medium"><Box on />{main.name}</p>
+              <Field label="Reason" note={`From entry ${form.source}`}>{form.reason}</Field>
+              <Field label="Policy provision"><span className="flex justify-between">{form.provision}<ChevronDown className="size-4 text-muted-foreground" /></span></Field>
+              <Field label="Quote, word for word">{form.quote}</Field>
+              <Field label="How it applies">{form.application}</Field>
+              <p data-to="fits" className="mt-3 flex w-fit items-center gap-2 font-medium"><Box on={!!fits} />This provision fits</p>
+              <Field label="Time limit to sue">{form.timeLimit}</Field>
+            </div>
+          )}
+          {step === 2 && (
             <div key="letter" className="relative overflow-hidden bg-muted p-4 md:p-6">
-              <div className="land paper min-h-full rounded-md bg-card px-5 py-5 shadow-(--shadow-sheet) md:px-8">
+              <p className="pb-2 text-sm font-medium">Preview</p>
+              <div className="land paper rounded-md bg-card px-5 py-5 shadow-(--shadow-sheet) md:px-8">
                 <p className="border-b pb-3 text-xs text-muted-foreground">Claim {claim.id}. {claim.title}</p>
                 <p className="mt-4 font-serif text-sm leading-relaxed whitespace-pre-wrap md:text-[15px]">{letter}</p>
-                {/* In the flow, so the seal never covers the text. */}
-                {step === 2 && <Image src={seal} alt="" unoptimized className="press mt-2 ml-auto size-20 md:size-24" />}
               </div>
             </div>
           )}
           <div className="flex flex-col gap-5 border-t bg-card p-5 lg:border-t-0 lg:border-l md:p-6">
-            <div key={step} className="rise text-sm">
-              {step === 0 && <><p className="font-semibold text-amber-ink">Refused, but not in writing</p><p className="mt-1 text-muted-foreground">The letter may be late. Ask counsel.</p></>}
-              {step === 1 && (
-                <ul className="flex flex-col gap-3">
-                  <Done title="Reason">in the adjuster&rsquo;s own words</Done>
-                  <Done title="Right to a review">with the address</Done>
-                  <li data-to="fits" className="flex gap-2.5">
-                    <span className={cn("mt-0.5 grid size-4 shrink-0 place-items-center rounded-[4px] border transition-colors", fits && "border-primary bg-primary text-primary-foreground")}>{fits && <Check className="size-3" strokeWidth={3} />}</span>
-                    <span><span className="block font-medium">This provision fits</span><span className="text-muted-foreground">{provision}</span></span>
-                  </li>
-                </ul>
+            <div key={step} className="rise flex flex-col gap-3 text-sm">
+              {step === 0 && (
+                <>
+                  <p className="flex justify-between border-b pb-2"><span className="text-muted-foreground">Days open</span><span className="font-medium tabular-nums">{main.days}</span></p>
+                  <p className="text-amber-ink">May be late. Ask counsel.</p>
+                  <p data-to="act" className={cn("grid h-11 place-items-center rounded-lg bg-primary text-[15px] font-medium text-primary-foreground transition duration-150", click && FRAMES[frame].to === "act" && "scale-[0.97]")}>Write the letter</p>
+                  <p className="grid h-11 place-items-center rounded-lg border bg-card text-[15px] font-medium">Pay instead</p>
+                  <p className="flex h-11 items-center justify-center gap-1 text-[15px] font-medium">More <ChevronDown className="size-4" /></p>
+                </>
               )}
-              {step === 2 && <><p className="font-semibold text-mint-ink">Letter approved</p><p className="mt-1 text-muted-foreground">It is on the record, with the words and the entry it rests on.</p></>}
+              {step === 1 && (
+                <>
+                  {!fits && <p className="text-amber-ink">Before you can approve: tick that the provision fits.</p>}
+                  <p data-to="act" className={cn("grid h-11 place-items-center rounded-lg bg-primary text-[15px] font-medium text-primary-foreground transition duration-150", !fits && "opacity-40", click && FRAMES[frame].to === "act" && "scale-[0.97]")}>Approve letter</p>
+                  <p className="text-xs text-muted-foreground">This prototype records the letter. It sends nothing.</p>
+                </>
+              )}
+              {step === 2 && (
+                <p className="land flex gap-2 rounded-lg border bg-card p-3 shadow-(--shadow-sheet)"><CircleCheck className="mt-0.5 size-4 shrink-0 text-mint-ink" />Letter approved and recorded. Nothing was sent.</p>
+              )}
             </div>
-            {step < 2 && (
-              <p data-to="act" className={cn("grid h-11 place-items-center rounded-lg bg-primary text-[15px] font-medium text-primary-foreground transition duration-150", step === 1 && !fits && "opacity-40", click && FRAMES[frame].to === "act" && "scale-[0.97]")}>{step === 0 ? "Write the letter" : "Approve letter"}</p>
-            )}
           </div>
         </div>
         <span data-to="rest" className="absolute right-[24%] bottom-[14%] size-4" />
@@ -138,11 +156,16 @@ export function HeroDemo({ claim, items, itemId, letter, provision, entryCount }
   );
 }
 
-function Done({ title, children }: { title: string; children: React.ReactNode }) {
+function Box({ on }: { on: boolean }) {
+  return <span className={cn("grid size-4 shrink-0 place-items-center rounded-[4px] border transition-colors", on && "border-primary bg-primary text-primary-foreground")}>{on && <Check className="size-3" strokeWidth={3} />}</span>;
+}
+
+function Field({ label, note, children }: { label: string; note?: string; children: React.ReactNode }) {
   return (
-    <li className="flex gap-2.5">
-      <Check aria-hidden className="mt-0.5 size-4 shrink-0 text-mint-ink" />
-      <span><span className="block font-medium">{title}</span><span className="text-muted-foreground">{children}</span></span>
-    </li>
+    <div className="mt-3">
+      <p className="pb-1 font-medium">{label}</p>
+      <div className="rounded-md border bg-card px-3 py-2 leading-snug">{children}</div>
+      {note && <p className="pt-1 text-xs text-muted-foreground">{note}</p>}
+    </div>
   );
 }

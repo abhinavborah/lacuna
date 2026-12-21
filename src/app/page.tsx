@@ -86,7 +86,7 @@ export default function Landing() {
           </div>
           <div className="grain relative isolate -mx-3 overflow-hidden rounded-2xl p-3 sm:mx-0 md:p-6 xl:-mx-8 xl:px-8">
             <Image src={fire} alt="" priority sizes="(min-width: 1280px) 84rem, 100vw" className="drift absolute inset-0 -z-10 size-full object-cover object-[55%_35%]" />
-            <HeroDemo entryCount={hero.entries.length} claim={heroClaim} items={heroItems} itemId={HERO_ITEM} letter={renderLetter(draft, hero)} provision={`${wear.section}, ${wear.title}`} />
+            <HeroDemo entryCount={hero.entries.length} claim={heroClaim} items={heroItems} itemId={HERO_ITEM} letter={renderLetter(draft, hero)} form={{ reason: draft.sections[0].reason, source: draft.sections[0].reasonSource ?? "", provision: `${wear.section}, ${wear.title}`, quote: wear.text, application: draft.sections[0].application, timeLimit: draft.timeLimit }} />
           </div>
         </div>
       </div>
