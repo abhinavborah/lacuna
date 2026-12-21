@@ -1,0 +1,200 @@
+{
+  "model": "claude-sonnet-5-5",
+  "n": 44,
+  "claims": [
+    {
+      "claimId": "C-0502",
+      "title": "Slab leak under the kitchen",
+      "entries": 138,
+      "labels": 8,
+      "noletter": {
+        "found": 8,
+        "rows": 8,
+        "correctRows": 8
+      },
+      "plain": {
+        "found": 8,
+        "rows": 8,
+        "correctRows": 8
+      }
+    },
+    {
+      "claimId": "C-0517",
+      "title": "Kitchen grease fire",
+      "entries": 134,
+      "labels": 7,
+      "noletter": {
+        "found": 7,
+        "rows": 7,
+        "correctRows": 7
+      },
+      "plain": {
+        "found": 7,
+        "rows": 7,
+        "correctRows": 7
+      }
+    },
+    {
+      "claimId": "C-0526",
+      "title": "Oak on the roof after a windstorm",
+      "entries": 130,
+      "labels": 7,
+      "noletter": {
+        "found": 7,
+        "rows": 7,
+        "correctRows": 7
+      },
+      "plain": {
+        "found": 6,
+        "rows": 6,
+        "correctRows": 6
+      }
+    },
+    {
+      "claimId": "C-0533",
+      "title": "Hail on roof, siding and yard",
+      "entries": 130,
+      "labels": 8,
+      "noletter": {
+        "found": 8,
+        "rows": 9,
+        "correctRows": 8
+      },
+      "plain": {
+        "found": 8,
+        "rows": 8,
+        "correctRows": 8
+      }
+    },
+    {
+      "claimId": "C-0541",
+      "title": "Break-in while away, electronics and cash",
+      "entries": 52,
+      "labels": 6,
+      "noletter": {
+        "found": 6,
+        "rows": 6,
+        "correctRows": 6
+      },
+      "plain": {
+        "found": 6,
+        "rows": 6,
+        "correctRows": 6
+      }
+    },
+    {
+      "claimId": "C-0548",
+      "title": "Frozen pipe, basement flooded",
+      "entries": 52,
+      "labels": 0,
+      "noletter": {
+        "found": 0,
+        "rows": 0,
+        "correctRows": 0
+      },
+      "plain": {
+        "found": 0,
+        "rows": 0,
+        "correctRows": 0
+      }
+    },
+    {
+      "claimId": "C-0556",
+      "title": "Hail on roof, skylight and carport",
+      "entries": 60,
+      "labels": 5,
+      "noletter": {
+        "found": 5,
+        "rows": 5,
+        "correctRows": 5
+      },
+      "plain": {
+        "found": 5,
+        "rows": 5,
+        "correctRows": 5
+      }
+    },
+    {
+      "claimId": "C-0563",
+      "title": "Wildfire smoke, home standing",
+      "entries": 51,
+      "labels": 3,
+      "noletter": {
+        "found": 3,
+        "rows": 3,
+        "correctRows": 3
+      },
+      "plain": {
+        "found": 3,
+        "rows": 3,
+        "correctRows": 3
+      }
+    }
+  ],
+  "methods": {
+    "noletter": {
+      "found": 44,
+      "n": 44,
+      "range": {
+        "low": 0.919701682217986,
+        "high": 0.9999999999999998
+      },
+      "rows": 45,
+      "falseRowCount": 1,
+      "correctShare": 0.9777777777777777,
+      "cannotTellListed": 0,
+      "badQuotes": 0,
+      "quotes": 240,
+      "inputTokens": 203832,
+      "outputTokens": 31480,
+      "costUsd": 0.72,
+      "seconds": 138,
+      "tieBreaks": 0,
+      "missed": [],
+      "falseRows": [
+        {
+          "claimId": "C-0533",
+          "name": "Shutters",
+          "quote": "That is not part of this claim and no payment is asked for.",
+          "why": "trap",
+          "label": "Shutter question",
+          "labelTray": "closed"
+        }
+      ]
+    },
+    "plain": {
+      "found": 43,
+      "n": 44,
+      "range": {
+        "low": 0.8819202086846235,
+        "high": 0.9959768516143628
+      },
+      "rows": 43,
+      "falseRowCount": 0,
+      "correctShare": 1,
+      "cannotTellListed": 0,
+      "badQuotes": 0,
+      "quotes": 43,
+      "inputTokens": 67739,
+      "outputTokens": 7216,
+      "costUsd": 0.21,
+      "seconds": 60,
+      "tieBreaks": 0,
+      "missed": [
+        {
+          "claimId": "C-0526",
+          "name": "Tree removal, rest of the invoice",
+          "text": "Tree removal paid."
+        }
+      ],
+      "falseRows": []
+    }
+  },
+  "paired": {
+    "both": 43,
+    "onlyNoletter": 1,
+    "onlyPlain": 0,
+    "neither": 0,
+    "p": 1
+  }
+}
