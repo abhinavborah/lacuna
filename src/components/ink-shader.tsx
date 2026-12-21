@@ -14,7 +14,7 @@ export function InkShader({ className }: { className?: string }) {
   const still = useSyncExternalStore(subscribe, () => matchMedia(QUERY).matches, () => true);
   return (
     <div aria-hidden className={className}>
-      <GrainGradient className="size-full" colorBack="#15171c" colors={["#2a2a2c", "#1d1e22", "#3a322b"]} shape="corners" softness={1} intensity={0.25} noise={0.15} speed={still ? 0 : 0.35} maxPixelCount={900000} />
+      <GrainGradient className="size-full" colorBack="#15171c" colors={["#33404a", "#1d1e22", "#6b4227"]} shape="corners" softness={1} intensity={0.25} noise={0.25} speed={still ? 0 : 0.35} maxPixelCount={900000} />
     </div>
   );
 }
