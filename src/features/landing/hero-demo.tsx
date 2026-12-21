@@ -98,7 +98,7 @@ export function HeroDemo({ claim, items, itemId, letter, provision, entryCount }
             </div>
           ) : (
             <div key="letter" className="relative overflow-hidden bg-muted p-4 md:p-6">
-              <div className="land paper min-h-full rounded-md bg-card px-5 py-6 shadow-(--shadow-sheet) md:px-8">
+              <div className="land paper min-h-full rounded-md bg-card px-5 pt-6 pb-32 shadow-(--shadow-sheet) md:px-8 md:pb-6">
                 <p className="border-b pb-3 text-xs text-muted-foreground">Claim {claim.id}. {claim.title}</p>
                 <p className="mt-4 font-serif text-[15px] leading-relaxed whitespace-pre-wrap md:text-base">{letter}</p>
               </div>
