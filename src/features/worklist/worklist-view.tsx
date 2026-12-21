@@ -19,7 +19,7 @@ const field = "h-8 rounded-lg border border-input bg-card shadow-xs px-2.5 text-
 
 function href(p: Params, change: Params) {
   const next = Object.entries({ ...p, ...change }).filter(([, v]) => v);
-  return next.length ? `/?${new URLSearchParams(next as [string, string][])}` : "/";
+  return next.length ? `/worklist?${new URLSearchParams(next as [string, string][])}` : "/worklist";
 }
 
 const SLIPS = 6;
@@ -63,7 +63,7 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
 }
 
 /** The words in the file that say no. */
-const noOf = (i: Item) => (i.events.find((e) => e.kind === "refusal" || e.kind === "stop") ?? i.events.find((e) => e.kind === "part_payment") ?? i.events.at(-1))?.quote;
+export const noOf = (i: Item) => (i.events.find((e) => e.kind === "refusal" || e.kind === "stop") ?? i.events.find((e) => e.kind === "part_payment") ?? i.events.at(-1))?.quote;
 
 function ViewLinks({ p }: { p: Params }) {
   const claimsView = p.view === "claims";
@@ -115,7 +115,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
         <ViewLinks p={p} />
       </div>
 
-      <form method="get" action="/" role="search" className="flex flex-wrap items-center gap-2 px-4 md:px-8">
+      <form method="get" action="/worklist" role="search" className="flex flex-wrap items-center gap-2 px-4 md:px-8">
         {base.tab && <input type="hidden" name="tab" value={base.tab} />}
         {p.sort && <input type="hidden" name="sort" value={p.sort} />}
         <div className="relative w-full sm:w-64">

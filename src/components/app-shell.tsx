@@ -11,7 +11,7 @@ import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
 const NAV = [
-  { href: "/", label: "Worklist", icon: Inbox, also: "/claims" },
+  { href: "/worklist", label: "Worklist", icon: Inbox, also: "/claims" },
   { href: "/import", label: "Add a claim", icon: ClipboardPaste },
   { href: "/record", label: "Record", icon: ScrollText },
   { href: "/tests", label: "Test results", icon: FlaskConical },

@@ -135,7 +135,7 @@ export default function Page() {
             <li>Nothing here says how the tool does on a real insurer file.</li>
           </ul>
           <p className="max-w-prose text-sm text-muted-foreground">
-            Paintings, all public domain: J. M. W. Turner, <a href="https://clevelandart.org/art/1942.647" className="text-link underline underline-offset-2">The Burning of the Houses of Lords and Commons</a>, 1835. Hans Holbein the Younger, The Merchant Georg Gisze, 1532. Johannes Vermeer, Woman Reading a Letter, about 1663.
+            Paintings, all public domain: J. M. W. Turner, <a href="https://clevelandart.org/art/1942.647" className="text-link underline underline-offset-2">The Burning of the Houses of Lords and Commons</a>, 1835. Hans Holbein the Younger, The Merchant Georg Gisze, 1532. Johannes Vermeer, Woman Reading a Letter, about 1663. Gerard ter Borch, <a href="https://www.metmuseum.org/art/collection/search/435714" className="text-link underline underline-offset-2">Curiosity</a>, about 1660.
           </p>
         </section>
       </div>
