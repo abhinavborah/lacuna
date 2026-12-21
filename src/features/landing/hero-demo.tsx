@@ -55,8 +55,8 @@ export function HeroDemo({ claim, items, itemId, letter, provision, entryCount }
 
   return (
     <div>
-      <div className="flex items-center gap-1 pb-3 text-white">
-        <ol className="flex min-w-0 flex-1 gap-1 md:gap-2">
+      <div className="flex items-center justify-between gap-1 pb-3 text-white">
+        <ol className="flex min-w-0 gap-1 rounded-full bg-ink/70 p-1 backdrop-blur-sm md:gap-2">
           {STEPS.map(([long, short], n) => (
             <li key={long}>
               <button
@@ -72,7 +72,7 @@ export function HeroDemo({ claim, items, itemId, letter, provision, entryCount }
             </li>
           ))}
         </ol>
-        <button type="button" aria-label={playing ? "Pause the demo" : "Play the demo"} onClick={() => setPlaying(!playing)} className="grid size-9 shrink-0 place-items-center rounded-full motion-reduce:hidden outline-none transition-colors hover:bg-white/15 focus-visible:ring-3 focus-visible:ring-white/60">
+        <button type="button" aria-label={playing ? "Pause the demo" : "Play the demo"} onClick={() => setPlaying(!playing)} className="grid size-11 shrink-0 place-items-center rounded-full bg-ink/70 backdrop-blur-sm motion-reduce:hidden outline-none transition-colors hover:bg-ink focus-visible:ring-3 focus-visible:ring-white/60">
           {playing ? <Pause className="size-4" /> : <Play className="size-4" />}
         </button>
       </div>
