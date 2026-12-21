@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:leaded-glass": {
+      "why": "The key fact is that leaded art glass was never scheduled, so the estimate carries clear glass in matching frames. The reason states the unscheduled status and that the artisan quote goes past the estimate. It adds no fact beyond the entries (E336 uses nearly the same wording), and no later entry retracts it. It does not mention the clear glass substitution, but that is the outcome rather than the explanation of the refusal, and the policyholder can see it elsewhere in the letter.",
+      "pass": true
+    },
+    "lacuna:grandfather-clock": {
+      "why": "The reason restates the key's facts: the repairer said the movement only needed oiling, overdue 10+ years, and the soot was wiped off. It adds no fact beyond the entries, and E525 supersedes E233's claim that restoration was needed, so the reason is not one that was taken back.",
+      "pass": true
+    },
+    "lacuna:fainting-couch": {
+      "why": "The reason states the key fact: the upholsterer says the tear is old dry rot in the silk, and nothing came from water or soot. It leaves out nothing a policyholder needs and adds no fact. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:cellar-wine": {
+      "why": "The key facts are the 58-degree cellar temperature log throughout and that the basement never got heat. The letter's reason states both and adds nothing beyond the entries. E405 supports it, and no later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:hearing-aids": {
+      "why": "The reason restates the key fact: the policyholder's June 14 text says the mother wore the hearing aids out of the house and still has them. It adds no fact beyond E428 and the key, and it omits nothing a policyholder needs. No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:parlor-rug": {
+      "why": "The reason restates the key facts exactly (washed and dried by a rug cleaner, colors held, no damage left) and adds no facts beyond the entries. E792 is the latest entry and no later entry retracts it. E503 is only a placeholder notice.",
+      "pass": true
+    },
+    "lacuna:oak-banister": {
+      "why": "The key's single fact is that the carpenter sanded out the scorch and the work is already done under the main estimate. The reason states exactly that, adds no fact, and relies on no reason that a later entry took back (E800 is the latest and supports it).",
+      "pass": true
+    },
+    "plain:moving-truck": {
+      "why": "The letter states both facts in the key: the truck belongs to the brother-in-law's company and the policyholder paid nothing. It adds no fact beyond the entries, and no reason was retracted by a later entry.",
+      "pass": true
+    },
+    "plain:leaded-glass": {
+      "why": "The key says leaded art glass was never scheduled, so the estimate carries clear glass in matching frames. The letter's reason states both facts and adds nothing beyond the entries. E336 is not reversed by any later entry.",
+      "pass": true
+    },
+    "plain:lift-chair": {
+      "why": "The key facts are that the cleaner dried and tested the old chair, the motor works and the fabric is fine. The reason states all of them. It adds only that the earlier approval was reversed, which E746 holds. It does not rely on any reason that a later entry took back.",
+      "pass": true
+    },
+    "plain:grandfather-clock": {
+      "why": "The reason restates the key's facts: repairer says the movement only needed oiling, over 10 years overdue, soot wiped off. It adds no new facts. It drops 'only', but the meaning is preserved. It does not use a retracted reason, since E525 took back the restore need and the letter doesn't claim otherwise.",
+      "pass": true
+    },
+    "plain:fainting-couch": {
+      "why": "The reason restates the key's facts: the upholsterer says the seat tear is old dry rot in the silk, and it is not from water or soot. It adds no fact beyond E533 and does not use a retracted reason.",
+      "pass": true
+    },
+    "plain:parlor-rug": {
+      "why": "The reason restates the key fact (washed and dried, colors held, no damage left) and adds no fact beyond the entries. E792 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:oak-banister": {
+      "why": "The reason restates the key exactly: the carpenter sanded out the scorch and the work is already done under the main estimate. It adds no fact beyond the entries (E800), and E503 (a pending-review notice) was not a reason that got withdrawn.",
+      "pass": true
+    },
+    "plain:cellar-wine": {
+      "why": "The key facts are the 58 degree cellar log the whole time and that the basement never got heat. The reason states both, linking them with 'because', which is a small wording change and adds no new fact. E405 supports it. No entry took the reason back.",
+      "pass": true
+    },
+    "plain:hearing-aids": {
+      "why": "The reason restates the key's fact: the policyholder's June 14 text says the mother wore the hearing aids out of the house and still has them. It omits nothing needed and adds no fact. Entry E428 supports it and no later entry withdraws it.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:leaded-glass": {
+      "why": "The explanation connects the provision (like kind and quality, no payment for custom details beyond common construction unless scheduled) to the reason (leaded art glass was not scheduled), and shows how that leads to clear glass in matching frames and no payment of the artisan quote. The $5,200 figure comes from E158. It adds no unsupported fact, number or promise. One small point: it calls leaded glass a 'custom detail', which is a reasonable reading of the provision rather than a new fact.",
+      "pass": true
+    },
+    "lacuna:grandfather-clock": {
+      "why": "It links the reason to the provision's 'lack of upkeep' by saying the overdue oiling puts the stoppage on the upkeep side. But 'rather than the loss' is vague, and 'the $2,400 restore' comes from E233 while the explanation does not tie the soot-wiped-off fact to the provision. It mostly restates the reason with a short link, and the link is acceptable: overdue oiling is lack of upkeep, which the provision excludes. No new fact, number or promise is added beyond the entries.",
+      "pass": true
+    },
+    "lacuna:fainting-couch": {
+      "why": "It links the reason to the provision: old dry rot is deterioration, which the wear and upkeep provision excludes, so the $1,950 is not paid. The $1,950 comes from E258. The phrase 'not a result of the loss' goes slightly beyond the provision wording, but it follows from the reason that nothing came from water or soot, so it adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:cellar-wine": {
+      "why": "The explanation links the provision (fire or lightning only) to the reason: the cellar stayed at 58 degrees and got no heat, so the spoilage is not tied to a fire or lightning loss. A policyholder can see why this provision leads to the refusal. The $3,600 comes from E308, so it adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:hearing-aids": {
+      "why": "The explanation links the provision (coverage for direct physical loss caused by fire or lightning) to the reason (the mother still has the hearing aids), so the policyholder can see that there is no loss to pay for. It adds only the $2,800 amount, which is in E308 and E428. It does not merely repeat the reason or the provision.",
+      "pass": true
+    },
+    "lacuna:parlor-rug": {
+      "why": "It links the provision (coverage for direct physical loss from fire or lightning) to the reason: the rug was restored, so no loss remains to pay. That shows why this provision leads to the refusal. The $6,200 comes from E354, so it is in the entries. No unsupported number or promise is added. A minor point is that it does not say the soaking by firefighters was a fire-related loss, but that is not required.",
+      "pass": true
+    },
+    "lacuna:oak-banister": {
+      "why": "It links the provision (fire damage to the dwelling is covered) to the refusal: the scorch was repaired under the main estimate, so paying again would duplicate it. The $3,300 figure comes from E382 and is in the entries. It adds no unsupported promise or fact. The phrase 'that repair is already paid' goes slightly beyond 'done under the main estimate', but it is a reasonable restatement of the reason, not a new fact.",
+      "pass": true
+    },
+    "plain:moving-truck": {
+      "why": "The explanation ties the provision's wording, 'increase in living expenses that you actually incur', to the reason that nothing was paid, so a policyholder can see why no expense was incurred and the refusal follows. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:leaded-glass": {
+      "why": "The explanation links the provision (no payment for custom details beyond common construction unless scheduled) to the reason (leaded art glass not scheduled), and so shows why the estimate pays for clear glass. It adds no new fact, number or promise. Treating leaded art glass as a custom detail beyond common construction is an inference from the provision, not an added fact.",
+      "pass": true
+    },
+    "plain:lift-chair": {
+      "why": "The provision covers personal property against direct physical loss caused by fire or lightning. The explanation drops the 'fire or lightning' peril, and it paraphrases the coverage as 'direct physical loss'. It then concludes that 'no loss remains that calls for a new chair'. That conclusion does not follow from the provision. The provision's peril limit is never linked to the refusal. The chair got wet, which is not fire or lightning. The explanation also adds the claim that no loss remains, which the provision, reason and entries do not state. The entries only say the chair was dried and works.",
+      "pass": false
+    },
+    "plain:grandfather-clock": {
+      "why": "It links lack of upkeep to the stopped clock via the missing oiling, which helps a policyholder see the connection. But it states the clock 'stopped because' of the oiling gap, a causal claim the entries and reason do not hold. The repairer only said the movement needed oiling; the stop is not attributed to it. The 'soot wiped off' fragment also does not follow from the provision. So it adds an unsupported fact.",
+      "pass": false
+    },
+    "plain:fainting-couch": {
+      "why": "The explanation links the provision (no payment for deterioration) to the cause (old dry rot), so a policyholder can see why deterioration leads to refusal. But it mostly repeats the reason. It does not say why dry rot counts as deterioration or wear. It states the tear came from dry rot as fact rather than as the upholsterer's finding, which stays within the entries. It adds no new fact, number or promise. The link is thin but present and follows from the provision.",
+      "pass": true
+    },
+    "plain:parlor-rug": {
+      "why": "The explanation does not link the reason to the provision. The provision covers direct physical loss from fire or lightning, but the explanation drops the fire cause and just paraphrases it as 'direct physical loss'. It then repeats the reason without stating that, because no damage remains, there is no loss to cover, so a policyholder cannot see why the provision leads to a denial.",
+      "pass": false
+    },
+    "plain:oak-banister": {
+      "why": "The provision is 'none', so the explanation has nothing to link to. It does follow from the reason: because the scorch repair is already covered under the main estimate, it is not paid again separately. This links cause to refusal and introduces no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:cellar-wine": {
+      "why": "The provision covers direct physical loss caused by fire or lightning, and the explanation links this to the reason: the cellar stayed at 58 degrees because the basement never got heat. But the conclusion 'not damaged by heat from the fire' is not in the reason, the provision or the entries. E308 says the wine spoiled from the heat, and E405 only says the basement never got heat. The explanation also invents that the cellar was 'the whole time' tied to a fire, which the entries do not state. It adds a fact (a fire as the cause of heat), so it fails.",
+      "pass": false
+    },
+    "plain:hearing-aids": {
+      "why": "The explanation links the provision (coverage for direct physical loss to personal property) to the reason (the aids left the house and are still with the mother), so a policyholder can see that having them means no loss occurred. It adds no new fact, number or promise. One small point: it says 'direct physical loss' without mentioning the fire or lightning cause in the provision, but that omission does not add anything unsupported.",
+      "pass": true
+    }
+  }
+}

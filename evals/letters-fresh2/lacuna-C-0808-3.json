@@ -1,0 +1,1735 @@
+{
+  "claimId": "C-0808",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Arizona Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "E-bike",
+      "entryIds": [
+        "E74",
+        "E256"
+      ],
+      "quote": "It lands outside what this claim pays.",
+      "quoteEntryId": "E256",
+      "amount": 2300,
+      "reason": "it runs on a motor, and the motor vehicle carve-out in your policy sweeps it in.",
+      "provisionId": "excl-motor",
+      "provisionQuote": "motorized land vehicles, such as golf carts and e-bikes",
+      "application": "Your e-bike runs on a motor, and this part of the policy leaves out motorized land vehicles such as e-bikes. Because of that, we will not pay the $2,300 claimed for it."
+    },
+    {
+      "name": "Telescope",
+      "entryIds": [
+        "E80",
+        "E377"
+      ],
+      "quote": "The telescope sits outside the settlement figure we're building.",
+      "quoteEntryId": "E377",
+      "amount": 1750,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Oil painting",
+      "entryIds": [
+        "E158",
+        "E384"
+      ],
+      "quote": "Not stolen, no payment.",
+      "quoteEntryId": "E384",
+      "amount": 4200,
+      "reason": "PH's spouse took it to the framer in June. Framer still has it.",
+      "provisionId": "theft",
+      "provisionQuote": "We cover theft of personal property",
+      "application": "We pay for personal property that is stolen, but your oil painting was not stolen: your spouse took it to the framer in June and the framer still has it. For that reason we will not pay the $4,200 claimed for it."
+    },
+    {
+      "name": "Drum set",
+      "entryIds": [
+        "E163",
+        "E401"
+      ],
+      "quote": "Not covered.",
+      "quoteEntryId": "E401",
+      "amount": 1650,
+      "reason": "it belongs to PH's son, 26, who lives in another city and is not part of the household.",
+      "provisionId": "theft",
+      "provisionQuote": "personal property owned or used by an insured",
+      "application": "We pay for theft of property owned or used by an insured, but the drum set belongs to your son, who is 26, lives in another city and is not part of your household. For that reason we will not pay the $1,650 claimed for it."
+    },
+    {
+      "name": "Security cameras",
+      "entryIds": [
+        "E202",
+        "E304"
+      ],
+      "quote": "Not paying them.",
+      "quoteEntryId": "E304",
+      "amount": 960,
+      "reason": "PH has no receipts, no photos and no bank record, said they were paid in cash at a swap meet.",
+      "provisionId": "proof",
+      "provisionQuote": "give us records, such as receipts, photos or bank statements",
+      "application": "We pay for an item when you can show records such as receipts, photos or bank statements that support the amount claimed. You have no receipts, photos or bank record for the four security cameras, and told us they were paid in cash at a swap meet, so we cannot pay the $960 claimed for them."
+    },
+    {
+      "name": "Patio door",
+      "entryIds": [
+        "E208",
+        "E416",
+        "E546"
+      ],
+      "quote": "The glass company says $480 is still due on the patio door.",
+      "quoteEntryId": "E546",
+      "amount": 2780,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Laptops",
+      "entryIds": [
+        "E224",
+        "E480"
+      ],
+      "quote": "Payment to PH: two laptops, $1,850.",
+      "quoteEntryId": "E480",
+      "amount": 2400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "BBQ smoker",
+      "entryIds": [
+        "E241",
+        "E370",
+        "E530"
+      ],
+      "quote": "BBQ smoker: denied.",
+      "quoteEntryId": "E530",
+      "amount": 850,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Saddle",
+      "entryIds": [
+        "E248",
+        "E370",
+        "E513"
+      ],
+      "quote": "the saddle is denied",
+      "quoteEntryId": "E513",
+      "amount": 2100,
+      "reason": "No receipt, no photo, no bank record, and the tack shop has no sale on file.",
+      "provisionId": "proof",
+      "provisionQuote": "give us records, such as receipts, photos or bank statements",
+      "application": "We pay for an item when you can show records such as receipts, photos or bank statements that support the amount claimed. You have no receipt, photo or bank record for the saddle, and the tack shop has no sale on file, so we cannot pay the $2,100 claimed for it."
+    },
+    {
+      "name": "Camera and lenses",
+      "entryIds": [
+        "E96",
+        "E112",
+        "E118",
+        "E353"
+      ],
+      "quote": "Taking back the camera payment. Asking PH for the $3,600.",
+      "quoteEntryId": "E353",
+      "amount": 3600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Casita door lock",
+      "entryIds": [
+        "E127",
+        "E145",
+        "E498",
+        "E506"
+      ],
+      "quote": "the casita lock won't be paid",
+      "quoteEntryId": "E506",
+      "amount": 340,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Patio door lock",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E30",
+            "date": "2025-08-05",
+            "quote": "Locksmith changed the patio door lock, $190.",
+            "item": "patio door lock",
+            "reason": null,
+            "sent": {
+              "item": "patio door lock",
+              "quote": "Locksmith changed the patio door lock, $190."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E35",
+            "date": "2025-08-06",
+            "quote": "Payment to PH: locksmith, $190.",
+            "item": "patio door lock",
+            "reason": null,
+            "sent": {
+              "item": "patio door lock",
+              "quote": "Payment to PH: locksmith, $190."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Tenant TV",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E66",
+            "date": "2025-08-07",
+            "quote": "No. Your tenant should call their own renters insurer for their things.",
+            "item": "tenant belongings",
+            "reason": "Your tenant should call their own renters insurer for their things.",
+            "sent": {
+              "item": "tenant belongings",
+              "quote": "No. Your tenant should call their own renters insurer for their things."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E202",
+            "date": "2025-08-20",
+            "quote": "Our tenant's TV from the casita, $900.",
+            "item": "tenant TV",
+            "reason": null,
+            "sent": {
+              "item": "tenant TV",
+              "quote": "Our tenant's TV from the casita, $900."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E288",
+            "quote": "We will not pay the TV or the golf cart.",
+            "reason": "the TV belongs to your tenant and was in the casita you rent out"
+          }
+        ]
+      },
+      {
+        "name": "E-bike",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E74",
+            "date": "2025-08-08",
+            "quote": "They took my e-bike from the garage, $2,300.",
+            "item": "e-bike",
+            "reason": null,
+            "sent": {
+              "item": "e-bike",
+              "quote": "They took my e-bike from the garage, $2,300."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E256",
+            "date": "2025-08-26",
+            "quote": "It lands outside what this claim pays.",
+            "item": "e-bike",
+            "reason": "it runs on a motor, and the motor vehicle carve-out in your policy sweeps it in.",
+            "sent": {
+              "item": "e-bike",
+              "quote": "It lands outside what this claim pays."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Telescope",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E80",
+            "date": "2025-08-09",
+            "quote": "My telescope from the back patio is gone. $1,750.",
+            "item": "telescope",
+            "reason": null,
+            "sent": {
+              "item": "telescope",
+              "quote": "My telescope from the back patio is gone. $1,750."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E377",
+            "date": "2025-09-15",
+            "quote": "The telescope sits outside the settlement figure we're building.",
+            "item": "telescope",
+            "reason": null,
+            "sent": {
+              "item": "telescope",
+              "quote": "The telescope sits outside the settlement figure we're building."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Camera and lenses",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E96",
+            "date": "2025-08-10",
+            "quote": "Camera body and two lenses, $3,600, receipts attached.",
+            "item": "camera equipment",
+            "reason": null,
+            "sent": {
+              "item": "camera equipment",
+              "quote": "Camera body and two lenses, $3,600, receipts attached."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E112",
+            "date": "2025-08-11",
+            "quote": "Camera and lenses approved at $3,600.",
+            "item": "camera and lenses",
+            "reason": null,
+            "sent": {
+              "item": "camera and lenses",
+              "quote": "Camera and lenses approved at $3,600."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E118",
+            "date": "2025-08-12",
+            "quote": "Payment to PH: camera and two lenses, $3,600.",
+            "item": "camera and lenses",
+            "reason": null,
+            "sent": {
+              "item": "camera and lenses",
+              "quote": "Payment to PH: camera and two lenses, $3,600."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E353",
+            "date": "2025-09-11",
+            "quote": "Taking back the camera payment.",
+            "item": "camera bag",
+            "reason": null,
+            "sent": {
+              "item": "camera bag",
+              "quote": "Taking back the camera payment."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E353",
+            "date": "2025-09-11",
+            "quote": "Taking back the camera payment. Asking PH for the $3,600.",
+            "item": "camera",
+            "reason": null,
+            "sent": {
+              "item": "camera",
+              "quote": "Taking back the camera payment. Asking PH for the $3,600."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Casita door lock",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E127",
+            "date": "2025-08-13",
+            "quote": "The casita door lock is broken. $340 to replace.",
+            "item": "casita door lock",
+            "reason": null,
+            "sent": {
+              "item": "casita door lock",
+              "quote": "The casita door lock is broken. $340 to replace."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E145",
+            "date": "2025-08-14",
+            "quote": "Ok'd the casita door lock, $340.",
+            "item": "casita door lock",
+            "reason": null,
+            "sent": {
+              "item": "casita door lock",
+              "quote": "Ok'd the casita door lock, $340."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E498",
+            "date": "2025-10-14",
+            "quote": "Taking back the ok.",
+            "item": "casita lock",
+            "reason": "the tenant's text says the tenant broke it when locked out on 7/25. Not burglar damage.",
+            "sent": {
+              "item": "casita lock",
+              "quote": "Taking back the ok."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E506",
+            "date": "2025-10-15",
+            "quote": "the casita lock won't be paid",
+            "item": "casita lock",
+            "reason": null,
+            "sent": {
+              "item": "casita lock",
+              "quote": "the casita lock won't be paid"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Estimate v2",
+        "events": [
+          {
+            "kind": "pending",
+            "entryId": "E128",
+            "date": "2025-08-13",
+            "quote": "Estimate v2 came back from the desk. Under my review.",
+            "item": "estimate v2",
+            "reason": null,
+            "sent": {
+              "item": "estimate v2",
+              "quote": "Estimate v2 came back from the desk. Under my review."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Oil painting",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E158",
+            "date": "2025-08-15",
+            "quote": "The desert sunset oil painting over the fireplace is gone. Appraised at $4,200.",
+            "item": "oil painting",
+            "reason": null,
+            "sent": {
+              "item": "oil painting",
+              "quote": "The desert sunset oil painting over the fireplace is gone. Appraised at $4,200."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E384",
+            "date": "2025-09-17",
+            "quote": "Not stolen, no payment.",
+            "item": "sunset canvas",
+            "reason": "PH's spouse took it to the framer in June. Framer still has it.",
+            "sent": {
+              "item": "sunset canvas",
+              "quote": "Not stolen, no payment."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Drum set",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E163",
+            "date": "2025-08-16",
+            "quote": "My son's drum set in the garage is gone, $1,650.",
+            "item": "drum set",
+            "reason": null,
+            "sent": {
+              "item": "drum set",
+              "quote": "My son's drum set in the garage is gone, $1,650."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E401",
+            "date": "2025-09-19",
+            "quote": "Not covered.",
+            "item": "percussion kit",
+            "reason": "it belongs to PH's son, 26, who lives in another city and is not part of the household.",
+            "sent": {
+              "item": "percussion kit",
+              "quote": "Not covered."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Flatware set",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-08-18",
+            "quote": "Sterling flatware set from the dining hutch, $1,900.",
+            "item": "flatware set",
+            "reason": null,
+            "sent": {
+              "item": "flatware set",
+              "quote": "Sterling flatware set from the dining hutch, $1,900."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E193",
+            "date": "2025-08-19",
+            "quote": "Not paying for now.",
+            "item": "flatware",
+            "reason": "no receipt, no photo",
+            "sent": {
+              "item": "flatware",
+              "quote": "Not paying for now."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E421",
+            "date": "2025-09-24",
+            "quote": "Found the flatware in an old photo, and the appraisal from 2019. Both attached.",
+            "item": "flatware",
+            "reason": null,
+            "sent": {
+              "item": "flatware",
+              "quote": "Found the flatware in an old photo, and the appraisal from 2019. Both attached."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E431",
+            "date": "2025-09-26",
+            "quote": "Paying the flatware, $1,900.",
+            "item": "flatware",
+            "reason": null,
+            "sent": {
+              "item": "flatware",
+              "quote": "Paying the flatware, $1,900."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E450",
+            "date": "2025-09-27",
+            "quote": "Payment to PH: sterling flatware, $1,900.",
+            "item": "flatware",
+            "reason": null,
+            "sent": {
+              "item": "flatware",
+              "quote": "Payment to PH: sterling flatware, $1,900."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Golf cart",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E202",
+            "date": "2025-08-20",
+            "quote": "The golf cart, $4,800.",
+            "item": "golf cart",
+            "reason": null,
+            "sent": {
+              "item": "golf cart",
+              "quote": "The golf cart, $4,800."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E288",
+            "quote": "We will not pay the TV or the golf cart.",
+            "reason": "you told us you use the cart at the golf club"
+          }
+        ]
+      },
+      {
+        "name": "Rifle collection",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E202",
+            "date": "2025-08-20",
+            "quote": "My rifle collection, $6,000.",
+            "item": "rifle collection",
+            "reason": null,
+            "sent": {
+              "item": "rifle collection",
+              "quote": "My rifle collection, $6,000."
+            }
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E293",
+            "date": "2025-09-02",
+            "quote": "Payment to PH: rifle collection, $2,500 limit.",
+            "item": "rifle collection",
+            "reason": "$2,500 limit",
+            "sent": {
+              "item": "rifle collection",
+              "quote": "Payment to PH: rifle collection, $2,500 limit."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E288",
+            "quote": "We will pay $2,500 for the rifles and will not pay the other $3,500.",
+            "reason": "We pay no more than $2,500 in all for theft of firearms and related equipment."
+          }
+        ]
+      },
+      {
+        "name": "Security cameras",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E202",
+            "date": "2025-08-20",
+            "quote": "Four security cameras off the eaves, $960.",
+            "item": "security cameras",
+            "reason": null,
+            "sent": {
+              "item": "security cameras",
+              "quote": "Four security cameras off the eaves, $960."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E304",
+            "date": "2025-09-03",
+            "quote": "Not paying them.",
+            "item": "security cameras",
+            "reason": "PH has no receipts, no photos and no bank record, said they were paid in cash at a swap meet.",
+            "sent": {
+              "item": "security cameras",
+              "quote": "Not paying them."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Record collection",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E202",
+            "date": "2025-08-20",
+            "quote": "My record collection, about 200 LPs, $3,000.",
+            "item": "record collection",
+            "reason": null,
+            "sent": {
+              "item": "record collection",
+              "quote": "My record collection, about 200 LPs, $3,000."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Patio door",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E208",
+            "date": "2025-08-21",
+            "quote": "patio door replacement, $2,780.",
+            "item": "patio door",
+            "reason": null,
+            "sent": {
+              "item": "patio door",
+              "quote": "patio door replacement, $2,780."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E416",
+            "date": "2025-09-22",
+            "quote": "Payment to Saguaro Glass: patio door, $2,300.",
+            "item": "patio door",
+            "reason": null,
+            "sent": {
+              "item": "patio door",
+              "quote": "Payment to [NAME_7]: patio door, $2,300."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E546",
+            "date": "2025-11-24",
+            "quote": "The glass company says $480 is still due on the patio door.",
+            "item": "patio door",
+            "reason": null,
+            "sent": {
+              "item": "patio door",
+              "quote": "The glass company says $480 is still due on the patio door."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Laptops",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E224",
+            "date": "2025-08-22",
+            "quote": "Two laptops from the office, $2,400 total.",
+            "item": "laptops",
+            "reason": null,
+            "sent": {
+              "item": "laptops",
+              "quote": "Two laptops from the office, $2,400 total."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E480",
+            "date": "2025-10-07",
+            "quote": "Payment to PH: two laptops, $1,850.",
+            "item": "laptops",
+            "reason": null,
+            "sent": {
+              "item": "laptops",
+              "quote": "Payment to PH: two laptops, $1,850."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "BBQ smoker",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E241",
+            "date": "2025-08-24",
+            "quote": "The BBQ smoker from the side yard, $850.",
+            "item": "BBQ smoker",
+            "reason": null,
+            "sent": {
+              "item": "BBQ smoker",
+              "quote": "The BBQ smoker from the side yard, $850."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E370",
+            "date": "2025-09-12",
+            "quote": "we received your claim for the saddle and the BBQ smoker",
+            "item": "BBQ smoker",
+            "reason": null,
+            "sent": {
+              "item": "BBQ smoker",
+              "quote": "we received your claim for the saddle and the BBQ smoker"
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E370",
+            "date": "2025-09-12",
+            "quote": "We will let you know our decision after we finish our review.",
+            "item": "BBQ smoker",
+            "reason": null,
+            "sent": {
+              "item": "BBQ smoker",
+              "quote": "We will let you know our decision after we finish our review."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E530",
+            "date": "2025-11-10",
+            "quote": "BBQ smoker: denied",
+            "item": "BBQ smoker",
+            "reason": null,
+            "sent": {
+              "item": "BBQ smoker",
+              "quote": "BBQ smoker: denied"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E530",
+            "date": "2025-11-10",
+            "quote": "BBQ smoker: denied.",
+            "item": "BBQ smoker",
+            "reason": null,
+            "sent": {
+              "item": "BBQ smoker",
+              "quote": "BBQ smoker: denied."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Saddle",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E248",
+            "date": "2025-08-25",
+            "quote": "Western saddle from the tack room, $2,100.",
+            "item": "Western saddle",
+            "reason": null,
+            "sent": {
+              "item": "Western saddle",
+              "quote": "Western saddle from the tack room, $2,100."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E370",
+            "date": "2025-09-12",
+            "quote": "we received your claim for the saddle and the BBQ smoker",
+            "item": "saddle",
+            "reason": null,
+            "sent": {
+              "item": "saddle",
+              "quote": "we received your claim for the saddle and the BBQ smoker"
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E370",
+            "date": "2025-09-12",
+            "quote": "We will let you know our decision after we finish our review.",
+            "item": "saddle",
+            "reason": null,
+            "sent": {
+              "item": "saddle",
+              "quote": "We will let you know our decision after we finish our review."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E513",
+            "date": "2025-10-28",
+            "quote": "the saddle is denied",
+            "item": "saddle",
+            "reason": "No receipt, no photo, no bank record, and the tack shop has no sale on file.",
+            "sent": {
+              "item": "saddle",
+              "quote": "the saddle is denied"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Hand tools",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E274",
+            "date": "2025-08-28",
+            "quote": "Hand tools from the garage wall, about $1,300.",
+            "item": "hand tools",
+            "reason": null,
+            "sent": {
+              "item": "hand tools",
+              "quote": "Hand tools from the garage wall, about $1,300."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E461",
+            "date": "2025-09-30",
+            "quote": "we will not pay for the hand tools",
+            "item": "hand tools",
+            "reason": "You told us you have no receipts or photos, and the bank statements you sent show no tool purchases. Your policy says: \"You must show us the damaged property or give us records, such as receipts, photos or bank statements, that support the amount claimed.\"",
+            "sent": {
+              "item": "hand tools",
+              "quote": "we will not pay for the hand tools"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E461",
+            "quote": "we will not pay for the hand tools",
+            "reason": "You told us you have no receipts or photos, and the bank statements you sent show no tool purchases."
+          }
+        ]
+      },
+      {
+        "name": "Hiking boots",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E333",
+            "date": "2025-09-08",
+            "quote": "Two pairs of hiking boots, $340.",
+            "item": "hiking boots",
+            "reason": null,
+            "sent": {
+              "item": "hiking boots",
+              "quote": "Two pairs of hiking boots, $340."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E466",
+            "date": "2025-10-02",
+            "quote": "Please remove the hiking boots",
+            "item": "hiking boots",
+            "reason": null,
+            "sent": {
+              "item": "hiking boots",
+              "quote": "Please remove the hiking boots"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Kitchen knife set",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E552",
+            "date": "2025-12-04",
+            "quote": "Kitchen knife set, $560.",
+            "item": "kitchen knife set",
+            "reason": null,
+            "sent": {
+              "item": "kitchen knife set",
+              "quote": "Kitchen knife set, $560."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Gate code",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E606",
+            "date": "2026-01-06",
+            "quote": "we need the gate code for after the holiday",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for after the holiday"
+            }
+          }
+        ],
+        "links": []
+      }
+    ],
+    "items": [
+      {
+        "id": "e-bike",
+        "name": "E-bike",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by email, 26 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E74",
+            "date": "2025-08-08",
+            "quote": "They took my e-bike from the garage, $2,300."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E256",
+            "date": "2025-08-26",
+            "quote": "It lands outside what this claim pays."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2300,
+        "amountPaid": null,
+        "amountOpen": 2300,
+        "days": 160,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "it runs on a motor, and the motor vehicle carve-out in your policy sweeps it in.",
+          "entryId": "E256"
+        }
+      },
+      {
+        "id": "telescope",
+        "name": "Telescope",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 15 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E80",
+            "date": "2025-08-09",
+            "quote": "My telescope from the back patio is gone. $1,750."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E377",
+            "date": "2025-09-15",
+            "quote": "The telescope sits outside the settlement figure we're building."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1750,
+        "amountPaid": null,
+        "amountOpen": 1750,
+        "days": 159,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "oil-painting",
+        "name": "Oil painting",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 17 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E158",
+            "date": "2025-08-15",
+            "quote": "The desert sunset oil painting over the fireplace is gone. Appraised at $4,200."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E384",
+            "date": "2025-09-17",
+            "quote": "Not stolen, no payment."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4200,
+        "amountPaid": null,
+        "amountOpen": 4200,
+        "days": 153,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "PH's spouse took it to the framer in June. Framer still has it.",
+          "entryId": "E384"
+        }
+      },
+      {
+        "id": "drum-set",
+        "name": "Drum set",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 19 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E163",
+            "date": "2025-08-16",
+            "quote": "My son's drum set in the garage is gone, $1,650."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E401",
+            "date": "2025-09-19",
+            "quote": "Not covered."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1650,
+        "amountPaid": null,
+        "amountOpen": 1650,
+        "days": 152,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "it belongs to PH's son, 26, who lives in another city and is not part of the household.",
+          "entryId": "E401"
+        }
+      },
+      {
+        "id": "security-cameras",
+        "name": "Security cameras",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 3 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E202",
+            "date": "2025-08-20",
+            "quote": "Four security cameras off the eaves, $960."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E304",
+            "date": "2025-09-03",
+            "quote": "Not paying them."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 960,
+        "amountPaid": null,
+        "amountOpen": 960,
+        "days": 148,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "PH has no receipts, no photos and no bank record, said they were paid in cash at a swap meet.",
+          "entryId": "E304"
+        }
+      },
+      {
+        "id": "patio-door",
+        "name": "Patio door",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $2,300 of $2,780",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E208",
+            "date": "2025-08-21",
+            "quote": "patio door replacement, $2,780."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E416",
+            "date": "2025-09-22",
+            "quote": "Payment to Saguaro Glass: patio door, $2,300."
+          },
+          {
+            "kind": "request",
+            "entryId": "E546",
+            "date": "2025-11-24",
+            "quote": "The glass company says $480 is still due on the patio door."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2780,
+        "amountPaid": 2300,
+        "amountOpen": 480,
+        "days": 147,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "laptops",
+        "name": "Laptops",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $1,850 of $2,400",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E224",
+            "date": "2025-08-22",
+            "quote": "Two laptops from the office, $2,400 total."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E480",
+            "date": "2025-10-07",
+            "quote": "Payment to PH: two laptops, $1,850."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2400,
+        "amountPaid": 1850,
+        "amountOpen": 550,
+        "days": 146,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "bbq-smoker",
+        "name": "BBQ smoker",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 10 Nov",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E241",
+            "date": "2025-08-24",
+            "quote": "The BBQ smoker from the side yard, $850."
+          },
+          {
+            "kind": "request",
+            "entryId": "E370",
+            "date": "2025-09-12",
+            "quote": "we received your claim for the saddle and the BBQ smoker"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E370",
+            "date": "2025-09-12",
+            "quote": "We will let you know our decision after we finish our review."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E530",
+            "date": "2025-11-10",
+            "quote": "BBQ smoker: denied"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E530",
+            "date": "2025-11-10",
+            "quote": "BBQ smoker: denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 850,
+        "amountPaid": null,
+        "amountOpen": 850,
+        "days": 144,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "saddle",
+        "name": "Saddle",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 28 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E248",
+            "date": "2025-08-25",
+            "quote": "Western saddle from the tack room, $2,100."
+          },
+          {
+            "kind": "request",
+            "entryId": "E370",
+            "date": "2025-09-12",
+            "quote": "we received your claim for the saddle and the BBQ smoker"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E370",
+            "date": "2025-09-12",
+            "quote": "We will let you know our decision after we finish our review."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E513",
+            "date": "2025-10-28",
+            "quote": "the saddle is denied"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2100,
+        "amountPaid": null,
+        "amountOpen": 2100,
+        "days": 143,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "No receipt, no photo, no bank record, and the tack shop has no sale on file.",
+          "entryId": "E513"
+        }
+      },
+      {
+        "id": "camera-and-lenses",
+        "name": "Camera and lenses",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 11 Sept, after it was paid",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E96",
+            "date": "2025-08-10",
+            "quote": "Camera body and two lenses, $3,600, receipts attached."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E112",
+            "date": "2025-08-11",
+            "quote": "Camera and lenses approved at $3,600."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E118",
+            "date": "2025-08-12",
+            "quote": "Payment to PH: camera and two lenses, $3,600."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E353",
+            "date": "2025-09-11",
+            "quote": "Taking back the camera payment."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E353",
+            "date": "2025-09-11",
+            "quote": "Taking back the camera payment. Asking PH for the $3,600."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3600,
+        "amountPaid": 3600,
+        "amountOpen": 0,
+        "days": 126,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "casita-door-lock",
+        "name": "Casita door lock",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 15 Oct, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E127",
+            "date": "2025-08-13",
+            "quote": "The casita door lock is broken. $340 to replace."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E145",
+            "date": "2025-08-14",
+            "quote": "Ok'd the casita door lock, $340."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E498",
+            "date": "2025-10-14",
+            "quote": "Taking back the ok."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E506",
+            "date": "2025-10-15",
+            "quote": "the casita lock won't be paid"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 340,
+        "amountPaid": null,
+        "amountOpen": 340,
+        "days": 92,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "estimate-v2",
+        "name": "Estimate v2",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 13 Aug",
+        "events": [
+          {
+            "kind": "pending",
+            "entryId": "E128",
+            "date": "2025-08-13",
+            "quote": "Estimate v2 came back from the desk. Under my review."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 155,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "record-collection",
+        "name": "Record collection",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 20 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E202",
+            "date": "2025-08-20",
+            "quote": "My record collection, about 200 LPs, $3,000."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3000,
+        "amountPaid": null,
+        "amountOpen": 3000,
+        "days": 148,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "hiking-boots",
+        "name": "Hiking boots",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 2 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E333",
+            "date": "2025-09-08",
+            "quote": "Two pairs of hiking boots, $340."
+          },
+          {
+            "kind": "request",
+            "entryId": "E466",
+            "date": "2025-10-02",
+            "quote": "Please remove the hiking boots"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 340,
+        "amountPaid": null,
+        "amountOpen": 340,
+        "days": 129,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "kitchen-knife-set",
+        "name": "Kitchen knife set",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 4 Dec",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E552",
+            "date": "2025-12-04",
+            "quote": "Kitchen knife set, $560."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 560,
+        "amountPaid": null,
+        "amountOpen": 560,
+        "days": 42,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "gate-code",
+        "name": "Gate code",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 6 Jan",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E606",
+            "date": "2026-01-06",
+            "quote": "we need the gate code for after the holiday"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 9,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "tenant-tv",
+        "name": "Tenant TV",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 1 Sept",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E66",
+            "date": "2025-08-07",
+            "quote": "No. Your tenant should call their own renters insurer for their things."
+          },
+          {
+            "kind": "request",
+            "entryId": "E202",
+            "date": "2025-08-20",
+            "quote": "Our tenant's TV from the casita, $900."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E288",
+            "quote": "We will not pay the TV or the golf cart.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 900,
+        "amountPaid": null,
+        "amountOpen": 900,
+        "days": 148,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the TV belongs to your tenant and was in the casita you rent out",
+          "entryId": "E288"
+        }
+      },
+      {
+        "id": "golf-cart",
+        "name": "Golf cart",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 1 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E202",
+            "date": "2025-08-20",
+            "quote": "The golf cart, $4,800."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E288",
+            "quote": "We will not pay the TV or the golf cart.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 4800,
+        "amountPaid": null,
+        "amountOpen": 4800,
+        "days": 148,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "you told us you use the cart at the golf club",
+          "entryId": "E288"
+        }
+      },
+      {
+        "id": "rifle-collection",
+        "name": "Rifle collection",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 1 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E202",
+            "date": "2025-08-20",
+            "quote": "My rifle collection, $6,000."
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E293",
+            "date": "2025-09-02",
+            "quote": "Payment to PH: rifle collection, $2,500 limit."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E288",
+            "quote": "We will pay $2,500 for the rifles and will not pay the other $3,500.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 6000,
+        "amountPaid": 2500,
+        "amountOpen": 3500,
+        "days": 148,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "We pay no more than $2,500 in all for theft of firearms and related equipment.",
+          "entryId": "E288"
+        }
+      },
+      {
+        "id": "hand-tools",
+        "name": "Hand tools",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L3, 30 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E274",
+            "date": "2025-08-28",
+            "quote": "Hand tools from the garage wall, about $1,300."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E461",
+            "date": "2025-09-30",
+            "quote": "we will not pay for the hand tools"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E461",
+            "quote": "we will not pay for the hand tools",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1300,
+        "amountPaid": null,
+        "amountOpen": 1300,
+        "days": 140,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "You told us you have no receipts or photos, and the bank statements you sent show no tool purchases.",
+          "entryId": "E461"
+        }
+      },
+      {
+        "id": "patio-door-lock",
+        "name": "Patio door lock",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 6 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E30",
+            "date": "2025-08-05",
+            "quote": "Locksmith changed the patio door lock, $190."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E35",
+            "date": "2025-08-06",
+            "quote": "Payment to PH: locksmith, $190."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 190,
+        "amountPaid": 190,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "flatware-set",
+        "name": "Flatware set",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 27 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-08-18",
+            "quote": "Sterling flatware set from the dining hutch, $1,900."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E193",
+            "date": "2025-08-19",
+            "quote": "Not paying for now."
+          },
+          {
+            "kind": "request",
+            "entryId": "E421",
+            "date": "2025-09-24",
+            "quote": "Found the flatware in an old photo, and the appraisal from 2019. Both attached."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E431",
+            "date": "2025-09-26",
+            "quote": "Paying the flatware, $1,900."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E450",
+            "date": "2025-09-27",
+            "quote": "Payment to PH: sterling flatware, $1,900."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1900,
+        "amountPaid": 1900,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 149796,
+  "outputTokens": 8647,
+  "durationMs": 50153
+}

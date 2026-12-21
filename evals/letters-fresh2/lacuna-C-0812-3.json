@@ -1,0 +1,2017 @@
+{
+  "claimId": "C-0812",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Leaded glass windows",
+      "entryIds": [
+        "E158",
+        "E336"
+      ],
+      "quote": "Leaded art glass was never scheduled on your policy, so the artisan quote goes past where this estimate goes.",
+      "quoteEntryId": "E336",
+      "amount": 5200,
+      "reason": "Leaded art glass was never scheduled on your policy",
+      "provisionId": "lld",
+      "provisionQuote": "unless you scheduled them",
+      "application": "We pay to repair with materials of like kind and quality, and we do not pay to restore custom details beyond common construction unless you scheduled them. Leaded art glass was never scheduled on your policy, so the estimate for your stair landing windows carries clear glass in matching frames and does not extend to the $5,200 artisan quote."
+    },
+    {
+      "name": "Grandfather clock",
+      "entryIds": [
+        "E233",
+        "E525"
+      ],
+      "quote": "Not paying the restore.",
+      "quoteEntryId": "E525",
+      "amount": 2400,
+      "reason": "clock repairer says the movement just needed oiling, overdue 10 plus years. Soot wiped off.",
+      "provisionId": "wear",
+      "provisionQuote": "deterioration or lack of upkeep",
+      "application": "We do not pay for deterioration or lack of upkeep. The clock repairer found that the movement of your grandfather clock only needed oiling, which was overdue by more than 10 years, and the soot wiped off, so we will not pay the $2,400 to restore it."
+    },
+    {
+      "name": "Fainting couch",
+      "entryIds": [
+        "E258",
+        "E533"
+      ],
+      "quote": "Out.",
+      "quoteEntryId": "E533",
+      "amount": 1950,
+      "reason": "upholsterer says the seat tear is old dry rot in the silk. Nothing from water or soot.",
+      "provisionId": "wear",
+      "provisionQuote": "wear and tear, deterioration",
+      "application": "We do not pay for wear and tear or deterioration. The upholsterer found that the seat tear in your fainting couch is old dry rot in the silk and not from water or soot, so we will not pay the $1,950."
+    },
+    {
+      "name": "Spoiled wine",
+      "entryIds": [
+        "E308",
+        "E405"
+      ],
+      "quote": "Wine is not covered here.",
+      "quoteEntryId": "E405",
+      "amount": 3600,
+      "reason": "Cellar temp log shows 58 degrees the whole time, the basement never got heat.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss caused by fire or lightning",
+      "application": "We cover personal property only against direct physical loss caused by fire or lightning. Your cellar temperature log shows 58 degrees the whole time because the basement never got heat, so the spoilage of your wine was not caused by the fire's heat and we will not pay the $3,600."
+    },
+    {
+      "name": "Hearing aids",
+      "entryIds": [
+        "E308",
+        "E428"
+      ],
+      "quote": "Hearing aids $2,800 out.",
+      "quoteEntryId": "E428",
+      "amount": 2800,
+      "reason": "PH's own text from 6/14 says Mom wore them out of the house and still has them.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss",
+      "application": "We cover personal property against direct physical loss caused by fire or lightning. Your own text of 6/14 says your mother wore the hearing aids out of the house and still has them, so there is no loss to pay and we will not pay the $2,800."
+    },
+    {
+      "name": "Attic framing and roof deck",
+      "entryIds": [
+        "E328",
+        "E602",
+        "E821"
+      ],
+      "quote": "Oakhill says $5,400 is still due on the attic and roof deck.",
+      "quoteEntryId": "E821",
+      "amount": 38400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Parlor rug",
+      "entryIds": [
+        "E354",
+        "E503",
+        "E792"
+      ],
+      "quote": "Told PH the parlor rug is denied.",
+      "quoteEntryId": "E792",
+      "amount": 6200,
+      "reason": "Rug cleaner washed and dried it, colors held, no damage left.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss",
+      "application": "We cover personal property against direct physical loss caused by fire or lightning. After the rug cleaner washed and dried your parlor rug, the colors held and no damage was left, so there is no loss remaining and we will not pay the $6,200."
+    },
+    {
+      "name": "Oak banister",
+      "entryIds": [
+        "E382",
+        "E503",
+        "E800"
+      ],
+      "quote": "Denied as a separate item.",
+      "quoteEntryId": "E800",
+      "amount": 3300,
+      "reason": "carpenter sanded out the scorch, done under the main estimate already.",
+      "provisionId": "cov-a",
+      "provisionQuote": "direct physical loss to the dwelling caused by fire",
+      "application": "We cover fire damage to the dwelling, which includes your oak banister. The carpenter already sanded out the scorch under the main estimate, so that repair is paid there and we will not pay the $3,300 again as a separate item."
+    },
+    {
+      "name": "Prime and seal walls",
+      "entryIds": [
+        "E464",
+        "E674"
+      ],
+      "quote": "Payment to Oakhill Builders: prime and seal, $4,750.",
+      "quoteEntryId": "E674",
+      "amount": 5600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Moving truck",
+      "entryIds": [
+        "E112",
+        "E131",
+        "E138",
+        "E700",
+        "E723"
+      ],
+      "quote": "Told PH the $640 for the moving truck has to come back.",
+      "quoteEntryId": "E723",
+      "amount": 640,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Lift chair",
+      "entryIds": [
+        "E199",
+        "E208",
+        "E731",
+        "E746",
+        "E774"
+      ],
+      "quote": "the new lift chair won't be paid",
+      "quoteEntryId": "E774",
+      "amount": 1450,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Electrician testing",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E36",
+            "date": "2026-06-05",
+            "quote": "Electrician tested every circuit after the strike, $350. Bill attached.",
+            "item": "electrician testing",
+            "reason": null,
+            "sent": {
+              "item": "electrician testing",
+              "quote": "Electrician tested every circuit after the strike, $350. Bill attached."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E60",
+            "date": "2026-06-06",
+            "quote": "Payment to PH: electrician circuit test, $350.",
+            "item": "electrician circuit test",
+            "reason": null,
+            "sent": {
+              "item": "electrician circuit test",
+              "quote": "Payment to PH: electrician circuit test, $350."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Visit",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E37",
+            "date": "2026-06-05",
+            "quote": "Could the visit be after 2 pm?",
+            "item": "visit",
+            "reason": null,
+            "sent": {
+              "item": "visit",
+              "quote": "Could the visit be after 2 pm?"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Fire marshal report",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E69",
+            "date": "2026-06-06",
+            "quote": "Do I need the fire marshal's report for the claim?",
+            "item": "fire marshal report",
+            "reason": null,
+            "sent": {
+              "item": "fire marshal report",
+              "quote": "Do I need the fire marshal's report for the claim?"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Moving truck",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E112",
+            "date": "2026-06-09",
+            "quote": "Moving truck to get us into the rental house, $640.",
+            "item": "moving truck",
+            "reason": null,
+            "sent": {
+              "item": "moving truck",
+              "quote": "Moving truck to get us into the rental house, $640."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E131",
+            "date": "2026-06-10",
+            "quote": "Moving truck approved, $640.",
+            "item": "moving truck",
+            "reason": null,
+            "sent": {
+              "item": "moving truck",
+              "quote": "Moving truck approved, $640."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E138",
+            "date": "2026-06-11",
+            "quote": "Payment to PH: moving truck, $640.",
+            "item": "moving truck",
+            "reason": null,
+            "sent": {
+              "item": "moving truck",
+              "quote": "Payment to PH: moving truck, $640."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E700",
+            "date": "2026-08-25",
+            "quote": "Asking PH to return the $640.",
+            "item": "moving truck",
+            "reason": "the truck belongs to PH's brother-in-law's company and PH paid nothing for it.",
+            "sent": {
+              "item": "moving truck",
+              "quote": "Asking PH to return the $640."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E723",
+            "date": "2026-08-26",
+            "quote": "Told PH the $640 for the moving truck has to come back.",
+            "item": "moving truck",
+            "reason": null,
+            "sent": {
+              "item": "moving truck",
+              "quote": "Told PH the $640 for the moving truck has to come back."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Gate code",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E127",
+            "date": "2026-06-09",
+            "quote": "we need the gate code for early next week. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for early next week. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E130",
+            "date": "2026-06-09",
+            "quote": "we need the gate code for next week. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for next week. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-06-15",
+            "quote": "we need the gate code for after the holiday. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for after the holiday. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E211",
+            "date": "2026-06-16",
+            "quote": "we need the gate code for end of this week. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for end of this week. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E225",
+            "date": "2026-06-17",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E303",
+            "date": "2026-06-22",
+            "quote": "we need the gate code for in about 10 days. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for in about 10 days. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E402",
+            "date": "2026-07-02",
+            "quote": "we need the gate code for after the holiday",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for after the holiday"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E419",
+            "date": "2026-07-04",
+            "quote": "we need the gate code for this afternoon",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for this afternoon"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E660",
+            "date": "2026-08-08",
+            "quote": "we need the gate code for end of this week",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for end of this week"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E802",
+            "date": "2026-10-21",
+            "quote": "we need the gate code for after the holiday. Please send it to dispatch",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for after the holiday. Please send it to dispatch"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Leaded glass windows",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E158",
+            "date": "2026-06-12",
+            "quote": "The leaded glass windows on the stair landing cracked from the heat. Artisan quote is $5,200.",
+            "item": "leaded glass windows",
+            "reason": null,
+            "sent": {
+              "item": "leaded glass windows",
+              "quote": "The leaded glass windows on the stair landing cracked from the heat. Artisan quote is $5,200."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E336",
+            "date": "2026-06-26",
+            "quote": "Leaded art glass was never scheduled on your policy, so the artisan quote goes past where this estimate goes.",
+            "item": "leaded art glass",
+            "reason": "Leaded art glass was never scheduled on your policy",
+            "sent": {
+              "item": "leaded art glass",
+              "quote": "Leaded art glass was never scheduled on your policy, so the artisan quote goes past where this estimate goes."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Steamer trunk",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E186",
+            "date": "2026-06-14",
+            "quote": "Grandpa's steamer trunk in the attic is scorched. $900.",
+            "item": "steamer trunk",
+            "reason": null,
+            "sent": {
+              "item": "steamer trunk",
+              "quote": "Grandpa's steamer trunk in the attic is scorched. $900."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Lift chair",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E199",
+            "date": "2026-06-15",
+            "quote": "Mom's power lift chair got wet. $1,450.",
+            "item": "power lift chair",
+            "reason": null,
+            "sent": {
+              "item": "power lift chair",
+              "quote": "Mom's power lift chair got wet. $1,450."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E208",
+            "date": "2026-06-16",
+            "quote": "Lift chair ok, go ahead and replace it.",
+            "item": "lift chair",
+            "reason": null,
+            "sent": {
+              "item": "lift chair",
+              "quote": "Lift chair ok, go ahead and replace it."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E731",
+            "date": "2026-09-08",
+            "quote": "Bought the new lift chair, receipt for $1,450 attached.",
+            "item": "lift chair",
+            "reason": null,
+            "sent": {
+              "item": "lift chair",
+              "quote": "Bought the new lift chair, receipt for $1,450 attached."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E746",
+            "date": "2026-09-14",
+            "quote": "Reversing the ok on a new chair.",
+            "item": "lift chair",
+            "reason": "cleaner dried and tested the old one, motor works, fabric fine.",
+            "sent": {
+              "item": "lift chair",
+              "quote": "Reversing the ok on a new chair."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E774",
+            "date": "2026-09-15",
+            "quote": "the new lift chair won't be paid",
+            "item": "lift chair",
+            "reason": null,
+            "sent": {
+              "item": "lift chair",
+              "quote": "the new lift chair won't be paid"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Grandfather clock",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E233",
+            "date": "2026-06-18",
+            "quote": "Grandfather clock in the front hall stopped and has soot on it. $2,400 to restore.",
+            "item": "grandfather clock",
+            "reason": null,
+            "sent": {
+              "item": "grandfather clock",
+              "quote": "Grandfather clock in the front hall stopped and has soot on it. $2,400 to restore."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E525",
+            "date": "2026-07-15",
+            "quote": "Not paying the restore.",
+            "item": "clock restore",
+            "reason": "clock repairer says the movement just needed oiling, overdue 10 plus years. Soot wiped off.",
+            "sent": {
+              "item": "clock restore",
+              "quote": "Not paying the restore."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Fainting couch",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E258",
+            "date": "2026-06-19",
+            "quote": "The antique fainting couch in the parlor is torn. $1,950.",
+            "item": "fainting couch",
+            "reason": null,
+            "sent": {
+              "item": "fainting couch",
+              "quote": "The antique fainting couch in the parlor is torn. $1,950."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E533",
+            "date": "2026-07-17",
+            "quote": "Out.",
+            "item": "Victorian chaise",
+            "reason": "upholsterer says the seat tear is old dry rot in the silk. Nothing from water or soot.",
+            "sent": {
+              "item": "Victorian chaise",
+              "quote": "Out."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Kitchen table",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E267",
+            "date": "2026-06-20",
+            "quote": "Kitchen table has water rings and the top lifted. $1,100.",
+            "item": "kitchen table",
+            "reason": null,
+            "sent": {
+              "item": "kitchen table",
+              "quote": "Kitchen table has water rings and the top lifted. $1,100."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E280",
+            "date": "2026-06-21",
+            "quote": "Not replacing.",
+            "item": "kitchen table",
+            "reason": "finish only, will clean up.",
+            "sent": {
+              "item": "kitchen table",
+              "quote": "Not replacing."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E280",
+            "date": "2026-06-21",
+            "quote": "Kitchen table: finish only, will clean up. Not replacing.",
+            "item": "kitchen table",
+            "reason": null,
+            "sent": {
+              "item": "kitchen table",
+              "quote": "Kitchen table: finish only, will clean up. Not replacing."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E550",
+            "date": "2026-07-20",
+            "quote": "The table top is splitting now, photos attached.",
+            "item": "table top",
+            "reason": null,
+            "sent": {
+              "item": "table top",
+              "quote": "The table top is splitting now, photos attached."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E578",
+            "date": "2026-07-22",
+            "quote": "Paying the kitchen table, $1,100.",
+            "item": "kitchen table",
+            "reason": null,
+            "sent": {
+              "item": "kitchen table",
+              "quote": "Paying the kitchen table, $1,100."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E578",
+            "date": "2026-07-22",
+            "quote": "Paying the kitchen table, $1,100.",
+            "item": "kitchen table",
+            "reason": null,
+            "sent": {
+              "item": "kitchen table",
+              "quote": "Paying the kitchen table, $1,100."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E594",
+            "date": "2026-07-23",
+            "quote": "Payment to PH: kitchen table, $1,100.",
+            "item": "kitchen table",
+            "reason": null,
+            "sent": {
+              "item": "kitchen table",
+              "quote": "Payment to PH: kitchen table, $1,100."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Metal roof upgrade",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E308",
+            "date": "2026-06-23",
+            "quote": "Upgrade to a metal roof, extra $9,800",
+            "item": "metal roof upgrade",
+            "reason": null,
+            "sent": {
+              "item": "metal roof upgrade",
+              "quote": "Upgrade to a metal roof, extra $9,800"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E397",
+            "date": "2026-07-02",
+            "quote": "We will not pay these three items.",
+            "item": "metal roof",
+            "reason": "your old roof was asphalt shingle and your attic had fiberglass batts, and the estimate replaces both with the same. Your policy says: \"We pay to repair with materials of like kind and quality.\" It does not pay the extra cost of the metal roof or the spray foam.",
+            "sent": {
+              "item": "metal roof",
+              "quote": "We will not pay these three items."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E397",
+            "quote": "It does not pay the extra cost of the metal roof or the spray foam.",
+            "reason": "your old roof was asphalt shingle and your attic had fiberglass batts, and the estimate replaces both with the same."
+          }
+        ]
+      },
+      {
+        "name": "Spray foam insulation",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E308",
+            "date": "2026-06-23",
+            "quote": "Spray foam insulation in the attic instead of the old batts, extra $4,100",
+            "item": "spray foam insulation",
+            "reason": null,
+            "sent": {
+              "item": "spray foam insulation",
+              "quote": "Spray foam insulation in the attic instead of the old batts, extra $4,100"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E397",
+            "date": "2026-07-02",
+            "quote": "We will not pay these three items.",
+            "item": "spray foam",
+            "reason": "your old roof was asphalt shingle and your attic had fiberglass batts, and the estimate replaces both with the same. Your policy says: \"We pay to repair with materials of like kind and quality.\" It does not pay the extra cost of the metal roof or the spray foam.",
+            "sent": {
+              "item": "spray foam",
+              "quote": "We will not pay these three items."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E397",
+            "quote": "It does not pay the extra cost of the metal roof or the spray foam.",
+            "reason": "your old roof was asphalt shingle and your attic had fiberglass batts, and the estimate replaces both with the same."
+          }
+        ]
+      },
+      {
+        "name": "Rental house utilities",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E308",
+            "date": "2026-06-23",
+            "quote": "Utilities at the rental house, $620 so far",
+            "item": "rental house utilities",
+            "reason": null,
+            "sent": {
+              "item": "rental house utilities",
+              "quote": "Utilities at the rental house, $620 so far"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E397",
+            "date": "2026-07-02",
+            "quote": "We will not pay these three items.",
+            "item": "rental utilities",
+            "reason": "your utility service at home was stopped while you are out, and the rental bills are about the same as your home bills were. Your policy pays \"the increase in living expenses that you actually incur\", and there is no increase.",
+            "sent": {
+              "item": "rental utilities",
+              "quote": "We will not pay these three items."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E397",
+            "quote": "We will not pay these three items.",
+            "reason": "your utility service at home was stopped while you are out, and the rental bills are about the same as your home bills were"
+          }
+        ]
+      },
+      {
+        "name": "Spoiled wine",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E308",
+            "date": "2026-06-23",
+            "quote": "The wine in the basement cellar spoiled from the heat, $3,600",
+            "item": "spoiled wine",
+            "reason": null,
+            "sent": {
+              "item": "spoiled wine",
+              "quote": "The wine in the basement cellar spoiled from the heat, $3,600"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E405",
+            "date": "2026-07-03",
+            "quote": "Wine is not covered here.",
+            "item": "wine",
+            "reason": "Cellar temp log shows 58 degrees the whole time, the basement never got heat.",
+            "sent": {
+              "item": "wine",
+              "quote": "Wine is not covered here."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Hearing aids",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E308",
+            "date": "2026-06-23",
+            "quote": "Mom's hearing aids lost in the evacuation, $2,800",
+            "item": "hearing aids",
+            "reason": null,
+            "sent": {
+              "item": "hearing aids",
+              "quote": "Mom's hearing aids lost in the evacuation, $2,800"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E428",
+            "date": "2026-07-05",
+            "quote": "Hearing aids $2,800 out.",
+            "item": "hearing aids",
+            "reason": "PH's own text from 6/14 says Mom wore them out of the house and still has them.",
+            "sent": {
+              "item": "hearing aids",
+              "quote": "Hearing aids $2,800 out."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Attic framing and roof deck",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E328",
+            "date": "2026-06-25",
+            "quote": "Oakhill Builders: attic framing and roof deck rebuild, $38,400.",
+            "item": "attic framing roof deck",
+            "reason": null,
+            "sent": {
+              "item": "attic framing roof deck",
+              "quote": "Oakhill Builders: attic framing and roof deck rebuild, $38,400."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E602",
+            "date": "2026-07-27",
+            "quote": "Payment to Oakhill Builders: attic framing and roof deck, $33,000.",
+            "item": "attic framing and roof deck",
+            "reason": null,
+            "sent": {
+              "item": "attic framing and roof deck",
+              "quote": "Payment to [NAME_6]: attic framing and roof deck, $33,000."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E602",
+            "date": "2026-07-27",
+            "quote": "attic framing and roof deck, $33,000",
+            "item": "attic framing",
+            "reason": null,
+            "sent": {
+              "item": "attic framing",
+              "quote": "attic framing and roof deck, $33,000"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E821",
+            "date": "2026-11-04",
+            "quote": "Oakhill says $5,400 is still due on the attic and roof deck.",
+            "item": "attic and roof deck",
+            "reason": null,
+            "sent": {
+              "item": "attic and roof deck",
+              "quote": "Oakhill says $5,400 is still due on the attic and roof deck."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Parlor rug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E354",
+            "date": "2026-06-29",
+            "quote": "The hand knotted rug in the parlor got soaked by the firefighters. $6,200.",
+            "item": "hand knotted rug",
+            "reason": null,
+            "sent": {
+              "item": "hand knotted rug",
+              "quote": "The hand knotted rug in the parlor got soaked by the firefighters. $6,200."
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E503",
+            "date": "2026-07-13",
+            "quote": "we are reviewing your claims for the parlor rug",
+            "item": "parlor rug",
+            "reason": null,
+            "sent": {
+              "item": "parlor rug",
+              "quote": "we are reviewing your claims for the parlor rug"
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E503",
+            "date": "2026-07-13",
+            "quote": "we are reviewing your claims for the parlor rug and the oak banister",
+            "item": "parlor rug",
+            "reason": null,
+            "sent": {
+              "item": "parlor rug",
+              "quote": "we are reviewing your claims for the parlor rug and the oak banister"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E792",
+            "date": "2026-10-02",
+            "quote": "Told PH the parlor rug is denied.",
+            "item": "parlor rug",
+            "reason": "Rug cleaner washed and dried it, colors held, no damage left.",
+            "sent": {
+              "item": "parlor rug",
+              "quote": "Told PH the parlor rug is denied."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Oak banister",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E382",
+            "date": "2026-06-30",
+            "quote": "The oak banister is charred at the top. $3,300.",
+            "item": "oak banister",
+            "reason": null,
+            "sent": {
+              "item": "oak banister",
+              "quote": "The oak banister is charred at the top. $3,300."
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E503",
+            "date": "2026-07-13",
+            "quote": "the oak banister",
+            "item": "oak banister",
+            "reason": null,
+            "sent": {
+              "item": "oak banister",
+              "quote": "the oak banister"
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E503",
+            "date": "2026-07-13",
+            "quote": "we are reviewing your claims for the parlor rug and the oak banister",
+            "item": "oak banister",
+            "reason": null,
+            "sent": {
+              "item": "oak banister",
+              "quote": "we are reviewing your claims for the parlor rug and the oak banister"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E800",
+            "date": "2026-10-20",
+            "quote": "Denied as a separate item.",
+            "item": "banister scorch",
+            "reason": "carpenter sanded out the scorch, done under the main estimate already.",
+            "sent": {
+              "item": "banister scorch",
+              "quote": "Denied as a separate item."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Typewriter",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E454",
+            "date": "2026-07-07",
+            "quote": "Mom's old typewriter has soot in it, $280.",
+            "item": "typewriter",
+            "reason": null,
+            "sent": {
+              "item": "typewriter",
+              "quote": "Mom's old typewriter has soot in it, $280."
+            }
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E624",
+            "date": "2026-07-30",
+            "quote": "Take off the typewriter",
+            "item": "typewriter",
+            "reason": null,
+            "sent": {
+              "item": "typewriter",
+              "quote": "Take off the typewriter"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Prime and seal walls",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E464",
+            "date": "2026-07-08",
+            "quote": "Oakhill Builders: prime and seal all walls, $5,600.",
+            "item": "prime and seal walls",
+            "reason": null,
+            "sent": {
+              "item": "prime and seal walls",
+              "quote": "Oakhill Builders: prime and seal all walls, $5,600."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E674",
+            "date": "2026-08-18",
+            "quote": "Payment to Oakhill Builders: prime and seal, $4,750.",
+            "item": "prime and seal",
+            "reason": null,
+            "sent": {
+              "item": "prime and seal",
+              "quote": "Payment to [NAME_6]: prime and seal, $4,750."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Fireplace insert",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E476",
+            "date": "2026-07-10",
+            "quote": "The fireplace insert needs replacing. $2,950.",
+            "item": "fireplace insert",
+            "reason": null,
+            "sent": {
+              "item": "fireplace insert",
+              "quote": "The fireplace insert needs replacing. $2,950."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E651",
+            "date": "2026-08-04",
+            "quote": "we will not pay for the fireplace insert",
+            "item": "fireplace insert",
+            "reason": "Its firebox was cracked from years of use, and our inspector found no fire or lightning damage to it.",
+            "sent": {
+              "item": "fireplace insert",
+              "quote": "we will not pay for the fireplace insert"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E651",
+            "quote": "we will not pay for the fireplace insert",
+            "reason": "Its firebox was cracked from years of use, and our inspector found no fire or lightning damage to it."
+          }
+        ]
+      },
+      {
+        "name": "Garden tools",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E849",
+            "date": "2026-11-18",
+            "quote": "Garden tools in the side shed got melted, $430.",
+            "item": "garden tools",
+            "reason": null,
+            "sent": {
+              "item": "garden tools",
+              "quote": "Garden tools in the side shed got melted, $430."
+            }
+          }
+        ],
+        "links": []
+      }
+    ],
+    "items": [
+      {
+        "id": "leaded-glass-windows",
+        "name": "Leaded glass windows",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by email, 26 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E158",
+            "date": "2026-06-12",
+            "quote": "The leaded glass windows on the stair landing cracked from the heat. Artisan quote is $5,200."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E336",
+            "date": "2026-06-26",
+            "quote": "Leaded art glass was never scheduled on your policy, so the artisan quote goes past where this estimate goes."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 5200,
+        "amountPaid": null,
+        "amountOpen": 5200,
+        "days": 186,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Leaded art glass was never scheduled on your policy",
+          "entryId": "E336"
+        }
+      },
+      {
+        "id": "grandfather-clock",
+        "name": "Grandfather clock",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 15 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E233",
+            "date": "2026-06-18",
+            "quote": "Grandfather clock in the front hall stopped and has soot on it. $2,400 to restore."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E525",
+            "date": "2026-07-15",
+            "quote": "Not paying the restore."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2400,
+        "amountPaid": null,
+        "amountOpen": 2400,
+        "days": 180,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "clock repairer says the movement just needed oiling, overdue 10 plus years. Soot wiped off.",
+          "entryId": "E525"
+        }
+      },
+      {
+        "id": "fainting-couch",
+        "name": "Fainting couch",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 17 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E258",
+            "date": "2026-06-19",
+            "quote": "The antique fainting couch in the parlor is torn. $1,950."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E533",
+            "date": "2026-07-17",
+            "quote": "Out."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1950,
+        "amountPaid": null,
+        "amountOpen": 1950,
+        "days": 179,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "upholsterer says the seat tear is old dry rot in the silk. Nothing from water or soot.",
+          "entryId": "E533"
+        }
+      },
+      {
+        "id": "spoiled-wine",
+        "name": "Spoiled wine",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 3 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E308",
+            "date": "2026-06-23",
+            "quote": "The wine in the basement cellar spoiled from the heat, $3,600"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E405",
+            "date": "2026-07-03",
+            "quote": "Wine is not covered here."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3600,
+        "amountPaid": null,
+        "amountOpen": 3600,
+        "days": 175,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Cellar temp log shows 58 degrees the whole time, the basement never got heat.",
+          "entryId": "E405"
+        }
+      },
+      {
+        "id": "hearing-aids",
+        "name": "Hearing aids",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 5 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E308",
+            "date": "2026-06-23",
+            "quote": "Mom's hearing aids lost in the evacuation, $2,800"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E428",
+            "date": "2026-07-05",
+            "quote": "Hearing aids $2,800 out."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2800,
+        "amountPaid": null,
+        "amountOpen": 2800,
+        "days": 175,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "PH's own text from 6/14 says Mom wore them out of the house and still has them.",
+          "entryId": "E428"
+        }
+      },
+      {
+        "id": "attic-framing-and-roof-deck",
+        "name": "Attic framing and roof deck",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $33,000 of $38,400",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E328",
+            "date": "2026-06-25",
+            "quote": "Oakhill Builders: attic framing and roof deck rebuild, $38,400."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E602",
+            "date": "2026-07-27",
+            "quote": "Payment to Oakhill Builders: attic framing and roof deck, $33,000."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E602",
+            "date": "2026-07-27",
+            "quote": "attic framing and roof deck, $33,000"
+          },
+          {
+            "kind": "request",
+            "entryId": "E821",
+            "date": "2026-11-04",
+            "quote": "Oakhill says $5,400 is still due on the attic and roof deck."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 38400,
+        "amountPaid": 33000,
+        "amountOpen": 5400,
+        "days": 173,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "parlor-rug",
+        "name": "Parlor rug",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 2 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E354",
+            "date": "2026-06-29",
+            "quote": "The hand knotted rug in the parlor got soaked by the firefighters. $6,200."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E503",
+            "date": "2026-07-13",
+            "quote": "we are reviewing your claims for the parlor rug"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E503",
+            "date": "2026-07-13",
+            "quote": "we are reviewing your claims for the parlor rug and the oak banister"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E792",
+            "date": "2026-10-02",
+            "quote": "Told PH the parlor rug is denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 6200,
+        "amountPaid": null,
+        "amountOpen": 6200,
+        "days": 169,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Rug cleaner washed and dried it, colors held, no damage left.",
+          "entryId": "E792"
+        }
+      },
+      {
+        "id": "oak-banister",
+        "name": "Oak banister",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 20 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E382",
+            "date": "2026-06-30",
+            "quote": "The oak banister is charred at the top. $3,300."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E503",
+            "date": "2026-07-13",
+            "quote": "the oak banister"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E503",
+            "date": "2026-07-13",
+            "quote": "we are reviewing your claims for the parlor rug and the oak banister"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E800",
+            "date": "2026-10-20",
+            "quote": "Denied as a separate item."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3300,
+        "amountPaid": null,
+        "amountOpen": 3300,
+        "days": 168,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "carpenter sanded out the scorch, done under the main estimate already.",
+          "entryId": "E800"
+        }
+      },
+      {
+        "id": "prime-and-seal-walls",
+        "name": "Prime and seal walls",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $4,750 of $5,600",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E464",
+            "date": "2026-07-08",
+            "quote": "Oakhill Builders: prime and seal all walls, $5,600."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E674",
+            "date": "2026-08-18",
+            "quote": "Payment to Oakhill Builders: prime and seal, $4,750."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 5600,
+        "amountPaid": 4750,
+        "amountOpen": 850,
+        "days": 160,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "moving-truck",
+        "name": "Moving truck",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 26 Aug, after it was paid",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E112",
+            "date": "2026-06-09",
+            "quote": "Moving truck to get us into the rental house, $640."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E131",
+            "date": "2026-06-10",
+            "quote": "Moving truck approved, $640."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E138",
+            "date": "2026-06-11",
+            "quote": "Payment to PH: moving truck, $640."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E700",
+            "date": "2026-08-25",
+            "quote": "Asking PH to return the $640."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E723",
+            "date": "2026-08-26",
+            "quote": "Told PH the $640 for the moving truck has to come back."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 640,
+        "amountPaid": 640,
+        "amountOpen": 0,
+        "days": 111,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "lift-chair",
+        "name": "Lift chair",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 15 Sept, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E199",
+            "date": "2026-06-15",
+            "quote": "Mom's power lift chair got wet. $1,450."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E208",
+            "date": "2026-06-16",
+            "quote": "Lift chair ok, go ahead and replace it."
+          },
+          {
+            "kind": "request",
+            "entryId": "E731",
+            "date": "2026-09-08",
+            "quote": "Bought the new lift chair, receipt for $1,450 attached."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E746",
+            "date": "2026-09-14",
+            "quote": "Reversing the ok on a new chair."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E774",
+            "date": "2026-09-15",
+            "quote": "the new lift chair won't be paid"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1450,
+        "amountPaid": null,
+        "amountOpen": 1450,
+        "days": 91,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "visit",
+        "name": "Visit",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 5 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E37",
+            "date": "2026-06-05",
+            "quote": "Could the visit be after 2 pm?"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 193,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "fire-marshal-report",
+        "name": "Fire marshal report",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 6 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E69",
+            "date": "2026-06-06",
+            "quote": "Do I need the fire marshal's report for the claim?"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 192,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "gate-code",
+        "name": "Gate code",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 21 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E127",
+            "date": "2026-06-09",
+            "quote": "we need the gate code for early next week. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E130",
+            "date": "2026-06-09",
+            "quote": "we need the gate code for next week. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-06-15",
+            "quote": "we need the gate code for after the holiday. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E211",
+            "date": "2026-06-16",
+            "quote": "we need the gate code for end of this week. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E225",
+            "date": "2026-06-17",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E303",
+            "date": "2026-06-22",
+            "quote": "we need the gate code for in about 10 days. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E402",
+            "date": "2026-07-02",
+            "quote": "we need the gate code for after the holiday"
+          },
+          {
+            "kind": "request",
+            "entryId": "E419",
+            "date": "2026-07-04",
+            "quote": "we need the gate code for this afternoon"
+          },
+          {
+            "kind": "request",
+            "entryId": "E660",
+            "date": "2026-08-08",
+            "quote": "we need the gate code for end of this week"
+          },
+          {
+            "kind": "request",
+            "entryId": "E802",
+            "date": "2026-10-21",
+            "quote": "we need the gate code for after the holiday. Please send it to dispatch"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 189,
+        "flags": [],
+        "repeatCount": 10,
+        "reason": null
+      },
+      {
+        "id": "steamer-trunk",
+        "name": "Steamer trunk",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 14 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E186",
+            "date": "2026-06-14",
+            "quote": "Grandpa's steamer trunk in the attic is scorched. $900."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 900,
+        "amountPaid": null,
+        "amountOpen": 900,
+        "days": 184,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "garden-tools",
+        "name": "Garden tools",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 18 Nov",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E849",
+            "date": "2026-11-18",
+            "quote": "Garden tools in the side shed got melted, $430."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 430,
+        "amountPaid": null,
+        "amountOpen": 430,
+        "days": 27,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "metal-roof-upgrade",
+        "name": "Metal roof upgrade",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 2 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E308",
+            "date": "2026-06-23",
+            "quote": "Upgrade to a metal roof, extra $9,800"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E397",
+            "date": "2026-07-02",
+            "quote": "We will not pay these three items."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E397",
+            "quote": "It does not pay the extra cost of the metal roof or the spray foam.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 9800,
+        "amountPaid": null,
+        "amountOpen": 9800,
+        "days": 175,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "your old roof was asphalt shingle and your attic had fiberglass batts, and the estimate replaces both with the same.",
+          "entryId": "E397"
+        }
+      },
+      {
+        "id": "spray-foam-insulation",
+        "name": "Spray foam insulation",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 2 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E308",
+            "date": "2026-06-23",
+            "quote": "Spray foam insulation in the attic instead of the old batts, extra $4,100"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E397",
+            "date": "2026-07-02",
+            "quote": "We will not pay these three items."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E397",
+            "quote": "It does not pay the extra cost of the metal roof or the spray foam.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 4100,
+        "amountPaid": null,
+        "amountOpen": 4100,
+        "days": 175,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "your old roof was asphalt shingle and your attic had fiberglass batts, and the estimate replaces both with the same.",
+          "entryId": "E397"
+        }
+      },
+      {
+        "id": "rental-house-utilities",
+        "name": "Rental house utilities",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 2 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E308",
+            "date": "2026-06-23",
+            "quote": "Utilities at the rental house, $620 so far"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E397",
+            "date": "2026-07-02",
+            "quote": "We will not pay these three items."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E397",
+            "quote": "We will not pay these three items.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 620,
+        "amountPaid": null,
+        "amountOpen": 620,
+        "days": 175,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "your utility service at home was stopped while you are out, and the rental bills are about the same as your home bills were",
+          "entryId": "E397"
+        }
+      },
+      {
+        "id": "fireplace-insert",
+        "name": "Fireplace insert",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L3, 4 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E476",
+            "date": "2026-07-10",
+            "quote": "The fireplace insert needs replacing. $2,950."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E651",
+            "date": "2026-08-04",
+            "quote": "we will not pay for the fireplace insert"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E651",
+            "quote": "we will not pay for the fireplace insert",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 2950,
+        "amountPaid": null,
+        "amountOpen": 2950,
+        "days": 158,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Its firebox was cracked from years of use, and our inspector found no fire or lightning damage to it.",
+          "entryId": "E651"
+        }
+      },
+      {
+        "id": "electrician-testing",
+        "name": "Electrician testing",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 6 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E36",
+            "date": "2026-06-05",
+            "quote": "Electrician tested every circuit after the strike, $350. Bill attached."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E60",
+            "date": "2026-06-06",
+            "quote": "Payment to PH: electrician circuit test, $350."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 350,
+        "amountPaid": 350,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "kitchen-table",
+        "name": "Kitchen table",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 23 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E267",
+            "date": "2026-06-20",
+            "quote": "Kitchen table has water rings and the top lifted. $1,100."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E280",
+            "date": "2026-06-21",
+            "quote": "Not replacing."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E280",
+            "date": "2026-06-21",
+            "quote": "Kitchen table: finish only, will clean up. Not replacing."
+          },
+          {
+            "kind": "request",
+            "entryId": "E550",
+            "date": "2026-07-20",
+            "quote": "The table top is splitting now, photos attached."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E578",
+            "date": "2026-07-22",
+            "quote": "Paying the kitchen table, $1,100."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E578",
+            "date": "2026-07-22",
+            "quote": "Paying the kitchen table, $1,100."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E594",
+            "date": "2026-07-23",
+            "quote": "Payment to PH: kitchen table, $1,100."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1100,
+        "amountPaid": 1100,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "typewriter",
+        "name": "Typewriter",
+        "tray": "closed",
+        "whatHappened": "Withdrawn, 30 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E454",
+            "date": "2026-07-07",
+            "quote": "Mom's old typewriter has soot in it, $280."
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E624",
+            "date": "2026-07-30",
+            "quote": "Take off the typewriter"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 280,
+        "amountPaid": null,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 217651,
+  "outputTokens": 9789,
+  "durationMs": 65665
+}

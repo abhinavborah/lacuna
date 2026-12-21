@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0801",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Vanity cabinet",
+      "entryIds": [
+        "E17",
+        "E86",
+        "E99",
+        "E223"
+      ],
+      "quote": "The new cabinet will be on you.",
+      "quoteEntryId": "E99",
+      "amount": 1180,
+      "reason": "The swelling at the base is old. The plumber found rot lines on the cabinet floor from months of drips at the trap, before the supply line burst.",
+      "provisionId": "excl-seep",
+      "provisionQuote": "We do not pay for loss caused by continuous or repeated seepage or leakage of water over a period of weeks, months or years.",
+      "application": "The plumber found rot lines from months of drips at the trap. The policy does not pay for loss caused by leakage of water over a period of months."
+    },
+    {
+      "name": "Bath exhaust fan",
+      "entryIds": [
+        "E50",
+        "E54",
+        "E211",
+        "E215"
+      ],
+      "quote": "Taking back the ok on the exhaust fan.",
+      "quoteEntryId": "E211",
+      "amount": 365,
+      "reason": "The electrician's report found the exhaust fan motor seized with worn out bearings. The unit is original to the 2001 build and the failure was not from water.",
+      "provisionId": "excl-wear",
+      "provisionQuote": "We do not pay for loss caused by wear and tear, marring, deterioration, or mechanical breakdown.",
+      "application": "The electrician found the motor seized and the bearings worn out, and not from water. The policy does not pay for loss caused by wear and tear or mechanical breakdown."
+    },
+    {
+      "name": "Piano tuning",
+      "entryIds": [
+        "E64",
+        "E107"
+      ],
+      "quote": "We wont be picking that up. Piano is 14 ft from the wet wall, room read dry, no damage found on it. Tuning is upkeep.",
+      "quoteEntryId": "E107",
+      "amount": 260,
+      "reason": "The piano is 14 ft from the wet wall, the room read dry and no damage was found on it. Tuning is upkeep.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover direct physical loss to personal property owned or used by an insured",
+      "application": "The policy covers direct physical loss to personal property. No damage was found on the piano, and tuning is upkeep."
+    },
+    {
+      "name": "Laundromat costs",
+      "entryIds": [
+        "E64",
+        "E129"
+      ],
+      "quote": "Laundromat $210 is out. Upstairs water back on 1/20 per plumber. The laundromat receipts run 1/24 to 2/6, after service was back.",
+      "quoteEntryId": "E129",
+      "amount": 210,
+      "reason": "The upstairs water was back on 1/20 per the plumber. The laundromat receipts run 1/24 to 2/6, after service was back.",
+      "provisionId": "cov-d",
+      "provisionQuote": "we pay the reasonable increase in living expense needed to keep your household's usual standard of living",
+      "application": "The upstairs water was back on 1/20, and the laundromat receipts are from 1/24 to 2/6, after service was back."
+    },
+    {
+      "name": "Den ceiling fan",
+      "entryIds": [
+        "E42",
+        "E143",
+        "E150"
+      ],
+      "quote": "Den ceiling fan, we'll pass on this one. Leaving it off the scope.",
+      "quoteEntryId": "E143",
+      "amount": 420,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Grandma's hutch",
+      "entryIds": [
+        "E57",
+        "E171",
+        "E173"
+      ],
+      "quote": "Finish crazing is from sun and age, top to bottom. Back panel dry. Not including it.",
+      "quoteEntryId": "E173",
+      "amount": 1900,
+      "reason": "The restorer found the finish crazing is from sun and age, top to bottom, and the back panel is dry.",
+      "provisionId": "excl-wear",
+      "provisionQuote": "We do not pay for loss caused by wear and tear, marring, deterioration, or mechanical breakdown.",
+      "application": "The finish crazing comes from sun and age, and the back panel is dry. The policy does not pay for loss caused by wear and tear or deterioration."
+    },
+    {
+      "name": "Stair carpet",
+      "entryIds": [
+        "E71",
+        "E166",
+        "E237"
+      ],
+      "quote": "Told PH the stair carpet is out. Final readings show the stairs dry on every visit. The stain matches the dog's spot in PH's own photos from Dec.",
+      "quoteEntryId": "E237",
+      "amount": 1040,
+      "reason": "Final readings show the stairs dry on every visit. The stain matches the dog's spot in the policyholder's own photos from December.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover direct physical loss to the dwelling on the residence premises",
+      "application": "The policy covers direct physical loss to the dwelling. The stairs read dry on every visit, and the stain matches the dog's spot in your own December photos."
+    },
+    {
+      "name": "Linen cupboard shelves",
+      "entryIds": [
+        "E74",
+        "E194"
+      ],
+      "quote": "Old. Not this loss.",
+      "quoteEntryId": "E194",
+      "amount": 295,
+      "reason": "The shelves are particle board and were already bowed in the listing photos from the 2024 sale. They are old and the damage is not from this loss.",
+      "provisionId": "excl-wear",
+      "provisionQuote": "We do not pay for loss caused by wear and tear, marring, deterioration, or mechanical breakdown.",
+      "application": "The shelves were already bowed in the 2024 listing photos and are old. The policy does not pay for loss caused by wear and tear or deterioration."
+    },
+    {
+      "name": "Towel warmer",
+      "entryIds": [
+        "E92",
+        "E158",
+        "E252",
+        "E259"
+      ],
+      "quote": "Payment for towel warmer, $310, stopped at adjuster request.",
+      "quoteEntryId": "E252",
+      "amount": 310,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Power bill increase",
+      "entryIds": [
+        "E132",
+        "E166",
+        "E245"
+      ],
+      "quote": "Power bill add on: not paying.",
+      "quoteEntryId": "E245",
+      "amount": 340,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Den baseboards",
+      "entryIds": [
+        "E135",
+        "E208"
+      ],
+      "quote": "Payment to PH: den baseboards, $980.",
+      "quoteEntryId": "E208",
+      "amount": 1320,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Mold air test",
+      "entryIds": [
+        "E112",
+        "E179",
+        "E249"
+      ],
+      "quote": "Payment to Clearbrook Air Testing, mold air test, $400.",
+      "quoteEntryId": "E179",
+      "amount": 575,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 19672,
+  "outputTokens": 3833,
+  "durationMs": 25350
+}

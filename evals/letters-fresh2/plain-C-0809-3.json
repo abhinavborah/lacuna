@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0809",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Furniture rental",
+      "entryIds": [
+        "E93",
+        "E110",
+        "E149",
+        "E291",
+        "E648",
+        "E674"
+      ],
+      "quote": "Stopping the furniture rental after March.",
+      "quoteEntryId": "E291",
+      "amount": 890,
+      "reason": "You moved back home, so the furniture rental stopped after March and April was not paid.",
+      "provisionId": "ale",
+      "provisionQuote": "If a covered loss makes your unit not fit to live in",
+      "application": "This coverage applies while your unit is not fit to live in. You were back home, so the April rental was not paid."
+    },
+    {
+      "name": "Hardwood floors",
+      "entryIds": [
+        "E136",
+        "E332",
+        "E809"
+      ],
+      "quote": "The hardwood came with the building, so it rides on the HOA master policy.",
+      "quoteEntryId": "E332",
+      "amount": 4600,
+      "reason": "The hardwood came with the building, so it is covered by the HOA master policy.",
+      "provisionId": "master",
+      "provisionQuote": "We do not pay for any part of a loss that the association's master policy pays for.",
+      "application": "The hardwood floors came with the building and fall under the HOA master policy. Your policy does not pay for a loss that the master policy pays for."
+    },
+    {
+      "name": "Aquarium restock",
+      "entryIds": [
+        "E157",
+        "E627"
+      ],
+      "quote": "Aquarium restock stays off the sheet.",
+      "quoteEntryId": "E627",
+      "amount": 1300,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Green velvet sofa",
+      "entryIds": [
+        "E179",
+        "E511"
+      ],
+      "quote": "No replacement.",
+      "quoteEntryId": "E511",
+      "amount": 2800,
+      "reason": "The couch was ozone treated twice, the fabric tests clean and the smell is gone.",
+      "provisionId": "cov-c",
+      "provisionQuote": "against direct physical loss caused by smoke",
+      "application": "Your policy covers direct physical loss caused by smoke. The couch was treated, the fabric tests clean and the smell is gone, so no replacement is being paid."
+    },
+    {
+      "name": "Cello case",
+      "entryIds": [
+        "E203",
+        "E212",
+        "E699",
+        "E717",
+        "E743"
+      ],
+      "quote": "Told PH the new cello case won't be paid.",
+      "quoteEntryId": "E743",
+      "amount": 650,
+      "reason": "The restorer got the smell out of the old case, so a new one is not needed.",
+      "provisionId": "cov-c",
+      "provisionQuote": "against direct physical loss caused by smoke",
+      "application": "Your policy covers direct physical loss caused by smoke. The restorer got the smell out of the old case, so a new case is not being paid."
+    },
+    {
+      "name": "Blackout curtains",
+      "entryIds": [
+        "E223",
+        "E518"
+      ],
+      "quote": "Not replacing.",
+      "quoteEntryId": "E518",
+      "amount": 460,
+      "reason": "The bedroom door was shut with a towel under it, and the restorer found no soot or odor on the drapes.",
+      "provisionId": "cov-c",
+      "provisionQuote": "against direct physical loss caused by smoke",
+      "application": "Your policy covers direct physical loss caused by smoke. The restorer found no soot or odor on the drapes, so they are not being replaced."
+    },
+    {
+      "name": "Bow rehair",
+      "entryIds": [
+        "E275",
+        "E403"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E403",
+      "amount": 180,
+      "reason": "The luthier says the hair was due and the rehair is routine, and the bows showed no residue.",
+      "provisionId": "cov-c",
+      "provisionQuote": "against direct physical loss caused by smoke",
+      "application": "Your policy covers direct physical loss caused by smoke. The luthier found the rehair was routine and the bows showed no residue, so it is not being paid."
+    },
+    {
+      "name": "Parking",
+      "entryIds": [
+        "E275",
+        "E427"
+      ],
+      "quote": "Parking $275 out.",
+      "quoteEntryId": "E427",
+      "amount": 275,
+      "reason": "The lease on the temp apartment includes a free assigned spot.",
+      "provisionId": "ale",
+      "provisionQuote": "we pay the extra cost to keep your household's normal way of living",
+      "application": "Your policy pays the extra cost of your normal way of living. The temp apartment lease includes a free assigned spot, so there is no extra parking cost to pay."
+    },
+    {
+      "name": "Sheet music",
+      "entryIds": [
+        "E339",
+        "E495",
+        "E756"
+      ],
+      "quote": "Told PH the sheet music is denied.",
+      "quoteEntryId": "E756",
+      "amount": 2400,
+      "reason": "The contents specialist wiped the binders, found no odor, and the scores inside are clean.",
+      "provisionId": "cov-c",
+      "provisionQuote": "against direct physical loss caused by smoke",
+      "application": "Your policy covers direct physical loss caused by smoke. The specialist found no odor and the scores clean, so the sheet music is not being paid."
+    },
+    {
+      "name": "Recessed lights",
+      "entryIds": [
+        "E359",
+        "E495",
+        "E764"
+      ],
+      "quote": "HOA master pays those. Denied.",
+      "quoteEntryId": "E764",
+      "amount": 1560,
+      "reason": "The recessed lights are original building fixtures, and the HOA master policy pays for those.",
+      "provisionId": "master",
+      "provisionQuote": "We do not pay for any part of a loss that the association's master policy pays for.",
+      "application": "The recessed lights are original building fixtures that the HOA master policy pays for. Your policy does not pay for a loss that the master policy pays for."
+    },
+    {
+      "name": "HVAC coil cleaning",
+      "entryIds": [
+        "E455",
+        "E692"
+      ],
+      "quote": "Payment to Coilworks HVAC: coil cleaning, $1,150.",
+      "quoteEntryId": "E692",
+      "amount": 1480,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Contents cleaning",
+      "entryIds": [
+        "E317",
+        "E582",
+        "E786"
+      ],
+      "quote": "Payment to Brightwater Contents Cleaning: $5,100.",
+      "quoteEntryId": "E582",
+      "amount": 6240,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The policy text does not give the date: [date].",
+  "inputTokens": 47332,
+  "outputTokens": 4079,
+  "durationMs": 26369
+}

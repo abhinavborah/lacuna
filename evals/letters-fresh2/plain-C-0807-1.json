@@ -1,0 +1,190 @@
+{
+  "claimId": "C-0807",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Plumber's bill",
+      "entryIds": [
+        "E73",
+        "E221"
+      ],
+      "quote": "The pipe repair stays on your side of the ledger.",
+      "quoteEntryId": "E221",
+      "amount": 1280,
+      "reason": "The policy pays to open the wall to reach the pipe and to put the wall back, but the pipe repair itself is not paid.",
+      "provisionId": "tearout",
+      "provisionQuote": "We do not pay to repair the system itself.",
+      "application": "Your policy pays to tear out and replace the part of the building needed to reach the plumbing system. The plumber's bill for replacing the copper line is a repair of the system itself, which the policy says it does not pay."
+    },
+    {
+      "name": "Ski lockers",
+      "entryIds": [
+        "E78",
+        "E308",
+        "E529"
+      ],
+      "quote": "Ski lockers: closing that line out at zero.",
+      "quoteEntryId": "E308",
+      "amount": 2600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Linens and duvets",
+      "entryIds": [
+        "E87",
+        "E104",
+        "E115",
+        "E456",
+        "E469"
+      ],
+      "quote": "Linen payment was a mistake.",
+      "quoteEntryId": "E456",
+      "amount": 1150,
+      "reason": "The linen rental service owns the bedding, not the policyholder.",
+      "provisionId": "cov-c",
+      "provisionQuote": "personal property owned by an insured",
+      "application": "Your policy covers personal property owned by an insured. The bedding is owned by the linen rental service and not by you, so the payment is being taken back."
+    },
+    {
+      "name": "February rental income",
+      "entryIds": [
+        "E177",
+        "E191",
+        "E196",
+        "E411",
+        "E427"
+      ],
+      "quote": "Told PH we are taking back the $2,880 rental payment.",
+      "quoteEntryId": "E427",
+      "amount": 2880,
+      "reason": "Your own calendar shows those weekends were blocked for family use, not rented.",
+      "provisionId": "rental",
+      "provisionQuote": "a part of the residence premises that you rent to others",
+      "application": "Fair rental value is paid for a part of the premises that you rent to others. Your own calendar shows those weekends were blocked for family use and not rented, so the payment is being taken back."
+    },
+    {
+      "name": "Cedar chest",
+      "entryIds": [
+        "E120",
+        "E322"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E322",
+      "amount": 940,
+      "reason": "The drying crew moved the chest before the water got there, and it shows no stain and no swelling.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The drying crew moved the chest before the water reached it, and it shows no stain or swelling, so we are not paying for it."
+    },
+    {
+      "name": "Mudroom boot bench",
+      "entryIds": [
+        "E132",
+        "E338"
+      ],
+      "quote": "Cubbies show years of wet boots. Out.",
+      "quoteEntryId": "E338",
+      "amount": 780,
+      "reason": "The warp is old, and the cubbies show years of wet boots.",
+      "provisionId": "wear",
+      "provisionQuote": "damage from repeated exposure to moisture over time",
+      "application": "The warp in the bench is old and the cubbies show years of wet boots. The policy does not pay for damage from repeated exposure to moisture over time."
+    },
+    {
+      "name": "Plow service",
+      "entryIds": [
+        "E204",
+        "E266"
+      ],
+      "quote": "Not paying it.",
+      "quoteEntryId": "E266",
+      "amount": 450,
+      "reason": "Your season plow contract is a flat fee and covers the drive all winter, so there was no extra cost.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Your season plow contract is a flat fee that covers the drive all winter, so we found no extra cost for this plowing."
+    },
+    {
+      "name": "Propane",
+      "entryIds": [
+        "E204",
+        "E274"
+      ],
+      "quote": "Propane $520 out.",
+      "quoteEntryId": "E274",
+      "amount": 520,
+      "reason": "The drying crew ran electric heaters only, and the tank gauge reads the same as at the 12/20 delivery.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The drying crew ran electric heaters only, and the propane tank gauge reads the same as at the 12/20 delivery, so we are not paying this item."
+    },
+    {
+      "name": "Hearth stone",
+      "entryIds": [
+        "E232",
+        "E314",
+        "E484"
+      ],
+      "quote": "Hearth stone: no.",
+      "quoteEntryId": "E484",
+      "amount": 1050,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Bunk room floor",
+      "entryIds": [
+        "E237",
+        "E314",
+        "E474"
+      ],
+      "quote": "Told PH the bunk room floor is out.",
+      "quoteEntryId": "E474",
+      "amount": 3350,
+      "reason": "The moisture map shows the bunk room never got wet, and the planks are cupped from the window leak you told us about last spring.",
+      "provisionId": "cov-a",
+      "provisionQuote": "water that escapes from a plumbing system",
+      "application": "Your policy covers loss from water that escapes from a plumbing system. The moisture map shows the bunk room never got wet from this leak, and the planks are cupped from the earlier window leak."
+    },
+    {
+      "name": "Drywall short payment",
+      "entryIds": [
+        "E279",
+        "E440",
+        "E501"
+      ],
+      "quote": "Payment to Pinecrest Builders: lower level drywall and insulation, $8,400.",
+      "quoteEntryId": "E440",
+      "amount": 9850,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Water extraction short payment",
+      "entryIds": [
+        "E162",
+        "E350"
+      ],
+      "quote": "water extraction, $2,600.",
+      "quoteEntryId": "E350",
+      "amount": 3275,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 32746,
+  "outputTokens": 4465,
+  "durationMs": 28995
+}

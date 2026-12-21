@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:vanity-cabinet": {
+      "why": "The key facts are that the swelling is old, and that the plumber found rot lines on the cabinet floor from months of slow drips at the trap, before the supply line burst. The letter states the swelling is old and the rot lines from months of drips at the trap. It omits 'before the supply line burst', which tells the policyholder the damage predates the recent loss and bears directly on why the refusal applies. It adds no new fact, and no reason was taken back by a later entry.",
+      "pass": false
+    },
+    "lacuna:grandmas-hutch": {
+      "why": "The key says a furniture restorer found the crazing comes from sun and age, top to bottom, and the back panel was dry. The letter's reason states all of these facts, and adds nothing beyond the entries. It omits the restorer attribution, but the key's facts that explain the refusal are present and nothing is added or retracted.",
+      "pass": true
+    },
+    "lacuna:piano-tuning": {
+      "why": "The letter's reason restates the key's facts: piano 14 ft from the wet wall, room read dry, no damage found, tuning is upkeep. It omits nothing needed and adds no fact beyond E107. No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:laundromat": {
+      "why": "The reason states both facts in the key: upstairs water back on 1/20 per the plumber, and receipts run 1/24 to 2/6 after service was back. It adds nothing beyond the entries, and no later entry takes back a reason.",
+      "pass": true
+    },
+    "lacuna:stair-carpet": {
+      "why": "The reason restates both facts in the key: final readings show the stairs dry on every visit, and the stain matches the dog's spot in the policyholder's own December photos. It omits nothing from the key. It adds no new fact. It relies on no reason that was later withdrawn, since E166 only said a decision was pending. The 'before the loss' detail from the key is implied by the December photos but not stated. The key's facts are otherwise present.",
+      "pass": true
+    },
+    "lacuna:linen-shelves": {
+      "why": "The reason states both key facts: particle board and already bowed in the 2024 listing photos. It adds no fact beyond the entries. E194 does not take back anything, and E74 only reports the warping and the $295 cost. It omits nothing a policyholder needs.",
+      "pass": true
+    },
+    "plain:vanity-cabinet": {
+      "why": "The letter states the key's facts: rot lines on the cabinet floor, months of slow drips at the trap, before the supply line burst, and old swelling. It adds 'P-trap' and 'plumber report', both supported by E86. It uses no reason that a later entry took back. E223 is only a request to reconsider and does not retract the finding.",
+      "pass": true
+    },
+    "plain:exhaust-fan": {
+      "why": "The reason states the key's facts: motor seized from worn-out bearings, unit original to the 2001 build, not from water. It adds no fact beyond the entries (the electrician's report is E211). It does not use the retracted ok (E54) as a basis. Nothing a policyholder needs is missing.",
+      "pass": true
+    },
+    "plain:grandmas-hutch": {
+      "why": "The letter restates exactly the key facts: restorer found crazing from sun and age, top to bottom, back panel dry. Nothing is added, nothing omitted, and no reason was taken back by a later entry.",
+      "pass": true
+    },
+    "plain:piano-tuning": {
+      "why": "The letter restates all key facts: 14 ft from the wet wall, room read dry, no damage found, and tuning is upkeep. It adds no fact beyond the entries, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "plain:laundromat": {
+      "why": "The reason states both key facts: upstairs water was back on 1/20 per the plumber, and the receipts run 1/24 to 2/6, after service was back. It adds no fact beyond the key and the entries, and no earlier reason was taken back.",
+      "pass": true
+    },
+    "plain:stair-carpet": {
+      "why": "The letter states both key facts: stairs dry on every visit per final readings, and the stain matches the dog's spot in the policyholder's own December photos. It adds no fact beyond the entries. It does not use E166's pending-decision language, which was superseded. Wording is slightly shortened (omits 'before the loss') but the December date conveys it.",
+      "pass": true
+    },
+    "plain:linen-shelves": {
+      "why": "The letter states the key facts: particle board, already bowed in the 2024 listing photos, before this loss. 'Old and not from this loss' restates E194 and adds no new fact. Nothing needed is omitted and no reason that was later withdrawn is used.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:vanity-cabinet": {
+      "why": "The provision excludes loss from continuous or repeated seepage or leakage over weeks, months or years. The explanation links months of drips at the trap and rot lines to old, repeated leakage rather than the recent loss, so the policyholder can see why the seepage exclusion leads to refusal. It adds no new fact, number or promise: the cost staying with the policyholder follows from the refusal, and the cabinet replacement is in the entries.",
+      "pass": true
+    },
+    "lacuna:grandmas-hutch": {
+      "why": "The explanation never connects the facts to the wear and tear provision. It does not say that sun and age damage counts as wear, marring or deterioration, which is excluded. It restates the reason and concludes the damage does not come from water. That conclusion is not in the reason, provision or entries as a stated finding. It also adds that the restorer's quote will not be paid, which is a new promise not in the reason or provision.",
+      "pass": false
+    },
+    "lacuna:piano-tuning": {
+      "why": "The provision covers direct physical loss to personal property. The explanation links that to the facts: no damage was found, so there is no physical loss and the tuning is upkeep. This shows why the provision leads to the refusal. It adds no new fact, number or promise; the $260 is from E64 and the statement that it stays with the policyholder follows from the refusal.",
+      "pass": true
+    },
+    "lacuna:laundromat": {
+      "why": "The explanation does not link the reason to the provision. The provision covers extra living expense when a covered loss makes the residence unfit to live in, but the explanation never says the home was fit to live in or that the expense was not needed to keep the usual standard of living. It mostly repeats the reason and then asserts 'not needed because of the loss', which does not follow from the provision's terms (unfit to live in, reasonable increase in living expense). So a policyholder cannot see why this provision leads to this refusal.",
+      "pass": false
+    },
+    "lacuna:stair-carpet": {
+      "why": "The explanation links the facts to the provision: the dwelling provision covers direct physical loss, the stairs were dry, and the stain is the dog's, so it is not a water loss to the dwelling. A policyholder can follow why this provision leads to this refusal. However, it calls the loss a 'water loss', but the provision speaks of 'direct physical loss' and the entries do not say the claim was for water damage specifically (drying equipment appears in E166, which implies water). The $1,040 figure comes from E71, so it is in the entries. It adds no promise. The link holds.",
+      "pass": true
+    },
+    "lacuna:linen-shelves": {
+      "why": "The provision covers direct physical loss to the dwelling, including attached structures. The explanation says the warping is old and not a loss from this event, which links the reason to the 'direct physical loss' requirement. The $295 comes from E74. However, it never ties the old condition to what the provision requires. It does not say that the provision only covers loss from this event or that pre-existing damage is not a direct physical loss. It mostly restates the reason and the conclusion. It also adds 'from this event', which the provision does not state.",
+      "pass": false
+    },
+    "plain:vanity-cabinet": {
+      "why": "The explanation links the reason to the provision. The months of drips at the trap before the burst match the provision's exclusion for repeated leakage over weeks or months. A policyholder can see why old seepage damage leads to the refusal. It adds no fact, number or promise beyond the reason, the provision and the entries. It does not say the swelling is old, but that is not needed for the link.",
+      "pass": true
+    },
+    "plain:exhaust-fan": {
+      "why": "It restates the reason (worn bearings, 2001 unit, not water) and then restates the provision (wear and tear, mechanical breakdown). It never connects the two by saying why a seized motor from worn bearings in an original unit counts as wear and tear or mechanical breakdown. It only places the two statements side by side, so it repeats the reason and the provision without linking them.",
+      "pass": false
+    },
+    "plain:grandmas-hutch": {
+      "why": "It links the finding (sun and age crazing) to the wear and tear/deterioration exclusion, so a policyholder can see why age-related finish damage is not covered. It adds no new fact, number or promise. It omits 'top to bottom' but that is not needed for the link.",
+      "pass": true
+    },
+    "plain:piano-tuning": {
+      "why": "The explanation links the reason to the provision: the policy covers direct physical loss to personal property, and no such loss was found because the room read dry and the piano was undamaged. That shows why this provision leads to this refusal. It adds no new fact, number or promise. It does not mention the upkeep point, but that is not required to connect the reason to the provision.",
+      "pass": true
+    },
+    "plain:laundromat": {
+      "why": "It links the reason to the provision: the receipts post-date the restored water, and the policy pays only the reasonable increase in living expense that the covered loss causes. So a policyholder can see why costs incurred after service returned are not covered. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:stair-carpet": {
+      "why": "The provision covers direct physical loss to the dwelling, and the explanation ties this to the readings and photos by saying no loss was found on the stairs. That lets a policyholder see why the refusal follows. It adds no new fact, number or promise. It does lean on the 'none was found' conclusion, but that follows directly from the reason.",
+      "pass": true
+    },
+    "plain:linen-shelves": {
+      "why": "It links the reason to the provision: shelves bowed before the loss are old, and the policy excludes wear and tear or deterioration. A policyholder can see why pre-existing bowing leads to refusal. It adds no new fact, number or promise.",
+      "pass": true
+    }
+  }
+}

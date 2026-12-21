@@ -1,0 +1,126 @@
+{
+  "reason": {
+    "lacuna:drone": {
+      "why": "The letter's reason states the key's core facts: the 4/12 neighborhood board post lists the same drone for sale, marked sold. It omits that the post was the policyholder's own and that it predates the break-in, though 'your' post covers ownership. The 'before the break-in' fact is a needed element, and the reason as written leaves it out, although the explanation supplies it. Judged alone, the reason lacks the timing fact that explains the refusal. It adds no fact not in the entries.",
+      "pass": false
+    },
+    "lacuna:school-laptop": {
+      "why": "The reason restates the key's facts (the school district owns the laptop and is replacing it at no cost to the family) and adds nothing beyond the entries. E192 supports it and does not retract it. No needed fact is missing.",
+      "pass": true
+    },
+    "lacuna:rekey-locks": {
+      "why": "The key has two facts: entry through the back slider, and front and garage locks untouched with no keys taken. The reason states the slider entry and the untouched locks and no keys taken. It adds no fact beyond the entries (E124 supports each). No later entry retracts it. It omits nothing from the key.",
+      "pass": true
+    },
+    "lacuna:lost-wages": {
+      "why": "The key fact is that time off work is not something the insurer pays. The reason 'we don't pay that kind of thing' conveys this, though vaguely, and it adds no fact beyond the entries. E139 holds the same statement and no later entry took it back. It does not name the item, but the item is labelled in the letter, so a policyholder can tell what is refused.",
+      "pass": true
+    },
+    "lacuna:stand-mixer": {
+      "why": "The reason states the key fact (spouse found the mixer in the pantry on 5/20) and adds nothing beyond the entries. E185 supports it, and it took back the earlier 'gone' claim in E73 without relying on it. Abbreviations like 'PH' are wording, not facts.",
+      "pass": true
+    },
+    "lacuna:film-camera": {
+      "why": "The reason restates the key fact: the pawn shop record shows the camera was pawned in March and never redeemed. It adds no fact beyond the entries and omits nothing from the key. E142 is just a holding notice and does not retract the reason.",
+      "pass": true
+    },
+    "lacuna:golf-clubs": {
+      "why": "The reason restates the key exactly (brother borrowed the clubs in April and still has them). It omits no key fact and adds nothing. No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:gold-watch": {
+      "why": "The key says police recovered the watch from a pawn shop and returned it to the policyholder on June 3. The letter's reason says only 'Watch is back with PH.' That leaves out the police recovery from a pawn shop, which the key holds and a policyholder needs to understand why the watch is back. It also leaves out the date. The reason adds no unsupported fact, but it is incomplete.",
+      "pass": false
+    },
+    "plain:drone": {
+      "why": "The reason states the key's facts: the April 12 neighborhood board post, the same drone, listed for sale and marked sold, and that it was gone before the break-in. It adds no fact not in the entries. Nothing a policyholder needs is missing and no retracted reason is used.",
+      "pass": true
+    },
+    "plain:gold-watch": {
+      "why": "The key fact is that police recovered the watch from a pawn shop and gave it back to the policyholder. The reason states this and adds no fact the entries lack. The date (June 3) is omitted, but it is not needed to explain the refusal. It also does not rely on any withdrawn reason. The reversal follows E164.",
+      "pass": true
+    },
+    "plain:rekey-locks": {
+      "why": "The reason states the key's facts: entry through the slider, front and garage locks untouched, no keys taken. It adds no fact beyond the entries. The word 'back' is omitted, but the slider is the entry point and that is not needed to explain the refusal. No later entry took anything back.",
+      "pass": true
+    },
+    "plain:stand-mixer": {
+      "why": "The key fact is that the spouse found the mixer in the pantry on May 20. The reason states this and adds no fact beyond the entries (5/20 matches May 20, and E185 supports the pantry and spouse). It leaves out nothing the key requires and uses no reason that a later entry took back.",
+      "pass": true
+    },
+    "plain:school-laptop": {
+      "why": "The reason matches the key exactly: the district owns the laptop and is replacing it at no cost to the family. It adds no fact beyond the entries (E192 supports it), and no later entry takes it back. E59's $980 claim is superseded by E192, and the letter correctly does not rely on it.",
+      "pass": true
+    },
+    "plain:film-camera": {
+      "why": "The letter's reason restates the key fact exactly: pawned in March, never redeemed. It omits nothing from the key and adds no fact beyond the entries. No later entry retracts it.",
+      "pass": true
+    },
+    "plain:golf-clubs": {
+      "why": "The key fact is that the brother says he borrowed the clubs in April and still has them. The reason states this fully and adds no extra facts. No later entry retracts it.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:drone": {
+      "why": "The explanation links the reason to the provision: coverage applies to property stolen, the post shows the drone was sold and gone before the break-in, so it was not stolen property. This follows from the provision's theft-of-owned-property wording. The $1,100 is in entry E29, and no new facts or promises are added.",
+      "pass": true
+    },
+    "lacuna:school-laptop": {
+      "why": "The explanation is empty and there is no provision. Nothing links the reason to a provision, so a policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "lacuna:rekey-locks": {
+      "why": "The explanation links the reason to the provision: the coverage pays for burglar-caused damage to the dwelling, including locks. Because the locks were untouched and no keys were taken, there is no lock damage, so rekeying is not covered. This follows from the provision and goes beyond a restatement. The $285 figure comes from E63. It adds no unsupported promise or fact.",
+      "pass": true
+    },
+    "lacuna:lost-wages": {
+      "why": "The explanation is empty and there is no provision. Nothing links the reason to a policy term, so a policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "lacuna:stand-mixer": {
+      "why": "It links the reason to the provision: the coverage pays only for stolen property, and a mixer found in the pantry was not taken in a theft, so it comes off the payout. The $420 comes from E73 and the removal from E185, so no fact, number or promise is added. The 'only for property that was stolen' reading follows from the theft provision.",
+      "pass": true
+    },
+    "lacuna:film-camera": {
+      "why": "It links the reason to the provision's theft-only coverage, but it adds an unsupported fact. It says the camera 'was not taken in the theft', which implies a theft occurred. No entry mentions a theft of the camera, so this adds a fact that is not in the reason, provision or entries. It also does not follow from the provision and reason alone, since pawning and not redeeming does not show the camera was not stolen.",
+      "pass": false
+    },
+    "lacuna:golf-clubs": {
+      "why": "It links the reason to the provision: the coverage is for stolen property, and clubs the brother still holds were not taken in the theft. This follows from the provision and the reason. However, 'this coverage pays only for property that was stolen' is a slight narrowing of the provision, which also covers attempted theft, and 'the theft' presumes a theft event not in the entries. The $1,350 comes from E108. Overall the explanation shows why the provision leads to the refusal without adding a new number or promise.",
+      "pass": true
+    },
+    "lacuna:gold-watch": {
+      "why": "The provision covers theft of personal property, including attempted theft. The explanation links the refusal to it: the coverage pays for property that was stolen, the watch is back with the policyholder, so there is no loss, and the $1,400 is to be returned. This lets a policyholder see why the provision leads to reversal. The $1,400 comes from the entries, and the 'father's gold watch' detail comes from E43. The claim that the coverage 'pays only for property that was stolen' is a slight narrowing of the provision, but it follows from a theft-based coverage and adds no new number or promise.",
+      "pass": true
+    },
+    "plain:drone": {
+      "why": "The explanation only restates the reason (post lists the drone as sold before the break-in) and the provision (covers theft of property owned or used by an insured). It never links them, i.e. that because the drone was already sold it was not owned or used by an insured at the time of the theft, so the provision does not apply. A policyholder cannot see why this provision leads to the refusal.",
+      "pass": false
+    },
+    "plain:gold-watch": {
+      "why": "There is no provision, so the explanation can only link the reason to the refusal. It restates the reason (police recovered and returned the watch, so the approval was reversed) and does not say why the return leads to reversal, for example that the item is no longer lost so there is nothing to pay for. It repeats the reason rather than explaining it.",
+      "pass": false
+    },
+    "plain:rekey-locks": {
+      "why": "It restates the provision (burglar damage to doors, windows, locks are covered) and then repeats the reason, but never links them. It does not say that rekeying is not damage caused by burglars because no lock was damaged and no key was taken, so a policyholder cannot see why the provision leads to refusal. It is mostly a repeat of the provision and the reason.",
+      "pass": false
+    },
+    "plain:stand-mixer": {
+      "why": "The explanation restates the provision (theft coverage) and then repeats the reason. It never links the two, so a policyholder cannot see why finding the mixer means no theft payout, for example that the item was not stolen or lost because it was found. It also leaves out that the provision covers theft of property that is actually missing.",
+      "pass": false
+    },
+    "plain:school-laptop": {
+      "why": "The explanation word-for-word repeats the reason and there is no provision to link it to. It does not show why any provision leads to this refusal, so a policyholder cannot see the connection. It only restates the reason.",
+      "pass": false
+    },
+    "plain:film-camera": {
+      "why": "The explanation quotes the provision (theft of property owned or used by an insured) and then repeats the reason, but never links the two. It does not say why pawning and not redeeming the camera means there was no theft, or no covered loss. A policyholder cannot see why this provision leads to this refusal, so it only repeats the provision and the reason side by side.",
+      "pass": false
+    },
+    "plain:golf-clubs": {
+      "why": "The explanation restates the provision (theft coverage) and then repeats the reason. It never connects the two, such as saying that clubs the brother still holds were not stolen, so there is no theft for the policy to cover. A policyholder cannot see why this provision leads to the refusal, so it only repeats the provision and the reason.",
+      "pass": false
+    }
+  }
+}

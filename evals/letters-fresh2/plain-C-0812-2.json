@@ -1,0 +1,189 @@
+{
+  "claimId": "C-0812",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Moving truck",
+      "entryIds": [
+        "E112",
+        "E131",
+        "E138",
+        "E700",
+        "E723"
+      ],
+      "quote": "Asking PH to return the $640.",
+      "quoteEntryId": "E700",
+      "amount": 640,
+      "reason": "The truck belongs to your brother-in-law's company and you paid nothing for it.",
+      "provisionId": "ale",
+      "provisionQuote": "the increase in living expenses that you actually incur",
+      "application": "The policy pays the increase in living expenses that you actually incur. Because you paid nothing for the truck, there was no expense incurred for this item."
+    },
+    {
+      "name": "Leaded glass windows",
+      "entryIds": [
+        "E158",
+        "E336"
+      ],
+      "quote": "the artisan quote goes past where this estimate goes",
+      "quoteEntryId": "E336",
+      "amount": 5200,
+      "reason": "The estimate carries clear glass in matching frames, and leaded art glass was never scheduled on your policy.",
+      "provisionId": "lld",
+      "provisionQuote": "We do not pay to restore historic or custom details beyond common construction unless you scheduled them.",
+      "application": "The policy does not pay to restore custom details beyond common construction unless they were scheduled. The leaded art glass was not scheduled, so the estimate pays for clear glass in matching frames."
+    },
+    {
+      "name": "Steamer trunk",
+      "entryIds": [
+        "E186",
+        "E663"
+      ],
+      "quote": "Steamer trunk: I'll be skipping it on the contents sheet.",
+      "quoteEntryId": "E663",
+      "amount": 900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Lift chair",
+      "entryIds": [
+        "E199",
+        "E208",
+        "E731",
+        "E746",
+        "E774"
+      ],
+      "quote": "the new lift chair won't be paid",
+      "quoteEntryId": "E774",
+      "amount": 1450,
+      "reason": "The cleaner dried and tested the old chair, the motor works and the fabric is fine, so the earlier approval of a new chair was reversed.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss",
+      "application": "The policy covers direct physical loss to personal property. The old chair was cleaned and tested, and its motor and fabric are fine, so no loss remains that calls for a new chair."
+    },
+    {
+      "name": "Grandfather clock",
+      "entryIds": [
+        "E233",
+        "E525"
+      ],
+      "quote": "Not paying the restore.",
+      "quoteEntryId": "E525",
+      "amount": 2400,
+      "reason": "The clock repairer says the movement just needed oiling, which was overdue by 10 plus years, and the soot was wiped off.",
+      "provisionId": "wear",
+      "provisionQuote": "lack of upkeep",
+      "application": "The policy does not pay for lack of upkeep. The clock stopped because the movement had gone without oiling for over 10 years, and the soot wiped off."
+    },
+    {
+      "name": "Fainting couch",
+      "entryIds": [
+        "E258",
+        "E533"
+      ],
+      "quote": "Nothing from water or soot. Out.",
+      "quoteEntryId": "E533",
+      "amount": 1950,
+      "reason": "The upholsterer says the seat tear is old dry rot in the silk, and there is nothing from water or soot.",
+      "provisionId": "wear",
+      "provisionQuote": "deterioration",
+      "application": "The policy does not pay for deterioration. The tear came from old dry rot in the silk and not from water or soot."
+    },
+    {
+      "name": "Parlor rug",
+      "entryIds": [
+        "E354",
+        "E503",
+        "E792"
+      ],
+      "quote": "Told PH the parlor rug is denied.",
+      "quoteEntryId": "E792",
+      "amount": 6200,
+      "reason": "The rug cleaner washed and dried the rug, the colors held, and no damage is left.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss",
+      "application": "The policy covers direct physical loss to personal property. After washing and drying, the rug's colors held and no damage is left."
+    },
+    {
+      "name": "Oak banister",
+      "entryIds": [
+        "E382",
+        "E503",
+        "E800"
+      ],
+      "quote": "Denied as a separate item.",
+      "quoteEntryId": "E800",
+      "amount": 3300,
+      "reason": "The carpenter sanded out the scorch, and that work is already done under the main estimate.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The scorch was sanded out under the main estimate, so it is not paid again as a separate item."
+    },
+    {
+      "name": "Spoiled wine",
+      "entryIds": [
+        "E308",
+        "E405"
+      ],
+      "quote": "Wine is not covered here.",
+      "quoteEntryId": "E405",
+      "amount": 3600,
+      "reason": "The cellar temperature log shows 58 degrees the whole time, because the basement never got heat.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss caused by fire or lightning",
+      "application": "The policy covers direct physical loss caused by fire or lightning. The cellar stayed at 58 degrees because the basement never got heat, so the wine was not damaged by heat from the fire."
+    },
+    {
+      "name": "Hearing aids",
+      "entryIds": [
+        "E308",
+        "E428"
+      ],
+      "quote": "Hearing aids $2,800 out.",
+      "quoteEntryId": "E428",
+      "amount": 2800,
+      "reason": "Your own text from 6/14 says your mother wore the hearing aids out of the house and still has them.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss",
+      "application": "The policy covers direct physical loss to personal property. Your own text says the hearing aids were taken out of the house and are still with your mother, so there is no loss."
+    },
+    {
+      "name": "Attic framing balance",
+      "entryIds": [
+        "E328",
+        "E602",
+        "E821"
+      ],
+      "quote": "Payment to Oakhill Builders: attic framing and roof deck, $33,000.",
+      "quoteEntryId": "E602",
+      "amount": 38400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Prime and seal balance",
+      "entryIds": [
+        "E464",
+        "E674"
+      ],
+      "quote": "Payment to Oakhill Builders: prime and seal, $4,750.",
+      "quoteEntryId": "E674",
+      "amount": 5600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 48075,
+  "outputTokens": 4276,
+  "durationMs": 28496
+}
