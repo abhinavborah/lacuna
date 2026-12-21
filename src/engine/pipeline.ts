@@ -55,12 +55,12 @@ ${DATA_RULE}
 
 Event kinds:
 - request: the policyholder or a vendor asks for something, asks about it, or sends an invoice for it. A short question counts when it is about paying for or doing something on this claim. A question that asks for no payment or work, such as a renewal price or whether another home is covered, is not a request, and the answer to it is not a refusal. Skip both.
-- refusal: the adjuster tells the policyholder that an item is not paid, not covered, or will not be done. A call or a note counts, with or without a reason.
+- refusal: the adjuster tells the policyholder that an item is not paid, not covered, or will not be done. A call or a note counts, with or without a reason. An adjuster who takes back an earlier yes or approval also gives a refusal.
 - stop: payments for housing or living expenses end, or a note says they end.
 - part_payment: an item is paid for less than the amount asked.
 - payment: money is paid for an item.
 - approval: the adjuster says yes to an item, for example "the fence is fine at $860", but no money is paid in this entry. An approval is not a payment.
-- withdrawal: the policyholder drops the request.
+- withdrawal: the policyholder drops the request. Only the policyholder withdraws. When the adjuster takes back a yes, that is a refusal.
 - pending: the adjuster says only that the item will be looked at. No answer yet.
 
 One entry can hold two events, for example a request and its refusal. List both.
