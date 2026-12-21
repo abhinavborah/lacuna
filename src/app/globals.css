@@ -181,10 +181,9 @@
 @utility ink-in { background: linear-gradient(#f3dccb, #f3dccb) no-repeat 0 0 / 100% 100%; animation: ink-in 700ms cubic-bezier(0.16, 1, 0.3, 1) backwards; }
 /* These two follow the scroll. A browser without scroll timelines shows the end state. */
 @supports (animation-timeline: view()) {
-  .stroke-in { transform-origin: bottom; animation: stroke-in linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
   .gap-in { animation: gap-in cubic-bezier(0.16, 1, 0.3, 1) both; animation-timeline: view(); animation-range: entry 60% cover 40%; }
 }
-@media (prefers-reduced-motion: reduce) { .stroke-in, .gap-in { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .gap-in { animation: none; } }
 
 /* The tour uses driver.js. These rules give its card the look of the app. */
 .driver-popover.tour-card { width: 340px; max-width: calc(100vw - 32px); padding: 20px; border-radius: 12px; background: var(--card); color: var(--foreground); box-shadow: 0 24px 60px rgb(23 24 28 / 0.35); font-family: inherit; }
