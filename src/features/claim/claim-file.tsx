@@ -19,7 +19,7 @@ export function ClaimFile({ claim, query, onQuery, marked, focus }: { claim: Cla
   useEffect(() => {
     if (!focus) return;
     const el = document.getElementById(entryDomId(focus.entryId));
-    el?.scrollIntoView({ block: "center" });
+    el?.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     el?.focus({ preventScroll: true });
   }, [focus]);
 

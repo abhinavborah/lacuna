@@ -56,14 +56,14 @@ export default function Page() {
       <PageHeader title="Test results">
         {headline(m.noletter, m.plain, p.p)} The test used {claims.length} held-out claims.
       </PageHeader>
-      <div className="flex w-full min-w-0 max-w-4xl flex-col gap-8 px-4 pb-12 md:px-8">
+      <div className="grid w-full min-w-0 items-start gap-8 xl:grid-cols-2 px-4 pb-12 md:px-8">
         <section className="flex min-w-0 flex-col gap-3" aria-labelledby="measures">
           <h2 id="measures" className="text-lg font-semibold">Measures</h2>
           <div className="overflow-hidden rounded-xl border bg-card"><Table>
             <TableHeader>
               <TableRow>
                 <TableHead>Measure</TableHead>
-                <TableHead className="text-right">NoLetter</TableHead>
+                <TableHead className="text-right">Lacuna</TableHead>
                 <TableHead className="text-right">Plain prompt</TableHead>
               </TableRow>
             </TableHeader>
@@ -78,7 +78,7 @@ export default function Page() {
             </TableBody>
           </Table></div>
           <p className="text-sm text-muted-foreground">
-            Paired by item: {p.both} found by both, {p.onlyNoletter} only by NoLetter, {p.onlyPlain} only by the plain prompt, {p.neither} by neither. Exact McNemar p value: {pValue(p.p)}. With so few differing items, this test cannot tell the two apart.
+            Paired by item: {p.both} found by both, {p.onlyNoletter} only by Lacuna, {p.onlyPlain} only by the plain prompt, {p.neither} by neither. Exact McNemar p value: {pValue(p.p)}. With so few differing items, this test cannot tell the two apart.
           </p>
         </section>
 
@@ -90,7 +90,7 @@ export default function Page() {
                 <TableHead>Claim</TableHead>
                 <TableHead className="text-right">Entries</TableHead>
                 <TableHead className="text-right">To find</TableHead>
-                <TableHead className="text-right">NoLetter</TableHead>
+                <TableHead className="text-right">Lacuna</TableHead>
                 <TableHead className="text-right">Plain prompt</TableHead>
               </TableRow>
             </TableHeader>
@@ -112,10 +112,10 @@ export default function Page() {
           </Table></div>
         </section>
 
-        <section className="flex min-w-0 flex-col gap-4" aria-labelledby="misses">
+        <section className="flex min-w-0 flex-col gap-4 xl:col-span-2" aria-labelledby="misses">
           <h2 id="misses" className="text-lg font-semibold">Missed items and false rows</h2>
-          <Rows title="NoLetter, missed" rows={nl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="NoLetter missed none." />
-          <Rows title="NoLetter, false rows" rows={nl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}, which has a different answer in the key` : "matches no item in the key" }))} empty="NoLetter listed no false rows." />
+          <Rows title="Lacuna, missed" rows={nl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="Lacuna missed none." />
+          <Rows title="Lacuna, false rows" rows={nl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}, which has a different answer in the key` : "matches no item in the key" }))} empty="Lacuna listed no false rows." />
           <Rows title="Plain prompt, missed" rows={pl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="The plain prompt missed none." />
           <Rows title="Plain prompt, false rows" rows={pl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}` : "matches no item in the key" }))} empty="The plain prompt listed no false rows." />
         </section>
@@ -135,7 +135,7 @@ export default function Page() {
             <li>Nothing here says how the tool does on a real insurer file.</li>
           </ul>
           <p className="max-w-prose text-sm text-muted-foreground">
-            Paintings, all public domain: J. M. W. Turner, <a href="https://clevelandart.org/art/1942.647" className="text-link underline underline-offset-2">The Burning of the Houses of Lords and Commons</a>, 1835. Hans Holbein the Younger, The Merchant Georg Gisze, 1532. Johannes Vermeer, Woman Reading a Letter, about 1663. Logo icon: <a href="https://www.thiings.co" className="text-link underline underline-offset-2">Thiings</a>.
+            Paintings, all public domain: J. M. W. Turner, <a href="https://clevelandart.org/art/1942.647" className="text-link underline underline-offset-2">The Burning of the Houses of Lords and Commons</a>, 1835. Hans Holbein the Younger, The Merchant Georg Gisze, 1532. Johannes Vermeer, Woman Reading a Letter, about 1663.
           </p>
         </section>
       </div>

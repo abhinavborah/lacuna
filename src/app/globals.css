@@ -127,7 +127,7 @@
   h1, h2, h3 { letter-spacing: -0.018em; }
   ::selection { background: #eadfc6; }
   @media (prefers-reduced-motion: reduce) {
-    *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    *, ::before, ::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   }
 }
 
@@ -160,3 +160,13 @@
     background-blend-mode: soft-light, normal;
   }
 }
+
+/* Motion. Rows arrive, a slip lands, a seal is pressed, and the painting drifts. */
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+@keyframes land { from { opacity: 0; transform: translateY(-18px) rotate(-5deg) scale(1.03); filter: blur(3px); } }
+@keyframes press { from { opacity: 0; transform: rotate(-24deg) scale(1.9); filter: blur(2px); } }
+@keyframes drift { to { transform: scale(1.08) translate(-1.5%, 1%); } }
+@utility rise { animation: rise 420ms cubic-bezier(0.16, 1, 0.3, 1) calc(var(--i, 0) * 40ms) backwards; }
+@utility land { animation: land 520ms cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+@utility press { animation: press 360ms cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+@utility drift { animation: drift 28s ease-in-out infinite alternate; }

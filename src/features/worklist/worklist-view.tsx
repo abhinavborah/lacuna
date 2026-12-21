@@ -4,12 +4,13 @@ import fire from "@/assets/turner-fire.webp";
 import { InkShader } from "@/components/ink-shader";
 import { FLAG_LABEL, TRAYS, TRAY_LABEL, formatMoney, type Item, type Tray } from "@/contract";
 import type { ClaimRecord } from "@/db/queries";
-import { ChevronLeft, ChevronRight, Search } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, Search } from "lucide-react";
 import { SelectBox } from "@/components/select-box";
 import { buttonVariants } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
 import { ExportButton } from "./export-button";
+import { RefusalSlips } from "./refusal-slips";
 import { PAGE_SIZE, filterRows, rowsOf, sortRows, summarize, toCsv, trayCounts } from "./logic";
 
 export type Params = { view?: string; tab?: string; q?: string; status?: string; state?: string; page?: string };
@@ -21,19 +22,21 @@ function href(p: Params, change: Params) {
   return next.length ? `/?${new URLSearchParams(next as [string, string][])}` : "/";
 }
 
+const SLIPS = 6;
+
 export function Summary({ claims }: { claims: ClaimRecord[] }) {
   const s = summarize(claims);
+  const slips = sortRows(rowsOf(claims, "needs_letter")).flatMap(({ item, claim }) => {
+    const quote = noOf(item);
+    return quote ? [{ href: `/claims/${claim.id}?item=${encodeURIComponent(item.id)}`, quote, item: item.name, claim: claim.title, days: item.days }] : [];
+  }).slice(0, SLIPS);
   return (
       <header className="grain relative isolate bg-ink m-2 overflow-hidden rounded-2xl text-white md:m-3">
         <InkShader className="absolute inset-0 -z-20" />
-        <Image
-          src={fire}
-          alt=""
-          priority
-          sizes="(min-width: 768px) 70vw, 100vw"
-          className="absolute top-0 right-0 -z-10 h-44 w-full object-cover object-[40%_35%] mask-b-from-40% md:h-full md:w-[74%] md:object-[50%_38%] md:mask-b-from-100% md:mask-l-from-50%"
-        />
-        <div className="flex flex-col justify-end px-5 pt-40 pb-6 md:min-h-56 md:max-w-[27rem] md:px-8 md:py-7">
+        <div aria-hidden className="absolute top-0 right-0 -z-10 h-44 w-full overflow-hidden mask-b-from-40% md:h-full md:w-[74%] md:mask-b-from-100% md:mask-l-from-50%">
+          <Image src={fire} alt="" priority sizes="(min-width: 768px) 75vw, 100vw" className="drift size-full object-cover object-[40%_35%] md:object-[50%_38%]" />
+        </div>
+        <div className="flex flex-col justify-end px-5 pt-40 pb-6 rise md:min-h-64 md:max-w-[27rem] md:px-8 md:py-7">
           <h1 className="font-serif text-4xl leading-[1.08] font-medium text-balance md:text-[2.75rem]">
             {s.total === 0 ? "There are no claims yet" : s.read === 0 ? "No claim is read yet" : `${s.refusals} ${s.refusals === 1 ? "refusal" : "refusals"} never got a letter`}
           </h1>
@@ -44,7 +47,17 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
                 ? "Open a claim and run it."
                 : `They sit in ${s.claimsWithRefusal} of ${s.read} claims read, and ${s.paidWithRefusal} of those ${s.paidWithRefusal === 1 ? "is" : "are"} marked paid. All claims here are synthetic.`}
           </p>
+          {slips[0] && (
+            <Link href={slips[0].href} className="group/go mt-5 inline-flex h-9 w-fit items-center gap-2 rounded-lg bg-white/95 px-3.5 text-sm font-medium text-foreground shadow-md transition-colors outline-none hover:bg-white focus-visible:ring-3 focus-visible:ring-white/60">
+              Open the first one <ArrowRight aria-hidden className="size-4 transition-transform duration-200 ease-out group-hover/go:translate-x-1" />
+            </Link>
+          )}
         </div>
+        {slips.length > 0 && (
+          <div className="absolute inset-y-0 right-20 hidden items-center lg:flex">
+            <RefusalSlips slips={slips} />
+          </div>
+        )}
       </header>
   );
 }
@@ -71,7 +84,7 @@ function ViewLinks({ p }: { p: Params }) {
 export function WorklistView({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
   const claimsView = p.view === "claims";
   return (
-    <div className="space-y-5 pb-10">
+    <div className="space-y-5 pb-5">
       <Summary claims={claims} />
       {claimsView ? <ClaimsTable claims={claims} p={p} /> : <ItemsTable claims={claims} p={p} />}
     </div>
@@ -94,7 +107,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
       <div className="mx-4 flex flex-col-reverse gap-x-6 gap-y-4 md:mx-8 md:flex-row md:items-start md:justify-between">
       <nav aria-label="Trays" className="flex min-w-0 flex-1 gap-6 overflow-x-auto overflow-y-hidden shadow-[inset_0_-1px_0_var(--border)] [scrollbar-width:none]">
         {TRAYS.filter((t) => t === "needs_letter" || counts[t] > 0 || t === tray).map((t) => (
-          <Link key={t} href={href({ ...base, tab: undefined, page: undefined }, { tab: t === "needs_letter" ? undefined : t })} aria-current={t === tray ? "page" : undefined} className={cn("flex shrink-0 items-center gap-2 border-b-2 pb-2.5 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50", t === tray ? "border-primary" : "border-transparent text-muted-foreground hover:text-foreground")}>
+          <Link key={t} href={href({ ...base, tab: undefined, page: undefined }, { tab: t === "needs_letter" ? undefined : t })} aria-current={t === tray ? "page" : undefined} className={cn("relative flex shrink-0 items-center gap-2 pb-3 text-sm font-medium transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:origin-left after:bg-primary after:transition-transform after:duration-300 after:ease-out outline-none focus-visible:ring-3 focus-visible:ring-ring/50", t === tray ? "after:scale-x-100" : "text-muted-foreground after:scale-x-0 hover:text-foreground")}>
             {TRAY_LABEL[t]} <span className="text-xs tabular-nums text-muted-foreground">{counts[t]}</span>
           </Link>
         ))}
@@ -138,15 +151,16 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
                 </TableRow>
               </TableHeader>
               <TableBody>
-                {rows.map(({ item, claim }) => (
-                  <TableRow key={`${claim.id}/${item.id}`}>
-                    <TableCell className="w-[36%] max-w-32 min-w-32 pl-4 md:max-w-80 md:min-w-52 whitespace-normal">
-                      <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="rounded-sm text-[15px] font-semibold underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">
+                {rows.map(({ item, claim }, i) => (
+                  <TableRow key={`${claim.id}/${item.id}`} className="rise group/row relative" style={{ "--i": i } as React.CSSProperties}>
+                    <TableCell className="w-[36%] max-w-28 min-w-28 pl-4 md:max-w-80 md:min-w-52 whitespace-normal">
+                      <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="inline-flex items-center gap-1.5 text-[15px] font-semibold outline-none after:absolute after:inset-0 focus-visible:after:ring-2 focus-visible:after:ring-ring focus-visible:after:ring-inset">
                         {item.name}
+                        <ArrowRight aria-hidden className="size-3.5 -translate-x-1.5 opacity-0 transition duration-200 ease-out group-hover/row:translate-x-0 group-hover/row:opacity-60" />
                       </Link>
                       <span className="block truncate text-xs text-muted-foreground" title={`${claim.title}, ${claim.id}, ${claim.status}`}>{claim.title}</span>
                     </TableCell>
-                    <TableCell className="max-w-110 min-w-36 md:min-w-64 whitespace-normal">
+                    <TableCell className="max-w-110 min-w-32 md:min-w-64 whitespace-normal">
                       {noOf(item) && <span className="line-clamp-2 font-serif text-[17px] md:line-clamp-1 leading-snug">&ldquo;{noOf(item)}&rdquo;</span>}
                       <span className="block text-xs text-muted-foreground">{item.whatHappened}</span>
                     </TableCell>
