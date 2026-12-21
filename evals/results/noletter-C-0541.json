@@ -1,0 +1,406 @@
+{
+  "id": "c68b9e72-5473-420e-9009-0066de2b7c88",
+  "claimId": "C-0541",
+  "mode": "cli",
+  "model": "claude-sonnet-5-5",
+  "startedAt": "2026-12-21T15:44:55.673Z",
+  "finishedAt": "2026-12-21T15:45:12.257Z",
+  "items": [
+    {
+      "id": "hotel-stay",
+      "name": "Hotel stay",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 21 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E8",
+          "date": "2026-09-20",
+          "quote": "Please pay for a hotel for a week."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E9",
+          "date": "2026-09-21",
+          "quote": "A stay out of fear is not covered."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 81,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "the home is locked and fit to live in again",
+        "entryId": "E9"
+      }
+    },
+    {
+      "id": "laptop",
+      "name": "Laptop",
+      "tray": "needs_letter",
+      "whatHappened": "Part paid, 29 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E11",
+          "date": "2026-09-24",
+          "quote": "Please pay the full price."
+        },
+        {
+          "kind": "part_payment",
+          "entryId": "E14",
+          "date": "2026-09-29",
+          "quote": "Business property, laptop, paid to the limit."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 77,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "cash",
+      "name": "Cash",
+      "tray": "needs_letter",
+      "whatHappened": "Part paid, 5 Oct",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E16",
+          "date": "2026-10-02",
+          "quote": "There was $800 in cash in the kitchen drawer."
+        },
+        {
+          "kind": "part_payment",
+          "entryId": "E17",
+          "date": "2026-10-05",
+          "quote": "Paying the $200."
+        },
+        {
+          "kind": "part_payment",
+          "entryId": "E18",
+          "date": "2026-10-05",
+          "quote": "Cash, to the policy limit."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 69,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "$600 of the $800 is over the limit",
+        "entryId": "E17"
+      }
+    },
+    {
+      "id": "window-pane",
+      "name": "Window pane",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 9 Oct",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E20",
+          "date": "2026-10-08",
+          "quote": "The glazier wants $390 for a new pane."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E21",
+          "date": "2026-10-09",
+          "quote": "Not paying."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 63,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "the window pane was cracked before the break-in, it is wear and not part of the theft",
+        "entryId": "E21"
+      }
+    },
+    {
+      "id": "security-patrol",
+      "name": "Security patrol",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 19 Oct",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E26",
+          "date": "2026-10-16",
+          "quote": "pay for a night security patrol for 2 weeks, $600"
+        },
+        {
+          "kind": "request",
+          "entryId": "E26",
+          "date": "2026-10-16",
+          "quote": "PH asks us to pay for a night security patrol for 2 weeks, $600"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E27",
+          "date": "2026-10-19",
+          "quote": "a patrol is not something we do"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 55,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "new-safe",
+      "name": "New safe",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 19 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E42",
+          "date": "2026-11-17",
+          "quote": "PH asks us to pay for a new safe, $740, to keep valuables"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E44",
+          "date": "2026-11-19",
+          "quote": "Told PH we do not pay for it"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 23,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "A new safe is an upgrade and not a replacement of anything stolen.",
+        "entryId": "E44"
+      }
+    },
+    {
+      "id": "stolen-tv",
+      "name": "Stolen TV",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 2 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E33",
+          "date": "2026-11-02",
+          "quote": "PH asks us to pay for the stolen TV, 65 inch, bought 2 years ago, $1,300"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 38,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "police-report-number",
+      "name": "Police report number",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 9 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E37",
+          "date": "2026-11-09",
+          "quote": "PH asks only if the police report number is needed for the passport office"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 31,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "passport-fee",
+      "name": "Passport fee",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 12 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E39",
+          "date": "2026-11-12",
+          "quote": "PH asks if we will pay the passport replacement fee, $165"
+        },
+        {
+          "kind": "pending",
+          "entryId": "E40",
+          "date": "2026-11-12",
+          "quote": "I will check if the fee is part of the loss and write back"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 28,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "alarm-monitoring",
+      "name": "Alarm monitoring",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L1, 30 Oct",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E29",
+          "date": "2026-10-22",
+          "quote": "pay the alarm monitoring contract for 6 months, $330"
+        },
+        {
+          "kind": "request",
+          "entryId": "E29",
+          "date": "2026-10-22",
+          "quote": "PH asks us to pay the alarm monitoring contract for 6 months, $330"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E31",
+          "date": "2026-10-30",
+          "quote": "We cannot pay $330 for alarm monitoring"
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L1",
+          "entryId": "E31",
+          "quote": "We cannot pay $330 for alarm monitoring.",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 49,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "The alarm contract is a service. It is not personal property that was stolen.",
+        "entryId": "E31"
+      }
+    },
+    {
+      "id": "front-door-and-lock",
+      "name": "Front door and lock",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 19 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E3",
+          "date": "2026-09-16",
+          "quote": "new front door frame and deadbolt after forced entry, $1,180"
+        },
+        {
+          "kind": "request",
+          "entryId": "E4",
+          "date": "2026-09-17",
+          "quote": "pay the Granite Locksmith invoice for the door and lock, $1,180"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E6",
+          "date": "2026-09-19",
+          "quote": "Front door frame and deadbolt paid in full."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": 1180,
+      "amountPaid": 1180,
+      "amountOpen": 0,
+      "days": null,
+      "flags": [],
+      "repeatCount": 2,
+      "reason": null
+    },
+    {
+      "id": "speakers",
+      "name": "Speakers",
+      "tray": "closed",
+      "whatHappened": "Withdrawn, 14 Oct",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E23",
+          "date": "2026-10-12",
+          "quote": "Please add my 2 speakers, $420."
+        },
+        {
+          "kind": "withdrawal",
+          "entryId": "E24",
+          "date": "2026-10-14",
+          "quote": "Please remove them from the claim."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "entries": 52,
+    "windows": 2,
+    "modelCalls": 3,
+    "droppedQuotes": 0,
+    "inputTokens": 15538,
+    "outputTokens": 2822,
+    "costUsd": 0.059296,
+    "durationMs": 16584
+  }
+}

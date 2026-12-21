@@ -1,0 +1,298 @@
+{
+  "id": "89b0856d-7f4f-4074-82cf-3357c48e0649",
+  "claimId": "C-0563",
+  "mode": "cli",
+  "model": "claude-sonnet-5-5",
+  "startedAt": "2026-12-21T15:45:58.621Z",
+  "finishedAt": "2026-12-21T15:46:11.008Z",
+  "items": [
+    {
+      "id": "air-purifiers",
+      "name": "Air purifiers",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 17 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E12",
+          "date": "2026-11-14",
+          "quote": "We want to buy 3 new air purifiers for the house, $890"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E14",
+          "date": "2026-11-17",
+          "quote": "We do not pay for them."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 59,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "new purifiers are an improvement and not a replacement",
+        "entryId": "E14"
+      }
+    },
+    {
+      "id": "duct-cleaning",
+      "name": "Duct cleaning",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 4 Dec",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E21",
+          "date": "2026-12-01",
+          "quote": "to clean the duct system, $690"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E27",
+          "date": "2026-12-04",
+          "quote": "we will not pay for a second duct cleaning"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E27",
+          "date": "2026-12-04",
+          "quote": "Told PH we will not pay for a second duct cleaning."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 42,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Duct system was cleaned in the whole house cleaning invoice.",
+        "entryId": "E27"
+      }
+    },
+    {
+      "id": "laundry",
+      "name": "Laundry",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 10 Dec",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E30",
+          "date": "2026-12-08",
+          "quote": "Please pay to wash all clothes and bedding in the house, 20 loads at the laundromat, $240."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E32",
+          "date": "2026-12-10",
+          "quote": "We do not pay for laundromat bills."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 35,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Washing clothes is normal cost.",
+        "entryId": "E32"
+      }
+    },
+    {
+      "id": "sofa",
+      "name": "Sofa",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 15 Dec",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E35",
+          "date": "2026-12-14",
+          "quote": "Please pay for a new sofa, $1,350."
+        },
+        {
+          "kind": "pending",
+          "entryId": "E37",
+          "date": "2026-12-15",
+          "quote": "Will decide when they report."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 29,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "policy-information",
+      "name": "Policy information",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 4 Jan",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E45",
+          "date": "2027-01-04",
+          "quote": "Can you tell me what the policy says about smoke from a wildfire?"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 8,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "curtains",
+      "name": "Curtains",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L1, 28 Dec",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E40",
+          "date": "2026-12-20",
+          "quote": "Please replace the curtains in the 3 bedrooms, $520."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E42",
+          "date": "2026-12-28",
+          "quote": "We cannot pay $520 to replace the bedroom curtains."
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L1",
+          "entryId": "E42",
+          "quote": "We cannot pay $520 to replace the bedroom curtains.",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 23,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Section I, Cleaning and Replacing says we pay to replace an item only when cleaning cannot restore it. The vendor cleaned the curtains and the smell is gone.",
+        "entryId": "E42"
+      }
+    },
+    {
+      "id": "rental-housing",
+      "name": "Rental housing",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 12 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E5",
+          "date": "2026-10-29",
+          "quote": "Please pay for a rental for 10 days while it is cleaned."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E10",
+          "date": "2026-11-12",
+          "quote": "Rental 29 Oct to 8 Nov paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "house-cleaning",
+      "name": "House cleaning",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 25 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E16",
+          "date": "2026-11-20",
+          "quote": "whole house cleaning, walls, ceilings and vents, $4,100"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E18",
+          "date": "2026-11-25",
+          "quote": "Cleaning paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": 4100,
+      "amountPaid": 4100,
+      "amountOpen": 0,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "hvac-filters",
+      "name": "HVAC filters",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 3 Dec",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E21",
+          "date": "2026-12-01",
+          "quote": "Please pay to replace the filters, $64"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E25",
+          "date": "2026-12-03",
+          "quote": "HVAC filters paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "entries": 51,
+    "windows": 2,
+    "modelCalls": 3,
+    "droppedQuotes": 0,
+    "inputTokens": 15146,
+    "outputTokens": 1940,
+    "costUsd": 0.049692,
+    "durationMs": 12387
+  }
+}

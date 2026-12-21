@@ -1,0 +1,82 @@
+{
+  "claimId": "C-0502",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E37",
+        "E39"
+      ],
+      "quote": "Duct cleaning is not something we do after a water loss at the floor level.",
+      "quoteEntryId": "E39"
+    },
+    {
+      "name": "Dog boarding",
+      "entryIds": [
+        "E43",
+        "E46"
+      ],
+      "quote": "Boarding the dog is not part of ALE under this policy.",
+      "quoteEntryId": "E46"
+    },
+    {
+      "name": "Storage unit",
+      "entryIds": [
+        "E50",
+        "E86"
+      ],
+      "quote": "Supervisor says no on the storage unit.",
+      "quoteEntryId": "E86"
+    },
+    {
+      "name": "Extra electric bill",
+      "entryIds": [
+        "E58",
+        "E65"
+      ],
+      "quote": "We are not able to add it to the claim.",
+      "quoteEntryId": "E65"
+    },
+    {
+      "name": "Hall bath tile",
+      "entryIds": [
+        "E61",
+        "E68",
+        "E89"
+      ],
+      "quote": "We are not paying for the tile.",
+      "quoteEntryId": "E89"
+    },
+    {
+      "name": "Hall closet door",
+      "entryIds": [
+        "E72",
+        "E96"
+      ],
+      "quote": "We are not paying for it.",
+      "quoteEntryId": "E96"
+    },
+    {
+      "name": "Lower kitchen cabinets",
+      "entryIds": [
+        "E81",
+        "E103"
+      ],
+      "quote": "No to replacing every lower cabinet.",
+      "quoteEntryId": "E103"
+    },
+    {
+      "name": "Den floor",
+      "entryIds": [
+        "E12",
+        "E118"
+      ],
+      "quote": "Den floor is outside the scope.",
+      "quoteEntryId": "E118"
+    }
+  ],
+  "inputTokens": 10745,
+  "outputTokens": 1414,
+  "durationMs": 10343
+}

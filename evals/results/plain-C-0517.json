@@ -1,0 +1,72 @@
+{
+  "claimId": "C-0517",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "name": "Patio set",
+      "entryIds": [
+        "E10",
+        "E12"
+      ],
+      "quote": "Nothing to pay there, told PH on the call.",
+      "quoteEntryId": "E12"
+    },
+    {
+      "name": "House dry cleaning",
+      "entryIds": [
+        "E22",
+        "E25"
+      ],
+      "quote": "Dry cleaning of the whole house is not something we do.",
+      "quoteEntryId": "E25"
+    },
+    {
+      "name": "Range hood upgrade",
+      "entryIds": [
+        "E32",
+        "E35"
+      ],
+      "quote": "Told PH we pay the 30 inch price only, not the 36 inch island mount.",
+      "quoteEntryId": "E35"
+    },
+    {
+      "name": "Dining room blinds",
+      "entryIds": [
+        "E58",
+        "E61"
+      ],
+      "quote": "We will not pay for new blinds.",
+      "quoteEntryId": "E61"
+    },
+    {
+      "name": "Freezer food",
+      "entryIds": [
+        "E65",
+        "E68"
+      ],
+      "quote": "I told PH no on the food.",
+      "quoteEntryId": "E68"
+    },
+    {
+      "name": "Hall wool runner",
+      "entryIds": [
+        "E78",
+        "E81"
+      ],
+      "quote": "Told PH we will not pay for a new one.",
+      "quoteEntryId": "E81"
+    },
+    {
+      "name": "County fire bill",
+      "entryIds": [
+        "E105",
+        "E108"
+      ],
+      "quote": "No cover for the county fire bill.",
+      "quoteEntryId": "E108"
+    }
+  ],
+  "inputTokens": 10625,
+  "outputTokens": 1126,
+  "durationMs": 8723
+}

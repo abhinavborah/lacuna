@@ -1,0 +1,592 @@
+{
+  "id": "a86f9944-0ac7-4b65-8ae2-7380b7dee9c7",
+  "claimId": "C-0533",
+  "mode": "cli",
+  "model": "claude-sonnet-5-5",
+  "startedAt": "2026-12-21T15:44:22.115Z",
+  "finishedAt": "2026-12-21T15:44:46.917Z",
+  "items": [
+    {
+      "id": "north-wall-siding",
+      "name": "North wall siding",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 20 Aug",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E17",
+          "date": "2027-05-24",
+          "quote": "Please replace the siding on the whole north wall, $7,900."
+        },
+        {
+          "kind": "request",
+          "entryId": "E39",
+          "date": "2027-06-18",
+          "quote": "asks when it will be replaced"
+        },
+        {
+          "kind": "request",
+          "entryId": "E74",
+          "date": "2027-07-30",
+          "quote": "Please replace it."
+        },
+        {
+          "kind": "part_payment",
+          "entryId": "E94",
+          "date": "2027-08-20",
+          "quote": "Paying the 2 panels only."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E94",
+          "date": "2027-08-20",
+          "quote": "the whole wall will not be replaced"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E95",
+          "date": "2027-08-21",
+          "quote": "Siding, 2 panels, north wall, paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 144,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 3,
+      "reason": {
+        "text": "the rest are dented but sound",
+        "entryId": "E94"
+      }
+    },
+    {
+      "id": "shed-roof",
+      "name": "Shed roof",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 2 Jun",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E20",
+          "date": "2027-05-28",
+          "quote": "PH asks us to repair the roof of the garden shed, hail holes."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E23",
+          "date": "2027-06-02",
+          "quote": "Nothing to pay."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 140,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "The other structures part of the policy starts to pay above $1,000.",
+        "entryId": "E23"
+      }
+    },
+    {
+      "id": "suv-dents",
+      "name": "SUV dents",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 12 Jun",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E31",
+          "date": "2027-06-10",
+          "quote": "PH asks if we pay for the dents on the family SUV"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E33",
+          "date": "2027-06-12",
+          "quote": "Told PH vehicles are not on this policy."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 127,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "vehicles are not on this policy",
+        "entryId": "E33"
+      }
+    },
+    {
+      "id": "trampoline",
+      "name": "Trampoline",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 14 Jul",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E56",
+          "date": "2027-07-10",
+          "quote": "Please pay $620 to replace it."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E59",
+          "date": "2027-07-14",
+          "quote": "we do not cover the trampoline"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 97,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "deck-boards",
+      "name": "Deck boards",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 5 Aug",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E62",
+          "date": "2027-07-15",
+          "quote": "PH asks us to pay to replace the deck boards that are pitted, $4,800."
+        },
+        {
+          "kind": "pending",
+          "entryId": "E64",
+          "date": "2027-07-20",
+          "quote": "We have your request about the deck boards and we are still looking at it."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E81",
+          "date": "2027-08-05",
+          "quote": "we do not pay for the deck"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 92,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "The hail did not cause the pitting.",
+        "entryId": "E81"
+      }
+    },
+    {
+      "id": "porch-swing",
+      "name": "Porch swing",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 26 Jul",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E68",
+          "date": "2027-07-23",
+          "quote": "Please pay $310 for a new one."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E70",
+          "date": "2027-07-26",
+          "quote": "a new porch swing is not something we do"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 84,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "shutters",
+      "name": "Shutters",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by email, 2 Aug",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E77",
+          "date": "2027-08-02",
+          "quote": "Should I have someone look at the second floor shutters before the next hail season?"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E79",
+          "date": "2027-08-02",
+          "quote": "That is not part of this claim and no payment is asked for."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 74,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "hall-ceiling-paint",
+      "name": "Hall ceiling paint",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 18 Aug",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E88",
+          "date": "2027-08-12",
+          "quote": "Please pay a painter to fix it."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E91",
+          "date": "2027-08-18",
+          "quote": "We are not paying for the paint."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 64,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "It came from an old roof leak.",
+        "entryId": "E91"
+      }
+    },
+    {
+      "id": "ac-unit",
+      "name": "AC unit",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 14 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E112",
+          "date": "2027-09-10",
+          "quote": "Please pay $380 for a new one."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E116",
+          "date": "2027-09-14",
+          "quote": "Told PH we are not paying for it."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 35,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "no hail marks on the case",
+        "entryId": "E116"
+      }
+    },
+    {
+      "id": "hot-tub-cover",
+      "name": "Hot tub cover",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 25 Aug",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E99",
+          "date": "2027-08-25",
+          "quote": "Please pay $540 for a new cover."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 51,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "greenhouse-panels",
+      "name": "Greenhouse panels",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 2 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E108",
+          "date": "2027-09-02",
+          "quote": "PH reports cracked panels on the greenhouse and asks if it is covered"
+        },
+        {
+          "kind": "pending",
+          "entryId": "E108",
+          "date": "2027-09-02",
+          "quote": "I will check the other structures section and call back"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 43,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "fence-panels",
+      "name": "Fence panels",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L1, 2 Jul",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E43",
+          "date": "2027-06-22",
+          "quote": "Please pay $1,360 to replace them."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E46",
+          "date": "2027-07-02",
+          "quote": "We cannot pay $1,360 to replace the metal fence panels."
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L1",
+          "entryId": "E46",
+          "quote": "We cannot pay $1,360 to replace the metal fence panels.",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 115,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Section I, Cosmetic Damage says we do not pay for dents or marks on metal surfaces when the damage only changes how the surface looks and does not change how it works. The panels still hold and the gate still closes.",
+        "entryId": "E46"
+      }
+    },
+    {
+      "id": "roof",
+      "name": "Roof",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 16 May",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E7",
+          "date": "2027-05-15",
+          "quote": "Please replace the whole roof."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E9",
+          "date": "2027-05-16",
+          "quote": "the roof is a full replacement. Approved."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E36",
+          "date": "2027-06-14",
+          "quote": "Roof, full replacement, paid less the deductible."
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L2",
+          "entryId": "E64",
+          "quote": "The roof and the gutters on the garage side have been paid.",
+          "namesReason": false
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "gutters",
+      "name": "Gutters",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 5 Jun",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E12",
+          "date": "2027-05-20",
+          "quote": "Please replace them, $1,050."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E14",
+          "date": "2027-05-22",
+          "quote": "We do not pay for them."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E26",
+          "date": "2027-06-05",
+          "quote": "Paying the gutters on the garage side."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E28",
+          "date": "2027-06-06",
+          "quote": "Gutters, garage side, paid."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E64",
+          "date": "2027-07-20",
+          "quote": "The roof and the gutters on the garage side have been paid."
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L2",
+          "entryId": "E64",
+          "quote": "The roof and the gutters on the garage side have been paid.",
+          "namesReason": false
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "the gutters are dented only and they still drain",
+        "entryId": "E14"
+      }
+    },
+    {
+      "id": "pool-liner",
+      "name": "Pool liner",
+      "tray": "closed",
+      "whatHappened": "Withdrawn, 7 Jul",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E49",
+          "date": "2027-07-05",
+          "quote": "Please pay to replace the liner, $1,900."
+        },
+        {
+          "kind": "withdrawal",
+          "entryId": "E52",
+          "date": "2027-07-07",
+          "quote": "Please drop the liner from the claim."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "window-glass-test",
+      "name": "Window glass test",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 30 Aug",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E84",
+          "date": "2027-08-08",
+          "quote": "pay a window tech to test the bedroom glass for seal failure, $200"
+        },
+        {
+          "kind": "pending",
+          "entryId": "E85",
+          "date": "2027-08-08",
+          "quote": "Window test is pending"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E104",
+          "date": "2027-08-30",
+          "quote": "Window glass test paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "entries": 130,
+    "windows": 5,
+    "modelCalls": 6,
+    "droppedQuotes": 0,
+    "inputTokens": 32264,
+    "outputTokens": 6761,
+    "costUsd": 0.132138,
+    "durationMs": 24802
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "claimId": "C-0563",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "name": "Air purifiers",
+      "entryIds": [
+        "E12",
+        "E14"
+      ],
+      "quote": "We do not pay for them.",
+      "quoteEntryId": "E14"
+    },
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E21",
+        "E27"
+      ],
+      "quote": "Told PH we will not pay for a second duct cleaning.",
+      "quoteEntryId": "E27"
+    },
+    {
+      "name": "Laundry costs",
+      "entryIds": [
+        "E30",
+        "E32"
+      ],
+      "quote": "We do not pay for laundromat bills.",
+      "quoteEntryId": "E32"
+    }
+  ],
+  "inputTokens": 6393,
+  "outputTokens": 531,
+  "durationMs": 5761
+}

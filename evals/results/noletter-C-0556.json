@@ -1,0 +1,378 @@
+{
+  "id": "f2cba6e1-cfcd-420f-b3f5-852c2097521c",
+  "claimId": "C-0556",
+  "mode": "cli",
+  "model": "claude-sonnet-5-5",
+  "startedAt": "2026-12-21T15:45:37.452Z",
+  "finishedAt": "2026-12-21T15:45:52.365Z",
+  "items": [
+    {
+      "id": "carport",
+      "name": "Carport",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 13 Jul",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E16",
+          "date": "2027-07-09",
+          "quote": "Please pay to replace it, $4,700."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E18",
+          "date": "2027-07-13",
+          "quote": "we are not paying for the carport"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 83,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "rust line at the base of the posts and old patches",
+        "entryId": "E18"
+      }
+    },
+    {
+      "id": "attic-fan",
+      "name": "Attic fan",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 19 Jul",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E20",
+          "date": "2027-07-15",
+          "quote": "Please pay $390 for a new fan."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E22",
+          "date": "2027-07-19",
+          "quote": "Not paying."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 77,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "rusted through at the base, that is wear and not hail",
+        "entryId": "E22"
+      }
+    },
+    {
+      "id": "path-lights",
+      "name": "Path lights",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 25 Jul",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E25",
+          "date": "2027-07-22",
+          "quote": "Please add them."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E27",
+          "date": "2027-07-25",
+          "quote": "small yard lights are not something we do on a roof claim"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 70,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "birdbath-and-statue",
+      "name": "Birdbath and statue",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 19 Aug",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E40",
+          "date": "2027-08-17",
+          "quote": "Please pay $350 for both."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E42",
+          "date": "2027-08-19",
+          "quote": "stone garden pieces are not covered for hail"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 44,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "gutter-guards",
+      "name": "Gutter guards",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 14 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E53",
+          "date": "2027-09-12",
+          "quote": "PH asks us to pay for the gutter guards on the back, $620."
+        },
+        {
+          "kind": "request",
+          "entryId": "E53",
+          "date": "2027-09-12",
+          "quote": "PH asks us to pay for the gutter guards on the back, $620"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E55",
+          "date": "2027-09-14",
+          "quote": "Told PH we are not paying."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E55",
+          "date": "2027-09-14",
+          "quote": "Told PH we are not paying"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 18,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Gutter guards are cosmetic dents only and are still in place.",
+        "entryId": "E55"
+      }
+    },
+    {
+      "id": "pool-heater-cover",
+      "name": "Pool heater cover",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 30 Aug",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E47",
+          "date": "2027-08-30",
+          "quote": "the cover of the pool heater is cracked and asks us to look at it"
+        },
+        {
+          "kind": "pending",
+          "entryId": "E47",
+          "date": "2027-08-30",
+          "quote": "Told PH I will talk to the vendor."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 31,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "side-gate",
+      "name": "Side gate",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 6 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E49",
+          "date": "2027-09-06",
+          "quote": "PH asks about the side gate, bent by hail, $410."
+        },
+        {
+          "kind": "pending",
+          "entryId": "E49",
+          "date": "2027-09-06",
+          "quote": "Told PH I will look at the photos."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 24,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "skylight-dome",
+      "name": "Skylight dome",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L1, 6 Aug",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E30",
+          "date": "2027-07-29",
+          "quote": "Please replace it, $720."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E32",
+          "date": "2027-08-06",
+          "quote": "We cannot pay $720 for the skylight dome."
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L1",
+          "entryId": "E32",
+          "quote": "We cannot pay $720 for the skylight dome.",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 63,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Section I, Wear and Tear says we do not pay for wear, tear, rust, rot or damage that was there before the loss. The photos show crazing from age on the south side of the dome.",
+        "entryId": "E32"
+      }
+    },
+    {
+      "id": "roof",
+      "name": "Roof",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 27 Jun",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E5",
+          "date": "2027-06-25",
+          "quote": "Please replace the roof"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E7",
+          "date": "2027-06-27",
+          "quote": "the roof is a full replacement. Approved."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "west-windows",
+      "name": "West windows",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 6 Jul",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E9",
+          "date": "2027-06-30",
+          "quote": "2 cracked panes, west windows, $540"
+        },
+        {
+          "kind": "request",
+          "entryId": "E11",
+          "date": "2027-07-01",
+          "quote": "PH asks us to pay the Willow Glass Repair invoice, $540"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E13",
+          "date": "2027-07-06",
+          "quote": "West window panes paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": 540,
+      "amountPaid": 540,
+      "amountOpen": 0,
+      "days": null,
+      "flags": [],
+      "repeatCount": 2,
+      "reason": null
+    },
+    {
+      "id": "chimney-cap",
+      "name": "Chimney cap",
+      "tray": "closed",
+      "whatHappened": "Withdrawn, 12 Aug",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E35",
+          "date": "2027-08-10",
+          "quote": "The chimney cap has a dent. Please add it, $260."
+        },
+        {
+          "kind": "withdrawal",
+          "entryId": "E37",
+          "date": "2027-08-12",
+          "quote": "Please remove it from the claim."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "entries": 60,
+    "windows": 3,
+    "modelCalls": 4,
+    "droppedQuotes": 0,
+    "inputTokens": 19885,
+    "outputTokens": 2821,
+    "costUsd": 0.06798,
+    "durationMs": 14913
+  }
+}

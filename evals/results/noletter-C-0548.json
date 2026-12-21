@@ -1,0 +1,302 @@
+{
+  "id": "3e897003-8751-4c9e-9100-d368e83ba64c",
+  "claimId": "C-0548",
+  "mode": "cli",
+  "model": "claude-sonnet-5-5",
+  "startedAt": "2026-12-21T15:45:18.949Z",
+  "finishedAt": "2026-12-21T15:45:32.490Z",
+  "items": [
+    {
+      "id": "pipe-run",
+      "name": "Pipe run",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L1, 9 Mar",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E9",
+          "date": "2027-03-02",
+          "quote": "Bayview Plumbing: cut out split pipe, new copper run and 2 fittings, $460."
+        },
+        {
+          "kind": "request",
+          "entryId": "E11",
+          "date": "2027-03-03",
+          "quote": "PH asks us to pay the plumbing invoice for the new pipe run, $460."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E13",
+          "date": "2027-03-09",
+          "quote": "We cannot pay $460 for the new pipe run."
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L1",
+          "entryId": "E13",
+          "quote": "We cannot pay $460 for the new pipe run.",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": 460,
+      "amountPaid": null,
+      "amountOpen": 460,
+      "days": 64,
+      "flags": [],
+      "repeatCount": 2,
+      "reason": {
+        "text": "Section I, The Failed Part says we do not pay the cost to repair or replace the pipe, fitting or appliance that froze or failed.",
+        "entryId": "E13"
+      }
+    },
+    {
+      "id": "basement-painting",
+      "name": "Basement painting",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L2, 6 Apr",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E30",
+          "date": "2027-03-28",
+          "quote": "Please pay to paint the whole basement, all 4 rooms, and the stair walls. $3,100."
+        },
+        {
+          "kind": "request",
+          "entryId": "E30",
+          "date": "2027-03-28",
+          "quote": "pay to paint the whole basement"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E34",
+          "date": "2027-04-06",
+          "quote": "We cannot pay $3,100 to paint all the basement rooms"
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L2",
+          "entryId": "E34",
+          "quote": "We cannot pay $3,100 to paint all the basement rooms",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 38,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Section I, Matching says we do not pay to repaint or replace parts of the home that the water did not touch.",
+        "entryId": "E34"
+      }
+    },
+    {
+      "id": "baseboards",
+      "name": "Baseboards",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L2, 6 Apr",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E31",
+          "date": "2027-03-28",
+          "quote": "add the baseboards in the 4 rooms, $480"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E34",
+          "date": "2027-04-06",
+          "quote": "$480 for the baseboards"
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L2",
+          "entryId": "E34",
+          "quote": "$480 for the baseboards",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 38,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Section I, Matching says we do not pay to repaint or replace parts of the home that the water did not touch.",
+        "entryId": "E34"
+      }
+    },
+    {
+      "id": "hotel",
+      "name": "Hotel",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 28 Feb",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E3",
+          "date": "2027-02-22",
+          "quote": "Can you pay for 3 nights at a hotel?"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E7",
+          "date": "2027-02-28",
+          "quote": "Hotel, 3 nights, paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "den-carpet",
+      "name": "Den carpet",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 26 Mar",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E16",
+          "date": "2027-03-12",
+          "quote": "The carpet in the basement den is ruined. Please replace it, $2,040."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E18",
+          "date": "2027-03-14",
+          "quote": "Not replacing it now."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E28",
+          "date": "2027-03-26",
+          "quote": "Basement den carpet paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "carpet was dried and may be saved",
+        "entryId": "E18"
+      }
+    },
+    {
+      "id": "boxes",
+      "name": "Boxes",
+      "tray": "closed",
+      "whatHappened": "Withdrawn, 20 Mar",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E21",
+          "date": "2027-03-18",
+          "quote": "Asks if we pay $900 for them."
+        },
+        {
+          "kind": "withdrawal",
+          "entryId": "E23",
+          "date": "2027-03-20",
+          "quote": "Please drop the boxes from the claim."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "laundry-door",
+      "name": "Laundry door",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 9 Apr",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E31",
+          "date": "2027-03-28",
+          "quote": "a new door for the laundry room, $350"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E36",
+          "date": "2027-04-09",
+          "quote": "Laundry room door paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "dehumidifier",
+      "name": "Dehumidifier",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 21 Apr",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E42",
+          "date": "2027-04-15",
+          "quote": "pay the dehumidifier PH bought, $280"
+        },
+        {
+          "kind": "pending",
+          "entryId": "E43",
+          "date": "2027-04-15",
+          "quote": "Will check with the supervisor if a purchase can be paid"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E47",
+          "date": "2027-04-21",
+          "quote": "Dehumidifier paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "entries": 52,
+    "windows": 2,
+    "modelCalls": 3,
+    "droppedQuotes": 0,
+    "inputTokens": 15395,
+    "outputTokens": 2871,
+    "costUsd": 0.0595,
+    "durationMs": 13541
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "claimId": "C-0556",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "name": "Carport",
+      "entryIds": [
+        "E16",
+        "E18"
+      ],
+      "quote": "Told PH by phone we are not paying for the carport.",
+      "quoteEntryId": "E18"
+    },
+    {
+      "name": "Attic fan",
+      "entryIds": [
+        "E3",
+        "E20",
+        "E22"
+      ],
+      "quote": "Told PH the fan is rusted through at the base, that is wear and not hail. Not paying.",
+      "quoteEntryId": "E22"
+    },
+    {
+      "name": "Solar path lights",
+      "entryIds": [
+        "E25",
+        "E27"
+      ],
+      "quote": "Told PH small yard lights are not something we do on a roof claim.",
+      "quoteEntryId": "E27"
+    },
+    {
+      "name": "Birdbath and statue",
+      "entryIds": [
+        "E40",
+        "E42"
+      ],
+      "quote": "Told PH stone garden pieces are not covered for hail.",
+      "quoteEntryId": "E42"
+    },
+    {
+      "name": "Gutter guards",
+      "entryIds": [
+        "E53",
+        "E55"
+      ],
+      "quote": "Gutter guards are cosmetic dents only and are still in place. Told PH we are not paying.",
+      "quoteEntryId": "E55"
+    }
+  ],
+  "inputTokens": 6839,
+  "outputTokens": 776,
+  "durationMs": 6256
+}
