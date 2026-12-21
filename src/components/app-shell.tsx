@@ -4,9 +4,11 @@ import Image from "next/image";
 import Link from "next/link";
 import seal from "@/assets/seal.webp";
 import { usePathname } from "next/navigation";
-import { ClipboardPaste, FlaskConical, Inbox, ScrollText } from "lucide-react";
+import { useState } from "react";
+import { ClipboardPaste, Compass, FlaskConical, Inbox, ScrollText } from "lucide-react";
 import { AccessDialog } from "@/components/access-dialog";
-import { Sidebar, SidebarContent, SidebarGroup, SidebarGroupContent, SidebarHeader, SidebarInset, SidebarMenu, SidebarMenuButton, SidebarMenuItem, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
+import { Tour } from "@/components/tour";
+import { Sidebar, SidebarContent, SidebarFooter, SidebarGroup, SidebarGroupContent, SidebarHeader, SidebarInset, SidebarMenu, SidebarMenuButton, SidebarMenuItem, SidebarProvider, SidebarTrigger, useSidebar } from "@/components/ui/sidebar";
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
@@ -19,6 +21,7 @@ const NAV = [
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
+  const [tour, setTour] = useState(false);
   return (
     <TooltipProvider>
       <SidebarProvider>
@@ -35,7 +38,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <SidebarGroupContent>
                 <SidebarMenu className="gap-0.5">
                   {NAV.map(({ href, label, icon: Icon, also }) => (
-                    <SidebarMenuItem key={href}>
+                    <SidebarMenuItem key={href} data-tour={href === "/import" ? "add" : undefined}>
                       <SidebarMenuButton isActive={path === href || (also ? path.startsWith(also) : path.startsWith(`${href}/`))} render={<Link href={href} />}>
                         <Icon strokeWidth={1.6} className="transition-transform duration-200 ease-out group-hover/menu-button:scale-110" />
                         <span>{label}</span>
@@ -46,18 +49,36 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </SidebarGroupContent>
             </SidebarGroup>
           </SidebarContent>
+          <SidebarFooter>
+            <TourButton onStart={() => setTour(true)} />
+          </SidebarFooter>
         </Sidebar>
         <SidebarInset id="main" className="min-w-0 overflow-clip">
           <div className="flex h-12 items-center border-b px-3 md:hidden">
-            <SidebarTrigger />
+            <SidebarTrigger data-tour="add" />
             <span className="ml-2 flex items-center gap-2 font-serif text-lg font-medium"><Mark />Lacuna</span>
           </div>
           {children}
         </SidebarInset>
         <AccessDialog />
+        <Tour open={tour} onOpen={setTour} />
         <Toaster position="bottom-right" />
       </SidebarProvider>
     </TooltipProvider>
+  );
+}
+
+function TourButton({ onStart }: { onStart: () => void }) {
+  const { setOpenMobile } = useSidebar();
+  return (
+    <SidebarMenu>
+      <SidebarMenuItem>
+        <SidebarMenuButton onClick={() => { setOpenMobile(false); onStart(); }}>
+          <Compass strokeWidth={1.6} />
+          <span>Take the tour</span>
+        </SidebarMenuButton>
+      </SidebarMenuItem>
+    </SidebarMenu>
   );
 }
 

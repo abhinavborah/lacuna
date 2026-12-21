@@ -108,7 +108,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
       <div className="mx-4 flex flex-col-reverse gap-x-6 gap-y-4 md:mx-8 md:flex-row md:items-start md:justify-between">
       <nav aria-label="Trays" className="flex min-w-0 flex-1 gap-6 overflow-x-auto overflow-y-hidden shadow-[inset_0_-1px_0_var(--border)] [scrollbar-width:none]">
         {TRAYS.filter((t) => t === "needs_letter" || counts[t] > 0 || t === tray).map((t) => (
-          <Link key={t} href={href({ ...base, tab: undefined, page: undefined }, { tab: t === "needs_letter" ? undefined : t })} aria-current={t === tray ? "page" : undefined} className={cn("relative flex shrink-0 items-center gap-2 pb-3 text-sm font-medium transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:origin-left after:bg-primary after:transition-transform after:duration-300 after:ease-out outline-none focus-visible:ring-3 focus-visible:ring-ring/50", t === tray ? "after:scale-x-100" : "text-muted-foreground after:scale-x-0 hover:text-foreground")}>
+          <Link key={t} data-tour={t === "cannot_tell" ? "trays" : undefined} href={href({ ...base, tab: undefined, page: undefined }, { tab: t === "needs_letter" ? undefined : t })} aria-current={t === tray ? "page" : undefined} className={cn("relative flex shrink-0 items-center gap-2 pb-3 text-sm font-medium transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:origin-left after:bg-primary after:transition-transform after:duration-300 after:ease-out outline-none focus-visible:ring-3 focus-visible:ring-ring/50", t === tray ? "after:scale-x-100" : "text-muted-foreground after:scale-x-0 hover:text-foreground")}>
             {TRAY_LABEL[t]} <span className="text-xs tabular-nums text-muted-foreground">{counts[t]}</span>
           </Link>
         ))}
@@ -154,7 +154,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
               </TableHeader>
               <TableBody>
                 {rows.map(({ item, claim }, i) => (
-                  <TableRow key={`${claim.id}/${item.id}`} className={cn("group/row relative", fresh && "rise")} style={{ "--i": i } as React.CSSProperties}>
+                  <TableRow key={`${claim.id}/${item.id}`} data-tour={i === 0 ? "rows" : undefined} className={cn("group/row relative", fresh && "rise")} style={{ "--i": i } as React.CSSProperties}>
                     <TableCell className="w-[36%] max-w-28 min-w-28 pl-4 md:max-w-80 md:min-w-52 whitespace-normal">
                       <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="inline-flex items-center gap-1.5 text-[15px] font-semibold outline-none after:absolute after:inset-0 focus-visible:after:ring-2 focus-visible:after:ring-ring focus-visible:after:ring-inset">
                         {item.name}

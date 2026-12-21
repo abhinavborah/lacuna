@@ -79,7 +79,9 @@ function ItemView({ claim, seen, item, decisions, onOpenEntry, onWrite }: { clai
         <h2 className="font-serif text-3xl leading-tight font-medium">{item.name}</h2>
       </div>
 
-      <ItemTrail claim={claim} item={item} onOpenEntry={onOpenEntry} />
+      <div data-tour="trail">
+        <ItemTrail claim={claim} item={item} onOpenEntry={onOpenEntry} />
+      </div>
 
       {reason && (
         <p className="text-sm">
@@ -152,7 +154,7 @@ function Actions({ item, claim, seen, onWrite }: { item: Item; claim: ClaimFile;
 
   return (
     <section aria-label="Decide" className="flex flex-col gap-3">
-      <div className="flex flex-wrap items-center gap-2 xl:flex-col xl:items-stretch">
+      <div data-tour="decide" className="flex flex-wrap items-center gap-2 xl:flex-col xl:items-stretch">
         {item.tray !== "letter_sent" && <Button size="lg" onClick={onWrite}>Write the letter</Button>}
         <Button variant="outline" size="lg" onClick={() => setPending("pay_instead")}>{ACTION_LABEL.pay_instead}</Button>
         <DropdownMenu>

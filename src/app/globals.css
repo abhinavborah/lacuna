@@ -180,6 +180,19 @@
   .gap-in { animation: gap-in cubic-bezier(0.16, 1, 0.3, 1) both; animation-timeline: view(); animation-range: entry 60% cover 40%; }
 }
 @media (prefers-reduced-motion: reduce) { .stroke-in, .gap-in { animation: none; } }
-/* The product picture plays once: the words light up, then the answer lands. */
-@utility ink-row { background: linear-gradient(#f3dccb, #f3dccb) no-repeat 0 0 / 100% 100%; animation: ink-in 700ms cubic-bezier(0.16, 1, 0.3, 1) calc(500ms + var(--i, 0) * 420ms) backwards; }
-@utility answer-row { animation: rise 420ms cubic-bezier(0.16, 1, 0.3, 1) calc(800ms + var(--i, 0) * 420ms) backwards; }
+
+/* The tour uses driver.js. These rules give its card the look of the app. */
+.driver-popover.tour-card { width: 340px; max-width: calc(100vw - 32px); padding: 20px; border-radius: 12px; background: var(--card); color: var(--foreground); box-shadow: 0 24px 60px rgb(23 24 28 / 0.35); font-family: inherit; }
+.tour-card .driver-popover-title { padding: 0; font-family: var(--font-serif); font-size: 20px; line-height: 1.2; font-weight: 500; }
+.tour-card .driver-popover-description { margin-top: 8px; font-family: inherit; font-size: 15px; line-height: 1.6; color: var(--muted-foreground); }
+.tour-card .driver-popover-footer { margin-top: 16px; }
+.tour-card .driver-popover-progress-text { font-size: 14px; color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+.tour-card .driver-popover-footer-btns { gap: 8px; }
+.tour-card .driver-popover-footer button { position: static; width: auto; height: 34px; margin: 0; padding: 0 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--card); color: var(--foreground); font-family: inherit; font-size: 14px; font-weight: 500; line-height: 1; text-shadow: none; }
+.tour-card .driver-popover-footer button:hover { background: var(--muted); }
+.tour-card .driver-popover-footer button:focus-visible { outline: 3px solid color-mix(in oklab, var(--ring) 50%, transparent); outline-offset: 1px; }
+.tour-card .driver-popover-footer .driver-popover-close-btn { border-color: transparent; }
+.tour-card .driver-popover-footer .driver-popover-next-btn { border-color: transparent; background: var(--primary); color: var(--primary-foreground); }
+.tour-card[data-last="true"] .driver-popover-close-btn, .tour-card .driver-popover-btn-disabled { display: none !important; }
+.tour-pointer { position: fixed; inset: 0 auto auto 0; z-index: 1000000001; pointer-events: none; filter: drop-shadow(0 3px 6px rgb(23 24 28 / 0.35)); transition: transform 800ms cubic-bezier(0.45, 0, 0.15, 1); }
+.tour-pointer svg { display: block; margin: -4px; }
