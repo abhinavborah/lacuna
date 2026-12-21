@@ -1,0 +1,27 @@
+# Plan for the letter test on new claims
+
+Written and committed on 2026-12-22, before any of the new claims existed.
+
+## Question
+On claim files that neither method has seen, does Lacuna give more letters that are ready to approve than one strong prompt with the same rubric and the same model?
+
+## Data
+- 12 new claims: 4 of about 300 entries, 4 of about 600, 4 of about 900. 144 items need a letter, 12 in each claim.
+- 24 items of each kind: implied (a no in other words), partial_letter (a letter that covers only some of the items), later_promise (a letter promises an answer, then the no comes by phone), two_names (one item under two names), short_pay (paid in part with no reason), turned (approved or paid at first, then refused).
+- Traps in each claim: refused then paid in full, refused by a letter with the reason, withdrawn, still pending, a plain question.
+- The writer does not read the prompts, the engine, the scorer or earlier results. A second worker labels the claims without the key. The two keys are compared and each difference is settled before the first run. The number of differences is reported.
+
+## Methods
+- Lacuna: `evals/letters.ts`, the engine at this commit.
+- Plain prompt: `letterPrompt` in the same file, at this commit. It holds the full rubric.
+- Both use `claude-sonnet-5-5`. Three runs for each claim and method. No change to a prompt, a rule, the scorer or the judge after this commit.
+- A run that fails is started again, at most twice. After that it counts as a run that found nothing.
+
+## Measures
+- **Main:** ready letters, all nine checks passed, over 432 item runs for each method.
+- Test: exact sign flip test on the difference for each claim, two sided, 12 pairs. We say that one method is better only when p is below 0.05. Otherwise we say that this test does not show a difference.
+- Second: refusals found, false rows, letters with a reason that the file does not hold, items ready in all three runs, results by kind and by file length, cost and time.
+- The judge reads one letter in each call and sees no method name. A sample of 30 of its marks is checked by hand, and the agreement is reported.
+
+## Report
+The result is published as it is, also when it is a tie or a loss.
