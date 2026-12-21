@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { ClaimRecord } from "@/db/queries";
 import type { Item } from "@/contract";
-import { csvCell, filterRows, rowsOf, sortRows, summarize, toCsv, trayCounts } from "./logic";
+import { csvCell, filterRows, rowsOf, sortRows, sortRowsBy, summarize, toCsv, trayCounts, type Row } from "./logic";
 import { SAMPLE, checkLines } from "./entries";
 
 const item = (id: string, over: Partial<Item> = {}): Item => ({
@@ -30,6 +30,24 @@ describe("trays", () => {
   it("counts items per tray", () => {
     const c = trayCounts(claims);
     expect([c.needs_letter, c.letter_sent, c.closed]).toEqual([3, 1, 1]);
+  });
+});
+
+describe("sortRowsBy", () => {
+  const claim = { id: "C-1" } as Row["claim"];
+  const rows: Row[] = [
+    { claim, item: item("b", { days: 3, amountOpen: null }) },
+    { claim, item: item("a", { days: null, amountOpen: 50 }) },
+    { claim, item: item("c", { days: 9, amountOpen: 700 }) },
+  ];
+  const ids = (sort?: string) => sortRowsBy(rows, sort).map((r) => r.item.id).join("");
+  it("sorts each column both ways and keeps empty values last", () => {
+    expect([ids("item"), ids("-item")]).toEqual(["abc", "cba"]);
+    expect([ids("days"), ids("-days")]).toEqual(["bca", "cba"]);
+    expect([ids("amount"), ids("-amount")]).toEqual(["acb", "cab"]);
+  });
+  it("uses the default order for no value or an unknown one", () => {
+    for (const s of [undefined, "", "-", "toString", "price"]) expect(ids(s)).toBe("cba");
   });
 });
 

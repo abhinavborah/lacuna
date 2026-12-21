@@ -43,6 +43,28 @@ export function sortRows(rows: Row[]): Row[] {
   );
 }
 
+const COLUMN = {
+  item: (r: Row) => r.item.name,
+  amount: (r: Row) => r.item.amountOpen,
+  days: (r: Row) => r.item.days,
+};
+export type SortColumn = keyof typeof COLUMN;
+
+/** `sort` is a column, with "-" in front for descending. Empty values stay last both ways. Any other value gives the default order. */
+export function sortRowsBy(rows: Row[], sort = ""): Row[] {
+  const down = sort.startsWith("-");
+  const key = down ? sort.slice(1) : sort;
+  const base = sortRows(rows);
+  if (!Object.hasOwn(COLUMN, key)) return base;
+  const value = COLUMN[key as SortColumn];
+  return base.sort((a, b) => {
+    const x = value(a), y = value(b);
+    if (x === null || y === null) return Number(x === null) - Number(y === null);
+    const order = typeof x === "string" ? x.localeCompare(String(y)) : x - Number(y);
+    return down ? -order : order;
+  });
+}
+
 export function filterRows(rows: Row[], { q, status, state }: Filters): Row[] {
   const needle = q.trim().toLowerCase();
   return rows.filter(

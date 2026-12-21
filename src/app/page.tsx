@@ -1,0 +1,160 @@
+import Image, { type StaticImageData } from "next/image";
+import Link from "next/link";
+import { ArrowDown, ArrowRight } from "lucide-react";
+import seal from "@/assets/seal.webp";
+import fire from "@/assets/turner-fire.webp";
+import writer from "@/assets/terborch-writer.webp";
+import { exampleClaim } from "@/data/example";
+import { seedClaims } from "@/data";
+import { savedRuns } from "@/runs";
+import summary from "@/features/tests/summary.json";
+import { ClaimStory, type Step } from "@/features/landing/claim-story";
+import { RefusalSlips } from "@/features/worklist/refusal-slips";
+import { noOf } from "@/features/worklist/worklist-view";
+import { cn } from "@/lib/utils";
+
+const EXAM = "https://consumerwatchdog.org/wp-content/uploads/2026/06/250696-State-Farm-General-Insurance-Company-07-31-25-Report.pdf";
+const SHOWN = ["E4", "E12", "E55", "E64", "E70", "E140"];
+const day = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+
+const STEPS: Step[] = [
+  { title: "A family asks about meals", body: "Smoke damaged the home, and the family of four had to leave. They call the insurer and ask.", quotes: [{ entry: "E12", quote: "PH asked about meals at sister's house" }] },
+  { title: "The answer is no, on the phone", body: "The adjuster types it in a note. PH is the policyholder, and ALE is additional living expense.", quotes: [{ entry: "E12", quote: "Told PH meals with family are normal cost, not on ALE" }] },
+  { title: "The only letter is about mattresses", body: "The family asks about the meals again and hears the same answer. Nobody writes it to them.", quotes: [{ entry: "E64", quote: "We are unable to pay for replacement of two mattresses" }, { entry: "E70", quote: "Same answer as before" }] },
+  { title: "Lacuna lists the gap", body: "A model reads the file and must quote the line. Code finds no letter for the meals, so they go on the worklist.", quotes: [{ entry: "E12", quote: "Told PH meals with family are normal cost, not on ALE" }] },
+  { title: "A supervisor decides", body: "Pay after all, correct the claim, ask counsel or approve a letter. Each decision goes on the record. This prototype sends nothing.", quotes: [{ entry: "E12", quote: "Told PH meals with family are normal cost, not on ALE" }] },
+];
+
+const WHO = [
+  ["The model", "reads the file and copies the exact words. No quote, no row."],
+  ["Code", "matches each no to a letter, counts the days and picks the list."],
+  ["The supervisor", "makes every decision. Nothing is approved without a person."],
+];
+
+const button = "group/go inline-flex h-11 w-fit items-center gap-2 rounded-lg px-5 text-[15px] font-medium outline-none transition-transform duration-200 ease-out active:scale-[0.98] focus-visible:ring-3";
+const arrow = "size-4 transition-transform duration-200 ease-out group-hover/go:translate-x-1";
+
+export default function Landing() {
+  const runs = savedRuns;
+  const meals = runs.find((r) => r.claimId === "C-0412")!.items.find((i) => i.id === "meals")!;
+  const slips = runs.flatMap((r) => {
+    const item = r.items.find((i) => i.tray === "needs_letter" && noOf(i));
+    const claim = seedClaims.find((c) => c.id === r.claimId);
+    return item && claim ? [{ href: `/claims/${claim.id}?item=${encodeURIComponent(item.id)}`, quote: noOf(item)!, item: item.name, claim: claim.title, days: item.days }] : [];
+  });
+  const entries = exampleClaim.entries.filter((e) => SHOWN.includes(e.id)).map((e) => ({ id: e.id, when: day.format(new Date(e.date)), kind: e.kind, text: e.text }));
+  const { noletter, plain } = summary.methods;
+
+  return (
+    <>
+      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:m-2 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground">Skip to content</a>
+      <div className="grain relative isolate flex min-h-svh flex-col overflow-hidden bg-ink text-white">
+        <div aria-hidden className="absolute inset-0 -z-10">
+          <Image src={fire} alt="" priority sizes="100vw" className="drift size-full object-cover object-[55%_35%]" />
+          <div className="absolute inset-0 bg-[linear-gradient(to_top,rgb(23_24_28/0.94)_4%,rgb(23_24_28/0.55)_42%,transparent_72%),linear-gradient(to_bottom,rgb(23_24_28/0.6),transparent_22%)]" />
+        </div>
+        <header className="flex items-center justify-between gap-4 px-5 py-5 md:px-10">
+          <Link href="/" className="group/logo flex items-center gap-2.5 rounded-md font-serif text-2xl font-medium outline-none focus-visible:ring-3 focus-visible:ring-white/60">
+            <Image src={seal} alt="" unoptimized className="size-10 transition-transform duration-300 ease-out group-hover/logo:-rotate-12" />
+            Lacuna
+          </Link>
+          <nav aria-label="Main" className="flex items-center gap-6 text-[15px] font-medium">
+            <a href="#claim" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60 sm:block">One claim</a>
+            <a href="#test" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60 sm:block">The test</a>
+            <Link href="/worklist" className={cn(button, "h-10 bg-white px-4 text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
+          </nav>
+        </header>
+        <div id="main" className="mt-auto flex items-end justify-between gap-12 px-5 pt-40 pb-12 md:px-10 md:pb-16">
+          <div className="rise max-w-3xl">
+            <h1 className="font-serif text-5xl leading-[1.02] font-medium tracking-[-0.02em] text-balance md:text-7xl xl:text-[5.5rem]">Some refusals never get a letter</h1>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-pretty text-white/90">Lacuna reads a property claim file, finds each request that was refused with no letter, and shows a supervisor the exact words.</p>
+            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
+              <a href="#claim" className="group/down inline-flex h-11 items-center gap-2 rounded-md text-[15px] font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60">See one claim <ArrowDown aria-hidden className="size-4 transition-transform duration-200 ease-out group-hover/down:translate-y-1" /></a>
+            </div>
+          </div>
+          <div className="mr-10 mb-2 hidden shrink-0 xl:block"><RefusalSlips slips={slips} /></div>
+        </div>
+      </div>
+
+      <main>
+        <section className="relative isolate px-5 py-28 md:px-10 md:py-44">
+          <div aria-hidden className="page-wash absolute inset-x-0 top-0 -z-10 h-80" />
+          <div className="mx-auto max-w-5xl">
+            <p className="font-serif text-4xl leading-[1.25] font-medium text-pretty md:text-6xl md:leading-[1.2]">
+              An adjuster says no on the phone, types a note, and the <span className="sr-only">letter</span>
+              <span aria-hidden className="gap-in mx-1 inline-block h-[0.95em] w-[2.7em] translate-y-[0.16em] rounded-md border-2 border-dashed border-stamp" /> never goes out.
+            </p>
+            <div className="mt-14 grid gap-8 text-[17px] leading-relaxed text-muted-foreground md:grid-cols-2 md:gap-16">
+              <p className="text-pretty">A <em className="font-serif text-lg text-foreground">lacuna</em> is a gap in a manuscript where words are missing. A letter check cannot find one, because it starts from the letters that somebody wrote.</p>
+              <p className="text-pretty">California requires each denial in writing. An exam of one insurer, adopted in May 2026, alleged 24 instances of this failure in 220 sampled files. The company agreed with 20. <a href={EXAM} className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">Read the exam</a></p>
+            </div>
+          </div>
+        </section>
+
+        <section id="claim" aria-label="One claim, from the call to the decision" className="overflow-x-clip frame px-5 py-16 md:px-10 lg:py-0">
+          <div className="mx-auto max-w-7xl"><ClaimStory entries={entries} steps={STEPS} gap={{ item: meals.name, happened: meals.whatHappened, days: meals.days! }} /></div>
+        </section>
+
+        <section className="grain relative isolate overflow-hidden bg-ink text-white">
+          <Painting src={writer} />
+          <div className="relative px-5 pt-[26rem] pb-20 sm:pt-[34rem] md:px-10 lg:flex lg:min-h-[46rem] lg:w-1/2 lg:flex-col lg:justify-center lg:py-28">
+            <h2 className="max-w-lg font-serif text-4xl leading-[1.08] font-medium text-balance md:text-6xl">The model reads. A person answers.</h2>
+            <dl className="mt-10 max-w-lg divide-y divide-white/20 border-y border-white/20">
+              {WHO.map(([who, what]) => (
+                <div key={who} className="grid gap-1 py-4 sm:grid-cols-[9rem_minmax(0,1fr)]">
+                  <dt className="font-semibold">{who}</dt>
+                  <dd className="leading-relaxed text-white/85">{what}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+
+        <section id="test" className="px-5 py-28 md:px-10 md:py-40">
+          <div className="mx-auto max-w-6xl">
+            <h2 className="max-w-3xl font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">It has gaps too, and we count them</h2>
+            <p className="mt-6 max-w-2xl text-[17px] leading-relaxed text-pretty text-muted-foreground">We hid {noletter.n} refusals in {summary.claims.length} synthetic claims that were not used to write the prompts. Each stroke is one refusal. Each gap is one that was missed.</p>
+            <div className="mt-14 space-y-12">
+              <Strokes name="Lacuna" found={noletter.found} n={noletter.n} claims={summary.claims.map((c) => ({ id: c.claimId, n: c.labels, found: c.noletter.found }))} />
+              <Strokes name="One plain prompt" found={plain.found} n={plain.n} claims={summary.claims.map((c) => ({ id: c.claimId, n: c.labels, found: c.plain.found }))} />
+            </div>
+            <p className="mt-14 max-w-2xl text-[17px] leading-relaxed text-pretty">This test shows no real difference between the two, and the plain prompt costs less. So the prompt is not the product. The letter check, the approval and the record are. <Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the full test</Link></p>
+          </div>
+        </section>
+      </main>
+
+      <footer className="grain relative isolate overflow-hidden bg-ink px-5 pt-24 pb-10 text-white md:px-10">
+        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 md:flex-row md:items-end">
+          <p className="max-w-2xl font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">Find the letters nobody wrote</p>
+          <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
+        </div>
+        <div className="mx-auto mt-20 max-w-6xl space-y-1 border-t border-white/20 pt-6 text-sm leading-relaxed text-white/75">
+          <p>A prototype. Every claim here is synthetic, and nothing here is legal advice.</p>
+          <p>Paintings, both public domain: J. M. W. Turner, The Burning of the Houses of Lords and Commons, 1835. Gerard ter Borch, Curiosity, about 1660.</p>
+        </div>
+      </footer>
+    </>
+  );
+}
+
+function Painting({ src }: { src: StaticImageData }) {
+  return (
+    <div aria-hidden className="absolute inset-x-0 top-0 -z-10 h-[28rem] mask-b-from-55% sm:h-[36rem] lg:inset-y-0 lg:left-auto lg:h-full lg:w-[58%] lg:mask-b-from-100% lg:mask-l-from-60%">
+      <Image src={src} alt="" sizes="(min-width: 1024px) 58vw, 100vw" className="size-full object-cover object-[50%_30%]" />
+    </div>
+  );
+}
+
+function Strokes({ name, found, n, claims }: { name: string; found: number; n: number; claims: { id: string; n: number; found: number }[] }) {
+  return (
+    <div>
+      <p className="flex items-baseline justify-between gap-4 border-b pb-3"><span className="font-serif text-2xl font-medium">{name}</span><span className="text-[17px] tabular-nums">{found} of {n} found</span></p>
+      <div aria-hidden className="mt-6 flex justify-between">
+        {claims.flatMap((c) => Array.from({ length: c.n }, (_, i) => (
+          <span key={`${c.id}/${i}`} className={cn("stroke-in h-16 w-1 rounded-full md:h-28 md:w-2", i < c.found ? "bg-primary" : "border border-dashed border-amber-ink")} />
+        )))}
+      </div>
+    </div>
+  );
+}
