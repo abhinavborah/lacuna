@@ -1,6 +1,6 @@
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, FileText } from "lucide-react";
 import seal from "@/assets/seal.webp";
 import fire from "@/assets/turner-fire.webp";
 import writer from "@/assets/terborch-writer.webp";
@@ -13,6 +13,7 @@ import { HeroDemo } from "@/features/landing/hero-demo";
 import { renderLetter } from "@/contract";
 import { draftFromRules } from "@/engine/draft";
 import { cn } from "@/lib/utils";
+import { landingFacts } from "@/features/landing/facts";
 
 const EXAM = "https://consumerwatchdog.org/wp-content/uploads/2026/06/250696-State-Farm-General-Insurance-Company-07-31-25-Report.pdf";
 const SHOWN = ["E4", "E12", "E55", "E64", "E70", "E140"];
@@ -59,6 +60,7 @@ export default function Landing() {
   const heroClaim = { ...hero, entries: hero.entries.filter((e) => e.kind === "letter" || heroEntries.has(e.id)) };
   const entries = exampleClaim.entries.filter((e) => SHOWN.includes(e.id)).map((e) => ({ id: e.id, when: day.format(new Date(e.date)), kind: e.kind, text: e.text }));
   const { noletter } = summary.methods;
+  const f = landingFacts(runs, seedClaims.length, summary.claims.length);
 
   return (
     <>
@@ -70,8 +72,8 @@ export default function Landing() {
             Lacuna
           </Link>
           <nav aria-label="Main" className="flex items-center gap-6 text-[15px] font-medium">
-            <a href="#claim" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/60 sm:block">How it works</a>
-            <a href="#rule" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/60 sm:block">Why it matters</a>
+            <a href="#claim" className="hidden min-h-6 rounded-sm py-1 underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/60 sm:block">How it works</a>
+            <a href="#rule" className="hidden min-h-6 rounded-sm py-1 underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/60 sm:block">Why it matters</a>
             <Link href="/worklist" className={cn(button, "h-10 bg-primary px-4 text-primary-foreground")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </nav>
         </header>
@@ -83,6 +85,11 @@ export default function Landing() {
               <Link href="/worklist" className={cn(button, "bg-primary text-primary-foreground")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
               <Link href={`/claims/${hero.id}?item=${HERO_ITEM}`} className="inline-flex h-11 items-center rounded-md text-[15px] font-medium underline underline-offset-4 outline-none hover:decoration-2 focus-visible:ring-3 focus-visible:ring-ring/60">See an example claim</Link>
             </div>
+            <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-1 text-sm text-muted-foreground tabular-nums">
+              <li><strong className="font-medium text-foreground">{f.refusals}</strong> refusals with no letter</li>
+              <li><strong className="font-medium text-foreground">{f.read} of {f.claims}</strong> synthetic claims read</li>
+              <li>longest wait <strong className="font-medium text-foreground">{f.longest} days</strong></li>
+            </ul>
           </div>
           <div className="grain relative isolate overflow-hidden rounded-2xl p-3 md:p-6">
             <Image src={fire} alt="" priority sizes="(min-width: 1280px) 84rem, 100vw" className="drift absolute inset-0 -z-10 size-full object-cover object-[55%_35%]" />
@@ -92,13 +99,15 @@ export default function Landing() {
       </div>
 
       <main>
-        <section className="relative isolate px-5 py-20 md:px-10 md:py-28">
+        <section className="relative isolate overflow-x-clip px-5 py-20 md:px-10 md:py-28">
           <div aria-hidden className="page-wash absolute inset-x-0 top-0 -z-10 h-80" />
           <div className="page-w">
-            <p className="font-serif text-4xl leading-[1.25] font-medium text-pretty md:text-6xl md:leading-[1.2]">
+            <div className="ruled font-serif text-4xl font-medium md:text-6xl">
+            <p className="text-pretty">
               An adjuster says no on the phone, types a note, and the <span className="sr-only">letter</span>
-              <span aria-hidden className="gap-in mx-1 inline-block h-[0.95em] w-[2.7em] translate-y-[0.16em] rounded-md border-2 border-dashed border-stamp" /> never goes out.
+              <span aria-hidden className="gap-in mx-1 inline-block h-[0.95em] w-[2.7em] translate-y-[0.03em] rounded-md border-2 border-dashed border-stamp" /> never goes out.
             </p>
+            </div>
             <div className="mt-14 grid gap-8 text-[17px] leading-relaxed text-muted-foreground md:grid-cols-2 md:gap-16">
               <p className="text-pretty">A <em className="font-serif text-lg text-foreground">lacuna</em> is a gap in a manuscript where words are missing. A letter check cannot find one, because it starts from the letters that somebody wrote.</p>
               <p className="text-pretty">California requires each denial in writing, with the reasons and the policy words behind them. A no on the phone leaves the family with nothing to check.</p>
@@ -113,8 +122,8 @@ export default function Landing() {
         <section className="grain relative isolate overflow-hidden bg-ink text-white">
           <Painting src={writer} />
           <div className="relative px-5 pt-[26rem] pb-20 sm:pt-[34rem] md:px-10 lg:flex lg:min-h-[46rem] lg:flex-col lg:justify-center lg:py-28">
-            <div className="page-w w-full"><div className="lg:w-5/12">
-            <h2 className="max-w-lg font-serif text-4xl leading-[1.08] font-medium text-balance md:text-6xl"><span className="block">The model reads.</span> <span className="block">A person answers.</span></h2>
+            <div className="page-w w-full"><div className="lg:w-1/2">
+            <h2 className="max-w-xl font-serif text-4xl leading-[1.08] font-medium text-balance md:text-5xl xl:text-6xl"><span className="block">The model reads.</span> <span className="block">A person answers.</span></h2>
             <dl className="mt-10 max-w-lg divide-y divide-white/20 border-y border-white/20">
               {WHO.map(([who, what]) => (
                 <div key={who} className="grid gap-1 py-4 sm:grid-cols-[9rem_minmax(0,1fr)]">
@@ -131,7 +140,13 @@ export default function Landing() {
           <div className="page-w">
             <div className="grid gap-x-16 gap-y-6 lg:grid-cols-2 lg:items-end">
               <h2 className="font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">A missing letter is a fault that examiners count</h2>
-              <p className="max-w-xl text-[17px] leading-relaxed text-pretty text-muted-foreground">California read 220 claim files of one home insurer. <a href={EXAM} className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">The report</a>, adopted in May 2026, alleges these faults.</p>
+              <div className="flex max-w-xl flex-col gap-5 xl:flex-row xl:items-center">
+                <p className="text-[17px] leading-relaxed text-pretty text-muted-foreground">California read 220 claim files of one home insurer. The report, adopted in May 2026, alleges these faults.</p>
+                <a href={EXAM} className="group/doc flex shrink-0 items-start gap-3 rounded-lg border bg-card px-4 py-3 shadow-sm outline-none transition-shadow duration-200 hover:shadow-md focus-visible:ring-3 focus-visible:ring-ring/50 sm:w-64 xl:w-60">
+                  <FileText aria-hidden className="mt-0.5 size-5 shrink-0 text-muted-foreground" />
+                  <span className="text-sm leading-snug"><span className="block font-medium text-foreground">State Farm General Insurance Company report</span><span className="block text-muted-foreground">Adopted May 2026</span><span className="mt-1 inline-block text-link underline underline-offset-4">Read the report (PDF)</span></span>
+                </a>
+              </div>
             </div>
             <dl className="mt-14 border-t">
               {FAULTS.map(([count, fault, answer]) => (
@@ -158,7 +173,8 @@ export default function Landing() {
             <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </div>
         </div>
-        <div className="mt-20 flex flex-col justify-between gap-x-12 gap-y-4 border-t border-white/20 pt-6 text-sm leading-relaxed text-white/75 md:flex-row">
+        <p className="mt-20 text-sm text-white/75 tabular-nums">Model {f.model}. First test: {f.testClaims} claims. Last run {f.lastRun}.</p>
+        <div className="mt-4 flex flex-col justify-between gap-x-12 gap-y-4 border-t border-white/20 pt-6 text-sm leading-relaxed text-white/75 md:flex-row">
           <p>Prototype. All claims are synthetic. Not legal advice.</p>
           <nav aria-label="Footer" className="flex shrink-0 gap-6">
             {[["/worklist", "Worklist"], ["/record", "Record"], ["/tests", "Test results"]].map(([to, label]) => <Link key={to} href={to} className="rounded-sm underline-offset-4 outline-none hover:text-white hover:underline focus-visible:ring-3 focus-visible:ring-white/60">{label}</Link>)}
