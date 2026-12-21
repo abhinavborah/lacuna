@@ -22,3 +22,6 @@ On set 1 the plain prompt won (345 against 316 ready letters of 432, p = 0.033).
 
 ## Report
 The result is published as it is. If v2 does not win, the pack keeps the plain prompt as the reader.
+
+## Recorded before the first run
+- Lacuna v2 engine: commit 9044d3d (merge of engv2), 2026-12-22 about 05:15.
