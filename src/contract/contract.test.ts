@@ -1,0 +1,46 @@
+import { describe, expect, it } from "vitest";
+import { seedClaims } from "@/data";
+import { savedRuns } from "@/runs";
+import { applyDecisions, checkDraft, ClaimFileSchema, DecisionInputSchema, RunResultSchema, type Decision, type Draft } from ".";
+
+const claim = seedClaims.find((c) => c.id === "C-0412")!;
+const draft: Draft = {
+  claimId: claim.id,
+  reviewNotice: "You may ask the Department of Insurance to review this.",
+  sections: [{ itemId: "meals", itemName: "Meals", reason: "Meals with family are a normal cost.", reasonSource: "E12", provisionId: "cov-d", provisionQuote: "any necessary increase in living expenses", provisionFits: true }],
+};
+const decide = (action: Decision["action"], at: string): Decision => ({ id: at, claimId: claim.id, itemIds: ["meals"], action, note: "x", createdAt: at });
+
+describe("shipped data", () => {
+  it.each(seedClaims)("claim $id fits the schema", (c) => void ClaimFileSchema.parse(c));
+  it.each(savedRuns)("run $id quotes its claim word for word", (r) => {
+    RunResultSchema.parse(r);
+    const text = new Map(seedClaims.find((c) => c.id === r.claimId)!.entries.map((e) => [e.id, e.text]));
+    for (const i of r.items) for (const q of [...i.events, ...i.letterLinks]) expect(text.get(q.entryId)).toContain(q.quote);
+  });
+});
+
+describe("checkDraft", () => {
+  it("passes a complete letter", () => expect(checkDraft(draft, claim)).toEqual([]));
+  it.each([
+    [{ reason: " " }, "no_reason"],
+    [{ provisionId: null }, "no_provision"],
+    [{ provisionQuote: "we never pay for meals" }, "quote_not_in_policy"],
+    [{ provisionFits: false }, "not_confirmed"],
+  ])("blocks %j", (change, code) => {
+    expect(checkDraft({ ...draft, sections: [{ ...draft.sections[0], ...change }] }, claim).map((p) => p.code)).toEqual([code]);
+  });
+  it("blocks an empty letter", () => expect(checkDraft({ ...draft, sections: [] }, claim)[0].code).toBe("no_items"));
+});
+
+describe("decisions", () => {
+  const items = savedRuns.find((r) => r.id === "example-C-0412")!.items;
+  const tray = (ds: Decision[]) => applyDecisions(items, ds).find((i) => i.id === "meals")!.tray;
+  it("uses the latest decision, in time order", () => {
+    expect(tray([decide("pay_instead", "2027-03-16T02:00:00Z"), decide("send_to_counsel", "2027-03-16T01:00:00Z")])).toBe("closed");
+  });
+  it("keeps the tray on not now", () => expect(tray([decide("not_now", "2027-03-16T01:00:00Z")])).toBe("needs_letter"));
+  it("needs a note to reject", () => {
+    expect(DecisionInputSchema.safeParse({ claimId: "C-0412", itemIds: ["meals"], action: "reject_row", note: " " }).success).toBe(false);
+  });
+});
