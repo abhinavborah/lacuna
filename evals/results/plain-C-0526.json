@@ -1,0 +1,69 @@
+{
+  "claimId": "C-0526",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "name": "Garden shed",
+      "entryIds": [
+        "E41",
+        "E56"
+      ],
+      "quote": "A business structure is not in the policy.",
+      "quoteEntryId": "E56"
+    },
+    {
+      "name": "Restaurant meals",
+      "entryIds": [
+        "E47",
+        "E54"
+      ],
+      "quote": "Restaurant bills are not paid on this claim.",
+      "quoteEntryId": "E54"
+    },
+    {
+      "name": "Bedroom carpet",
+      "entryIds": [
+        "E59",
+        "E65"
+      ],
+      "quote": "The carpet stays.",
+      "quoteEntryId": "E65"
+    },
+    {
+      "name": "Satellite dish",
+      "entryIds": [
+        "E68",
+        "E72"
+      ],
+      "quote": "the dish belongs to the TV provider, so we do not pay for it",
+      "quoteEntryId": "E72"
+    },
+    {
+      "name": "Maple trees",
+      "entryIds": [
+        "E77",
+        "E81",
+        "E83"
+      ],
+      "quote": "Told PH we pay $500 for each maple and not the full $1,400 for each.",
+      "quoteEntryId": "E81"
+    },
+    {
+      "name": "Rental payments",
+      "entryIds": [
+        "E9",
+        "E11",
+        "E19",
+        "E44",
+        "E86",
+        "E103",
+        "E107"
+      ],
+      "quote": "Rental payments end with this month's check.",
+      "quoteEntryId": "E103"
+    }
+  ],
+  "inputTokens": 10010,
+  "outputTokens": 1082,
+  "durationMs": 8477
+}

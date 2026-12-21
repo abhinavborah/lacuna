@@ -1,0 +1,229 @@
+{
+  "id": "d0d02810-7f57-4b59-9716-0c07b81eb815",
+  "claimId": "C-0388",
+  "mode": "cli",
+  "model": "claude-sonnet-5-5",
+  "startedAt": "2026-12-21T15:42:45.573Z",
+  "finishedAt": "2026-12-21T15:42:58.573Z",
+  "items": [
+    {
+      "id": "hall-carpet",
+      "name": "Hall carpet",
+      "tray": "needs_letter",
+      "whatHappened": "Part paid, 6 Apr",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E21",
+          "date": "2026-04-02",
+          "quote": "Please replace all of the hall carpet, about 38 square yards"
+        },
+        {
+          "kind": "part_payment",
+          "entryId": "E24",
+          "date": "2026-04-06",
+          "quote": "we will replace only the strip by the bath door, not the full hall"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 48,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Carpet was dried in place and passed the moisture check",
+        "entryId": "E24"
+      }
+    },
+    {
+      "id": "kitchen-repaint",
+      "name": "Kitchen repaint",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 5 May",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E43",
+          "date": "2026-05-02",
+          "quote": "PH asks us to repaint all 4 walls of the kitchen, not only the wet wall."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E46",
+          "date": "2026-05-05",
+          "quote": "The other three walls are not part of this claim."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 18,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "The other three walls are not part of this claim.",
+        "entryId": "E46"
+      }
+    },
+    {
+      "id": "mold-test",
+      "name": "Mold test",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 24 Apr",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E39",
+          "date": "2026-04-24",
+          "quote": "asks for a mold test"
+        },
+        {
+          "kind": "pending",
+          "entryId": "E39",
+          "date": "2026-04-24",
+          "quote": "Will ask my supervisor if the policy allows it and call back."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 26,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "plumber-invoice",
+      "name": "Plumber invoice",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L1, 30 Mar",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E8",
+          "date": "2026-03-20",
+          "quote": "Lantern Plumbing invoice: new braided supply line and toilet valve, labor and parts $212"
+        },
+        {
+          "kind": "request",
+          "entryId": "E10",
+          "date": "2026-03-21",
+          "quote": "PH asks if we will pay the Lantern Plumbing invoice for the new supply line and valve, $212"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E17",
+          "date": "2026-03-30",
+          "quote": "We cannot pay the plumber invoice of $212 for the new supply line and valve"
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L1",
+          "entryId": "E17",
+          "quote": "We cannot pay the plumber invoice of $212 for the new supply line and valve.",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": 212,
+      "amountPaid": null,
+      "amountOpen": 212,
+      "days": 61,
+      "flags": [],
+      "repeatCount": 2,
+      "reason": {
+        "text": "Section I, Sudden Water Discharge says we do not cover the cost to repair or replace the system or appliance from which the water escaped.",
+        "entryId": "E17"
+      }
+    },
+    {
+      "id": "hotel",
+      "name": "Hotel",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 26 Mar",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E4",
+          "date": "2026-03-12",
+          "quote": "Can you pay for a hotel for the first 5 nights?"
+        },
+        {
+          "kind": "payment",
+          "entryId": "E13",
+          "date": "2026-03-26",
+          "quote": "Hotel, 5 nights, paid under ALE."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "sofa-replacement",
+      "name": "Sofa replacement",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 18 Apr",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E27",
+          "date": "2026-04-09",
+          "quote": "Please pay to replace it. It is $890 at the store."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E29",
+          "date": "2026-04-10",
+          "quote": "We are not replacing it now"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E29",
+          "date": "2026-04-10",
+          "quote": "We are not replacing it now."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E35",
+          "date": "2026-04-18",
+          "quote": "Sofa replacement paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "the sofa looks like a cleaning job",
+        "entryId": "E29"
+      }
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "entries": 52,
+    "windows": 2,
+    "modelCalls": 3,
+    "droppedQuotes": 0,
+    "inputTokens": 15264,
+    "outputTokens": 1945,
+    "costUsd": 0.049978,
+    "durationMs": 13000
+  }
+}

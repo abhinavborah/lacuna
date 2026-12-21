@@ -1,0 +1,65 @@
+{
+  "claimId": "C-0541",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "name": "Hotel stay",
+      "entryIds": [
+        "E8",
+        "E9"
+      ],
+      "quote": "A stay out of fear is not covered.",
+      "quoteEntryId": "E9"
+    },
+    {
+      "name": "Laptop",
+      "entryIds": [
+        "E11",
+        "E13",
+        "E14"
+      ],
+      "quote": "Told PH we pay $500 only.",
+      "quoteEntryId": "E13"
+    },
+    {
+      "name": "Stolen cash",
+      "entryIds": [
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "quote": "Told PH $600 of the $800 is over the limit.",
+      "quoteEntryId": "E17"
+    },
+    {
+      "name": "Window pane",
+      "entryIds": [
+        "E20",
+        "E21"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E21"
+    },
+    {
+      "name": "Night security patrol",
+      "entryIds": [
+        "E26",
+        "E27"
+      ],
+      "quote": "Told PH a patrol is not something we do.",
+      "quoteEntryId": "E27"
+    },
+    {
+      "name": "New safe",
+      "entryIds": [
+        "E42",
+        "E44"
+      ],
+      "quote": "A new safe is an upgrade and not a replacement of anything stolen.",
+      "quoteEntryId": "E44"
+    }
+  ],
+  "inputTokens": 6469,
+  "outputTokens": 827,
+  "durationMs": 6692
+}

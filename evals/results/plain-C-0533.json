@@ -1,0 +1,87 @@
+{
+  "claimId": "C-0533",
+  "model": "claude-sonnet-5-5",
+  "items": [
+    {
+      "name": "North wall siding",
+      "entryIds": [
+        "E4",
+        "E17",
+        "E39",
+        "E74",
+        "E94",
+        "E95"
+      ],
+      "quote": "Paying the 2 panels only.",
+      "quoteEntryId": "E94"
+    },
+    {
+      "name": "Shed roof",
+      "entryIds": [
+        "E20",
+        "E23"
+      ],
+      "quote": "Nothing to pay.",
+      "quoteEntryId": "E23"
+    },
+    {
+      "name": "Family SUV dents",
+      "entryIds": [
+        "E31",
+        "E33"
+      ],
+      "quote": "vehicles are not on this policy",
+      "quoteEntryId": "E33"
+    },
+    {
+      "name": "Trampoline",
+      "entryIds": [
+        "E56",
+        "E59"
+      ],
+      "quote": "we do not cover the trampoline",
+      "quoteEntryId": "E59"
+    },
+    {
+      "name": "Deck boards",
+      "entryIds": [
+        "E62",
+        "E64",
+        "E81"
+      ],
+      "quote": "The hail did not cause the pitting.",
+      "quoteEntryId": "E81"
+    },
+    {
+      "name": "Porch swing",
+      "entryIds": [
+        "E68",
+        "E70"
+      ],
+      "quote": "a new porch swing is not something we do",
+      "quoteEntryId": "E70"
+    },
+    {
+      "name": "Hall ceiling stain",
+      "entryIds": [
+        "E1",
+        "E88",
+        "E91"
+      ],
+      "quote": "We are not paying for the paint.",
+      "quoteEntryId": "E91"
+    },
+    {
+      "name": "Window AC unit",
+      "entryIds": [
+        "E112",
+        "E116"
+      ],
+      "quote": "Told PH we are not paying for it.",
+      "quoteEntryId": "E116"
+    }
+  ],
+  "inputTokens": 10190,
+  "outputTokens": 1112,
+  "durationMs": 8755
+}

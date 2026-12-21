@@ -1,0 +1,579 @@
+{
+  "id": "6436936a-658c-46c7-a694-1f6478e190a9",
+  "claimId": "C-0502",
+  "mode": "cli",
+  "model": "claude-sonnet-5-5",
+  "startedAt": "2026-12-21T15:42:58.574Z",
+  "finishedAt": "2026-12-21T15:43:20.434Z",
+  "items": [
+    {
+      "id": "den-flooring",
+      "name": "Den flooring",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 2 Dec",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E12",
+          "date": "2026-08-26",
+          "quote": "will you also replace the engineered wood in the den?"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E118",
+          "date": "2026-12-02",
+          "quote": "Den floor is outside the scope."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 156,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Moisture meter clean on three visits and no loss to the boards",
+        "entryId": "E118"
+      }
+    },
+    {
+      "id": "duct-cleaning",
+      "name": "Duct cleaning",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 18 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E37",
+          "date": "2026-09-14",
+          "quote": "PH asks if we will pay to clean the heating ducts, $520."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E39",
+          "date": "2026-09-18",
+          "quote": "Duct cleaning is not something we do after a water loss at the floor level."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 137,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Duct cleaning is not something we do after a water loss at the floor level.",
+        "entryId": "E39"
+      }
+    },
+    {
+      "id": "dog-boarding",
+      "name": "Dog boarding",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 23 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E43",
+          "date": "2026-09-20",
+          "quote": "Please pay the kennel."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E46",
+          "date": "2026-09-23",
+          "quote": "Boarding the dog is not part of ALE under this policy."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 131,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Boarding the dog is not part of ALE under this policy.",
+        "entryId": "E46"
+      }
+    },
+    {
+      "id": "furniture-storage",
+      "name": "Furniture storage",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 30 Oct",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E50",
+          "date": "2026-09-27",
+          "quote": "Can you cover it?"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E86",
+          "date": "2026-10-30",
+          "quote": "Supervisor says no on the storage unit."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 124,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "electric-bill",
+      "name": "Electric bill",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by email, 9 Oct",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E58",
+          "date": "2026-10-03",
+          "quote": "Can you reimburse the extra, about $210?"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E65",
+          "date": "2026-10-09",
+          "quote": "We are not able to add it to the claim"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 118,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "hall-bath-tile",
+      "name": "Hall bath tile",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 2 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E61",
+          "date": "2026-10-05",
+          "quote": "asks if the cracked tile in the hall bath will be replaced"
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E89",
+          "date": "2026-11-02",
+          "quote": "We are not paying for the tile."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 116,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "The crack is old, there is a patch of grout over it.",
+        "entryId": "E89"
+      }
+    },
+    {
+      "id": "closet-door",
+      "name": "Closet door",
+      "tray": "needs_letter",
+      "whatHappened": "Refused by phone, 8 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E72",
+          "date": "2026-10-14",
+          "quote": "A new closet door in the hall, $300"
+        },
+        {
+          "kind": "request",
+          "entryId": "E96",
+          "date": "2026-11-08",
+          "quote": "PH asks about the closet door."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E96",
+          "date": "2026-11-08",
+          "quote": "We are not paying for it."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 107,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 2,
+      "reason": {
+        "text": "the door swelled from damp in the hall and is not part of the leak damage",
+        "entryId": "E96"
+      }
+    },
+    {
+      "id": "lower-cabinets",
+      "name": "Lower cabinets",
+      "tray": "needs_letter",
+      "whatHappened": "Refused in a note, 14 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E81",
+          "date": "2026-10-25",
+          "quote": "Please pay to replace all the lower cabinets, $5,900."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E103",
+          "date": "2026-11-14",
+          "quote": "No to replacing every lower cabinet."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 96,
+      "flags": [
+        "may_be_late",
+        "ask_counsel"
+      ],
+      "repeatCount": 1,
+      "reason": {
+        "text": "only one run is swollen at the bottom",
+        "entryId": "E103"
+      }
+    },
+    {
+      "id": "attic-insulation",
+      "name": "Attic insulation",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 10 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E99",
+          "date": "2026-11-10",
+          "quote": "PH says the attic insulation over the kitchen looks wet and asks if it counts."
+        },
+        {
+          "kind": "pending",
+          "entryId": "E99",
+          "date": "2026-11-10",
+          "quote": "Will look at the photos and call back."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 80,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "renewal-price",
+      "name": "Renewal price",
+      "tray": "cannot_tell",
+      "whatHappened": "No answer after 25 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E111",
+          "date": "2026-11-25",
+          "quote": "Will this claim change my renewal price?"
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 65,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "granite-counters",
+      "name": "Granite counters",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L1, 1 Oct",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E34",
+          "date": "2026-09-10",
+          "quote": "Please pay to replace the counters."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E55",
+          "date": "2026-10-01",
+          "quote": "We cannot pay $4,100 to replace the granite counters."
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L1",
+          "entryId": "E55",
+          "quote": "We cannot pay $4,100 to replace the granite counters.",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 141,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Section I, Wear and Tear says we do not pay for wear, tear, age or damage that was there before the loss.",
+        "entryId": "E55"
+      }
+    },
+    {
+      "id": "baseboards",
+      "name": "Baseboards",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L3, 5 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E72",
+          "date": "2026-10-14",
+          "quote": "new baseboards in the hall and den, $640"
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L3",
+          "entryId": "E93",
+          "quote": "We cannot pay $640 for new baseboards or $720 to paint the hall.",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 107,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Section I, Matching says we do not pay to replace undamaged surfaces only to make them match.",
+        "entryId": "E93"
+      }
+    },
+    {
+      "id": "hall-paint",
+      "name": "Hall paint",
+      "tray": "letter_sent",
+      "whatHappened": "Refused in letter L3, 5 Nov",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E72",
+          "date": "2026-10-14",
+          "quote": "Paint for the hall, $720"
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L3",
+          "entryId": "E93",
+          "quote": "We cannot pay $640 for new baseboards or $720 to paint the hall.",
+          "namesReason": true
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": 107,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": {
+        "text": "Section I, Matching says we do not pay to replace undamaged surfaces only to make them match.",
+        "entryId": "E93"
+      }
+    },
+    {
+      "id": "hotel",
+      "name": "Hotel",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 10 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E5",
+          "date": "2026-08-16",
+          "quote": "Please tell me if a hotel is covered while the work is done."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E30",
+          "date": "2026-09-10",
+          "quote": "ALE, hotel 16 Aug to 9 Sep, paid."
+        }
+      ],
+      "letterLinks": [
+        {
+          "letterId": "L2",
+          "entryId": "E68",
+          "quote": "A payment has been made for the hotel.",
+          "namesReason": false
+        }
+      ],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "leak-detection",
+      "name": "Leak detection",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 20 Oct",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E16",
+          "date": "2026-08-29",
+          "quote": "acoustic and gas tracing under the slab, $385"
+        },
+        {
+          "kind": "request",
+          "entryId": "E18",
+          "date": "2026-08-30",
+          "quote": "PH asks us to pay the leak detection invoice, $385."
+        },
+        {
+          "kind": "refusal",
+          "entryId": "E21",
+          "date": "2026-09-02",
+          "quote": "Told PH we do not pay it."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E75",
+          "date": "2026-10-20",
+          "quote": "Reversing my answer: paying the $385."
+        },
+        {
+          "kind": "payment",
+          "entryId": "E77",
+          "date": "2026-10-21",
+          "quote": "Leak detection invoice paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": 385,
+      "amountPaid": 385,
+      "amountOpen": 0,
+      "days": null,
+      "flags": [],
+      "repeatCount": 2,
+      "reason": {
+        "text": "Detection fee is the cost of finding the leak.",
+        "entryId": "E21"
+      }
+    },
+    {
+      "id": "freezer-food",
+      "name": "Freezer food",
+      "tray": "closed",
+      "whatHappened": "Withdrawn, 8 Sept",
+      "events": [
+        {
+          "kind": "request",
+          "entryId": "E25",
+          "date": "2026-09-05",
+          "quote": "We threw out about $260 of food from the freezer when the power was off for the drying. Can this be added?"
+        },
+        {
+          "kind": "withdrawal",
+          "entryId": "E27",
+          "date": "2026-09-08",
+          "quote": "Please forget the freezer food."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    },
+    {
+      "id": "drying",
+      "name": "Drying",
+      "tray": "closed",
+      "whatHappened": "Paid in full, 18 Dec",
+      "events": [
+        {
+          "kind": "payment",
+          "entryId": "E122",
+          "date": "2026-12-18",
+          "quote": "Kitchen floor, cabinet toe kick and drying, paid."
+        }
+      ],
+      "letterLinks": [],
+      "amountAsked": null,
+      "amountPaid": null,
+      "amountOpen": null,
+      "days": null,
+      "flags": [],
+      "repeatCount": 1,
+      "reason": null
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "entries": 138,
+    "windows": 6,
+    "modelCalls": 7,
+    "droppedQuotes": 0,
+    "inputTokens": 36813,
+    "outputTokens": 5277,
+    "costUsd": 0.126396,
+    "durationMs": 21860
+  }
+}
