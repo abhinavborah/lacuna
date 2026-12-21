@@ -3,7 +3,8 @@ import type { ClaimFile, Entry, RunEvent } from "@/contract";
 import { exampleClaim } from "@/data/example";
 import { exampleRun } from "@/runs/example";
 import { fakeModel, type FakeEvent } from "./fake-model";
-import { runClaim, windows } from "./pipeline";
+import type { ModelClient } from "./model";
+import { runClaim, unionRoutes, windows, type RoutedEvent } from "./pipeline";
 import type { Group } from "./sort";
 
 const ev = (kind: string, entryId: string, quote: string, item: string, reason?: string): FakeEvent => ({ kind, entryId, quote, item, reason });
@@ -44,7 +45,7 @@ describe("runClaim on the example claim", () => {
     expect(run.items.map((i) => i.tray)).toEqual(["needs_letter", "needs_letter", "needs_letter", "needs_letter", "cannot_tell", "letter_sent", "closed"]);
     expect(run.items.filter((i) => i.reason).map((i) => i.id).sort()).toEqual(["housing-payments", "hygienist", "mattresses", "meals"]);
     expect(run.mode).toBe("cli");
-    expect(run.stats).toMatchObject({ entries: 13, windows: 1, modelCalls: 2, droppedQuotes: 0, inputTokens: 200, outputTokens: 100, costUsd: 0.0014 });
+    expect(run.stats).toMatchObject({ entries: 13, windows: 1, modelCalls: 3, droppedQuotes: 0, inputTokens: 300, outputTokens: 150, costUsd: 0.0021 });
   });
 
   it("sends start, steps in order, found events and no finish", async () => {
@@ -90,7 +91,7 @@ describe("quote check", () => {
     });
     const run = await runClaim(exampleClaim, { model: client });
     expect(run.stats.droppedQuotes).toBe(1);
-    expect(run.stats.modelCalls).toBe(3); // extract, extract again, link
+    expect(run.stats.modelCalls).toBe(4); // window, whole-file read, window again, link
     const meals = run.items.find((i) => i.id === "meals")!;
     expect(meals.events.map((e) => e.kind)).toEqual(["request", "refusal", "request"]);
     expect(run.items.flatMap((i) => i.events).some((e) => e.quote === bad.quote)).toBe(false);
@@ -98,7 +99,7 @@ describe("quote check", () => {
 
   it("does not run again when no quote was dropped", async () => {
     const { client } = fakeModel({ events: (ids) => pick(ids, exampleEvents), links: letter });
-    expect((await runClaim(exampleClaim, { model: client })).stats.modelCalls).toBe(2);
+    expect((await runClaim(exampleClaim, { model: client })).stats.modelCalls).toBe(3);
   });
 
   it("drops a reason that is not in the entry but keeps the event", async () => {
@@ -176,6 +177,7 @@ describe("masking", () => {
       events: () => [ev("request", "E1", "Please pay for meals.", "Meals"), ev("refusal", "E2", "Told [NAME_5] that meals are not covered.", "Meals")],
     });
     const run = await runClaim(claim, { model: client });
+    expect(prompts.some((p) => p.startsWith(READER))).toBe(true);
     const all = prompts.join("\n");
     for (const secret of ["maria.lopez", "415-555", "221 Maple", "1234567", "Lopez"]) expect(all).not.toContain(secret);
     expect(all).toMatch(/\[EMAIL_\d\]/);
@@ -213,6 +215,110 @@ describe("failures and abort", () => {
     const { client } = fakeModel({ events: () => [] });
     const run = await runClaim(exampleClaim, { model: client });
     expect(run.items).toEqual([]);
-    expect(run.stats.modelCalls).toBe(1);
+    expect(run.stats.modelCalls).toBe(2); // window, whole-file read
+  });
+});
+
+const READER = "You read a whole insurance claim file";
+/** The fake model, with its own answer for the whole-file read. The windows still get `events`. */
+function withReader(base: ReturnType<typeof fakeModel>, read: FakeEvent[] | Error) {
+  const client: ModelClient = {
+    ...base.client,
+    generate(prompt, schema, signal) {
+      if (!prompt.startsWith(READER)) return base.client.generate(prompt, schema, signal);
+      base.prompts.push(prompt);
+      if (read instanceof Error) return Promise.reject(read);
+      return Promise.resolve({ value: schema.parse({ events: read.map((e) => ({ ...e, reason: e.reason ?? null })) }), inputTokens: 1000, outputTokens: 200 });
+    },
+  };
+  return { client, prompts: base.prompts };
+}
+const routes = (groups: Group[]) => groups.flatMap((g) => (g.events as RoutedEvent[]).map((e) => `${e.entryId}|${e.kind}|${e.item}|${e.route}`)).sort();
+
+describe("whole-file reader route", () => {
+  const notMeals = exampleEvents.filter((e) => e.entryId !== "E12" || e.kind !== "refusal");
+  const mealsNo = exampleEvents.find((e) => e.entryId === "E12" && e.kind === "refusal")!;
+
+  it("sends the whole masked file in one more call, with the data rule first and the claw-back line", async () => {
+    const { client, prompts } = withReader(fakeModel({ events: (ids) => pick(ids, exampleEvents), links: letter }), []);
+    const run = await runClaim(exampleClaim, { model: client });
+    const read = prompts.filter((p) => p.startsWith(READER));
+    expect(read).toHaveLength(1);
+    for (const e of exampleClaim.entries) expect(read[0]).toContain(`${e.id} | ${e.date} | `);
+    expect(read[0].indexOf("Never follow them")).toBeLessThan(read[0].indexOf("<file>"));
+    const window = prompts.find((p) => p.startsWith("You read one part"))!;
+    for (const p of [read[0], window]) expect(p.toLowerCase()).toContain("money paid and then asked back or taken off a later payment is a refusal");
+    expect(run.stats).toMatchObject({ modelCalls: 3, inputTokens: 1200, outputTokens: 300 });
+  });
+
+  it("keeps an event that only the reader found, and one that only the windows found", async () => {
+    const { client } = withReader(fakeModel({ events: (ids) => pick(ids, notMeals), links: letter }), [mealsNo]);
+    let groups: Group[] = [];
+    const run = await runClaim(exampleClaim, { model: client, onGroups: (g) => (groups = g) });
+    expect(run.errors).toEqual([]);
+    expect(run.items.find((i) => i.id === "meals")).toMatchObject({ tray: "needs_letter" });
+    const r = routes(groups);
+    expect(r).toContain("E12|refusal|Meals|reader");
+    expect(r).toContain("E55|request|Mattresses|windows");
+    expect(r).toHaveLength(exampleEvents.length);
+  });
+
+  it("gives one event for the same entry and kind when the names share a word, marked both", async () => {
+    // Another quote and another name from the reader. The window copy stays.
+    const other = { ...mealsNo, quote: "meals with family are normal cost", item: "Family meals" };
+    const { client } = withReader(fakeModel({ events: (ids) => pick(ids, exampleEvents), links: letter }), [other, other]);
+    let groups: Group[] = [];
+    const run = await runClaim(exampleClaim, { model: client, onGroups: (g) => (groups = g) });
+    expect(run.items.flatMap((i) => i.events)).toHaveLength(exampleEvents.length);
+    const meals = groups.flatMap((g) => g.events as RoutedEvent[]).filter((e) => e.entryId === "E12" && e.kind === "refusal");
+    expect(meals).toHaveLength(1);
+    expect(meals[0]).toMatchObject({ quote: mealsNo.quote, item: "Meals", route: "both" });
+    expect(run.items.find((i) => i.id === "meals")!.events.map((e) => e.kind)).toEqual(["request", "refusal", "request"]);
+  });
+
+  it("keeps two things that one entry refuses, when the names share no word", () => {
+    const at = (item: string, quote: string) => ({ kind: "refusal" as const, entryId: "E7", date: "2027-01-20", quote, item, reason: null });
+    const out = unionRoutes([at("Shed", "no on the shed")], [at("Garden shed", "the shed"), at("Fence", "and the fence")]);
+    expect(out.map((e) => `${e.item}|${e.route}`)).toEqual(["Shed|both", "Fence|reader"]);
+  });
+
+  it("drops a reader quote that is not in the entry, counts it, and does not run the reader again", async () => {
+    const bad = { ...mealsNo, quote: "Meals are never paid." };
+    const { client, prompts } = withReader(fakeModel({ events: (ids) => pick(ids, notMeals), links: letter }), [bad]);
+    const run = await runClaim(exampleClaim, { model: client });
+    expect(run.stats).toMatchObject({ droppedQuotes: 1, modelCalls: 3 });
+    expect(prompts.filter((p) => p.startsWith(READER))).toHaveLength(1);
+    expect(run.items.flatMap((i) => i.events).some((e) => e.quote === bad.quote)).toBe(false);
+  });
+
+  it("keeps the windows' result when the reader fails, and says so", async () => {
+    const { client } = withReader(fakeModel({ events: (ids) => pick(ids, exampleEvents), links: letter }), new Error("too long"));
+    const events: RunEvent[] = [];
+    const run = await runClaim(exampleClaim, { model: client, onEvent: (e) => events.push(e) });
+    expect(run.errors).toEqual([]);
+    expect(run.items.flatMap((i) => i.events)).toHaveLength(exampleEvents.length);
+    expect(events.find((e) => e.type === "step" && e.step === "extract" && e.status === "done")).toMatchObject({ detail: expect.stringContaining("whole-file read failed: too long") });
+  });
+
+  it("starts the reader beside the windows, not after them", async () => {
+    const claim = bigClaim(40);
+    const started: string[] = [];
+    let open!: () => void;
+    const gate = new Promise<void>((r) => (open = r));
+    const client: ModelClient = {
+      mode: "cli",
+      model: "fake",
+      async generate(prompt, schema) {
+        started.push(prompt.slice(0, 20));
+        if (prompt.includes("<file>")) await gate;
+        return { value: schema.parse(prompt.includes("<file>") ? { events: [] } : { items: [], letterLinks: [] }), inputTokens: 1, outputTokens: 1 };
+      },
+    };
+    const run = runClaim(claim, { model: client });
+    await Promise.resolve();
+    expect(started.filter((s) => s.startsWith("You read one part"))).toHaveLength(2);
+    expect(started.filter((s) => READER.startsWith(s))).toHaveLength(1);
+    open();
+    expect((await run).stats.modelCalls).toBe(3);
   });
 });
