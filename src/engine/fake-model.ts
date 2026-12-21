@@ -21,11 +21,11 @@ export function fakeModel(opts: { events: (ids: string[], call: number) => FakeE
         const ids = [...prompt.matchAll(/^(E\d+) \| /gm)].map((m) => m[1]);
         out = { events: opts.events(ids, extractCalls++).map((e) => ({ ...e, reason: e.reason ?? null })) };
       } else if (prompt.includes("<events>")) {
-        const rows = [...prompt.matchAll(/^(\d+) \| (E\d+) \| [\d-]+ \| \w+ \| (.*?) \| "/gm)].map((m) => ({ n: Number(m[1]), label: m[3] }));
+        const rows = [...prompt.matchAll(/^(E[\d.]+) \| [\d-]+ \| \w+ \| (.*?) \| "/gm)].map((m) => ({ ref: m[1], label: m[2] }));
         const labels = [...new Set(rows.map((r) => r.label))].filter((l) => !opts.leaveOut?.includes(l));
         out = {
-          items: labels.map((name) => ({ name, events: rows.filter((r) => r.label === name).map((r) => r.n) })),
-          letterLinks: (opts.links ?? []).map((l) => ({ item: labels.indexOf(l.item) + 1, entryId: l.entryId, quote: l.quote, reason: l.reason ?? null })),
+          items: labels.map((name) => ({ name, events: rows.filter((r) => r.label === name).map((r) => r.ref) })),
+          letterLinks: (opts.links ?? []).map((l) => ({ item: l.item, entryId: l.entryId, quote: l.quote, reason: l.reason ?? null })),
         };
       } else out = { picks: [] };
       const t = opts.tokens === undefined ? [100, 50] : opts.tokens;
