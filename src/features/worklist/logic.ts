@@ -4,7 +4,7 @@ import { FLAG_LABEL, TRAYS, formatMoney, type Item, type Tray } from "@/contract
 export type Row = { item: Item; claim: ClaimRecord["file"] };
 export type Filters = { q: string; status: string; state: string };
 
-export const PAGE_SIZE = 25;
+export const PAGE_SIZE = 6;
 
 export function rowsOf(claims: ClaimRecord[], tray: Tray): Row[] {
   return claims.flatMap((c) => c.items.filter((i) => i.tray === tray).map((item) => ({ item, claim: c.file })));
