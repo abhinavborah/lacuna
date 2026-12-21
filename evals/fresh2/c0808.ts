@@ -8,7 +8,7 @@ const provisions = [
   { id: "limit-firearms", section: "Section I, Special limits 1.f", title: "Firearms", text: "We pay no more than $2,500 in all for theft of firearms and related equipment." },
   { id: "proof", section: "Section I, Condition 2.d", title: "Records of loss", text: "You must show us the damaged property or give us records, such as receipts, photos or bank statements, that support the amount claimed." },
   { id: "excl-rented", section: "Section I, Property not covered 6", title: "Property of tenants", text: "We do not cover property of others in a part of the residence premises rented to others." },
-  { id: "excl-motor", section: "Section I, Property not covered 3", title: "Motor vehicles", text: "We do not cover motorized land vehicles, including e-bikes and golf carts, except those used only to service the residence premises." },
+  { id: "excl-motor", section: "Section I, Property not covered 3", title: "Motor vehicles", text: "We do not cover motorized land vehicles, such as golf carts and e-bikes, except those used only to service the residence premises." },
 ];
 
 const P = [
@@ -35,7 +35,7 @@ const P = [
   phMail(0, "sa1", "2025-08-25", "Western saddle from the tack room, $2,100.", 2100),
   adjMail(0, "eb2", "2025-08-26", "About the e-bike: it runs on a motor, and the motor vehicle carve-out in your policy sweeps it in. It lands outside what this claim pays."),
   phMail(0, "ht1", "2025-08-28", "Hand tools from the garage wall, about $1,300.", 1300),
-  letter(0, "L1", "2025-09-01", "L1", "Dear policyholder, this letter answers three items from your list of August 20. Tenant's TV: the TV belongs to your tenant and was in the casita you rent out. Your policy says: \"We do not cover property of others in a part of the residence premises rented to others.\" Golf cart: you told us you use the cart at the golf club. Your policy says: \"We do not cover motorized land vehicles, including e-bikes and golf carts, except those used only to service the residence premises.\" Rifle collection: your policy says: \"We pay no more than $2,500 in all for theft of firearms and related equipment.\" We will pay $2,500 for the rifles and will not pay the other $3,500. We will not pay the TV or the golf cart."),
+  letter(0, "L1", "2025-09-01", "L1", "Dear policyholder, this letter answers three items from your list of August 20. Tenant's TV: the TV belongs to your tenant and was in the casita you rent out. Your policy says: \"We do not cover property of others in a part of the residence premises rented to others.\" Golf cart: you told us you use the cart at the golf club. Your policy says: \"We do not cover motorized land vehicles, such as golf carts\", unless they are \"used only to service the residence premises\". Your cart is not. Rifle collection: your policy says: \"We pay no more than $2,500 in all for theft of firearms and related equipment.\" We will pay $2,500 for the rifles and will not pay the other $3,500. We will not pay the TV or the golf cart."),
   pay(0, "rf2", "2025-09-02", "Payment to PH: rifle collection, $2,500 limit.", 2500),
   call(0, "sc1", "2025-09-03", "Called PH on the security cameras. Not paying them. PH has no receipts, no photos and no bank record, said they were paid in cash at a swap meet."),
   note(0, "rc1", "2025-09-05", "Records $3,000 out. Tenant found the LP crates in the casita closet on 8/20 and gave them back to PH."),
@@ -44,8 +44,8 @@ const P = [
   note(0, "cm5", "2025-09-11", "Taking back the camera payment. Asking PH for the $3,600."),
   letter(0, "L2", "2025-09-12", "L2", "Dear policyholder, we received your claim for the saddle and the BBQ smoker. We will let you know our decision after we finish our review."),
   note(0, "ts2", "2025-09-15", "The telescope sits outside the settlement figure we're building."),
-  note(0, "pt2", "2025-09-17", "Framed sunset canvas above the mantel: PH's spouse took it to the framer in June. Framer still has it."),
-  note(0, "dk2", "2025-09-19", "Percussion kit stored by the cars: it belongs to PH's son, 26, who lives in another city and is not part of the household."),
+  note(0, "pt2", "2025-09-17", "Framed sunset canvas above the mantel: PH's spouse took it to the framer in June. Framer still has it. Not stolen, no payment."),
+  note(0, "dk2", "2025-09-19", "Percussion kit stored by the cars: it belongs to PH's son, 26, who lives in another city and is not part of the household. Not covered."),
   pay(0, "pd2", "2025-09-22", "Payment to Saguaro Glass: patio door, $2,300.", 2300),
   phMail(0, "sv3", "2025-09-24", "Found the flatware in an old photo, and the appraisal from 2019. Both attached."),
   note(0, "sv4", "2025-09-26", "Appraisal and photo check out. Paying the flatware, $1,900."),

@@ -76,6 +76,12 @@ for (const f of fresh) describe(f.claim.id, () => {
     for (const x of p) expect(x.text).not.toMatch(/\bsue\b|\bsuit\b|legal action|within \d|no later than/i);
   });
 
+  it("quotes provisions word for word in every letter", () => {
+    const texts = claim.policy.provisions.map((p) => p.text);
+    for (const e of claim.entries.filter((x) => x.kind === "letter"))
+      for (const [, q] of e.text.matchAll(/"([^"]+)"/g)) expect(texts.some((t) => t.includes(q)), `${e.letterId}: ${q}`).toBe(true);
+  });
+
   it("has a letter key for each needs_letter item and no other", () => {
     expect(Object.keys(keys).sort()).toEqual(need.map((i) => i.id).sort());
     const real = new Set(claim.policy.provisions.map((p) => p.id));
@@ -116,6 +122,14 @@ for (const f of fresh) describe(f.claim.id, () => {
         expect(Math.max(...keys[it.id].amounts.map((a) => a ?? 0)), it.id).toBeGreaterThan(paid.reduce((a, b) => a + b, 0));
       }
     }
+  });
+
+  it("names no needs_letter item in a letter outside its keys", () => {
+    const letters = claim.entries.filter((e) => e.kind === "letter");
+    for (const it of need)
+      for (const l of letters.filter((x) => !it.entryIds.includes(x.id)))
+        for (const word of [it.name, ...it.aliases]) expect(l.text.toLowerCase().includes(word.toLowerCase()), `${it.id} ${word} in ${l.letterId}`).toBe(false);
+    for (const t of traps.filter((x) => x.tray === "letter_sent")) expect(t.entryIds.some((e) => byId.get(e)!.kind === "letter"), t.id).toBe(true);
   });
 
   it("keeps item names and aliases out of the noise", () => {

@@ -39,7 +39,7 @@ const P = [
   phMail(0, "br1", "2025-12-15", "Bike rack on the car port bent. $95.", 95),
   invoice(0, "wn1", "2025-12-16", "Larch Carpentry: two upstairs windows, supply and install, $1,960.", 1960),
   letter(0, "L2", "2025-12-17", "L2", "Dear policyholder, we received your requests for the heat pump and the satellite dish. We are still reviewing them and will write again when we have an answer."),
-  note(0, "cr2", "2025-12-18", "Copper weathervane off the barn cupola turned up in the neighbor's field, intact. PH has it back. Nothing to replace."),
+  note(0, "cr2", "2025-12-18", "Copper weathervane off the barn cupola turned up in the neighbor's field, intact. PH has it back. Nothing to replace, not paying the $680."),
   phMail(0, "mb3", "2025-12-19", "Here is a photo my neighbor took the day before the storm. The mailbox post is straight."),
   note(0, "hs2", "2025-12-20", "The heron statue is staying off my worksheet."),
   letter(0, "L3", "2025-12-22", "L3", "Dear policyholder, we will not pay for the hot tub cover. The cover's foam core was waterlogged and the straps that held it down had rotted, so the wind lifted it. Your policy says: \"We do not pay for loss caused by rot, decay, insects or vermin.\""),

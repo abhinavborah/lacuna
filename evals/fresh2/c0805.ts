@@ -42,7 +42,7 @@ const P = [
   phMail(0, "sw1", "2026-03-13", "My sewing machine has soot inside. $540.", 540),
   phMail(0, "sp1", "2026-03-16", "Solar panels on the roof over the kitchen, installer quote to replace is $11,400.", 11400),
   letter(0, "L2", "2026-03-18", "L2", "Dear policyholder, we have your requests for the dining room chandelier and the wedding dress cleaning. We need more time to review them and will write to you again."),
-  note(0, "bf2", "2026-03-20", "Walnut sideboard by the dining table: veneer lifting from old water rings. Fire never reached that wall and the piece cleaned up fine."),
+  note(0, "bf2", "2026-03-20", "Walnut sideboard by the dining table: veneer lifting from old water rings. Fire never reached that wall and the piece cleaned up fine. Not paying the refinish."),
   note(0, "rh2", "2026-03-23", "Vent hood over the cooktop: leaving it out of the rebuild number."),
   pay(0, "ck2", "2026-03-25", "Payment to Sunward Restoration: kitchen cabinets, $15,200.", 15200),
   phMail(0, "dh3", "2026-03-27", "Washed the dishes three times. They are still grey and the glaze is crazed. Photos attached."),
