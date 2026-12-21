@@ -4,16 +4,16 @@ import fire from "@/assets/turner-fire.webp";
 import { InkShader } from "@/components/ink-shader";
 import { FLAG_LABEL, TRAYS, TRAY_LABEL, formatMoney, type Item, type Tray } from "@/contract";
 import type { ClaimRecord } from "@/db/queries";
-import { ArrowRight, ChevronLeft, ChevronRight, Search } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUp, ArrowUpDown, ChevronLeft, ChevronRight, Search } from "lucide-react";
 import { SelectBox } from "@/components/select-box";
 import { buttonVariants } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
 import { ExportButton } from "./export-button";
 import { RefusalSlips } from "./refusal-slips";
-import { PAGE_SIZE, filterRows, rowsOf, sortRows, summarize, toCsv, trayCounts } from "./logic";
+import { PAGE_SIZE, filterRows, rowsOf, sortRows, sortRowsBy, type SortColumn, summarize, toCsv, trayCounts } from "./logic";
 
-export type Params = { view?: string; tab?: string; q?: string; status?: string; state?: string; page?: string };
+export type Params = { view?: string; tab?: string; q?: string; status?: string; state?: string; sort?: string; page?: string };
 
 const field = "h-8 rounded-lg border border-input bg-card shadow-xs px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
 
@@ -95,12 +95,12 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
   const tray: Tray = TRAYS.find((t) => t === p.tab) ?? "needs_letter";
   const counts = trayCounts(claims);
   const q = p.q ?? "", status = p.status ?? "", state = p.state ?? "";
-  const all = sortRows(filterRows(rowsOf(claims, tray), { q, status, state }));
+  const all = sortRowsBy(filterRows(rowsOf(claims, tray), { q, status, state }), p.sort);
   const pages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
   const page = Math.min(Math.max(1, Number(p.page) || 1), pages);
   const rows = all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   const states = [...new Set(claims.map((c) => c.file.state))].sort();
-  const base: Params = { tab: tray === "needs_letter" ? undefined : tray, q, status, state };
+  const base: Params = { tab: tray === "needs_letter" ? undefined : tray, q, status, state, sort: p.sort };
 
   return (
     <section aria-label="Items" className="space-y-4">
@@ -117,6 +117,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
 
       <form method="get" action="/" role="search" className="flex flex-wrap items-center gap-2 px-4 md:px-8">
         {base.tab && <input type="hidden" name="tab" value={base.tab} />}
+        {p.sort && <input type="hidden" name="sort" value={p.sort} />}
         <div className="relative w-full sm:w-64">
           <Search aria-hidden className="pointer-events-none absolute top-2 left-2.5 size-4 text-muted-foreground" />
           <input type="search" name="q" defaultValue={q} aria-label="Search items and claims" placeholder="Search items and claims" className={cn(field, "w-full pl-8")} />
@@ -132,7 +133,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
           {states.map((s) => <option key={s} value={s}>{s}</option>)}
         </SelectBox>
         <button type="submit" className="sr-only">Search</button>
-        {(q || status || state) && <Link href={href({}, { tab: base.tab })} className={buttonVariants({ variant: "ghost" })}>Clear</Link>}
+        {(q || status || state) && <Link href={href({}, { tab: base.tab, sort: p.sort })} className={buttonVariants({ variant: "ghost" })}>Clear</Link>}
         <div className="ml-auto"><ExportButton csv={toCsv(all)} disabled={all.length === 0} /></div>
       </form>
 
@@ -144,10 +145,10 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead className="pl-4">Item</TableHead>
+                  <SortHead column="item" base={base} className="pl-4">Item</SortHead>
                   <TableHead>In the file</TableHead>
-                  <TableHead className="hidden text-right md:table-cell">Open amount</TableHead>
-                  <TableHead className="pr-4 text-right">Days open</TableHead>
+                  <SortHead column="amount" base={base} className="hidden text-right md:table-cell">Open amount</SortHead>
+                  <SortHead column="days" base={base} className="pr-4 text-right">Days open</SortHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -189,6 +190,22 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
         </>
       )}
     </section>
+  );
+}
+
+/** First click: A to Z, or the largest number first. Second click: the other way. Third click: the default order. */
+function SortHead({ column, base, className, children }: { column: SortColumn; base: Params; className?: string; children: React.ReactNode }) {
+  const steps = column === "item" ? [column, `-${column}`] : [`-${column}`, column];
+  const at = steps.indexOf(base.sort ?? "");
+  const now = at < 0 ? undefined : steps[at].startsWith("-") ? "descending" : "ascending";
+  const Icon = now === "ascending" ? ArrowUp : now === "descending" ? ArrowDown : ArrowUpDown;
+  return (
+    <TableHead aria-sort={now} className={className}>
+      <Link href={href(base, { sort: steps[at + 1] })} scroll={false} className={cn("-mx-1.5 inline-flex items-center gap-1 rounded-md px-1.5 py-1 outline-none transition-colors hover:bg-muted hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50", now && "text-foreground")}>
+        {children}
+        <Icon aria-hidden className={cn("size-3.5", !now && "opacity-50")} />
+      </Link>
+    </TableHead>
   );
 }
 
