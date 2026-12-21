@@ -67,12 +67,12 @@ export function Compare({ rows, first, wrap = false }: { rows: Row[]; first: str
 /** The headline block: title, one sentence, the key numbers. The tour points at it. */
 export function Headline({ title, verdict, children }: { title: string; verdict: string; children: ReactNode }) {
   return (
-    <div data-tour="tests-result" className="flex flex-col gap-4">
+    <div data-tour="tests-result" className="flex flex-col gap-4 xl:sticky xl:top-6">
       <div className="flex flex-col gap-1">
         <h2 className="font-serif text-xl font-medium md:text-2xl">{title}</h2>
         <p className="max-w-prose text-base">{verdict}</p>
       </div>
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">{children}</div>
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4 xl:grid-cols-2">{children}</div>
     </div>
   );
 }

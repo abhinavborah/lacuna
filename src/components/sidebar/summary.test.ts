@@ -18,9 +18,4 @@ describe("summarizeSide", () => {
     expect(s.decisions).toBe(3);
     expect(s.claims.map((c) => c.needsLetter)).toEqual([2, null, 0]);
   });
-  it("takes the newest run", () => {
-    const s = summarizeSide([rec("A", [], 0, "2026-05-01T00:00:00Z"), rec("B", [], 0, "2026-06-01T00:00:00Z")]);
-    expect(s.lastRun?.model).toBe("m-B");
-    expect(summarizeSide([rec("A", null)]).lastRun).toBeNull();
-  });
 });

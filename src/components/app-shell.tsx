@@ -30,7 +30,7 @@ export function AppShell({ side, children }: { side: SideSummary; children: Reac
             <ClaimsNav side={side} />
           </SidebarContent>
           <SidebarFooter>
-            <SideFooter side={side} onTour={() => setTour(true)} />
+            <SideFooter onTour={() => setTour(true)} />
           </SidebarFooter>
           <SidebarRail />
         </Sidebar>
@@ -39,7 +39,8 @@ export function AppShell({ side, children }: { side: SideSummary; children: Reac
             <SidebarTrigger data-tour="add" />
             <span className="ml-2 flex items-center gap-2 font-serif text-lg font-medium"><Mark />Lacuna</span>
           </div>
-          {children}
+          {/* One frame for every app page: full width up to 104rem, then centered. */}
+          <div className="mx-auto w-full max-w-[104rem]">{children}</div>
         </SidebarInset>
         <AccessDialog />
         <Tour open={tour} onOpen={setTour} />

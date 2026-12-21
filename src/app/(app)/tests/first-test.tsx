@@ -83,7 +83,7 @@ export function FirstTest() {
   const missed = nl.missed.length + pl.missed.length;
   const wrong = nl.falseRows.length + pl.falseRows.length;
   return (
-    <section aria-label="First test" className="flex min-w-0 flex-col gap-6">
+    <section aria-label="First test" className="flex min-w-0 flex-col gap-6 xl:grid xl:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] xl:items-start xl:gap-10">
       <Headline title={`First test on ${claims.length} held-out claims`} verdict={headline(m.noletter, m.plain, p.p)}>
         <Stat label={`Refusals found, of ${m.noletter.n}`} a={{ text: String(m.noletter.found), win: fa }} b={{ text: String(m.plain.found), win: fb }} />
         <StatOne label="McNemar test" value={`p = ${pValue(p.p)}`} note={`${chanceWords(p.p)} With so few differing items, this test cannot tell the two apart.`} />
@@ -98,7 +98,7 @@ export function FirstTest() {
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="measures">
-          <AccordionTrigger summary="All nine measures, side by side.">All measures</AccordionTrigger>
+          <AccordionTrigger summary={`All ${measures.length} measures, side by side.`}>All measures</AccordionTrigger>
           <AccordionContent>
             <Compare rows={measures} first="Measure" wrap />
           </AccordionContent>
@@ -120,7 +120,7 @@ export function FirstTest() {
             <ul className="m-0 flex list-disc flex-col gap-1.5 px-4 pt-1 pb-4 pl-9 text-sm">
             <li>Both methods used the same model, {summary.model}, through the claude command, on the same masked files.</li>
             <li>The plain prompt reads the whole file in one call. It was told what an unwritten refusal is and was not given the answer key.</li>
-            <li>A refusal counts as found when its item shares an entry id with the key, or has the same name or an alias. One row takes one key item.</li>
+            <li>A refusal counts as found when its item shares an entry id with the key, or has the same name or an alias. Each row can match only one key item.</li>
             <li>The claim files are synthetic. Claude wrote them, separately from the prompts under test. No insurer data was used.</li>
             <li>After the runs, a review found one wrong label, the East fence in C-0526. It is corrected here, and both methods missed it. Four other labels are open to debate.</li>
             <li>The review also found errors in the rules that set the trays. They are fixed in this app. The score is still the one from before the fix, because these claims are no longer new to the rules.</li>

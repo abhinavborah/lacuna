@@ -7,6 +7,7 @@ describe("letter tests", () => {
   it("reads the 12 claim test from the data file", () => {
     expect(first.id).toBe("letters-fresh");
     expect(first.title).toContain("12 new synthetic claims");
+    expect(first.label).toBe("12 new claims");
     expect(sum(first.data.plain.ready)).toBe(345);
     expect(sum(first.data.lacuna.ready)).toBe(316);
   });

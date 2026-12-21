@@ -34,7 +34,7 @@ const LINK = "rounded-sm text-link underline underline-offset-2 outline-none foc
 const WHY: Partial<Record<Action, string>> = { send_to_counsel: "Question for counsel", reject_row: "Reason for rejecting the row" };
 const EFFECT: Partial<Record<Action, string>> = {
   pay_instead: "The item closes without a refusal letter.",
-  reject_row: "The row is not a refusal.",
+  reject_row: "The row moves to Rejected, because it is not a refusal.",
   send_to_counsel: "The item leaves the list and moves to counsel.",
   send_to_fraud: "The item moves to the fraud team.",
   correct_claim: "The row stays until the file shows no refusal or a letter is sent.",
@@ -73,7 +73,7 @@ function ItemView({ claim, seen, item, decisions, onOpenEntry, onWrite }: { clai
   const reason = item.reason && !item.events.some((e) => e.entryId === item.reason!.entryId) ? item.reason : null;
   const past = decisions.filter((d) => d.itemIds.includes(item.id)).reverse();
   return (
-    <div className="grid xl:min-h-[calc(100vh-11rem)] xl:grid-cols-[minmax(0,1fr)_19rem]">
+    <div className="grid xl:grid-cols-[minmax(0,1fr)_19rem]">
     <div className="flex min-w-0 flex-col gap-7 p-5 md:p-7">
       <div>
         <h2 className="font-serif text-3xl leading-tight font-medium">{item.name}</h2>

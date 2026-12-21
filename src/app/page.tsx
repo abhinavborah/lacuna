@@ -14,6 +14,7 @@ import { renderLetter } from "@/contract";
 import { draftFromRules } from "@/engine/draft";
 import { cn } from "@/lib/utils";
 import { landingFacts } from "@/features/landing/facts";
+import { letterTests, sum } from "./(app)/tests/letter-tests";
 
 const EXAM = "https://consumerwatchdog.org/wp-content/uploads/2026/06/250696-State-Farm-General-Insurance-Company-07-31-25-Report.pdf";
 const SHOWN = ["E4", "E12", "E55", "E64", "E70", "E140"];
@@ -30,9 +31,9 @@ const STEPS: Step[] = [
 
 // Counts: findings 3, 7 and 14 of the exam report. The report calls them alleged violations.
 const FAULTS = [
-  ["24", "No written refusal with the reasons", "looks for each no that has no letter, and shows the words and the entry."],
-  ["29", "No notice, or a wrong one, of the time limit to sue", "asks for the last day. The letter stays locked until a person fills it in."],
-  ["11", "No word about the right to a state review", "puts the state's address and phone number in the letter, or keeps it locked."],
+  ["24", "No written refusal with the reasons", "Lacuna finds each no that has no letter, and shows its words and its entry."],
+  ["29", "No notice, or a wrong one, of the time limit to sue", "Lacuna asks for the last day. The letter stays locked until a person fills it in."],
+  ["11", "No word about the right to a state review", "Lacuna puts the state's address and phone number in the letter, or keeps the letter locked."],
 ];
 
 const WHO = [
@@ -41,7 +42,7 @@ const WHO = [
   ["The supervisor", "makes every decision. Nothing is approved without a person."],
 ];
 
-const button = "group/go inline-flex h-11 w-fit items-center gap-2 rounded-lg px-5 text-[15px] font-medium outline-none transition-transform duration-200 ease-out active:scale-[0.98] focus-visible:ring-3";
+const button = "group/go inline-flex h-11 w-fit items-center gap-2 rounded-lg px-5 text-base font-medium outline-none transition-transform duration-200 ease-out active:scale-[0.98] focus-visible:ring-3";
 const arrow = "size-4 transition-transform duration-200 ease-out group-hover/go:translate-x-1";
 
 export default function Landing() {
@@ -60,6 +61,8 @@ export default function Landing() {
   const heroClaim = { ...hero, entries: hero.entries.filter((e) => e.kind === "letter" || heroEntries.has(e.id)) };
   const entries = exampleClaim.entries.filter((e) => SHOWN.includes(e.id)).map((e) => ({ id: e.id, when: day.format(new Date(e.date)), kind: e.kind, text: e.text }));
   const f = landingFacts(runs, seedClaims.length, summary.claims.length);
+  const test = letterTests().find((t) => t.id === "letters-fresh")!;
+  const testClaims = Object.keys(test.data.paired.readyByClaim.lacuna).length;
 
   return (
     <>
@@ -70,19 +73,19 @@ export default function Landing() {
             <Image src={seal} alt="" unoptimized className="size-10 transition-transform duration-300 ease-out group-hover/logo:-rotate-12" />
             Lacuna
           </Link>
-          <nav aria-label="Main" className="flex items-center gap-6 text-[15px] font-medium">
+          <nav aria-label="Main" className="flex items-center gap-6 text-base font-medium">
             <a href="#claim" className="hidden min-h-6 rounded-sm py-1 underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/60 sm:block">How it works</a>
             <a href="#rule" className="hidden min-h-6 rounded-sm py-1 underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/60 sm:block">Why it matters</a>
             <Link href="/worklist" className={cn(button, "h-10 bg-primary px-4 text-primary-foreground")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </nav>
         </header>
         <div id="main" className="page-w">
-          <div className="rise flex flex-col items-center pt-8 pb-9 text-center md:pt-9 md:pb-10">
+          <div className="rise flex flex-col items-center pt-4 pb-6 text-center md:pt-6 md:pb-6">
             <h1 className="max-w-4xl font-serif text-[2.75rem] leading-[1.05] font-medium tracking-[-0.02em] text-balance md:text-6xl xl:text-7xl">Find the <PenMark>missing</PenMark> denial letters in insurance claims</h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-balance text-foreground/75 md:text-xl md:leading-relaxed">Lacuna reads the claim file, shows refusals to pay that <strong className="font-medium text-foreground">nobody put in writing</strong>, and drafts the letters for you to approve.</p>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
               <Link href="/worklist" className={cn(button, "bg-primary text-primary-foreground")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
-              <Link href={`/claims/${hero.id}?item=${HERO_ITEM}`} className="inline-flex h-11 items-center rounded-md text-[15px] font-medium underline underline-offset-4 outline-none hover:decoration-2 focus-visible:ring-3 focus-visible:ring-ring/60">See an example claim</Link>
+              <Link href={`/claims/${hero.id}?item=${HERO_ITEM}`} className="inline-flex h-11 items-center rounded-md text-base font-medium underline underline-offset-4 outline-none hover:decoration-2 focus-visible:ring-3 focus-visible:ring-ring/60">See an example claim</Link>
             </div>
             <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-1 text-sm text-muted-foreground tabular-nums">
               <li><strong className="font-medium text-foreground">{f.refusals}</strong> refusals with no letter</li>
@@ -98,7 +101,7 @@ export default function Landing() {
       </div>
 
       <main>
-        <section className="relative isolate overflow-x-clip px-5 py-20 md:px-10 md:py-28">
+        <section className="relative isolate overflow-x-clip px-5 py-20 md:px-10 md:pt-24 md:pb-12">
           <div aria-hidden className="page-wash absolute inset-x-0 top-0 -z-10 h-80" />
           <div className="page-w">
             <div className="ruled font-serif text-4xl font-medium md:text-6xl">
@@ -107,14 +110,14 @@ export default function Landing() {
               <span aria-hidden className="gap-in mx-1 inline-block h-[0.95em] w-[2.7em] translate-y-[0.03em] rounded-md border-2 border-dashed border-stamp" /> never goes out.
             </p>
             </div>
-            <div className="mt-14 grid gap-8 text-[17px] leading-relaxed text-muted-foreground md:grid-cols-2 md:gap-16">
+            <div className="mt-14 grid gap-8 text-lg leading-relaxed text-muted-foreground md:grid-cols-2 md:gap-16">
               <p className="text-pretty">A <em className="font-serif text-lg text-foreground">lacuna</em> is a gap in a manuscript where words are missing. A letter check cannot find one, because it starts from the letters that somebody wrote.</p>
               <p className="text-pretty">California requires each denial in writing, with the reasons and the policy words behind them. A no on the phone leaves the family with nothing to check.</p>
             </div>
           </div>
         </section>
 
-        <section id="claim" aria-label="One claim, from the call to the decision" className="overflow-x-clip frame px-5 py-12 md:px-10 lg:py-24">
+        <section id="claim" aria-label="One claim, from the call to the decision" className="overflow-x-clip frame px-5 py-12 md:px-10 lg:pt-12 lg:pb-24">
           <div className="page-w"><ClaimStory entries={entries} steps={STEPS} gap={{ item: meals.name, happened: meals.whatHappened, days: meals.days! }} /></div>
         </section>
 
@@ -137,11 +140,11 @@ export default function Landing() {
 
         <section id="rule" className="px-5 py-20 md:px-10 md:py-28">
           <div className="page-w">
-            <div className="grid gap-x-16 gap-y-6 lg:grid-cols-2 lg:items-end">
+            <div className="flex flex-col gap-6">
               <h2 className="font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">A missing letter is a fault that examiners count</h2>
-              <div className="flex max-w-xl flex-col gap-5 xl:flex-row xl:items-center">
-                <p className="text-[17px] leading-relaxed text-pretty text-muted-foreground">California read 220 claim files of one home insurer. The report, adopted in May 2026, alleges these faults.</p>
-                <a href={EXAM} className="group/doc flex shrink-0 items-start gap-3 rounded-lg border bg-card px-4 py-3 shadow-sm outline-none transition-shadow duration-200 hover:shadow-md focus-visible:ring-3 focus-visible:ring-ring/50 sm:w-64 xl:w-60">
+              <div className="flex max-w-3xl flex-col gap-5 sm:flex-row sm:items-center">
+                <p className="text-lg leading-relaxed text-pretty text-muted-foreground">California read 220 claim files of one home insurer. The report, adopted in May 2026, alleges these faults.</p>
+                <a href={EXAM} className="group/doc flex shrink-0 items-start gap-3 rounded-lg border bg-card px-4 py-3 shadow-sm outline-none transition-shadow duration-200 hover:shadow-md focus-visible:ring-3 focus-visible:ring-ring/50 sm:w-64">
                   <FileText aria-hidden className="mt-0.5 size-5 shrink-0 text-muted-foreground" />
                   <span className="text-sm leading-snug"><span className="block font-medium text-foreground">Market conduct report on State Farm General</span><span className="block text-muted-foreground">Adopted May 2026</span><span className="mt-1 inline-block text-link underline underline-offset-4">Read the report (PDF)</span></span>
                 </a>
@@ -154,11 +157,11 @@ export default function Landing() {
                     <span className="font-serif text-6xl leading-none font-medium text-amber-ink tabular-nums md:text-7xl">{count}<span className="sr-only"> times: </span></span>
                     <span className="font-serif text-2xl leading-snug font-medium text-balance md:text-3xl">{fault}</span>
                   </dt>
-                  <dd className="text-[17px] leading-relaxed text-pretty text-muted-foreground"><span className="font-medium text-foreground">Lacuna</span> {answer}</dd>
+                  <dd className="text-lg leading-relaxed text-pretty text-muted-foreground">{answer}</dd>
                 </div>
               ))}
             </dl>
-            <p className="mt-10 max-w-3xl text-[17px] leading-relaxed text-pretty">In a test on 12 new synthetic claims, one plain prompt gave more letters ready to approve than our multi-step reader: 345 against 316 of 432. Reading is the easy part. Lacuna also checks every refusal against every letter, asks a person to approve, and keeps the record.<Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the first test and the plain prompt next to it</Link></p>
+            <p className="mt-10 max-w-3xl text-lg leading-relaxed text-pretty">In a test on {testClaims} new synthetic claims, one plain prompt gave more letters ready to approve than our multi-step reader: {sum(test.data.plain.ready)} against {sum(test.data.lacuna.ready)} of {test.data.lacuna.itemRuns}. Reading is the easy part. Lacuna also checks every refusal against every letter, asks a person to approve, and keeps the record.{" "}<Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the test and the plain prompt next to it</Link></p>
           </div>
         </section>
       </main>
@@ -168,7 +171,7 @@ export default function Landing() {
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <p className="max-w-3xl font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">Find the letters nobody wrote</p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-            <Link href="/import" className="inline-flex h-11 items-center rounded-md text-[15px] font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60">Add a claim file</Link>
+            <Link href="/import" className="inline-flex h-11 items-center rounded-md text-base font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60">Add a claim file</Link>
             <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </div>
         </div>

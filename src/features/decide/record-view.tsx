@@ -69,11 +69,17 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
         <p className="text-sm text-muted-foreground tabular-nums" aria-live="polite">
           {shown.length} of {rows.length} decisions
         </p>
-        <div className="ml-auto flex gap-2">
-          <a href="/api/record" download data-tour="csv" className={cn(buttonVariants({ variant: "outline" }))}>
-            Download CSV
-          </a>
-          <Button variant="outline" onClick={() => setResetting(true)}>
+        <div className="flex w-full flex-wrap gap-2 sm:ml-auto sm:w-auto">
+          {rows.length === 0 ? (
+            <span aria-disabled="true" data-tour="csv" className={cn(buttonVariants({ variant: "outline" }), "pointer-events-none opacity-50")}>
+              Download CSV
+            </span>
+          ) : (
+            <a href="/api/record" download data-tour="csv" className={cn(buttonVariants({ variant: "outline" }))}>
+              Download CSV
+            </a>
+          )}
+          <Button variant="ghost" className="text-destructive hover:text-destructive sm:ml-4" onClick={() => setResetting(true)}>
             Reset demo data
           </Button>
         </div>
@@ -90,7 +96,7 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
               <Image src={reader} alt="" className="w-52 rounded-lg shadow-(--shadow-sheet)" />
             </EmptyMedia>
             <EmptyTitle>No decisions yet</EmptyTitle>
-            <EmptyDescription>Each time you approve a letter, pay instead, reject a row or send an item on, it shows up here with the time and your note.</EmptyDescription>
+            <EmptyDescription>Each decision shows here with its time and your note. A decision is an approved letter, a payment instead, a rejected row, or an item sent to counsel or fraud.</EmptyDescription>
           </EmptyHeader>
         </Empty>
       ) : shown.length === 0 ? (

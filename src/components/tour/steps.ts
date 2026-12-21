@@ -7,19 +7,19 @@ const TOURS: Record<string, TourStep[]> = {
   worklist: [
     { on: main, title: "The worklist", body: "This page lists each refusal that has no letter. Lacuna found them in the claim files." },
     { on: "[data-tour=rows]", title: "Refusals with no letter", body: "Each row is one refusal. The quote comes from the claim file." },
-    { on: "[data-tour=trays]", title: "When the file is not clear", body: "Cannot tell holds the items that the file does not settle. A person checks those." },
-    { on: "[data-tour=add]", title: "Try another file", body: "Add a claim file here and Lacuna reads it." },
+    { on: "[data-tour=trays]", title: "When the file is not clear", body: "The Cannot tell tray holds the items that the file does not settle. A person checks those." },
+    { on: "[data-tour=add]", title: "Try another file", body: "Add your own claim file here." },
   ],
   claim: [
     { on: main, title: "One claim", body: "This page shows what Lacuna found in one claim file." },
     { on: "[data-tour=items]", title: "The items", body: "Each item is one request that was refused. Pick one to see its trail." },
-    { on: "[data-tour=trail]", title: "What happened, word for word", body: "The request, the refusal and then the letter, or the gap. Click a line to see it in the claim file." },
+    { on: "[data-tour=trail]", title: "What happened, word for word", body: "It shows the request, the refusal, and then the letter or the gap where a letter should be. Click a line to see it in the claim file." },
     { on: "[data-tour=decide]", title: "You decide", body: "Write the letter, pay after all, or send it to counsel. This prototype sends nothing." },
     { on: "[data-tour=file]", title: "The claim file", body: "Open the full file to check any quote against its source." },
   ],
   tests: [
     { title: "Test results", body: "This page compares Lacuna with one plain prompt on synthetic claims. The newest test is first." },
-    { on: "[data-tour=tests-result]", title: "One result", body: "This shows what each side found and missed on the same claims." },
+    { on: "[data-tour=tests-result]", title: "One result", body: "What each method found and missed on the same claims." },
   ],
   record: [
     { on: main, title: "The record", body: "This page lists every decision, with the time and the note." },
@@ -27,7 +27,7 @@ const TOURS: Record<string, TourStep[]> = {
     { on: "[data-tour=csv]", title: "Download", body: "Download the record as a CSV file." },
   ],
   import: [
-    { title: "Add a claim", body: "Paste a claim file or choose a .txt file. Lacuna reads it and adds the refusals it finds to the worklist." },
+    { title: "Add a claim", body: "Paste a claim file or choose a .txt file. After you add it, open the claim and press Read this claim. A refusal with no letter then goes on the worklist." },
   ],
 };
 

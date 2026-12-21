@@ -13,6 +13,7 @@ import { Spinner } from "@/components/ui/spinner";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Textarea } from "@/components/ui/textarea";
 import { MAX_CHARS, MAX_LINES } from "@/engine/parse";
+import { TRAY_LABEL } from "@/contract";
 import { api, ApiError } from "@/lib/api";
 import { cn } from "@/lib/utils";
 import { SAMPLE, checkLines } from "./entries";
@@ -28,6 +29,18 @@ const STATUS_ITEMS = [
 const EXAMPLE = "2027-02-04 | call | policyholder | Pipe burst in the kitchen wall.\n2027-02-06 | payment | system | Hotel paid, $1,120.";
 
 const today = () => new Date().toLocaleDateString("en-CA");
+const SAMPLE_COUNT = SAMPLE.lines.split("\n").length;
+
+function FormatHelp() {
+  return (
+    <>
+      <p>One entry per line, four parts split by <code className="font-mono">|</code>.</p>
+      <p className="font-mono text-xs">date | kind | author | text</p>
+      <p><span className="font-medium">Kind:</span> note, call, email, letter, payment, invoice, system.</p>
+      <p><span className="font-medium">Author:</span> adjuster, policyholder, vendor, system.</p>
+    </>
+  );
+}
 
 type Tab = "paste" | "upload" | "sample";
 
@@ -43,7 +56,7 @@ export function ImportForm() {
   const fileRef = useRef<HTMLInputElement>(null);
   const uid = useId();
 
-  const { count, problems } = useMemo(() => checkLines(text), [text]);
+  const { count, problems, rows } = useMemo(() => checkLines(text), [text]);
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement>) => setForm((f) => ({ ...f, [k]: e.target.value }));
   const runDate = form.runDate || today();
 
@@ -92,12 +105,12 @@ export function ImportForm() {
   }
 
   return (
-    <form onSubmit={submit} noValidate className="mx-auto w-full max-w-3xl px-4 pb-12 md:mx-0 md:px-8">
+    <form onSubmit={submit} noValidate className="grid w-full gap-10 px-4 pb-12 md:px-8 lg:grid-cols-[minmax(0,3fr)_minmax(22rem,2fr)] lg:items-start">
       <FieldGroup className="gap-8">
         <Alert>
           <Info />
           <AlertTitle>Use synthetic text only</AlertTitle>
-          <AlertDescription>Do not paste real customer data. Hiding of names and contacts is partial, and everyone who can open this site can read what you add.</AlertDescription>
+          <AlertDescription className="max-w-prose">Do not paste real customer data. Lacuna hides only some names and contacts, and anyone who can open this site can read what you add.</AlertDescription>
         </Alert>
 
         <FieldSet>
@@ -142,7 +155,7 @@ export function ImportForm() {
               <Input id={`${uid}-run`} type="date" value={runDate} onChange={set("runDate")} aria-describedby={`${uid}-run-help`} />
             </Field>
             <FieldDescription id={`${uid}-run-help`} className="sm:col-span-6">
-              Days are counted up to the last date. It is today unless you change it.
+              Lacuna counts days up to this date. It is today unless you change it.
             </FieldDescription>
           </div>
         </FieldSet>
@@ -151,15 +164,12 @@ export function ImportForm() {
           <div className="flex items-center justify-between gap-2">
             <FieldLegend className="mb-0">Claim file</FieldLegend>
             <Popover>
-              <PopoverTrigger render={<Button type="button" variant="ghost" size="sm" />}>
+              <PopoverTrigger render={<Button type="button" variant="ghost" size="sm" className="lg:hidden" />}>
                 <Info data-icon="inline-start" />
                 Format
               </PopoverTrigger>
               <PopoverContent align="end" className="w-80 gap-2 text-sm">
-                <p>One entry per line, four parts split by <code className="font-mono">|</code>.</p>
-                <p className="font-mono text-xs">date | kind | author | text</p>
-                <p><span className="font-medium">Kind:</span> note, call, email, letter, payment, invoice, system.</p>
-                <p><span className="font-medium">Author:</span> adjuster, policyholder, vendor, system.</p>
+                <FormatHelp />
               </PopoverContent>
             </Popover>
           </div>
@@ -188,11 +198,11 @@ export function ImportForm() {
                 placeholder={EXAMPLE}
               />
               <p id={`${uid}-count`} className="flex flex-wrap justify-between gap-x-4 text-sm text-muted-foreground tabular-nums" aria-live="polite">
-                <span className={cn(count > MAX_LINES && "text-destructive")}>{count} of {MAX_LINES} lines</span>
+                <span className={cn(count > MAX_LINES && "text-destructive")}>{count} of {MAX_LINES} lines{problems.length > 0 && `, ${problems.length} cannot be read`}</span>
                 <span>You can also drop a .txt file here.</span>
               </p>
               {problems.length > 0 && (
-                <FieldError>
+                <FieldError className="lg:hidden">
                   <ul className="grid gap-1">
                     {problems.slice(0, 10).map((p) => <li key={p.line}><span className="tabular-nums">Line {p.line}:</span> {p.message}</li>)}
                     {problems.length > 10 && <li>{problems.length - 10} more lines cannot be read.</li>}
@@ -218,7 +228,7 @@ export function ImportForm() {
             </TabsContent>
 
             <TabsContent value="sample" className="grid gap-3">
-              <p className="text-muted-foreground">A made-up kitchen pipe burst with 12 entries. It also fills in the claim details above.</p>
+              <p className="text-muted-foreground">A synthetic claim: a kitchen pipe burst with {SAMPLE_COUNT} entries. It also fills in the claim details.</p>
               <pre className="overflow-x-auto rounded-lg border bg-muted/50 p-3 font-mono text-xs leading-relaxed">{SAMPLE.lines.split("\n").slice(0, 3).join("\n")}{"\n..."}</pre>
               <div><Button type="button" variant="outline" onClick={useSample}>Use this sample</Button></div>
             </TabsContent>
@@ -229,13 +239,55 @@ export function ImportForm() {
 
         <div className="flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p id={`${uid}-why`} className="text-sm text-muted-foreground" aria-live="polite">
-            {reason ?? "Adding a claim does not start a run. You open the claim next."}
+            {reason ?? "Adding the claim does not read it. The claim page opens next."}
           </p>
           <Button type="submit" size="lg" disabled={busy || !!reason} aria-describedby={`${uid}-why`} className="sm:min-w-40">
             {busy ? <><Spinner data-icon="inline-start" /> Adding the claim</> : "Add the claim"}
           </Button>
         </div>
       </FieldGroup>
+
+      <aside aria-label="Format, preview and next steps" className="flex flex-col gap-4 lg:sticky lg:top-6 lg:max-h-[calc(100svh-3rem)]">
+        <section className="hidden flex-col gap-2 rounded-xl border bg-card p-4 text-sm lg:flex">
+          <h2 className="font-medium">Format</h2>
+          <FormatHelp />
+        </section>
+        <section className="flex min-h-0 flex-col rounded-xl border bg-card">
+          <div className="flex items-baseline justify-between gap-3 border-b px-4 py-3">
+            <h2 className="text-sm font-medium">Preview</h2>
+            <p className="text-xs text-muted-foreground tabular-nums">
+              {count - problems.length} {count - problems.length === 1 ? "entry" : "entries"} read{problems.length > 0 && <span className="text-destructive">, {problems.length} {problems.length === 1 ? "line" : "lines"} to fix</span>}
+            </p>
+          </div>
+          {rows.length === 0 ? (
+            <p className="px-4 py-6 text-sm text-muted-foreground">Each entry shows here as you type, with any line that cannot be read.</p>
+          ) : (
+            <ol className="max-h-96 min-h-0 divide-y overflow-y-auto lg:max-h-none">
+              {rows.slice(0, MAX_LINES).map((r) => (
+                <li key={r.line} className="grid grid-cols-[2rem_minmax(0,1fr)] gap-2 px-4 py-2.5 text-xs">
+                  <span className="text-muted-foreground tabular-nums">{r.line}</span>
+                  {r.problem ? (
+                    <span className="text-destructive">{r.problem}</span>
+                  ) : (
+                    <span className="min-w-0">
+                      <span className="text-muted-foreground tabular-nums">{r.date}, {r.kind}, {r.author}</span>
+                      <span className="line-clamp-2 font-serif text-sm leading-snug">{r.text}</span>
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ol>
+          )}
+        </section>
+        <section className="flex flex-col gap-2 rounded-xl border bg-muted/40 p-4 text-sm">
+          <h2 className="font-medium">After you add the claim</h2>
+          <ol className="flex list-decimal flex-col gap-1.5 pl-4 text-muted-foreground">
+            <li>The claim opens on its own page. Nothing is read yet.</li>
+            <li>Press Read this claim. The model finds each request, each answer and each letter, and shows how they join.</li>
+            <li>A refusal with no letter goes on the worklist, under {TRAY_LABEL.needs_letter}.</li>
+          </ol>
+        </section>
+      </aside>
     </form>
   );
 }
