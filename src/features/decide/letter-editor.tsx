@@ -124,7 +124,7 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
   return (
     <div className="flex flex-col gap-5">
       <div className="flex items-center justify-between gap-2">
-        <h3 className="font-heading text-base font-semibold">Write the letter</h3>
+        <h3 className="text-base font-semibold">Write the letter</h3>
         <Button variant="ghost" size="sm" onClick={() => (dirty ? setLeaving(true) : onClose())}>
           Back
         </Button>
@@ -157,7 +157,7 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
                       ) : (
                         <>
                           From entry{" "}
-                          <button type="button" className="rounded-sm text-primary underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50" onClick={() => onOpenEntry(s.reasonSource!)}>
+                          <button type="button" className="rounded-sm text-link underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50" onClick={() => onOpenEntry(s.reasonSource!)}>
                             {s.reasonSource}
                           </button>
                         </>

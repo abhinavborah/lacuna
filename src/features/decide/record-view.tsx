@@ -108,7 +108,7 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
               <TableRow key={r.id}>
                 <TableCell className="tabular-nums whitespace-nowrap">{formatTime(r.createdAt)}</TableCell>
                 <TableCell>
-                  <Link href={`/claims/${r.claimId}?item=${r.itemIds[0]}`} className="rounded-sm text-primary underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+                  <Link href={`/claims/${r.claimId}?item=${r.itemIds[0]}`} className="rounded-sm text-link underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
                     {r.claimId}
                   </Link>
                 </TableCell>

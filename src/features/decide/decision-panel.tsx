@@ -28,7 +28,7 @@ export type DecisionPanelProps = {
 };
 
 const OTHER: Action[] = ["pay_instead", "correct_claim", "reject_row", "send_to_counsel", "send_to_fraud", "not_now"];
-const LINK = "rounded-sm text-primary underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50";
+const LINK = "rounded-sm text-link underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50";
 const WHY: Partial<Record<Action, string>> = { send_to_counsel: "Question for counsel", reject_row: "Reason for rejecting the row" };
 const EFFECT: Partial<Record<Action, string>> = {
   pay_instead: "The item closes without a refusal letter.",
@@ -55,7 +55,7 @@ export function DecisionPanel({ claim, runId, items, decisions, selectedItemId, 
   if (!item)
     return (
       <div className="p-4 text-sm text-muted-foreground">
-        <h2 className="font-heading text-base font-semibold text-foreground">Choose an item</h2>
+        <h2 className="text-base font-semibold text-foreground">Choose an item</h2>
         <p className="mt-1">Select a row in the list to see what happened and to decide.</p>
       </div>
     );
@@ -69,7 +69,7 @@ function ItemView({ claim, seen, item, decisions, onOpenEntry, onWrite }: { clai
     <div className="flex flex-col gap-5 p-4">
       <div>
         <div className="flex flex-wrap items-center gap-2">
-          <h2 className="font-heading text-lg font-semibold">{item.name}</h2>
+          <h2 className="text-lg font-semibold">{item.name}</h2>
           <TrayBadge tray={item.tray} />
         </div>
         <p className="mt-1 text-sm">{item.whatHappened}</p>

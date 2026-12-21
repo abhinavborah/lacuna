@@ -16,7 +16,7 @@ const cell = "tabular-nums";
 function Rows({ title, rows, empty }: { title: string; rows: { claimId: string; name: string; text: string; note?: string }[]; empty: string }) {
   return (
     <div className="flex flex-col gap-2">
-      <h3 className="font-heading text-base font-semibold">{title}</h3>
+      <h3 className="text-base font-semibold">{title}</h3>
       {rows.length === 0 ? (
         <p className="text-sm text-muted-foreground">{empty}</p>
       ) : (
@@ -24,7 +24,7 @@ function Rows({ title, rows, empty }: { title: string; rows: { claimId: string; 
           {rows.map((r, i) => (
             <li key={i} className="flex flex-col gap-1 p-3 text-sm">
               <span>
-                <Link className="font-medium text-primary underline-offset-2 hover:underline focus-visible:rounded focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none" href={`/claims/${r.claimId}`}>
+                <Link className="font-medium text-link underline-offset-2 hover:underline focus-visible:rounded focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none" href={`/claims/${r.claimId}`}>
                   {r.claimId}
                 </Link>{" "}
                 {r.name}
@@ -58,8 +58,8 @@ export default function Page() {
       </PageHeader>
       <div className="flex w-full min-w-0 max-w-4xl flex-col gap-8 px-4 pb-12 md:px-8">
         <section className="flex min-w-0 flex-col gap-3" aria-labelledby="measures">
-          <h2 id="measures" className="font-heading text-lg font-semibold">Measures</h2>
-          <Table>
+          <h2 id="measures" className="text-lg font-semibold">Measures</h2>
+          <div className="overflow-hidden rounded-lg border bg-card"><Table>
             <TableHeader>
               <TableRow>
                 <TableHead>Measure</TableHead>
@@ -76,15 +76,15 @@ export default function Page() {
                 </TableRow>
               ))}
             </TableBody>
-          </Table>
+          </Table></div>
           <p className="text-sm text-muted-foreground">
             Paired by item: {p.both} found by both, {p.onlyNoletter} only by NoLetter, {p.onlyPlain} only by the plain prompt, {p.neither} by neither. Exact McNemar p value: {pValue(p.p)}. With so few differing items, this test cannot tell the two apart.
           </p>
         </section>
 
         <section className="flex min-w-0 flex-col gap-3" aria-labelledby="claims">
-          <h2 id="claims" className="font-heading text-lg font-semibold">Held-out claims</h2>
-          <Table>
+          <h2 id="claims" className="text-lg font-semibold">Held-out claims</h2>
+          <div className="overflow-hidden rounded-lg border bg-card"><Table>
             <TableHeader>
               <TableRow>
                 <TableHead>Claim</TableHead>
@@ -98,7 +98,7 @@ export default function Page() {
               {claims.map((c) => (
                 <TableRow key={c.claimId}>
                   <TableCell>
-                    <Link className="font-medium text-primary underline-offset-2 hover:underline focus-visible:rounded focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none" href={`/claims/${c.claimId}`}>
+                    <Link className="font-medium text-link underline-offset-2 hover:underline focus-visible:rounded focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none" href={`/claims/${c.claimId}`}>
                       {c.claimId}
                     </Link>
                   </TableCell>
@@ -109,11 +109,11 @@ export default function Page() {
                 </TableRow>
               ))}
             </TableBody>
-          </Table>
+          </Table></div>
         </section>
 
         <section className="flex min-w-0 flex-col gap-4" aria-labelledby="misses">
-          <h2 id="misses" className="font-heading text-lg font-semibold">Missed items and false rows</h2>
+          <h2 id="misses" className="text-lg font-semibold">Missed items and false rows</h2>
           <Rows title="NoLetter, missed" rows={nl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="NoLetter missed none." />
           <Rows title="NoLetter, false rows" rows={nl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}, which has a different answer in the key` : "matches no item in the key" }))} empty="NoLetter listed no false rows." />
           <Rows title="Plain prompt, missed" rows={pl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="The plain prompt missed none." />
@@ -121,7 +121,7 @@ export default function Page() {
         </section>
 
         <section className="flex min-w-0 flex-col gap-2" aria-labelledby="how">
-          <h2 id="how" className="font-heading text-lg font-semibold">How the test was done and its limits</h2>
+          <h2 id="how" className="text-lg font-semibold">How the test was done and its limits</h2>
           <ul className="flex list-disc flex-col gap-1.5 pl-5 text-sm">
             <li>Both methods used the same model, {summary.model}, through the claude command, on the same masked files.</li>
             <li>The plain prompt reads the whole file in one call. It was told what an unwritten refusal is and was not given the answer key.</li>
@@ -134,6 +134,7 @@ export default function Page() {
             <li>Costs use the engine price per token. The plain prompt is one call per claim, so it is cheaper and faster.</li>
             <li>Nothing here says how the tool does on a real insurer file.</li>
           </ul>
+          <p className="text-sm text-muted-foreground">3D icons in this app: <a href="https://www.thiings.co" className="text-link underline underline-offset-2">Thiings</a>.</p>
         </section>
       </div>
     </>

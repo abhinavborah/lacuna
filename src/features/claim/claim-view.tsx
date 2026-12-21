@@ -99,15 +99,15 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
             </>
           ) : (
             !running && (
-              <section className="flex flex-col items-start gap-3 rounded-xl border border-dashed bg-card p-6">
+              <section className="flex flex-col items-start gap-3 rounded-lg border border-dashed bg-card p-6">
                 <Image src={folder} alt="" unoptimized className="size-20" />
-                <h2 className="font-heading text-lg font-semibold">No result yet</h2>
+                <h2 className="text-lg font-semibold">No result yet</h2>
                 <p className="max-w-prose text-sm text-muted-foreground">Reading the claim finds each request, each answer and each letter, and shows how they join.</p>
                 {buttons}
               </section>
             )
           )}
-          {run && <DecisionPanel claim={file} runId={run.id} items={items} decisions={decisions} selectedItemId={selected?.id ?? null} onSelectItem={select} onOpenEntry={(id) => openEntry(id, quoteOf(id))} />}
+          {run && <div className="rounded-lg border bg-card"><DecisionPanel claim={file} runId={run.id} items={items} decisions={decisions} selectedItemId={selected?.id ?? null} onSelectItem={select} onOpenEntry={(id) => openEntry(id, quoteOf(id))} /></div>}
         </div>
         <div className={cn("min-w-0 xl:sticky xl:top-4 xl:flex xl:h-[calc(100vh-2rem)] xl:flex-col", view === "map" && "hidden xl:flex")}>
           <ClaimFile claim={file} query={query} onQuery={setQuery} marked={selected ? entryIdsOf(selected) : new Set()} focus={focus} />

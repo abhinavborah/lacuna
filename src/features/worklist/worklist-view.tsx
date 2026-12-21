@@ -1,9 +1,8 @@
-import Image from "next/image";
 import Link from "next/link";
-import mailbox from "@/assets/mailbox.webp";
 import { FLAG_LABEL, TRAYS, TRAY_LABEL, formatDate, formatMoney, type Tray } from "@/contract";
 import type { ClaimRecord } from "@/db/queries";
-import { TrayBadge } from "@/components/tray-badge";
+import { Search } from "lucide-react";
+import { Tag, TrayBadge } from "@/components/tray-badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
@@ -12,7 +11,7 @@ import { PAGE_SIZE, filterRows, rowsOf, sortRows, summarize, toCsv, trayCounts }
 
 export type Params = { view?: string; tab?: string; q?: string; status?: string; state?: string; page?: string };
 
-const field = "h-8 rounded-lg border border-input bg-transparent px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
+const field = "h-8 rounded-md border border-input bg-card px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
 
 function href(p: Params, change: Params) {
   const next = Object.entries({ ...p, ...change }).filter(([, v]) => v);
@@ -23,42 +22,36 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
   const s = summarize(claims);
   if (s.total === 0) return <p className="px-4 md:px-8">There are no claims yet. Add a claim to start.</p>;
   if (s.read === 0) return <p className="px-4 md:px-8">No claim is read yet. Open a claim and run it.</p>;
+  const facts = [
+    { label: "Refusals with no letter", value: s.refusals, of: null, gap: s.refusals > 0 },
+    { label: "Claims that hold one", value: s.claimsWithRefusal, of: `of ${s.read} read` },
+    { label: "Of these, marked paid", value: s.paidWithRefusal, of: `of ${s.claimsWithRefusal}` },
+    { label: "Not read yet, not counted as clean", value: s.unread, of: `of ${s.total}` },
+  ];
   return (
-    <div className="flex items-center gap-5 px-4 md:px-8">
-      <Image src={mailbox} alt="" unoptimized className="hidden size-20 shrink-0 sm:block" />
-      <div className="space-y-1.5">
-      <p className="max-w-3xl font-heading text-xl leading-snug text-balance">
-        {s.refusals === 0 ? (
-          <>No refusal is missing a letter in the {s.read} {s.read === 1 ? "claim" : "claims"} read.</>
-        ) : (
-          <>
-            <span className="rounded-md bg-amber px-1.5 text-amber-ink tabular-nums">
-              {s.refusals} {s.refusals === 1 ? "refusal has" : "refusals have"} no letter
-            </span>{" "}
-            in <span className="tabular-nums">{s.claimsWithRefusal}</span> of <span className="tabular-nums">{s.read}</span> {s.read === 1 ? "claim" : "claims"} read.{" "}
-            <span className="tabular-nums">{s.paidWithRefusal}</span> of these <span className="tabular-nums">{s.claimsWithRefusal}</span> {s.claimsWithRefusal === 1 ? "claim is" : "claims are"} marked &ldquo;paid&rdquo; in the claim system.
-          </>
-        )}
-      </p>
-      {s.unread > 0 && (
-        <p className="text-sm text-muted-foreground">
-          <span className="tabular-nums">{s.unread}</span> of <span className="tabular-nums">{s.total}</span> claims {s.unread === 1 ? "is" : "are"} not read yet. They are not counted as clean.
-        </p>
-      )}
-      </div>
-    </div>
+    <dl className="mx-4 grid grid-cols-2 gap-px overflow-hidden rounded-lg border bg-border md:mx-8 lg:grid-cols-4">
+      {facts.map((f) => (
+        <div key={f.label} className="flex flex-col-reverse justify-end gap-1 bg-card px-4 py-3">
+          <dt className="text-sm text-muted-foreground">{f.label}</dt>
+          <dd className="flex items-baseline gap-1.5 tabular-nums">
+            <span className={cn("text-2xl font-semibold tracking-tight", f.gap && "text-amber-ink")}>{f.value}</span>
+            {f.of && <span className="text-sm text-muted-foreground">{f.of}</span>}
+          </dd>
+        </div>
+      ))}
+    </dl>
   );
 }
 
 function ViewLinks({ p }: { p: Params }) {
   const claimsView = p.view === "claims";
   return (
-    <nav aria-label="View" className="flex gap-1 px-4 md:px-8">
+    <nav aria-label="View" className="mx-4 flex w-fit gap-0.5 rounded-lg bg-secondary p-0.5 md:mx-8">
       {[
         { label: "Items", on: !claimsView, to: href({}, {}) },
         { label: "Claims", on: claimsView, to: href({}, { view: "claims" }) },
       ].map((v) => (
-        <Link key={v.label} href={v.to} aria-current={v.on ? "page" : undefined} className={cn(buttonVariants({ variant: v.on ? "secondary" : "ghost" }))}>
+        <Link key={v.label} href={v.to} aria-current={v.on ? "page" : undefined} className={cn("rounded-md px-3 py-1 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50", v.on ? "bg-card shadow-xs" : "text-muted-foreground hover:text-foreground")}>
           {v.label}
         </Link>
       ))}
@@ -91,17 +84,20 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
 
   return (
     <section aria-label="Items" className="space-y-4">
-      <nav aria-label="Trays" className="flex gap-1 overflow-x-auto px-4 md:px-8">
+      <nav aria-label="Trays" className="mx-4 flex gap-5 overflow-x-auto overflow-y-hidden shadow-[inset_0_-1px_0_var(--border)] md:mx-8">
         {TRAYS.filter((t) => t === "needs_letter" || counts[t] > 0 || t === tray).map((t) => (
-          <Link key={t} href={href({ ...base, tab: undefined, page: undefined }, { tab: t === "needs_letter" ? undefined : t })} aria-current={t === tray ? "page" : undefined} className={cn(buttonVariants({ variant: t === tray ? "secondary" : "ghost" }), "shrink-0")}>
-            {TRAY_LABEL[t]} <span className="tabular-nums text-muted-foreground">{counts[t]}</span>
+          <Link key={t} href={href({ ...base, tab: undefined, page: undefined }, { tab: t === "needs_letter" ? undefined : t })} aria-current={t === tray ? "page" : undefined} className={cn("flex shrink-0 items-center gap-1.5 border-b-2 pb-2 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50", t === tray ? "border-foreground" : "border-transparent text-muted-foreground hover:text-foreground")}>
+            {TRAY_LABEL[t]} <span className="rounded bg-sand px-1.5 text-xs leading-5 tabular-nums text-muted-foreground">{counts[t]}</span>
           </Link>
         ))}
       </nav>
 
       <form method="get" action="/" role="search" className="flex flex-wrap items-center gap-2 px-4 md:px-8">
         {base.tab && <input type="hidden" name="tab" value={base.tab} />}
-        <input type="search" name="q" defaultValue={q} aria-label="Search items and claims" placeholder="Search items and claims" className={cn(field, "w-full sm:w-64")} />
+        <div className="relative w-full sm:w-64">
+          <Search aria-hidden className="pointer-events-none absolute top-2 left-2.5 size-4 text-muted-foreground" />
+          <input type="search" name="q" defaultValue={q} aria-label="Search items and claims" placeholder="Search items and claims" className={cn(field, "w-full pl-8")} />
+        </div>
         <select name="status" defaultValue={status} aria-label="Claim status" className={field}>
           <option value="">Any claim status</option>
           <option value="open">Open</option>
@@ -112,7 +108,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
           <option value="">Any state</option>
           {states.map((s) => <option key={s} value={s}>{s}</option>)}
         </select>
-        <button type="submit" className={buttonVariants({ variant: "default" })}>Apply</button>
+        <button type="submit" className={buttonVariants({ variant: "secondary" })}>Apply</button>
         {(q || status || state) && <Link href={href({}, { tab: base.tab })} className={buttonVariants({ variant: "ghost" })}>Clear</Link>}
         <div className="ml-auto"><ExportButton csv={toCsv(all)} disabled={all.length === 0} /></div>
       </form>
@@ -121,37 +117,37 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
         <p className="px-4 text-muted-foreground md:px-8">{counts[tray] === 0 ? `Nothing is in "${TRAY_LABEL[tray]}".` : "No item matches these filters."}</p>
       ) : (
         <>
-          <div className="border-y">
+          <div className="mx-4 overflow-hidden rounded-lg border bg-card md:mx-8">
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead className="pl-4 md:pl-8">Item</TableHead>
+                  <TableHead className="pl-4">Item</TableHead>
                   <TableHead>What happened</TableHead>
                   <TableHead>Claim</TableHead>
                   <TableHead>Claim status</TableHead>
                   <TableHead className="text-right">Open amount</TableHead>
                   <TableHead className="text-right">Days</TableHead>
-                  <TableHead className="pr-4 md:pr-8">Flags</TableHead>
+                  <TableHead className="pr-4">Flags</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
                 {rows.map(({ item, claim }) => (
                   <TableRow key={`${claim.id}/${item.id}`}>
-                    <TableCell className="pl-4 font-medium md:pl-8">
-                      <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="rounded-sm text-primary underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">
+                    <TableCell className="pl-4 font-medium">
+                      <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">
                         {item.name}
                       </Link>
                     </TableCell>
-                    <TableCell className="min-w-56 whitespace-normal">{item.whatHappened}</TableCell>
-                    <TableCell className="whitespace-normal">
+                    <TableCell className="min-w-44 whitespace-normal">{item.whatHappened}</TableCell>
+                    <TableCell className="min-w-52 whitespace-normal">
                       <span className="tabular-nums">{claim.id}</span> <span className="text-muted-foreground">{claim.title}</span>
                     </TableCell>
-                    <TableCell className="capitalize">{claim.status}</TableCell>
+                    <TableCell className="text-muted-foreground capitalize">{claim.status}</TableCell>
                     <TableCell className="text-right tabular-nums">{formatMoney(item.amountOpen)}</TableCell>
                     <TableCell className="text-right tabular-nums">{item.days ?? "Not stated"}</TableCell>
-                    <TableCell className="pr-4 md:pr-8">
-                      <span className="flex flex-wrap gap-1">
-                        {item.flags.map((f) => <span key={f} className="rounded-full border px-2 py-0.5 text-xs whitespace-nowrap">{FLAG_LABEL[f]}</span>)}
+                    <TableCell className="pr-4">
+                      <span className="flex gap-1">
+                        {item.flags.map((f) => <Tag key={f}>{FLAG_LABEL[f]}</Tag>)}
                       </span>
                     </TableCell>
                   </TableRow>
@@ -179,23 +175,23 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
 function ClaimsTable({ claims }: { claims: ClaimRecord[] }) {
   if (claims.length === 0) return <p className="px-4 text-muted-foreground md:px-8">There are no claims yet.</p>;
   return (
-    <section aria-label="Claims" className="border-y">
+    <section aria-label="Claims" className="mx-4 overflow-hidden rounded-lg border bg-card md:mx-8">
       <Table>
         <TableHeader>
           <TableRow>
-            <TableHead className="pl-4 md:pl-8">Claim</TableHead>
+            <TableHead className="pl-4">Claim</TableHead>
             <TableHead>State</TableHead>
             <TableHead>Claim status</TableHead>
             <TableHead className="text-right">Entries</TableHead>
             <TableHead>Last read</TableHead>
-            <TableHead className="pr-4 md:pr-8">Items by tray</TableHead>
+            <TableHead className="pr-4">Items by tray</TableHead>
           </TableRow>
         </TableHeader>
         <TableBody>
           {claims.map(({ file, run, items }) => (
             <TableRow key={file.id}>
-              <TableCell className="min-w-56 pl-4 whitespace-normal md:pl-8">
-                <Link href={`/claims/${file.id}`} className="rounded-sm font-medium text-primary underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">
+              <TableCell className="min-w-56 pl-4 whitespace-normal">
+                <Link href={`/claims/${file.id}`} className="rounded-sm font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">
                   <span className="tabular-nums">{file.id}</span> {file.title}
                 </Link>
               </TableCell>
@@ -203,9 +199,9 @@ function ClaimsTable({ claims }: { claims: ClaimRecord[] }) {
               <TableCell className="capitalize">{file.status}</TableCell>
               <TableCell className="text-right tabular-nums">{file.entries.length}</TableCell>
               <TableCell className="whitespace-nowrap">
-                {run ? formatDate(run.finishedAt) : <Link href={`/claims/${file.id}`} className="text-primary underline-offset-4 hover:underline">Not read yet</Link>}
+                {run ? formatDate(run.finishedAt) : <Link href={`/claims/${file.id}`} className="text-link underline-offset-4 hover:underline">Not read yet</Link>}
               </TableCell>
-              <TableCell className="pr-4 whitespace-normal md:pr-8">
+              <TableCell className="pr-4 whitespace-normal">
                 {!run ? (
                   <span className="text-muted-foreground">Not read yet</span>
                 ) : items.length === 0 ? (

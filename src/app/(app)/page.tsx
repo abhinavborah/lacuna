@@ -7,7 +7,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
   const p: Params = Object.fromEntries(Object.entries(raw).map(([k, v]) => [k, Array.isArray(v) ? v[0] : v]));
   return (
     <>
-      <PageHeader title="Worklist">Refusals the file shows and no letter answers.</PageHeader>
+      <PageHeader title="Worklist">Refusals the file shows and no letter answers. All claims here are synthetic.</PageHeader>
       <WorklistView claims={await listClaims()} p={p} />
     </>
   );
