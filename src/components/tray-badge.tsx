@@ -3,8 +3,8 @@ import { cn } from "@/lib/utils";
 
 const TONE: Record<Tray, string> = {
   needs_letter: "bg-amber text-amber-ink",
-  cannot_tell: "border border-input bg-card text-foreground",
-  letter_sent: "bg-mint text-accent-foreground",
+  cannot_tell: "bg-sand text-foreground",
+  letter_sent: "bg-mint text-mint-ink",
   closed: "bg-sand text-muted-foreground",
   counsel: "bg-accent text-accent-foreground",
   fraud: "bg-accent text-accent-foreground",
@@ -12,6 +12,11 @@ const TONE: Record<Tray, string> = {
   error: "bg-destructive/10 text-destructive",
 };
 
+/** Small gray label: flags and claim status. */
+export function Tag({ children }: { children: React.ReactNode }) {
+  return <span className="inline-flex h-5.5 items-center whitespace-nowrap rounded-md bg-sand px-2 text-xs font-medium text-muted-foreground">{children}</span>;
+}
+
 export function TrayBadge({ tray, className }: { tray: Tray; className?: string }) {
-  return <span className={cn("inline-flex h-6 items-center whitespace-nowrap rounded-full px-2.5 text-xs font-medium", TONE[tray], className)}>{TRAY_LABEL[tray]}</span>;
+  return <span className={cn("inline-flex h-5.5 items-center whitespace-nowrap rounded-md px-2 text-xs font-medium", TONE[tray], className)}>{TRAY_LABEL[tray]}</span>;
 }

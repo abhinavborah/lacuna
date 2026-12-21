@@ -14,9 +14,9 @@ const MAX_FOUND = 40;
 export function RunPanel({ state, onCancel, onRetry }: { state: RunState; onCancel: () => void; onRetry: () => void }) {
   const shown = state.found.slice(-MAX_FOUND);
   return (
-    <section aria-labelledby="run-title" className="rounded-xl border bg-card p-4">
+    <section aria-labelledby="run-title" className="rounded-lg border bg-card p-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h2 id="run-title" className="font-heading text-base font-semibold">
+        <h2 id="run-title" className="text-base font-semibold">
           {state.replay ? "Replay of a saved run" : "Reading the claim"}
         </h2>
         {state.phase === "running" && (
@@ -66,7 +66,7 @@ export function RunPanel({ state, onCancel, onRetry }: { state: RunState; onCanc
                 <span className="text-xs text-muted-foreground tabular-nums">
                   {f.entryId}, {KIND_LABEL[f.kind as keyof typeof KIND_LABEL] ?? f.kind}
                 </span>
-                <q className="block break-words">{f.quote}</q>
+                <q className="block font-serif text-base leading-snug break-words">{f.quote}</q>
               </li>
             ))}
           </ul>

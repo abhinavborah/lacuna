@@ -9,11 +9,15 @@
   --color-mint: var(--mint);
   --color-amber: var(--amber);
   --color-amber-ink: var(--amber-ink);
+  --color-mint-ink: var(--mint-ink);
+  --color-stamp: var(--stamp);
+  --color-ink: var(--ink);
+  --font-serif: var(--font-newsreader);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-inter);
+  --font-sans: var(--font-instrument);
   --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-manrope);
+  --font-heading: var(--font-instrument);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -27,6 +31,7 @@
   --color-chart-3: var(--chart-3);
   --color-chart-2: var(--chart-2);
   --color-chart-1: var(--chart-1);
+  --color-link: var(--link);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -52,61 +57,89 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+/*
+ * Ink on paper. A painting is the only strong colour on a page.
+ * Brick: only a letter that is missing. Serif: page titles, and words from the claim file, the policy or a letter.
+ */
 :root {
-  --background: #fffdf8;
-  --foreground: #10292a;
+  --ink: #17181c;
+  --background: #ffffff;
+  --foreground: #1b1c20;
   --card: #ffffff;
-  --card-foreground: #10292a;
+  --card-foreground: #1b1c20;
   --popover: #ffffff;
-  --popover-foreground: #10292a;
-  --primary: #026e70;
+  --popover-foreground: #1b1c20;
+  --primary: #202227;
   --primary-foreground: #ffffff;
-  --secondary: #f5f0e6;
-  --secondary-foreground: #10292a;
-  --muted: #f7f3ea;
-  --muted-foreground: #55686a;
-  --accent: #e3f3ed;
-  --accent-foreground: #035658;
-  --destructive: #b3261e;
-  --border: #e6dfd1;
-  --input: #d5ccb9;
-  --ring: #026e70;
-  --sand: #f1ece2;
-  --mint: #c5eedd;
+  --link: #2f4a6b;
+  --secondary: #f3f1ec;
+  --secondary-foreground: #1b1c20;
+  --muted: #faf9f6;
+  --muted-foreground: #63646a;
+  --accent: #f4f0e6;
+  --accent-foreground: #1b1c20;
+  --destructive: #a3321f;
+  --border: #e8e6e1;
+  --input: #d8d5ce;
+  --ring: #6b7280;
+  --sand: #f3f1ec;
+  --mint: #ebf0ea;
+  --mint-ink: #3a5943;
   /* Used only for a refusal that has no letter. */
-  --amber: #fdeccb;
-  --amber-ink: #8a4b00;
-  --chart-1: #026e70;
-  --chart-2: #c77700;
-  --chart-3: #5b8f8f;
-  --chart-4: #9a8f78;
-  --chart-5: #b3261e;
+  --amber: #f8efea;
+  --amber-ink: #8f3e29;
+  --stamp: #c08b7a;
+  --chart-1: #202227;
+  --chart-2: #8f3e29;
+  --chart-3: #8b8d94;
+  --chart-4: #d8d5ce;
+  --chart-5: #a3321f;
   --radius: 0.625rem;
-  --sidebar: #ffffff;
-  --sidebar-foreground: #33484a;
-  --sidebar-primary: #026e70;
+  --sidebar: #f4f2ed;
+  --sidebar-foreground: #56585f;
+  --sidebar-primary: #202227;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #e3f3ed;
-  --sidebar-accent-foreground: #035658;
-  --sidebar-border: #e6dfd1;
-  --sidebar-ring: #026e70;
+  --sidebar-accent: rgb(23 24 28 / 0.06);
+  --sidebar-accent-foreground: #1b1c20;
+  --sidebar-border: #e3e0d9;
+  --sidebar-ring: #6b7280;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.3' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='.9 0 0 0 .05 .9 0 0 0 .05 .9 0 0 0 .05 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+  --fill-primary: linear-gradient(180deg, #383b43 0%, #1d1f24 100%);
+  --shadow-control: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 1px 2px rgb(23 24 28 / 0.28);
+  --shadow-sheet: 0 1px 2px rgb(23 24 28 / 0.06), 0 8px 24px -12px rgb(23 24 28 / 0.18);
 }
-
 
 @layer base {
   * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--input) transparent;
     @apply border-border outline-ring/50;
   }
   body {
     @apply bg-background text-foreground;
   }
   html {
+    
     @apply font-sans;
   }
 }
 @layer base {
-  h1, h2, h3 { font-family: var(--font-manrope); letter-spacing: -0.015em; }
+  h1, h2, h3 { letter-spacing: -0.018em; }
+  ::selection { background: #eadfc6; }
   @media (prefers-reduced-motion: reduce) {
     *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .frame {
+    background-image: var(--grain), linear-gradient(180deg, #f8f7f3 0%, #efece5 100%);
+    background-size: 220px 220px, cover;
+    background-blend-mode: soft-light, normal;
+    background-attachment: fixed;
+  }
+  .paper {
+    background-image: var(--grain), linear-gradient(170deg, #fffefb 0%, #faf6ee 100%);
+    background-blend-mode: soft-light, normal;
   }
 }

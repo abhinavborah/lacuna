@@ -3,6 +3,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
+import { SelectBox } from "@/components/select-box";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Label } from "@/components/ui/label";
@@ -10,8 +11,6 @@ import { Spinner } from "@/components/ui/spinner";
 import { Textarea } from "@/components/ui/textarea";
 import { ACTION_LABEL, checkDraft, DraftSchema, openingLine, renderLetter, type ClaimFile, type Draft, type DraftSection, type Item } from "@/contract";
 import { api } from "@/lib/api";
-
-const SELECT = "h-8 w-full rounded-lg border border-input bg-transparent px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
 
 const emptySection = (i: Item): DraftSection => ({
   itemId: i.id,
@@ -124,7 +123,7 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
   return (
     <div className="flex flex-col gap-5">
       <div className="flex items-center justify-between gap-2">
-        <h3 className="font-heading text-base font-semibold">Write the letter</h3>
+        <h3 className="text-base font-semibold">Write the letter</h3>
         <Button variant="ghost" size="sm" onClick={() => (dirty ? setLeaving(true) : onClose())}>
           Back
         </Button>
@@ -157,7 +156,7 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
                       ) : (
                         <>
                           From entry{" "}
-                          <button type="button" className="rounded-sm text-primary underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50" onClick={() => onOpenEntry(s.reasonSource!)}>
+                          <button type="button" className="rounded-sm text-link underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50" onClick={() => onOpenEntry(s.reasonSource!)}>
                             {s.reasonSource}
                           </button>
                         </>
@@ -166,18 +165,18 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
                   </div>
                   <div className="flex flex-col gap-1.5">
                     <Label htmlFor={`${id}-prov`}>Policy provision</Label>
-                    <select id={`${id}-prov`} className={SELECT} value={s.provisionId ?? ""} onChange={(e) => patch(s.itemId, { provisionId: e.target.value || null, provisionQuote: "", provisionFits: false })}>
+                    <SelectBox id={`${id}-prov`} className="w-full" value={s.provisionId ?? ""} onChange={(e) => patch(s.itemId, { provisionId: e.target.value || null, provisionQuote: "", provisionFits: false })}>
                       <option value="">Choose a provision</option>
                       {claim.policy.provisions.map((p) => (
                         <option key={p.id} value={p.id}>
                           {p.section}, {p.title}
                         </option>
                       ))}
-                    </select>
+                    </SelectBox>
                   </div>
                   {provision && (
                     <div className="flex flex-col gap-2">
-                      <p ref={(el) => void (quoteBox.current[s.itemId] = el)} className="rounded-lg bg-sand px-3 py-2 text-sm leading-relaxed">
+                      <p ref={(el) => void (quoteBox.current[s.itemId] = el)} className="rounded-lg bg-sand px-3.5 py-2.5 font-serif text-base leading-relaxed">
                         {provision.text}
                       </p>
                       <div className="flex flex-wrap gap-2">
@@ -210,7 +209,12 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
 
       <div className="flex flex-col gap-1.5">
         <h4 className="text-sm font-medium">Preview</h4>
-        <pre className="font-sans max-h-72 overflow-auto rounded-lg bg-sand px-3 py-2.5 text-sm leading-relaxed whitespace-pre-wrap">{renderLetter(draft, claim) || "The letter is empty."}</pre>
+        <div className="rounded-xl bg-muted p-3 sm:p-5">
+          <article className="mx-auto paper max-w-prose rounded-md bg-card px-6 py-7 shadow-(--shadow-sheet) sm:px-9">
+            <p className="border-b pb-3 text-xs text-muted-foreground tabular-nums">Claim {claim.id}. {claim.title}</p>
+            <div className="mt-5 font-serif text-base leading-relaxed whitespace-pre-wrap">{renderLetter(draft, claim) || "The letter is empty."}</div>
+          </article>
+        </div>
       </div>
 
       {problems.length > 0 && (
@@ -229,7 +233,7 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
         </p>
       )}
       <div className="flex flex-col gap-2">
-        <Button size="lg" disabled={problems.length > 0 || busy} onClick={approve}>
+        <Button size="lg" className="w-fit" disabled={problems.length > 0 || busy} onClick={approve}>
           {busy && <Spinner />}
           {ACTION_LABEL.approve_letter}
         </Button>
