@@ -34,7 +34,7 @@ const LINK = "rounded-sm text-link underline underline-offset-2 outline-none foc
 const WHY: Partial<Record<Action, string>> = { send_to_counsel: "Question for counsel", reject_row: "Reason for rejecting the row" };
 const EFFECT: Partial<Record<Action, string>> = {
   pay_instead: "The item closes without a refusal letter.",
-  reject_row: "The row is not a refusal.",
+  reject_row: "The row moves to Rejected, because it is not a refusal.",
   send_to_counsel: "The item leaves the list and moves to counsel.",
   send_to_fraud: "The item moves to the fraud team.",
   correct_claim: "The row stays until the file shows no refusal or a letter is sent.",

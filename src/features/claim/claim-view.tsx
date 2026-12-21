@@ -96,7 +96,7 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
                 <div id="item-list" className={cn("mt-2 md:mt-0 md:block", listOpen ? "block" : "hidden")}>
                   <ItemList items={items} selectedId={selected?.id ?? null} onSelect={select} />
                   <p className="mt-4 border-t px-3 pt-3 text-xs leading-relaxed text-muted-foreground tabular-nums" role="status">
-                    Days are counted to {formatDate(file.runDate)}, a date set by the synthetic file, not today. {state.phase === "finished" && !running ? "Finished. " : ""}
+                    Lacuna counts days to {formatDate(file.runDate)}. The synthetic file sets this date, not today. {state.phase === "finished" && !running ? "Finished. " : ""}
                     {sourceLine(run, state.replay && state.phase === "finished")}
                   </p>
                   <p className="flex flex-wrap gap-x-4 gap-y-1 px-3 pt-2 text-xs">
@@ -115,7 +115,7 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
                 <Image src={merchant} alt="" className="w-52 rounded-lg" />
                 <div className="flex flex-col items-start gap-3">
                 <h2 className="text-lg font-semibold">No result yet</h2>
-                <p className="max-w-prose text-sm text-muted-foreground">Reading the claim finds each request, each answer and each letter, and shows how they join.</p>
+                <p className="max-w-prose text-sm text-muted-foreground">Lacuna reads the claim file, finds each request, answer and letter, and shows how they join.</p>
                 <Button onClick={() => start("live")} {...busy}>Read this claim</Button>
                 </div>
               </section>

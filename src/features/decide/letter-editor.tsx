@@ -31,11 +31,11 @@ async function loadDraft(claim: ClaimFile, items: Item[]): Promise<{ draft: Draf
   try {
     const res = await api("/api/draft", { claimId: claim.id, itemIds: items.map((i) => i.id) });
     const parsed = DraftSchema.safeParse(await res.json());
-    if (!parsed.success) return fallback("The draft was not usable. Starting from the reasons in the file.");
+    if (!parsed.success) return fallback("The draft could not be used. The letter starts from the reasons in the file.");
     const have = new Map(parsed.data.sections.map((s) => [s.itemId, s]));
     return { draft: { ...parsed.data, sections: items.map((i) => have.get(i.id) ?? emptySection(i)) }, note: null };
   } catch {
-    return fallback("The draft could not be loaded. Starting from the reasons in the file.");
+    return fallback("The draft did not load. The letter starts from the reasons in the file.");
   }
 }
 
@@ -281,6 +281,7 @@ function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: {
         <Label htmlFor={`${uid}-notice`}>Review notice</Label>
         <Textarea id={`${uid}-notice`} rows={2} value={notice} onChange={(e) => setNotice(e.target.value)} {...bad(`${uid}-notice`)} />
         {fieldError(`${uid}-notice`)}
+        <p className="text-xs text-muted-foreground">Tells the policyholder that they can ask the state to review the decision.</p>
       </div>
       <div className="flex flex-col gap-1.5">
         <Label htmlFor={`${uid}-limit`}>Time limit to sue</Label>

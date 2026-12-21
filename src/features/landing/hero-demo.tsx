@@ -85,7 +85,7 @@ export function HeroDemo({ claim, items, itemId, letter, form, entryCount }: { e
         </button>
       </div>
 
-      <p className="sr-only">A demo of the claim page. The adjuster refused the {main.name.toLowerCase()} by phone and no letter followed. A letter is written from the reason in the file and the words of the policy, and a supervisor approves it.</p>
+      <p className="sr-only">A demo of the claim page. The adjuster refused the {main.name.toLowerCase()} by phone and no letter followed. Lacuna drafts a letter from the reason in the file and the words of the policy, and a supervisor approves it.</p>
       <div ref={stage} inert className="relative grid h-[47rem] overflow-hidden rounded-xl bg-card text-foreground shadow-2xl ring-1 ring-black/10 select-none md:h-[34rem] md:grid-cols-[16rem_minmax(0,1fr)]">
         <div className="hidden min-h-0 overflow-hidden border-r p-3 [mask-image:linear-gradient(#000_calc(100%-3rem),transparent)] md:block">
           <p className="px-3 pt-2 font-serif text-lg leading-tight font-medium whitespace-nowrap">{claim.title}</p>

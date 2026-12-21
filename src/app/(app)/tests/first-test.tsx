@@ -98,7 +98,7 @@ export function FirstTest() {
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="measures">
-          <AccordionTrigger summary="All nine measures, side by side.">All measures</AccordionTrigger>
+          <AccordionTrigger summary={`All ${measures.length} measures, side by side.`}>All measures</AccordionTrigger>
           <AccordionContent>
             <Compare rows={measures} first="Measure" wrap />
           </AccordionContent>
@@ -120,7 +120,7 @@ export function FirstTest() {
             <ul className="m-0 flex list-disc flex-col gap-1.5 px-4 pt-1 pb-4 pl-9 text-sm">
             <li>Both methods used the same model, {summary.model}, through the claude command, on the same masked files.</li>
             <li>The plain prompt reads the whole file in one call. It was told what an unwritten refusal is and was not given the answer key.</li>
-            <li>A refusal counts as found when its item shares an entry id with the key, or has the same name or an alias. One row takes one key item.</li>
+            <li>A refusal counts as found when its item shares an entry id with the key, or has the same name or an alias. Each row can match only one key item.</li>
             <li>The claim files are synthetic. Claude wrote them, separately from the prompts under test. No insurer data was used.</li>
             <li>After the runs, a review found one wrong label, the East fence in C-0526. It is corrected here, and both methods missed it. Four other labels are open to debate.</li>
             <li>The review also found errors in the rules that set the trays. They are fixed in this app. The score is still the one from before the fix, because these claims are no longer new to the rules.</li>

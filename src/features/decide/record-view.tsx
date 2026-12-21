@@ -96,7 +96,7 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
               <Image src={reader} alt="" className="w-52 rounded-lg shadow-(--shadow-sheet)" />
             </EmptyMedia>
             <EmptyTitle>No decisions yet</EmptyTitle>
-            <EmptyDescription>Each time you approve a letter, pay instead, reject a row or send an item on, it shows up here with the time and your note.</EmptyDescription>
+            <EmptyDescription>Each decision shows here with its time and your note. A decision is an approved letter, a payment instead, a rejected row, or an item sent to counsel or fraud.</EmptyDescription>
           </EmptyHeader>
         </Empty>
       ) : shown.length === 0 ? (

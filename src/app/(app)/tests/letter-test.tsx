@@ -113,7 +113,7 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="measures">
-          <AccordionTrigger summary="All nine measures, side by side.">All measures</AccordionTrigger>
+          <AccordionTrigger summary={`All ${measures.length} measures, side by side.`}>All measures</AccordionTrigger>
           <AccordionContent>
             <Compare rows={measures} first="Measure" />
           </AccordionContent>

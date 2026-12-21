@@ -36,8 +36,8 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
             {s.total === 0
               ? "Add a claim to start."
               : s.read === 0
-                ? "Open a claim and run it."
-                : `They sit in ${s.claimsWithRefusal} of ${s.read} claims read, and ${s.paidWithRefusal} of those ${s.paidWithRefusal === 1 ? "is" : "are"} marked paid. All claims here are synthetic.`}
+                ? "Open a claim and press Read this claim."
+                : `They are in ${s.claimsWithRefusal} of the ${s.read} claims read, and ${s.paidWithRefusal} of those ${s.paidWithRefusal === 1 ? "claim is" : "claims are"} marked paid. All claims here are synthetic.`}
           </p>
           {first && (
             <Link href={`/claims/${first.claim.id}?item=${encodeURIComponent(first.item.id)}`} className="group/go mt-4 inline-flex h-9 w-fit items-center gap-2 rounded-lg bg-white/95 px-3.5 text-sm font-medium text-foreground shadow-md transition-colors outline-none hover:bg-white focus-visible:ring-3 focus-visible:ring-white/60">

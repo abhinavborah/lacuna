@@ -110,7 +110,7 @@ export function ImportForm() {
         <Alert>
           <Info />
           <AlertTitle>Use synthetic text only</AlertTitle>
-          <AlertDescription className="max-w-prose">Do not paste real customer data. Hiding of names and contacts is partial, and everyone who can open this site can read what you add.</AlertDescription>
+          <AlertDescription className="max-w-prose">Do not paste real customer data. Lacuna hides only some names and contacts, and anyone who can open this site can read what you add.</AlertDescription>
         </Alert>
 
         <FieldSet>
@@ -155,7 +155,7 @@ export function ImportForm() {
               <Input id={`${uid}-run`} type="date" value={runDate} onChange={set("runDate")} aria-describedby={`${uid}-run-help`} />
             </Field>
             <FieldDescription id={`${uid}-run-help`} className="sm:col-span-6">
-              Days are counted up to the last date. It is today unless you change it.
+              Lacuna counts days up to this date. It is today unless you change it.
             </FieldDescription>
           </div>
         </FieldSet>
@@ -228,7 +228,7 @@ export function ImportForm() {
             </TabsContent>
 
             <TabsContent value="sample" className="grid gap-3">
-              <p className="text-muted-foreground">A made-up kitchen pipe burst with {SAMPLE_COUNT} entries. It also fills in the claim details above.</p>
+              <p className="text-muted-foreground">A synthetic claim: a kitchen pipe burst with {SAMPLE_COUNT} entries. It also fills in the claim details.</p>
               <pre className="overflow-x-auto rounded-lg border bg-muted/50 p-3 font-mono text-xs leading-relaxed">{SAMPLE.lines.split("\n").slice(0, 3).join("\n")}{"\n..."}</pre>
               <div><Button type="button" variant="outline" onClick={useSample}>Use this sample</Button></div>
             </TabsContent>
@@ -239,7 +239,7 @@ export function ImportForm() {
 
         <div className="flex flex-col-reverse gap-3 sm:flex-row sm:items-center sm:justify-between">
           <p id={`${uid}-why`} className="text-sm text-muted-foreground" aria-live="polite">
-            {reason ?? "Adding a claim does not start a run. You open the claim next."}
+            {reason ?? "Adding the claim does not read it. The claim page opens next."}
           </p>
           <Button type="submit" size="lg" disabled={busy || !!reason} aria-describedby={`${uid}-why`} className="sm:min-w-40">
             {busy ? <><Spinner data-icon="inline-start" /> Adding the claim</> : "Add the claim"}
