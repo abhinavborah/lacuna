@@ -163,10 +163,7 @@ export default function Landing() {
           </div>
         </div>
         <div className="mt-20 flex flex-col justify-between gap-x-12 gap-y-4 border-t border-white/20 pt-6 text-sm leading-relaxed text-white/75 md:flex-row">
-          <div className="max-w-3xl space-y-1">
-            <p>A prototype. Every claim here is synthetic, and nothing here is legal advice.</p>
-            <p>Paintings, both public domain: J. M. W. Turner, The Burning of the Houses of Lords and Commons, 1835. Gerard ter Borch, Curiosity, about 1660.</p>
-          </div>
+          <p>Prototype. All claims are synthetic. Not legal advice.</p>
           <nav aria-label="Footer" className="flex shrink-0 gap-6">
             {[["/worklist", "Worklist"], ["/record", "Record"], ["/tests", "Test results"]].map(([to, label]) => <Link key={to} href={to} className="rounded-sm underline-offset-4 outline-none hover:text-white hover:underline focus-visible:ring-3 focus-visible:ring-white/60">{label}</Link>)}
           </nav>
