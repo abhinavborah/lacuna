@@ -54,13 +54,15 @@ const extractPrompt = (lines: string) => `You read one part of an insurance clai
 ${DATA_RULE}
 
 Event kinds:
-- request: the policyholder or a vendor asks for something or sends an invoice for it.
-- refusal: the adjuster says no to an item, in whole.
+- request: the policyholder or a vendor asks for something, asks about it, or sends an invoice for it. A short question counts.
+- refusal: the adjuster tells the policyholder that an item is not paid, not covered, or will not be done. A call or a note counts, with or without a reason.
 - stop: payments for housing or living expenses end, or a note says they end.
 - part_payment: an item is paid for less than the amount asked.
 - payment: an item is paid.
 - withdrawal: the policyholder drops the request.
 - pending: the adjuster says only that the item will be looked at. No answer yet.
+
+One entry can hold two events, for example a request and its refusal. List both.
 
 Rules:
 - entryId is the id at the start of the line.
@@ -227,7 +229,8 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
       const evs = [...new Set(it.events)].filter((n) => n >= 1 && n <= verified.length && !taken.has(n));
       evs.forEach((n) => taken.add(n));
       if (!evs.length || !it.name.trim()) return null;
-      const g: Group = { name: masker.unmask(it.name).trim(), events: evs.map((n) => verified[n - 1]), links: [] };
+      const name = masker.unmask(it.name).trim();
+      const g: Group = { name: name[0].toUpperCase() + name.slice(1), events: evs.map((n) => verified[n - 1]), links: [] };
       groups.push(g);
       return g;
     });
