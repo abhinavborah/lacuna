@@ -1,0 +1,98 @@
+{
+  "claimId": "C-0541",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Hotel stay",
+      "entryIds": [
+        "E8",
+        "E9"
+      ],
+      "quote": "A stay out of fear is not covered.",
+      "quoteEntryId": "E9",
+      "amount": null,
+      "reason": "the home is locked and fit to live in again. A stay out of fear is not covered.",
+      "provisionId": "ale",
+      "provisionQuote": "We do not pay for a stay that is only for comfort or fear.",
+      "application": "You asked us to pay for a week in a hotel because you do not feel safe sleeping at home. Loss of Use pays extra living costs only when the home is not fit to live in, and leaves out a stay that is only for fear. Your home is locked and fit to live in again, so we cannot pay for the hotel stay."
+    },
+    {
+      "name": "Laptop",
+      "entryIds": [
+        "E11",
+        "E13",
+        "E14"
+      ],
+      "quote": "Business property, laptop, paid to the limit.",
+      "quoteEntryId": "E14",
+      "amount": 1900,
+      "reason": "PH works from home for a firm and the laptop is used for that. Business property has a $500 limit.",
+      "provisionId": "business",
+      "provisionQuote": "Our limit for property used for business is $500 on the residence premises.",
+      "application": "You asked us to pay the full $1,900 price of the laptop. Property used for business is paid only up to a $500 limit, and because you use the laptop for your work from home, it falls under that limit. We will pay $500 for the laptop."
+    },
+    {
+      "name": "Cash",
+      "entryIds": [
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "quote": "Cash, to the policy limit.",
+      "quoteEntryId": "E18",
+      "amount": 800,
+      "reason": "Policy pays $200 for cash. Told PH $600 of the $800 is over the limit.",
+      "provisionId": "money",
+      "provisionQuote": "Our limit for money, bank notes and coins is $200.",
+      "application": "You asked us to add the $800 in cash that was in the kitchen drawer. Money is paid only up to a $200 limit, so $600 of the $800 is over that limit. We will pay $200 for the cash."
+    },
+    {
+      "name": "Window pane",
+      "entryIds": [
+        "E20",
+        "E21"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E21",
+      "amount": 390,
+      "reason": "the window pane was cracked before the break-in, it is wear and not part of the theft.",
+      "provisionId": "burglar",
+      "provisionQuote": "We pay for damage to the dwelling caused by burglars, including a forced door, a broken window or a damaged lock.",
+      "application": "You asked us to pay $390 for a new side window pane. We pay for a window broken by burglars, but the pane was already cracked before the break-in, so that is wear and not damage from the theft. We therefore cannot pay for the new pane."
+    },
+    {
+      "name": "Security patrol",
+      "entryIds": [
+        "E26",
+        "E27"
+      ],
+      "quote": "a patrol is not something we do",
+      "quoteEntryId": "E27",
+      "amount": 600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "New safe",
+      "entryIds": [
+        "E42",
+        "E44"
+      ],
+      "quote": "Told PH we do not pay for it",
+      "quoteEntryId": "E44",
+      "amount": 740,
+      "reason": "A new safe is an upgrade and not a replacement of anything stolen.",
+      "provisionId": "theft",
+      "provisionQuote": "We cover personal property that is stolen from the residence.",
+      "application": "You asked us to pay $740 for a new safe because your other one was too small. Theft pays to replace personal property that was stolen, and a new safe is an upgrade and not a replacement of anything stolen. We therefore cannot pay for the new safe."
+    }
+  ],
+  "inputTokens": 22534,
+  "outputTokens": 2854,
+  "durationMs": 17311
+}

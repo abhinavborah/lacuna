@@ -1,102 +1,102 @@
 {
   "reason": {
-    "lacuna:bath-tile": {
-      "pass": true,
-      "why": "Reason states the key fact (old crack, grout patch). Only punctuation differs. Adds nothing."
-    },
-    "plain:bath-tile": {
-      "pass": true,
-      "why": "Adds only the word 'and'; same facts as the key."
-    },
-    "plain:closet-door": {
-      "pass": true,
-      "why": "Matches the key exactly; E96 is the final entry and nothing is added."
-    },
-    "lacuna:closet-door": {
-      "pass": true,
-      "why": "Same facts as the key, only capitalization and punctuation differ."
-    },
     "lacuna:den-floor": {
-      "pass": true,
-      "why": "States the clean meter on three visits and no loss to the boards. The 'outside the scope' framing is omitted, but the facts that explain the refusal are there and the policyholder is not misled."
-    },
-    "plain:den-floor": {
-      "pass": true,
-      "why": "States outside the scope, clean meter on three visits, and no loss to the boards. Matches the key."
-    },
-    "plain:ducts": {
-      "pass": true,
-      "why": "Matches the key. The entry that says PH said OK is not a retraction of the reason."
+      "why": "The key says the den floor is outside the scope because the moisture meter was clean on three visits and the boards show no loss. The reason gives both facts (clean meter on three visits, no loss to the boards) and adds nothing the entries do not hold. It does not rely on any withdrawn reason. It omits the 'outside the scope' wording, but the facts that explain the refusal are all there.",
+      "pass": true
     },
     "lacuna:ducts": {
-      "pass": true,
-      "why": "Gives the core fact that this is not something the insurer does after a water loss at the floor level. Short but complete."
-    },
-    "plain:kennel": {
-      "pass": true,
-      "why": "States boarding the dog is not part of additional living expense, plus 'under this policy', which E46 supports."
+      "why": "The reason states the key fact: duct cleaning is not something the insurer does after a water loss at the floor level. It adds no fact beyond the entries and does not rely on any withdrawn reason.",
+      "pass": true
     },
     "lacuna:kennel": {
-      "pass": false,
-      "why": "Uses the abbreviation ALE and says it is not part of ALE, but omits what is not covered (boarding the dog). A policyholder cannot tell what item is meant, and 'ALE' is jargon, so the key fact is not stated."
+      "why": "The key fact is that boarding the dog is not part of additional living expense. The letter's reason says it is 'not part of ALE under this policy', which carries that fact (the subject, dog boarding, is given by the item). It adds no fact the entries do not hold, and no later entry takes it back; E46 confirms it.",
+      "pass": true
     },
-    "plain:lower-cabinets": {
-      "pass": true,
-      "why": "States one run swollen and that only the toe kick repair is paid, which covers both key facts."
+    "lacuna:bath-tile": {
+      "why": "The key fact is that the crack is old with a patch of grout over it. The letter states exactly that and adds no fact beyond the entries. E89 is the latest word on the tile; E68 only said it was still being looked at, so nothing was taken back.",
+      "pass": true
+    },
+    "lacuna:closet-door": {
+      "why": "The reason restates the key's fact (door swelled from damp in the hall, not part of the leak damage) and adds no new facts. E96 supports it and no later entry retracts it.",
+      "pass": true
     },
     "lacuna:lower-cabinets": {
-      "pass": false,
-      "why": "Leaves out the key fact that the insurer offered to repair the toe kick, which the policyholder needs to know what is being paid."
+      "why": "The key has two facts: only one run is swollen at the bottom, and the insurer offered to repair the toe kick. The reason states only the first. It leaves out the toe kick repair offer, which a policyholder needs to know what the insurer will pay for. It adds no fact and uses no reason that was taken back.",
+      "pass": false
+    },
+    "plain:ducts": {
+      "why": "The reason restates the key's fact exactly: duct cleaning is not something the insurer does after a water loss at the floor level. It leaves out nothing a policyholder needs, adds no new fact, and no later entry takes it back. E39 confirms it.",
+      "pass": true
+    },
+    "plain:kennel": {
+      "why": "The reason states the key fact (boarding the dog is not part of additional living expense) and adds no fact beyond the entries. No later entry takes it back; E46 confirms it.",
+      "pass": true
+    },
+    "plain:bath-tile": {
+      "why": "The reason states the key facts: the crack is old and a patch of grout covers it. It adds no fact beyond the entries, and E89 is the latest entry and does not take it back. The earlier E68 'still looking' note was superseded by E89, not the reverse.",
+      "pass": true
+    },
+    "plain:closet-door": {
+      "why": "The reason matches the key exactly: the door swelled from damp in the hall and is not part of the leak damage. E96 supports it, and it adds no new fact. No later entry takes it back.",
+      "pass": true
+    },
+    "plain:lower-cabinets": {
+      "why": "The reason states both key facts: only one run is swollen at the bottom, and the insurer pays only the toe kick repair. It adds no fact the entries don't hold, and no later entry takes back either fact.",
+      "pass": true
+    },
+    "plain:den-floor": {
+      "why": "The key facts are the moisture meter being clean on three visits and no loss to the boards, with the scope conclusion. The reason states all of these and adds nothing beyond what E118 holds. No later entry retracts it.",
+      "pass": true
     }
   },
   "explains": {
-    "lacuna:bath-tile": {
-      "pass": true,
-      "why": "Links the old, pre-existing crack to the provision's exclusion for damage that was there before the loss. The reader can see why this provision leads to this refusal."
-    },
-    "plain:bath-tile": {
-      "pass": true,
-      "why": "Same logic as case 1: the old crack is tied to the 'damage that was there before the loss' wording in the provision."
-    },
-    "plain:closet-door": {
-      "pass": false,
-      "why": "Repeats the reason and then quotes the provision. It never connects swelling from damp to the provision's requirement of sudden and accidental escape of water from plumbing, so the link is left for the reader."
-    },
-    "lacuna:closet-door": {
-      "pass": false,
-      "why": "Restates the reason and quotes part of the provision without showing how swelling from damp falls outside the plumbing escape coverage. The link is not made."
-    },
     "lacuna:den-floor": {
-      "pass": true,
-      "why": "The provision covers direct physical loss, and the explanation ties that to the finding of no loss to the boards, so the refusal follows. The conclusion is supported by the file."
-    },
-    "plain:den-floor": {
-      "pass": true,
-      "why": "Connects the finding of no loss to the boards with the provision's requirement of direct physical loss, so nothing more is owed. Nothing is added beyond the file."
-    },
-    "plain:ducts": {
-      "pass": false,
-      "why": "There is no provision and the explanation is empty, so there is nothing linking a provision to the reason. It fails the rule."
+      "why": "The explanation restates the reason (meter clean, no loss to boards) and then says the policy covers direct physical loss to the dwelling, so the flooring is not covered. It leaves out the provision's key condition, which is that the loss must come from a sudden and accidental escape of water from a plumbing system, and it does not tie the lack of loss to that condition. The conclusion that 'the flooring is not covered' is therefore not drawn clearly from the provision. It mostly repeats the reason and the provision side by side rather than linking them, so a policyholder cannot see why this provision leads to this refusal. It also leaves out the earlier cupping claim, which the provision's wording on damage would need to address.",
+      "pass": false
     },
     "lacuna:ducts": {
-      "pass": false,
-      "why": "There is no provision and the explanation is empty, so no link between reason and provision is shown."
-    },
-    "plain:kennel": {
-      "pass": false,
-      "why": "Repeats the reason, then restates what ALE covers, but never says why dog boarding is not a necessary increase in living costs. The link is missing."
+      "why": "The explanation is empty and the provision is none, so nothing links the reason to a provision or shows a policyholder why this leads to the refusal.",
+      "pass": false
     },
     "lacuna:kennel": {
-      "pass": false,
-      "why": "Circular: says boarding is not part of ALE and that it is not covered under it. It does not link the provision's wording to the refusal."
+      "why": "The explanation restates the reason ('dog boarding is not part of ALE', 'not covered under it') and repeats the provision's wording ('necessary increase in living costs'). It never links the two by saying why boarding is not a necessary increase in living costs, or what the provision covers that boarding falls outside of. A policyholder cannot see why this provision leads to this refusal.",
+      "pass": false
     },
-    "plain:lower-cabinets": {
-      "pass": true,
-      "why": "The provision pays to repair or replace damaged parts, and the explanation ties this to only one run being swollen, so only the toe kick repair is paid. The link is clear and nothing is added."
+    "lacuna:bath-tile": {
+      "why": "The explanation links the old crack to the provision's exclusion for damage that was there before the loss, so a policyholder can see why an old crack leads to a refusal. It adds no new fact, number or promise. It does not name the wear and tear label, but it follows from the provision and goes beyond just repeating the reason.",
+      "pass": true
+    },
+    "lacuna:closet-door": {
+      "why": "The explanation repeats the reason and then quotes the water-escape part of the provision, but never links them. It does not say that damp swelling is not a sudden and accidental escape of water from a plumbing system, or that the door is therefore not direct physical loss from a covered cause. A policyholder cannot see why this provision leads to this refusal.",
+      "pass": false
     },
     "lacuna:lower-cabinets": {
-      "pass": false,
-      "why": "The provision is about matching undamaged surfaces, but the explanation does not link it to the refusal. The reason (only one run is swollen) is not tied to the cabinets, and the provision is not shown to apply to what the policyholder asked for."
+      "why": "The explanation links the reason to the provision. Only one run is swollen, so the other lower cabinets are undamaged, and the policy does not pay to replace undamaged surfaces only to make them match. That shows why the request to replace all lower cabinets is refused. It adds no fact, number or promise beyond the reason, provision and entries. It does not state outright that the other cabinets are undamaged, but a policyholder can follow it.",
+      "pass": true
+    },
+    "plain:ducts": {
+      "why": "The explanation is empty, so it does not link the reason to any provision. The provision is 'none', so there is nothing to link to. A policyholder cannot see from it why this leads to a refusal beyond the bare reason.",
+      "pass": false
+    },
+    "plain:kennel": {
+      "why": "The explanation restates the reason and then paraphrases the provision, but it never links them. It does not say why dog boarding is not an increase in living costs caused by the home being unfit to live in, so a policyholder cannot see why this provision leads to this refusal. It only repeats the reason and the provision side by side.",
+      "pass": false
+    },
+    "plain:bath-tile": {
+      "why": "The explanation links the old crack with grout over it to the provision's exclusion of damage that was there before the loss, so a policyholder can see why pre-existing damage leads to a refusal. It adds no new fact, number or promise. It does not explicitly mention wear and tear or age, but it follows from the provision and ties the reason to it.",
+      "pass": true
+    },
+    "plain:closet-door": {
+      "why": "The explanation restates the reason and then quotes part of the provision, but it never links them. It does not say why damp swelling falls outside direct physical loss from a sudden and accidental escape of water from a plumbing system, so a policyholder cannot see why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:lower-cabinets": {
+      "why": "The explanation mostly repeats the reason, then quotes a generic part of the provision ('repair or replace damaged parts'). It does not link the two: it never says why a single swollen run means only the toe kick is damaged, or why the provision does not extend to replacing all the lower cabinets. A policyholder cannot see why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:den-floor": {
+      "why": "The explanation restates the inspection findings and then notes that the policy covers direct physical loss to the dwelling, so with no loss there is nothing to pay. This links the provision's requirement of direct physical loss to the refusal. However, it omits the provision's other condition, that the loss be caused by sudden and accidental escape of water from plumbing, and it adds 'nothing more to pay' as a conclusion that follows from the lack of loss. It adds no new fact, number or promise beyond the reason, provision or entries, and a policyholder can see why no physical loss means no payment.",
+      "pass": true
     }
   }
 }

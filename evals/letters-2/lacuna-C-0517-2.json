@@ -1,0 +1,125 @@
+{
+  "claimId": "C-0517",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Patio set",
+      "entryIds": [
+        "E10",
+        "E12"
+      ],
+      "quote": "Nothing to pay there, told PH on the call.",
+      "quoteEntryId": "E12",
+      "amount": 2250,
+      "reason": "Garden furniture sat about 20 feet from the kitchen with its cover on. The fire never reached that side of the house.",
+      "provisionId": "undamaged",
+      "provisionQuote": "property that the fire, smoke or heat did not damage",
+      "application": "You asked us to replace the patio set for $2,250. The policy leaves out replacing or cleaning property the fire, smoke or heat did not damage, and your furniture sat about 20 feet from the kitchen with its cover on, on a side of the house the fire never reached. For that reason we cannot pay for the patio set."
+    },
+    {
+      "name": "Cabinets",
+      "entryIds": [
+        "E15",
+        "E19",
+        "E116"
+      ],
+      "quote": "we will not replace the dining room cabinets",
+      "quoteEntryId": "E19",
+      "amount": 12400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dry cleaning",
+      "entryIds": [
+        "E22",
+        "E25"
+      ],
+      "quote": "Dry cleaning of the whole house is not something we do.",
+      "quoteEntryId": "E25",
+      "amount": 780,
+      "reason": "Told PH the contents vendor handles what is damaged.",
+      "provisionId": "undamaged",
+      "provisionQuote": "property that the fire, smoke or heat did not damage",
+      "application": "You asked us to pay $780 to dry clean all the clothes and bedding in the house, about 14 bags. The policy leaves out cleaning property the fire, smoke or heat did not damage, so we do not pay to clean the whole house. The contents vendor handles the items that are damaged."
+    },
+    {
+      "name": "Range hood",
+      "entryIds": [
+        "E32",
+        "E35"
+      ],
+      "quote": "Told PH we pay the 30 inch price only, not the 36 inch island mount.",
+      "quoteEntryId": "E35",
+      "amount": 2900,
+      "reason": "Old hood was a 30 inch wall mount, builder grade. We pay for the same kind.",
+      "provisionId": "kind",
+      "provisionQuote": "the extra cost of a better grade or a larger size",
+      "application": "You chose a 36 inch island mount range hood for $2,900, but your old hood was a 30 inch wall mount, builder grade. The policy pays for items of like kind and quality and not for a larger size or better grade, so we will pay only the price of a 30 inch hood of the same kind."
+    },
+    {
+      "name": "Blinds",
+      "entryIds": [
+        "E58",
+        "E61"
+      ],
+      "quote": "We will not pay for new blinds.",
+      "quoteEntryId": "E61",
+      "amount": 860,
+      "reason": "the blinds look wiped clean in the vendor photos.",
+      "provisionId": "undamaged",
+      "provisionQuote": "property that the fire, smoke or heat did not damage",
+      "application": "You asked us to replace the 5 blinds in the dining room and hall for $860. The policy leaves out replacing property the fire, smoke or heat did not damage, and the blinds look wiped clean in the vendor photos. For that reason we will not pay for new blinds."
+    },
+    {
+      "name": "Freezer food",
+      "entryIds": [
+        "E65",
+        "E68"
+      ],
+      "quote": "I told PH no on the food.",
+      "quoteEntryId": "E68",
+      "amount": 540,
+      "reason": "the garage freezer was off because the breaker tripped. The fire did not reach the garage.",
+      "provisionId": "cov-c",
+      "provisionQuote": "when a covered peril damages it",
+      "application": "You asked us to pay $540 for the meat lost in the garage freezer. The policy pays for personal property only when a covered peril damages it, and the freezer was off because the breaker tripped, while the fire did not reach the garage. Because fire did not cause this loss, we cannot pay for the food."
+    },
+    {
+      "name": "Wool runner",
+      "entryIds": [
+        "E78",
+        "E81"
+      ],
+      "quote": "Told PH we will not pay for a new one.",
+      "quoteEntryId": "E81",
+      "amount": 430,
+      "reason": "Rug runner is old and flat, a basic one. Contents vendor says it cleans out. We pay for cleaning only if smoke damaged it, and this one is not.",
+      "provisionId": "undamaged",
+      "provisionQuote": "property that the fire, smoke or heat did not damage",
+      "application": "You asked us to pay $430 for a new wool runner for the hall. The policy leaves out replacing or cleaning property the fire, smoke or heat did not damage, and our contents vendor says this old, flat, basic runner cleans out. For that reason we will not pay for a new one."
+    },
+    {
+      "name": "County fire bill",
+      "entryIds": [
+        "E105",
+        "E108"
+      ],
+      "quote": "No cover for the county fire bill.",
+      "quoteEntryId": "E108",
+      "amount": 450,
+      "reason": "It is a charge from the county, not a loss to the home.",
+      "provisionId": "fire",
+      "provisionQuote": "direct physical loss to the dwelling caused by fire",
+      "application": "You asked us to pay the $450 bill from the county for the fire response. The policy pays for direct physical loss to your home, and this bill is a charge from the county, not a loss to the home. For that reason we cannot pay it."
+    }
+  ],
+  "inputTokens": 42136,
+  "outputTokens": 8550,
+  "durationMs": 40804
+}

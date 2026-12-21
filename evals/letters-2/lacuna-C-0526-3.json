@@ -1,0 +1,144 @@
+{
+  "claimId": "C-0526",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Rental",
+      "entryIds": [
+        "E9",
+        "E19",
+        "E44",
+        "E86",
+        "E103"
+      ],
+      "quote": "Rental payments end with this month's check.",
+      "quoteEntryId": "E103",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Oak removal",
+      "entryIds": [
+        "E22",
+        "E24",
+        "E30"
+      ],
+      "quote": "Tree removal paid.",
+      "quoteEntryId": "E30",
+      "amount": 3600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "East fence",
+      "entryIds": [
+        "E28",
+        "E33",
+        "E50",
+        "E52"
+      ],
+      "quote": "Not paying the fence.",
+      "quoteEntryId": "E33",
+      "amount": 2100,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Garden shed",
+      "entryIds": [
+        "E41",
+        "E56"
+      ],
+      "quote": "Told PH no on the shed.",
+      "quoteEntryId": "E56",
+      "amount": 2800,
+      "reason": "Shed holds tools for PH's landscaping side job. A business structure is not in the policy.",
+      "provisionId": "other",
+      "provisionQuote": "We do not cover a structure that is used for business.",
+      "application": "We cover a shed set apart from your dwelling, but not one used for business. Your garden shed holds tools for your landscaping side job, so it falls on the business side and we cannot pay the $2,800 to replace it."
+    },
+    {
+      "name": "Restaurant bills",
+      "entryIds": [
+        "E47",
+        "E54"
+      ],
+      "quote": "Restaurant bills are not paid on this claim.",
+      "quoteEntryId": "E54",
+      "amount": 1900,
+      "reason": "Groceries and normal meals are normal cost.",
+      "provisionId": "ale",
+      "provisionQuote": "above your normal costs",
+      "application": "We pay the extra cost of living elsewhere only above your normal costs. Groceries and normal meals are normal costs, so we cannot reimburse your restaurant bills of about $1,900 on this claim."
+    },
+    {
+      "name": "Bedroom carpet",
+      "entryIds": [
+        "E59",
+        "E65"
+      ],
+      "quote": "The carpet stays.",
+      "quoteEntryId": "E65",
+      "amount": 1150,
+      "reason": "the bedroom carpet dried and tests clean",
+      "provisionId": "wind",
+      "provisionQuote": "direct physical loss to the dwelling",
+      "application": "We cover direct physical loss to the dwelling caused by windstorm. Your bedroom carpet has dried and tests clean, so no loss remains to pay for, and we will not replace the carpet at $1,150."
+    },
+    {
+      "name": "Satellite dish",
+      "entryIds": [
+        "E68",
+        "E72"
+      ],
+      "quote": "so we do not pay for it",
+      "quoteEntryId": "E72",
+      "amount": 240,
+      "reason": "the dish belongs to the TV provider",
+      "provisionId": "wind",
+      "provisionQuote": "direct physical loss to the dwelling and to other structures",
+      "application": "We cover windstorm loss to your dwelling and other structures. The satellite dish on your roof belongs to the TV provider, so we do not pay the $240 to replace it, and you can call the provider about it."
+    },
+    {
+      "name": "Maple trees",
+      "entryIds": [
+        "E77",
+        "E81",
+        "E83"
+      ],
+      "quote": "Plants, 2 maples, paid to the per item limit.",
+      "quoteEntryId": "E83",
+      "amount": null,
+      "reason": "paid to the per item limit",
+      "provisionId": "trees",
+      "provisionQuote": "up to $500 for any one item",
+      "application": "We cover trees for windstorm loss up to $500 for any one item. Each of your two maple trees is one item, so we pay $500 for each maple and not the full $1,400 for each."
+    },
+    {
+      "name": "Lake cabin",
+      "entryIds": [
+        "E94"
+      ],
+      "quote": "Told PH the policy lists only this address.",
+      "quoteEntryId": "E94",
+      "amount": null,
+      "reason": "the policy lists only this address",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "inputTokens": 37222,
+  "outputTokens": 7011,
+  "durationMs": 31467
+}

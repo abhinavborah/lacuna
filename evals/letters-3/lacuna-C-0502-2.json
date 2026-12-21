@@ -1,0 +1,125 @@
+{
+  "claimId": "C-0502",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Den flooring",
+      "entryIds": [
+        "E12",
+        "E118"
+      ],
+      "quote": "Told PH, nothing more to pay there.",
+      "quoteEntryId": "E118",
+      "amount": null,
+      "reason": "Den floor is outside the scope. Moisture meter clean on three visits and no loss to the boards.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover direct physical loss to the dwelling",
+      "application": "Your den flooring would be covered only if the boards had suffered direct physical loss from the water, and the moisture meter was clean on three visits with no loss to the boards. We therefore cannot pay to replace the den floor."
+    },
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E37",
+        "E39"
+      ],
+      "quote": "Duct cleaning is not something we do after a water loss at the floor level.",
+      "quoteEntryId": "E39",
+      "amount": 520,
+      "reason": "not something we do after a water loss at the floor level",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dog boarding",
+      "entryIds": [
+        "E43",
+        "E46"
+      ],
+      "quote": "Boarding the dog is not part of ALE under this policy.",
+      "quoteEntryId": "E46",
+      "amount": 480,
+      "reason": "not part of ALE under this policy",
+      "provisionId": "ale",
+      "provisionQuote": "we pay the necessary increase in living costs",
+      "application": "Additional living expense pays the necessary increase in living costs when a covered loss makes the home not fit to live in. We treat the $480 for three weeks of boarding for your dog as outside that, so we cannot pay the kennel."
+    },
+    {
+      "name": "Storage unit",
+      "entryIds": [
+        "E50",
+        "E86"
+      ],
+      "quote": "Supervisor says no on the storage unit. Called PH.",
+      "quoteEntryId": "E86",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Electric bill",
+      "entryIds": [
+        "E58",
+        "E65"
+      ],
+      "quote": "We are not able to add it to the claim.",
+      "quoteEntryId": "E65",
+      "amount": 210,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hall bath tile",
+      "entryIds": [
+        "E61",
+        "E89"
+      ],
+      "quote": "We are not paying for the tile.",
+      "quoteEntryId": "E89",
+      "amount": null,
+      "reason": "The crack is old, there is a patch of grout over it.",
+      "provisionId": "wear",
+      "provisionQuote": "damage that was there before the loss",
+      "application": "The policy leaves out damage that was there before the loss. The crack in your hall bath tile is old and has a patch of grout over it, so it falls on that side, and we will not pay to replace the tile."
+    },
+    {
+      "name": "Closet door",
+      "entryIds": [
+        "E72",
+        "E96"
+      ],
+      "quote": "We are not paying for it.",
+      "quoteEntryId": "E96",
+      "amount": 300,
+      "reason": "the door swelled from damp in the hall and is not part of the leak damage.",
+      "provisionId": "cov-a",
+      "provisionQuote": "caused by the sudden and accidental escape of water from a plumbing system",
+      "application": "Coverage A pays for damage caused by the escape of water from a plumbing system. Your closet door swelled from damp in the hall and is not part of the leak damage, so we cannot pay the $300 for a new door."
+    },
+    {
+      "name": "Lower cabinets",
+      "entryIds": [
+        "E81",
+        "E103",
+        "E122"
+      ],
+      "quote": "No to replacing every lower cabinet.",
+      "quoteEntryId": "E103",
+      "amount": 5900,
+      "reason": "only one run is swollen at the bottom.",
+      "provisionId": "match",
+      "provisionQuote": "We do not pay to replace undamaged surfaces only to make them match.",
+      "application": "We pay to replace damaged surfaces but not undamaged ones. Only one run of your lower kitchen cabinets is swollen at the bottom, so we have paid for the toe kick repair and cannot pay the $5,900 to replace every lower cabinet."
+    }
+  ],
+  "inputTokens": 47133,
+  "outputTokens": 7493,
+  "durationMs": 39113
+}

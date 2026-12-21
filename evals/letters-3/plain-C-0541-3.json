@@ -1,0 +1,98 @@
+{
+  "claimId": "C-0541",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Hotel stay",
+      "entryIds": [
+        "E8",
+        "E9"
+      ],
+      "quote": "A stay out of fear is not covered.",
+      "quoteEntryId": "E9",
+      "amount": null,
+      "reason": "The home is locked and fit to live in again, and a stay out of fear is not covered.",
+      "provisionId": "ale",
+      "provisionQuote": "We do not pay for a stay that is only for comfort or fear.",
+      "application": "Your home is locked and fit to live in again, and the policy says we do not pay for a stay that is only for fear. For that reason we cannot pay for the hotel."
+    },
+    {
+      "name": "Laptop",
+      "entryIds": [
+        "E11",
+        "E13",
+        "E14"
+      ],
+      "quote": "Told PH we pay $500 only.",
+      "quoteEntryId": "E13",
+      "amount": 1900,
+      "reason": "The laptop is used for work, and business property has a $500 limit.",
+      "provisionId": "business",
+      "provisionQuote": "Our limit for property used for business is $500 on the residence premises.",
+      "application": "Your laptop is used for your work, and the policy limit for property used for business is $500. We paid that limit, so we cannot pay more."
+    },
+    {
+      "name": "Cash",
+      "entryIds": [
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "quote": "Told PH $600 of the $800 is over the limit.",
+      "quoteEntryId": "E17",
+      "amount": 800,
+      "reason": "The policy pays $200 for cash, and $600 of the $800 is over the limit.",
+      "provisionId": "money",
+      "provisionQuote": "Our limit for money, bank notes and coins is $200.",
+      "application": "The policy limit for money is $200, and the $800 you asked for is over that limit. We paid the $200 and cannot pay the remaining $600."
+    },
+    {
+      "name": "Window pane",
+      "entryIds": [
+        "E20",
+        "E21"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E21",
+      "amount": 390,
+      "reason": "The window pane was cracked before the break-in, so it is wear and not part of the theft.",
+      "provisionId": "burglar",
+      "provisionQuote": "We pay for damage to the dwelling caused by burglars",
+      "application": "The policy pays for damage to the dwelling caused by burglars. The pane was cracked before the break-in, so it was not damage caused by the burglars and we cannot pay for it."
+    },
+    {
+      "name": "Night patrol",
+      "entryIds": [
+        "E26",
+        "E27"
+      ],
+      "quote": "a patrol is not something we do",
+      "quoteEntryId": "E27",
+      "amount": 600,
+      "reason": "A night security patrol is not something we do.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "New safe",
+      "entryIds": [
+        "E42",
+        "E44"
+      ],
+      "quote": "we do not pay for it",
+      "quoteEntryId": "E44",
+      "amount": 740,
+      "reason": "A new safe is an upgrade and not a replacement of anything stolen.",
+      "provisionId": "theft",
+      "provisionQuote": "We cover personal property that is stolen from the residence.",
+      "application": "The policy covers personal property that was stolen from the residence. A new safe is an upgrade and does not replace anything that was stolen, so we cannot pay for it."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 7354,
+  "outputTokens": 2243,
+  "durationMs": 15197
+}

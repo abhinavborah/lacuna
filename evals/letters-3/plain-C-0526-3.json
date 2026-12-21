@@ -1,0 +1,103 @@
+{
+  "claimId": "C-0526",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Rental payments",
+      "entryIds": [
+        "E9",
+        "E11",
+        "E19",
+        "E44",
+        "E86",
+        "E103",
+        "E107"
+      ],
+      "quote": "Rental payments end with this month's check.",
+      "quoteEntryId": "E103",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Garden shed",
+      "entryIds": [
+        "E1",
+        "E41",
+        "E56"
+      ],
+      "quote": "Told PH no on the shed.",
+      "quoteEntryId": "E56",
+      "amount": 2800,
+      "reason": "The shed holds tools for the policyholder's landscaping side job, so it is a business structure, and a business structure is not in the policy.",
+      "provisionId": "other",
+      "provisionQuote": "We do not cover a structure that is used for business.",
+      "application": "Your shed holds tools for your landscaping side job. Because the policy does not cover a structure that is used for business, we cannot pay for the shed."
+    },
+    {
+      "name": "Restaurant meals",
+      "entryIds": [
+        "E47",
+        "E54"
+      ],
+      "quote": "Restaurant bills are not paid on this claim.",
+      "quoteEntryId": "E54",
+      "amount": 1900,
+      "reason": "Groceries and normal meals are normal costs, and restaurant bills are not paid on this claim.",
+      "provisionId": "ale",
+      "provisionQuote": "we pay the extra cost of living elsewhere above your normal costs",
+      "application": "Groceries and normal meals are part of your normal costs. The policy pays the extra cost of living elsewhere above your normal costs, so we cannot pay the restaurant bills."
+    },
+    {
+      "name": "Bedroom carpet",
+      "entryIds": [
+        "E59",
+        "E65"
+      ],
+      "quote": "The carpet stays.",
+      "quoteEntryId": "E65",
+      "amount": 1150,
+      "reason": "The bedroom carpet dried and tests clean.",
+      "provisionId": "wind",
+      "provisionQuote": "We cover direct physical loss to the dwelling",
+      "application": "The policy covers direct physical loss to the dwelling. The carpet dried and tests clean, so we cannot pay to replace it."
+    },
+    {
+      "name": "Satellite dish",
+      "entryIds": [
+        "E68",
+        "E72"
+      ],
+      "quote": "so we do not pay for it",
+      "quoteEntryId": "E72",
+      "amount": 240,
+      "reason": "The dish belongs to the TV provider.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The dish belongs to the TV provider, so we do not pay for it. You can call the provider."
+    },
+    {
+      "name": "Maple trees",
+      "entryIds": [
+        "E77",
+        "E81",
+        "E83"
+      ],
+      "quote": "Plants have a $500 limit for any one item.",
+      "quoteEntryId": "E81",
+      "amount": 2800,
+      "reason": "Plants have a $500 limit for any one item, so we pay $500 for each maple and not the full $1,400 for each.",
+      "provisionId": "trees",
+      "provisionQuote": "up to $500 for any one item",
+      "application": "The policy covers trees for windstorm loss up to $500 for any one item. For this reason we paid $500 for each maple and not the full $1,400 for each."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to sue us over this decision. The last date to file a suit is [date].",
+  "inputTokens": 10923,
+  "outputTokens": 2558,
+  "durationMs": 16774
+}

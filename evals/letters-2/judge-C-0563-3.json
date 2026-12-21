@@ -1,0 +1,54 @@
+{
+  "reason": {
+    "lacuna:air-purifiers": {
+      "why": "The key fact is that the new purifiers are an improvement and not a replacement. The letter's reason states exactly that and adds no fact beyond the entries. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:duct-cleaning": {
+      "why": "The reason restates the key fact: the duct system was already cleaned in the whole house cleaning invoice. It leaves out nothing a policyholder needs, uses no reason that a later entry took back, and adds no fact.",
+      "pass": true
+    },
+    "lacuna:laundry": {
+      "why": "The key fact is that washing clothes is normal cost. The reason states exactly this, leaves out nothing a policyholder needs, relies on no retracted entry, and adds no fact beyond the entries.",
+      "pass": true
+    },
+    "plain:air-purifiers": {
+      "why": "The reason states the key fact, that the new purifiers are an improvement and not a replacement. It adds no fact that the entries do not hold, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The reason states the key fact, that the duct system was already cleaned in the whole house cleaning invoice. It adds no fact beyond the entries, and E27 does not take it back.",
+      "pass": true
+    },
+    "plain:laundry": {
+      "why": "The key fact is that washing clothes is a normal cost. The letter's reason states this fact and adds nothing not in the entries. No later entry takes it back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:air-purifiers": {
+      "why": "It links the provision (new devices or equipment that improve the home are excluded) to the reason (the purifiers are an improvement), so a policyholder can see why the refusal follows. The $890 and 3 purifiers come from E12, so no new fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:duct-cleaning": {
+      "why": "It links the provision (we pay to clean when cleaning restores the item) to the reason (duct already cleaned), so a second cleaning is not needed. This follows from the provision and shows why the refusal results. The $690 comes from E21. It adds no new promise or fact. The phrase 'a second duct cleaning is not needed to restore it' is a mild inference, but it follows from the provision and the reason.",
+      "pass": true
+    },
+    "lacuna:laundry": {
+      "why": "The explanation is empty and there is no provision, so nothing links the reason to a provision. A policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:air-purifiers": {
+      "why": "The explanation restates the provision (no payment for new devices or equipment that improve the home) and then repeats the reason (the purifiers are an improvement and not a replacement). It does not link the two by saying why the purifiers fall under the provision, so it mostly repeats both. It adds no new facts, but it does not show a policyholder why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:duct-cleaning": {
+      "why": "The provision is none, so there is nothing to link the reason to. The explanation mostly repeats the reason. It also adds that 'we paid' the whole house cleaning, which neither the reason nor the entries state. E27 only says the duct system was cleaned in that invoice.",
+      "pass": false
+    },
+    "plain:laundry": {
+      "why": "The explanation links the reason to the provision: Loss of Use pays only the necessary increase in living costs, and since washing clothes is a normal cost, the laundromat bills are not an increase. This lets a policyholder see why the provision leads to the refusal. It adds no new fact, number or promise.",
+      "pass": true
+    }
+  }
+}

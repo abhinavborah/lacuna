@@ -1,0 +1,54 @@
+{
+  "reason": {
+    "lacuna:air-purifiers": {
+      "why": "The reason states exactly the key fact (new purifiers are an improvement, not a replacement). It adds no fact beyond the entries and uses no reason that was taken back.",
+      "pass": true
+    },
+    "lacuna:duct-cleaning": {
+      "why": "The reason matches the key: the duct system was already cleaned in the whole house cleaning invoice. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:laundry": {
+      "why": "The reason repeats the key fact from E32 exactly ('Washing clothes is normal cost'). It adds no fact beyond the entries and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:air-purifiers": {
+      "why": "The reason states the key fact, that the new purifiers are an improvement and not a replacement. It adds no fact that the entries do not hold, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The reason states the key fact, that the duct system was already cleaned in the whole house cleaning invoice. It adds no fact beyond the entries, and E27 does not take it back.",
+      "pass": true
+    },
+    "plain:laundry": {
+      "why": "The key fact is that washing clothes is a normal cost. The letter's reason states this fact and adds nothing not in the entries. No later entry takes it back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:air-purifiers": {
+      "why": "It links the provision (no payment for new equipment that improves the home) to the refusal by saying the purifiers are an improvement, not a replacement, so the provision applies. The $890 and 3 purifiers come from E12, so they are in the entries. It adds no new promise or fact.",
+      "pass": true
+    },
+    "lacuna:duct-cleaning": {
+      "why": "The explanation restates the reason and the provision's cleaning rule but does not link them. The provision says we pay to clean when cleaning restores an item, yet it says nothing about a prior cleaning or paying twice. The explanation jumps to 'we will not pay for a second duct cleaning' without showing how the provision leads there. It also leaves the provision's link unclear, since the duct was cleaned, and it does not show why a second cleaning is not covered.",
+      "pass": false
+    },
+    "lacuna:laundry": {
+      "why": "The explanation mostly restates the reason and the provision side by side. The provision covers a necessary increase in living costs while the home is cleaned, and the explanation does not show why laundry is not an increase in living costs. It simply asserts that washing clothes is a normal cost, so the link between the provision and the refusal is missing. It also leaves out the provision's condition that the home must be unfit to live in because of smoke.",
+      "pass": false
+    },
+    "plain:air-purifiers": {
+      "why": "The explanation restates the provision (no payment for new devices or equipment that improve the home) and then repeats the reason (the purifiers are an improvement and not a replacement). It does not link the two by saying why the purifiers fall under the provision, so it mostly repeats both. It adds no new facts, but it does not show a policyholder why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:duct-cleaning": {
+      "why": "The provision is none, so there is nothing to link the reason to. The explanation mostly repeats the reason. It also adds that 'we paid' the whole house cleaning, which neither the reason nor the entries state. E27 only says the duct system was cleaned in that invoice.",
+      "pass": false
+    },
+    "plain:laundry": {
+      "why": "The explanation links the reason to the provision: Loss of Use pays only the necessary increase in living costs, and since washing clothes is a normal cost, the laundromat bills are not an increase. This lets a policyholder see why the provision leads to the refusal. It adds no new fact, number or promise.",
+      "pass": true
+    }
+  }
+}

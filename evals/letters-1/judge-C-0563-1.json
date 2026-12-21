@@ -1,54 +1,54 @@
 {
   "reason": {
-    "plain:air-purifiers": {
-      "pass": true,
-      "why": "Reason states the key fact exactly and adds nothing."
-    },
     "lacuna:air-purifiers": {
-      "pass": true,
-      "why": "Same fact as the key, only capitalization and punctuation differ. No added facts."
-    },
-    "plain:duct-cleaning": {
-      "pass": true,
-      "why": "States the key fact; the added 'second duct cleaning is not paid' is held by E27."
+      "why": "The key fact is that the new purifiers are an improvement and not a replacement. The reason states exactly this and adds no fact the entries do not hold. E12 says 3 purifiers at $890, but the reason does not add anything beyond the key.",
+      "pass": true
     },
     "lacuna:duct-cleaning": {
-      "pass": true,
-      "why": "States the key fact and adds nothing."
-    },
-    "plain:laundry": {
-      "pass": true,
-      "why": "Says washing clothes is a normal cost, which matches the key. No added facts."
+      "why": "The reason matches the key exactly: the duct system was already cleaned in the whole house cleaning invoice. It adds no fact beyond what E27 holds and uses no reason that was taken back.",
+      "pass": true
     },
     "lacuna:laundry": {
-      "pass": true,
-      "why": "Matches the key fact and adds nothing."
+      "why": "The key fact is that washing clothes is normal cost. The reason states exactly this, leaves out nothing a policyholder needs, relies on no retracted entry, and adds no fact beyond the entries.",
+      "pass": true
+    },
+    "plain:air-purifiers": {
+      "why": "The reason matches the key exactly: new purifiers are an improvement and not a replacement. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The reason states the key fact (duct system already cleaned in the whole house cleaning invoice) and the refusal of a second cleaning, both supported by E27. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:laundry": {
+      "why": "The reason restates the key (washing clothes is a normal cost) with only a trivial wording change. It adds no new fact and does not rely on a retracted reason. The key's only fact is included.",
+      "pass": true
     }
   },
   "explains": {
-    "plain:air-purifiers": {
-      "pass": true,
-      "why": "Links the reason to the provision: the purifiers improve the home rather than replace smoke-damaged items, and the provision excludes new equipment that improves the home. Adds no outside facts."
-    },
     "lacuna:air-purifiers": {
-      "pass": false,
-      "why": "Only restates the reason and then quotes the provision. It never explains how the purifiers fall under it, for example that the provision covers only damaged filters and parts. The file reference adds nothing."
-    },
-    "plain:duct-cleaning": {
-      "pass": false,
-      "why": "The explanation is empty. Nothing links the reason to a provision."
+      "why": "The explanation restates the reason and then quotes the provision's rule about devices that improve the home. It does not show how the provision connects to this case. It never uses the provision's other half, that we pay to replace filters and parts that smoke damaged, to show why new purifiers fall on the refusal side. It adds no new fact, but it mostly repeats the reason and the provision side by side, with no link between them.",
+      "pass": false
     },
     "lacuna:duct-cleaning": {
-      "pass": false,
-      "why": "The provision pays to clean an item when cleaning restores it. It says nothing about a second cleaning or duplicate charges, so the refusal does not follow from it. The claim that the duct cleaning is already part of that invoice is just the reason repeated."
-    },
-    "plain:laundry": {
-      "pass": true,
-      "why": "Ties the reason to the provision: laundry is a normal living cost, and the Loss of Use provision pays only the necessary increase in living costs. This lets the policyholder see why laundromat bills are not paid. Adds no outside facts."
+      "why": "The explanation restates the reason, then states the provision's rule that cleaning is paid when it restores an item. It then says the duct cleaning is already in that invoice. This does not connect to the provision's logic: the provision is about cleaning versus replacing, and nothing in it says a second cleaning is not covered or that a prior cleaning bars payment. The link from provision to refusal is asserted, not explained. It also leaves out why the claimed filter replacement is not paid.",
+      "pass": false
     },
     "lacuna:laundry": {
-      "pass": false,
-      "why": "The explanation is empty and no provision is given, so nothing links the reason to the policy."
+      "why": "The explanation is empty and there is no provision, so nothing links the reason to a provision. A policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:air-purifiers": {
+      "why": "The explanation links the reason to the provision: the purifiers improve the home rather than replace smoke-damaged items, and the policy excludes new devices that improve the home. The 'three' purifiers comes from E12. It adds no new number or promise.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The explanation is empty and the provision is none, so nothing links the reason to a provision. A policyholder cannot see why this provision leads to the refusal.",
+      "pass": false
+    },
+    "plain:laundry": {
+      "why": "The explanation ties the reason to the provision: Loss of Use pays only the necessary increase in living costs while the home is cleaned, and washing clothes and bedding is a normal living cost, so it is not an increase. This lets a policyholder see why the provision leads to the refusal. It adds no unsupported fact, number or promise. 'Bedding' comes from E30, which is an entry. The link is fairly brief but follows from the provision.",
+      "pass": true
     }
   }
 }

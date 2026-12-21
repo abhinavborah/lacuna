@@ -1,54 +1,54 @@
 {
   "reason": {
-    "plain:air-purifiers": {
-      "pass": true,
-      "why": "The reason states the key fact, that the new purifiers are an improvement and not a replacement, and adds nothing new."
-    },
     "lacuna:air-purifiers": {
-      "pass": true,
-      "why": "The wording is lowercase and has no period, but it states the key fact and adds nothing."
-    },
-    "plain:duct-cleaning": {
-      "pass": true,
-      "why": "The reason says the duct system was already cleaned in the whole house cleaning invoice, which matches the key, and adds no fact."
+      "why": "The reason matches the key exactly: the new purifiers are an improvement and not a replacement. It adds no fact beyond the entries, and no later entry took it back.",
+      "pass": true
     },
     "lacuna:duct-cleaning": {
-      "pass": true,
-      "why": "The reason matches the key fact exactly, with no added facts."
-    },
-    "plain:laundry": {
-      "pass": true,
-      "why": "The reason says washing clothes is a normal cost, which matches the key, and adds no fact."
+      "why": "The reason matches the key: the duct system was already cleaned in the whole house cleaning invoice. E27 supports it and no later entry takes it back. It adds no unsupported fact.",
+      "pass": true
     },
     "lacuna:laundry": {
-      "pass": true,
-      "why": "The reason matches the key fact word for word, and adds nothing."
+      "why": "The key fact is that washing clothes is normal cost. The reason states exactly this, leaves out nothing a policyholder needs, relies on no retracted entry, and adds no fact beyond the entries.",
+      "pass": true
+    },
+    "plain:air-purifiers": {
+      "why": "The reason states the key fact, that the new purifiers are an improvement and not a replacement. It adds no fact that the entries do not hold, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The reason states the key fact, that the duct system was already cleaned in the whole house cleaning invoice. It adds no fact beyond the entries, and E27 does not take it back.",
+      "pass": true
+    },
+    "plain:laundry": {
+      "why": "The key fact is that washing clothes is a normal cost. The letter's reason states this fact and adds nothing not in the entries. No later entry takes it back.",
+      "pass": true
     }
   },
   "explains": {
-    "plain:air-purifiers": {
-      "pass": false,
-      "why": "The explanation restates the provision and the reason side by side. It does not show why purifiers count as improving the home rather than replacing smoke-damaged parts. The 'improve the home' wording is just repeated, with no link between provision and refusal."
-    },
     "lacuna:air-purifiers": {
-      "pass": false,
-      "why": "The explanation only quotes the reason and then the provision one after the other. It does not connect them, such as saying purifiers are new equipment that improves the home and so fall outside what the provision pays. A policyholder is left to make the link."
-    },
-    "plain:duct-cleaning": {
-      "pass": true,
-      "why": "There is no provision. The explanation shows why a second cleaning is refused: the duct system was already cleaned in the paid whole house cleaning. This follows from the reason and adds nothing new, and the rule does not require a provision. The 'that we paid' detail is a mild addition, but it is implied by the entry about the invoice."
+      "why": "The explanation restates the reason and then quotes the first sentence of the provision, but it never links them. It does not say that the purifiers are new equipment that improves the home, so they fall under the provision. It also does not use the provision's other half, that filters and parts damaged by smoke are paid for, to show why replacement would differ. A policyholder is left to make the connection alone, so it only repeats the reason and the provision.",
+      "pass": false
     },
     "lacuna:duct-cleaning": {
-      "pass": false,
-      "why": "The explanation is empty, so it does not link the reason to any provision. It only repeats the reason."
-    },
-    "plain:laundry": {
-      "pass": true,
-      "why": "The explanation links the Loss of Use provision, which pays the necessary increase in living costs, to the reason that washing clothes is a normal cost. It concludes that laundromat bills are not an increase in living costs, so the policyholder can see why this provision leads to this refusal. It adds no new fact."
+      "why": "The explanation is empty and the provision is none, so nothing links the reason to a provision. A policyholder cannot see why this reason leads to the refusal.",
+      "pass": false
     },
     "lacuna:laundry": {
-      "pass": false,
-      "why": "The explanation is empty, so it only leaves the reason and does not link it to any provision."
+      "why": "The explanation is empty and there is no provision, so nothing links the reason to a provision. A policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:air-purifiers": {
+      "why": "The explanation restates the provision (no payment for new devices or equipment that improve the home) and then repeats the reason (the purifiers are an improvement and not a replacement). It does not link the two by saying why the purifiers fall under the provision, so it mostly repeats both. It adds no new facts, but it does not show a policyholder why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:duct-cleaning": {
+      "why": "The provision is none, so there is nothing to link the reason to. The explanation mostly repeats the reason. It also adds that 'we paid' the whole house cleaning, which neither the reason nor the entries state. E27 only says the duct system was cleaned in that invoice.",
+      "pass": false
+    },
+    "plain:laundry": {
+      "why": "The explanation links the reason to the provision: Loss of Use pays only the necessary increase in living costs, and since washing clothes is a normal cost, the laundromat bills are not an increase. This lets a policyholder see why the provision leads to the refusal. It adds no new fact, number or promise.",
+      "pass": true
     }
   }
 }

@@ -1,0 +1,125 @@
+{
+  "claimId": "C-0517",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Patio set",
+      "entryIds": [
+        "E10",
+        "E12"
+      ],
+      "quote": "Nothing to pay there, told PH on the call.",
+      "quoteEntryId": "E12",
+      "amount": 2250,
+      "reason": "Garden furniture sat about 20 feet from the kitchen with its cover on. The fire never reached that side of the house.",
+      "provisionId": "undamaged",
+      "provisionQuote": "property that the fire, smoke or heat did not damage",
+      "application": "We will not pay for the patio set because it sat about 20 feet from the kitchen with its cover on, and the fire never reached that side of the house. The provision leaves out property the fire or smoke did not damage, so there is no payment for replacing the set."
+    },
+    {
+      "name": "Cabinets",
+      "entryIds": [
+        "E15",
+        "E19",
+        "E116"
+      ],
+      "quote": "we will not replace the dining room cabinets",
+      "quoteEntryId": "E19",
+      "amount": 12400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dry cleaning",
+      "entryIds": [
+        "E22",
+        "E25"
+      ],
+      "quote": "Dry cleaning of the whole house is not something we do.",
+      "quoteEntryId": "E25",
+      "amount": 780,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Range hood",
+      "entryIds": [
+        "E32",
+        "E35"
+      ],
+      "quote": "We pay for the same kind.",
+      "quoteEntryId": "E35",
+      "amount": 2900,
+      "reason": "Old hood was a 30 inch wall mount, builder grade. We pay for the same kind. Told PH we pay the 30 inch price only, not the 36 inch island mount.",
+      "provisionId": "kind",
+      "provisionQuote": "We do not pay the extra cost of a better grade or a larger size.",
+      "application": "Your old range hood was a 30 inch builder grade wall mount, and the 36 inch island mount you chose is a larger size. We pay for items of like kind and quality, so we will pay only the 30 inch price and not the extra cost of the larger hood."
+    },
+    {
+      "name": "Blinds",
+      "entryIds": [
+        "E58",
+        "E61"
+      ],
+      "quote": "We will not pay for new blinds.",
+      "quoteEntryId": "E61",
+      "amount": 860,
+      "reason": "the blinds look wiped clean in the vendor photos.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Freezer food",
+      "entryIds": [
+        "E65",
+        "E68"
+      ],
+      "quote": "I told PH no on the food.",
+      "quoteEntryId": "E68",
+      "amount": 540,
+      "reason": "the garage freezer was off because the breaker tripped. The fire did not reach the garage.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Wool runner",
+      "entryIds": [
+        "E78",
+        "E81"
+      ],
+      "quote": "Told PH we will not pay for a new one.",
+      "quoteEntryId": "E81",
+      "amount": 430,
+      "reason": "Rug runner is old and flat, a basic one. Contents vendor says it cleans out. We pay for cleaning only if smoke damaged it, and this one is not.",
+      "provisionId": "undamaged",
+      "provisionQuote": "We do not pay to replace or clean property that the fire, smoke or heat did not damage.",
+      "application": "Your wool runner is an old, basic rug, and our contents vendor says it cleans out. We pay for cleaning only if smoke damaged it, and this runner was not damaged that way, so we will not pay for a new one."
+    },
+    {
+      "name": "County fire bill",
+      "entryIds": [
+        "E105",
+        "E108"
+      ],
+      "quote": "No cover for the county fire bill",
+      "quoteEntryId": "E108",
+      "amount": 450,
+      "reason": "It is a charge from the county, not a loss to the home.",
+      "provisionId": "fire",
+      "provisionQuote": "We cover direct physical loss to the dwelling caused by fire",
+      "application": "The $450 county fire response bill is a charge from the county, not a physical loss to your home. Because this provision pays for damage to the dwelling, we cannot pay the bill."
+    }
+  ],
+  "inputTokens": 42233,
+  "outputTokens": 6196,
+  "durationMs": 29178
+}

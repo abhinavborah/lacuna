@@ -1,0 +1,95 @@
+{
+  "claimId": "C-0556",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Carport",
+      "entryIds": [
+        "E16",
+        "E18"
+      ],
+      "quote": "we are not paying for the carport",
+      "quoteEntryId": "E18",
+      "amount": 4700,
+      "reason": "The carport has a rust line at the base of the posts and old patches. The dents are minor.",
+      "provisionId": "wear",
+      "provisionQuote": "rust, rot or damage that was there before the loss",
+      "application": "Our policy leaves out rust and damage that was there before the loss. The carport has a rust line at the base of the posts and old patches, and the dents are minor, so we are not paying for the carport."
+    },
+    {
+      "name": "Attic fan",
+      "entryIds": [
+        "E20",
+        "E22"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E22",
+      "amount": 390,
+      "reason": "the fan is rusted through at the base, that is wear and not hail.",
+      "provisionId": "wear",
+      "provisionQuote": "wear, tear, rust, rot",
+      "application": "Our policy does not pay for wear, tear or rust. The attic fan is rusted through at the base, which is wear and not hail, so we are not paying for the fan."
+    },
+    {
+      "name": "Path lights",
+      "entryIds": [
+        "E25",
+        "E27"
+      ],
+      "quote": "are not something we do on a roof claim",
+      "quoteEntryId": "E27",
+      "amount": null,
+      "reason": "small yard lights are not something we do on a roof claim",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Yard lights",
+      "entryIds": [
+        "E27"
+      ],
+      "quote": "small yard lights are not something we do on a roof claim",
+      "quoteEntryId": "E27",
+      "amount": null,
+      "reason": "not something we do on a roof claim",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Stone garden pieces",
+      "entryIds": [
+        "E40",
+        "E42"
+      ],
+      "quote": "stone garden pieces are not covered for hail",
+      "quoteEntryId": "E42",
+      "amount": 350,
+      "reason": "not covered for hail",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Gutter guards",
+      "entryIds": [
+        "E53",
+        "E55"
+      ],
+      "quote": "Told PH we are not paying.",
+      "quoteEntryId": "E55",
+      "amount": 620,
+      "reason": "Gutter guards are cosmetic dents only and are still in place.",
+      "provisionId": "hail",
+      "provisionQuote": "direct physical loss to the dwelling caused by hail",
+      "application": "Our hail coverage pays to repair or replace the damaged part when hail causes direct physical loss to the dwelling. Your gutter guards have cosmetic dents only and are still in place, so we are not paying the $620 for them."
+    }
+  ],
+  "inputTokens": 27555,
+  "outputTokens": 4361,
+  "durationMs": 23464
+}

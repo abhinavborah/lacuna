@@ -1,110 +1,110 @@
 {
   "reason": {
-    "plain:blinds": {
-      "pass": true,
-      "why": "Reason matches the key exactly and adds nothing."
-    },
-    "lacuna:blinds": {
-      "pass": true,
-      "why": "Same fact as the key, only lowercase and no period; no added facts."
-    },
-    "plain:dry-cleaning": {
-      "pass": true,
-      "why": "States both key facts (not something the insurer does; contents vendor handles damaged items) with nothing added."
-    },
-    "lacuna:fire-bill": {
-      "pass": true,
-      "why": "Matches the key exactly."
-    },
-    "plain:fire-bill": {
-      "pass": true,
-      "why": "Matches the key exactly."
-    },
-    "plain:garage-freezer": {
-      "pass": true,
-      "why": "States both facts: breaker tripped and fire did not reach the garage."
-    },
-    "lacuna:garage-freezer": {
-      "pass": true,
-      "why": "Both facts present, only split into two sentences."
-    },
-    "plain:hall-rug": {
-      "pass": true,
-      "why": "Covers old and flat, vendor says it cleans out, and smoke did not damage it; 'a basic one' is in the entries, so nothing is added."
-    },
-    "lacuna:hall-rug": {
-      "pass": false,
-      "why": "Leaves out that the vendor says it cleans out and that smoke did not damage it, which the policyholder needs."
-    },
     "lacuna:patio-set": {
-      "pass": false,
-      "why": "Leaves out the 20 feet from the kitchen and the cover being on."
-    },
-    "plain:patio-set": {
-      "pass": true,
-      "why": "States both key facts: about 20 feet from the kitchen with its cover on, and the fire never reached that side."
+      "why": "The key holds two facts: the set stood about 20 feet from the kitchen with its cover on, and the fire never reached that side of the house. The letter's reason gives only the second. It leaves out the distance and the cover, which a policyholder needs to see why the set was judged undamaged, especially since they claimed smoke reached it. It adds no fact that the entries do not hold.",
+      "pass": false
     },
     "lacuna:range-hood": {
-      "pass": false,
-      "why": "Leaves out that the insurer pays for the same kind, so the policyholder does not see why only the 30 inch price is paid."
+      "why": "The key has two facts: the old hood was a 30 inch wall mount, builder grade, and the insurer pays for the same kind. The reason states the first fact, which is what explains the refusal of the larger hood. It leaves out that the insurer pays for the same kind (and the 30 inch price), which a policyholder needs to understand what is covered. It adds no fact that is not in the entries. It does not use a reason that was taken back. Because it omits the 'pays for the same kind' fact from the key, it fails.",
+      "pass": false
+    },
+    "lacuna:blinds": {
+      "why": "The key fact is that the blinds look wiped clean in the vendor photos. The letter states exactly this and adds no fact beyond the entries. E61 is the last entry and nothing took it back. A policyholder can see the basis for the refusal.",
+      "pass": true
+    },
+    "lacuna:garage-freezer": {
+      "why": "The reason states both facts in the key (breaker tripped, fire did not reach the garage) and adds no facts beyond the entries. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:hall-rug": {
+      "why": "The key has three facts: the rug is old and flat, the vendor says it cleans out, and smoke did not damage it. The reason gives only the first. It leaves out that smoke did not damage it and that it cleans out, which a policyholder needs to see why a new runner is refused. It adds no fact that the entries lack.",
+      "pass": false
+    },
+    "lacuna:fire-bill": {
+      "why": "The reason matches the key exactly: it is a charge from the county, not a loss to the home. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:patio-set": {
+      "why": "The reason repeats the key's facts (about 20 feet from the kitchen, cover on, fire never reached that side of the house). It says 'garden furniture' as E12 does, which is the same set. It adds no fact the entries lack and uses no reason that was taken back.",
+      "pass": true
+    },
+    "plain:dry-cleaning": {
+      "why": "The reason matches the key word for word. It states both facts the key holds: the insurer does not dry clean the whole house, and the contents vendor handles what is damaged. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
     },
     "plain:range-hood": {
-      "pass": true,
-      "why": "States the old hood was a 30 inch wall mount, builder grade, and that the insurer pays for the same kind."
+      "why": "The reason restates the key facts: old hood was a 30 inch wall mount, builder grade, and the insurer pays for the same kind. It adds no facts beyond the entries and no later entry withdrew it.",
+      "pass": true
+    },
+    "plain:blinds": {
+      "why": "The key fact is that the blinds look wiped clean in the vendor photos. The reason states exactly that and adds no fact beyond the entries. E61 holds it and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:garage-freezer": {
+      "why": "The letter's reason states both facts in the key (breaker tripped, fire did not reach the garage) and adds nothing beyond the entries. E68 holds both facts, and no later entry retracts them. The $540 amount and the 'no' decision are not added as new facts.",
+      "pass": true
+    },
+    "plain:hall-rug": {
+      "why": "The key facts are old and flat, vendor says it cleans out, and smoke did not damage it. The reason states all three and adds no fact not in the entries (E81 holds 'old and flat, a basic one', the vendor statement, and the smoke damage point). No later entry took anything back.",
+      "pass": true
+    },
+    "plain:fire-bill": {
+      "why": "The reason matches the key exactly. It states that the bill is a charge from the county and not a loss to the home. It adds no fact beyond the entries and uses no reason that a later entry took back.",
+      "pass": true
     }
   },
   "explains": {
-    "plain:blinds": {
-      "pass": true,
-      "why": "The explanation links the photos (blinds look wiped clean) to the provision (no pay for property not damaged), so the reader can see why the refusal follows. It adds no new facts."
-    },
-    "lacuna:blinds": {
-      "pass": false,
-      "why": "There is no provision and the explanation is empty, so nothing links the reason to a provision."
-    },
-    "plain:dry-cleaning": {
-      "pass": false,
-      "why": "The provision is about property that was not damaged, but the reason is that the insurer does not dry clean the whole house. The explanation only restates the reason and the provision, and the claim that the whole house was undamaged is not in the file."
-    },
-    "lacuna:fire-bill": {
-      "pass": true,
-      "why": "The explanation links the reason (a county charge, not a loss to the home) to the provision (cover for direct physical loss to the dwelling), so the reader can see why the bill is not covered."
-    },
-    "plain:fire-bill": {
-      "pass": true,
-      "why": "The explanation links the reason (a county charge, not a loss to the home) to the provision (cover for direct physical loss to the dwelling), so the reader can see why the bill is not covered."
-    },
-    "plain:garage-freezer": {
-      "pass": true,
-      "why": "The explanation links the cause (a tripped breaker, with the fire not reaching the garage) to the provision (no pay for property the fire, smoke or heat did not damage). The connection is clear."
-    },
-    "lacuna:garage-freezer": {
-      "pass": false,
-      "why": "The provision covers personal property damaged by a covered peril, but the explanation never says that the tripped breaker is not a covered peril, so the reader cannot see why this leads to refusal. The link is left implied."
-    },
-    "plain:hall-rug": {
-      "pass": true,
-      "why": "The explanation says the runner was not smoke damaged and quotes the provision. The reason is that the runner cleans out, and the provision is about property the fire, smoke or heat did not damage, so the link holds. However, the explanation says 'we found it was not smoke damaged' and drops the point that cleaning is paid only if smoke damaged it. That is a close restatement of the entry, so it passes."
-    },
-    "lacuna:hall-rug": {
-      "pass": false,
-      "why": "The provision is about age and wear deductions, but the refusal is of a new runner because it cleans out and is not smoke damaged. The explanation does not follow from the provision and does not explain the refusal. Age and wear would only reduce the payment, not refuse it."
-    },
     "lacuna:patio-set": {
-      "pass": true,
-      "why": "The explanation links the fire not reaching that side of the house to the provision, so the reader can see why the patio set is not covered. It adds no new facts."
-    },
-    "plain:patio-set": {
-      "pass": true,
-      "why": "The explanation links the set's position (20 feet from the kitchen, covered, with the fire not reaching that side) to the provision about property not damaged. The link is clear."
+      "why": "The explanation says the fire never reached that side of the house, then quotes the provision that the policy does not pay for property the fire, smoke or heat did not damage. It does not link the two. The fire not reaching that side is not the same as the set not being damaged by smoke or heat, and the explanation never says the set was undamaged. It mostly repeats the reason and the provision side by side, so a policyholder who claimed smoke damage cannot see why this provision leads to this refusal. It adds no new facts.",
+      "pass": false
     },
     "lacuna:range-hood": {
-      "pass": true,
-      "why": "The explanation links the old hood being a 30 inch builder grade wall mount to the provision that excludes the extra cost of a better grade or a larger size. The reader can see why only the 30 inch price is paid."
+      "why": "The explanation links the described old hood (30 inch wall mount, builder grade) to the provision, which pays for like kind and quality and not the extra cost of a better grade or larger size. A policyholder can see that the 36 inch island mount is a larger size and better grade than the old hood, so only like kind is paid. It adds no new fact, number or promise beyond the reason, provision and entries. It restates the provision fairly closely and does not say outright that the 36 inch hood is the larger one, but the link is still clear from the facts given.",
+      "pass": true
+    },
+    "lacuna:blinds": {
+      "why": "The explanation is empty. There is no link between the reason and any provision, and the provision is none, so the policyholder cannot see why this reason leads to the refusal.",
+      "pass": false
+    },
+    "lacuna:garage-freezer": {
+      "why": "The explanation repeats the reason and then restates the provision's general rule that personal property is covered when a covered peril damages it. It never links the two, i.e. that the freezer was off from a tripped breaker, not from a covered peril such as fire, so the damage is not covered. A policyholder cannot see why this provision leads to this refusal.",
+      "pass": false
+    },
+    "lacuna:hall-rug": {
+      "why": "The explanation restates the reason and then restates the provision's age-and-wear deduction. It never links them to the refusal. A deduction for age and wear would lower the payment, not deny it, so it does not show why a new runner is refused. It also skips the provision's condition that a covered peril must damage the item, which is the real basis (smoke did not damage it). It gives no link from the provision to this refusal.",
+      "pass": false
+    },
+    "lacuna:fire-bill": {
+      "why": "The explanation restates the reason and then quotes the provision's first clause. It never connects the two, such as saying a county charge is not direct physical loss to the dwelling, so it does not show why this provision leads to this refusal. It also leaves out what the provision pays for, which is repair or replacement of damaged parts of the dwelling. It adds no new facts, but it only repeats the reason and the provision side by side.",
+      "pass": false
+    },
+    "plain:patio-set": {
+      "why": "The explanation does connect the facts to the provision: the set was far from the fire and covered, so the fire, smoke or heat did not damage it, and the policy does not pay for undamaged property. It adds no new fact, number or promise. Its last sentence only restates the provision, and it does not address the claim of smoke damage in E10, but it still lets a policyholder see why this provision leads to this refusal.",
+      "pass": true
+    },
+    "plain:dry-cleaning": {
+      "why": "The explanation links the reason to the provision: the policy does not pay to clean property the fire, smoke or heat did not damage, and the whole-house request covers such property. This lets a policyholder see why whole-house cleaning is refused while damaged items go to the vendor. It adds no number or promise beyond the reason, provision and entries.",
+      "pass": true
     },
     "plain:range-hood": {
-      "pass": true,
-      "why": "The explanation links the old hood (30 inch, builder grade) to the like kind and quality provision, so the reader can see why only the 30 inch price is paid."
+      "why": "It links the reason to the provision: the old hood was 30 inch builder grade, so the 30 inch price is paid, and the provision excludes extra cost of a better grade or larger size. This follows from the provision and adds no new number, fact or promise. It does go beyond a plain repeat by tying the 30 inch price to the like kind rule.",
+      "pass": true
+    },
+    "plain:blinds": {
+      "why": "It links the reason to the provision: the photos show the blinds clean, and the policy does not pay to replace property that fire, smoke or heat did not damage. A policyholder can see why clean-looking blinds lead to a refusal. It adds no new fact, number or promise. It leaves out the 'clean' part of the provision, but that is not needed to explain a replacement refusal.",
+      "pass": true
+    },
+    "plain:garage-freezer": {
+      "why": "The explanation restates the reason and then quotes the provision (property the fire, smoke or heat did not damage is not replaced). It links them implicitly, since a freezer off from a tripped breaker and a garage untouched by fire is property the fire did not damage. It adds no new fact, number or promise. A policyholder can see why this provision leads to the refusal: the loss came from the breaker, not the fire.",
+      "pass": true
+    },
+    "plain:hall-rug": {
+      "why": "It links the reason to the provision: the vendor says it cleans out and it was not smoke damaged, and the policy does not pay to replace or clean property the fire, smoke or heat did not damage. This shows why a runner not damaged by smoke leads to refusal. It adds no new fact, number or promise. Though it partly restates the provision, it connects it to the runner's findings.",
+      "pass": true
+    },
+    "plain:fire-bill": {
+      "why": "The explanation restates the reason and then restates part of the provision, but it never links the two. It does not say that the provision covers only physical damage to the dwelling and that a fee billed by the county is not such damage, so a policyholder is left to make that connection. It adds no new fact, but it only repeats the reason and the provision side by side.",
+      "pass": false
     }
   }
 }

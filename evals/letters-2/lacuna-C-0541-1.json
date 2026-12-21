@@ -1,0 +1,97 @@
+{
+  "claimId": "C-0541",
+  "method": "lacuna",
+  "run": 1,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Hotel stay",
+      "entryIds": [
+        "E8",
+        "E9"
+      ],
+      "quote": "A stay out of fear is not covered.",
+      "quoteEntryId": "E9",
+      "amount": null,
+      "reason": "the home is locked and fit to live in again. A stay out of fear is not covered.",
+      "provisionId": "ale",
+      "provisionQuote": "We do not pay for a stay that is only for comfort or fear.",
+      "application": "You asked us to pay for a hotel for a week. Loss of Use pays extra living costs only when a covered loss makes the home not fit to live in, and leaves out a stay that is only for fear. Your home is locked and fit to live in again, so we cannot pay for the hotel."
+    },
+    {
+      "name": "Laptop",
+      "entryIds": [
+        "E11",
+        "E14"
+      ],
+      "quote": "Business property, laptop, paid to the limit.",
+      "quoteEntryId": "E14",
+      "amount": 1900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Cash",
+      "entryIds": [
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "quote": "Cash, to the policy limit.",
+      "quoteEntryId": "E18",
+      "amount": 800,
+      "reason": "Policy pays $200 for cash. Told PH $600 of the $800 is over the limit.",
+      "provisionId": "money",
+      "provisionQuote": "Our limit for money, bank notes and coins is $200.",
+      "application": "You asked us to add the $800 in cash from your kitchen drawer. Our coverage for money stops at $200, so $600 of the $800 is over that limit. We are paying the $200 and cannot pay the remaining $600."
+    },
+    {
+      "name": "Window pane",
+      "entryIds": [
+        "E20",
+        "E21"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E21",
+      "amount": 390,
+      "reason": "the window pane was cracked before the break-in, it is wear and not part of the theft.",
+      "provisionId": "burglar",
+      "provisionQuote": "We pay for damage to the dwelling caused by burglars",
+      "application": "You asked us to pay $390 for a new side window pane. We pay for damage to the dwelling that burglars cause, but the pane was already cracked before the break-in, which makes it wear and not damage from the theft. For that reason we cannot pay for the new pane."
+    },
+    {
+      "name": "Security patrol",
+      "entryIds": [
+        "E26",
+        "E27"
+      ],
+      "quote": "Told PH a patrol is not something we do.",
+      "quoteEntryId": "E27",
+      "amount": 600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "New safe",
+      "entryIds": [
+        "E42",
+        "E44"
+      ],
+      "quote": "Told PH we do not pay for it.",
+      "quoteEntryId": "E44",
+      "amount": 740,
+      "reason": "A new safe is an upgrade and not a replacement of anything stolen.",
+      "provisionId": "theft",
+      "provisionQuote": "We pay the cost to replace it, less a deduction for age and wear.",
+      "application": "You asked us to pay $740 for a new safe because your other one was too small. We pay to replace personal property that was stolen, and a new safe is an upgrade and not a replacement of anything stolen. For that reason we cannot pay for it."
+    }
+  ],
+  "inputTokens": 19996,
+  "outputTokens": 3723,
+  "durationMs": 22041
+}
