@@ -1,6 +1,6 @@
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import seal from "@/assets/seal.webp";
 import fire from "@/assets/turner-fire.webp";
 import writer from "@/assets/terborch-writer.webp";
@@ -9,13 +9,15 @@ import { seedClaims } from "@/data";
 import { savedRuns } from "@/runs";
 import summary from "@/features/tests/summary.json";
 import { ClaimStory, type Step } from "@/features/landing/claim-story";
-import { AnswerWindow, type Answer } from "@/features/landing/answer-window";
+import { HeroDemo } from "@/features/landing/hero-demo";
+import { renderLetter } from "@/contract";
+import { draftFromRules } from "@/engine/draft";
 import { cn } from "@/lib/utils";
 
 const EXAM = "https://consumerwatchdog.org/wp-content/uploads/2026/06/250696-State-Farm-General-Insurance-Company-07-31-25-Report.pdf";
 const SHOWN = ["E4", "E12", "E55", "E64", "E70", "E140"];
 const HERO = "C-0502";
-const HERO_ITEMS = ["duct-cleaning", "dog-boarding", "granite-counters", "electric-bill", "lower-cabinets"];
+const HERO_ITEM = "hall-bath-tile";
 const day = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
 
 const STEPS: Step[] = [
@@ -39,13 +41,13 @@ export default function Landing() {
   const meals = runs.find((r) => r.claimId === "C-0412")!.items.find((i) => i.id === "meals")!;
   const hero = seedClaims.find((c) => c.id === HERO)!;
   const heroItems = runs.find((r) => r.claimId === HERO)!.items;
-  const answers: Answer[] = HERO_ITEMS.map((id) => {
-    const item = heroItems.find((i) => i.id === id)!;
-    const no = item.events.find((e) => e.kind === "refusal")!;
-    const entry = hero.entries.find((e) => e.id === no.entryId)!;
-    const when = day.format(new Date(entry.date));
-    return { id, when, kind: entry.kind, quote: no.quote, item: item.name, sent: item.tray === "letter_sent" ? when : null, days: item.days };
-  });
+  const tile = heroItems.find((i) => i.id === HERO_ITEM)!;
+  const wear = hero.policy.provisions.find((p) => p.id === "wear")!;
+  const draft = draftFromRules(hero, [tile]);
+  Object.assign(draft.sections[0], { provisionId: wear.id, provisionQuote: wear.text, provisionFits: true });
+  // The browser needs only the entries that the demo shows.
+  const heroEntries = new Set([tile, heroItems.find((i) => i.tray === "needs_letter")!].flatMap((i) => i.events.map((e) => e.entryId)));
+  const heroClaim = { ...hero, entries: hero.entries.filter((e) => e.kind === "letter" || heroEntries.has(e.id)) };
   const entries = exampleClaim.entries.filter((e) => SHOWN.includes(e.id)).map((e) => ({ id: e.id, when: day.format(new Date(e.date)), kind: e.kind, text: e.text }));
   const { noletter, plain } = summary.methods;
   const { both, onlyNoletter, onlyPlain, neither } = summary.paired;
@@ -53,12 +55,12 @@ export default function Landing() {
   return (
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:m-2 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground">Skip to content</a>
-      <div className="grain relative isolate flex min-h-svh flex-col overflow-hidden bg-ink text-white">
-        <div aria-hidden className="absolute inset-0 -z-10">
+      <div className="relative isolate px-5 text-white md:px-10">
+        <div aria-hidden className="grain absolute inset-x-0 top-0 bottom-52 -z-10 overflow-hidden bg-ink">
           <Image src={fire} alt="" priority sizes="100vw" className="drift size-full object-cover object-[55%_35%]" />
-          <div className="absolute inset-0 bg-[linear-gradient(to_right,rgb(23_24_28/0.86)_0%,rgb(23_24_28/0.62)_40%,rgb(23_24_28/0.12)_85%),linear-gradient(to_bottom,rgb(23_24_28/0.55),transparent_22%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgb(23_24_28/0.8),rgb(23_24_28/0.62)_45%,rgb(23_24_28/0.05)_80%)]" />
         </div>
-        <header className="flex items-center justify-between gap-4 px-5 py-5 md:px-10">
+        <header className="mx-auto flex max-w-7xl items-center justify-between gap-4 py-5">
           <Link href="/" className="group/logo flex items-center gap-2.5 rounded-md font-serif text-2xl font-medium outline-none focus-visible:ring-3 focus-visible:ring-white/60">
             <Image src={seal} alt="" unoptimized className="size-10 transition-transform duration-300 ease-out group-hover/logo:-rotate-12" />
             Lacuna
@@ -69,16 +71,18 @@ export default function Landing() {
             <Link href="/worklist" className={cn(button, "h-10 bg-white px-4 text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </nav>
         </header>
-        <div id="main" className="my-auto grid items-center gap-x-14 gap-y-12 px-5 pt-8 pb-14 md:px-10 xl:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] 2xl:gap-x-20">
-          <div className="rise">
-            <h1 className="font-serif text-5xl leading-[1.03] font-medium tracking-[-0.02em] text-balance md:text-6xl 2xl:text-[5.25rem]">Find the refusals that never got a letter</h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-pretty text-white/90">For claims supervisors at property insurers. Lacuna reads the whole claim file, copies each no word for word, and checks if a letter went out.</p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-              <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
-              <a href="#claim" className="group/down inline-flex h-11 items-center gap-2 rounded-md text-[15px] font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60">See how it works <ArrowDown aria-hidden className="size-4 transition-transform duration-200 ease-out group-hover/down:translate-y-1" /></a>
+        <div id="main" className="mx-auto max-w-7xl">
+          <div className="rise grid items-end gap-x-16 gap-y-6 pt-10 pb-10 md:pt-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+            <h1 className="font-serif text-5xl leading-[1.03] font-medium tracking-[-0.02em] text-balance md:text-6xl xl:text-7xl">Find the refusals that never got a letter</h1>
+            <div>
+              <p className="max-w-xl text-lg leading-relaxed text-pretty">Lacuna reads an insurance claim file, finds each time the adjuster said no, and shows which ones nobody put in writing.</p>
+              <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+                <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
+                <Link href={`/claims/${hero.id}?item=${HERO_ITEM}`} className="inline-flex h-11 items-center rounded-md text-[15px] font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60">Open this claim</Link>
+              </div>
             </div>
           </div>
-          <AnswerWindow claim={{ id: hero.id, title: hero.title, entries: hero.entries.length }} answers={answers} open={heroItems.filter((i) => i.tray === "needs_letter").length} />
+          <HeroDemo entryCount={hero.entries.length} claim={heroClaim} items={heroItems} itemId={HERO_ITEM} letter={renderLetter(draft, hero)} provision={`${wear.section}, ${wear.title}`} />
         </div>
       </div>
 
@@ -97,7 +101,7 @@ export default function Landing() {
           </div>
         </section>
 
-        <section id="claim" aria-label="One claim, from the call to the decision" className="overflow-x-clip frame px-5 py-16 md:px-10 lg:py-0">
+        <section id="claim" aria-label="One claim, from the call to the decision" className="overflow-x-clip frame px-5 py-12 md:px-10 lg:py-24">
           <div className="mx-auto max-w-7xl"><ClaimStory entries={entries} steps={STEPS} gap={{ item: meals.name, happened: meals.whatHappened, days: meals.days! }} /></div>
         </section>
 

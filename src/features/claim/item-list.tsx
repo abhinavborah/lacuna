@@ -22,6 +22,7 @@ export function ItemList({ items, selectedId, onSelect }: Props) {
             <li key={i.id}>
               <button
                 type="button"
+                data-item={i.id}
                 aria-current={i.id === selectedId ? "true" : undefined}
                 onClick={() => onSelect(i.id)}
                 className={cn("flex w-full items-baseline justify-between gap-3 rounded-lg px-3 py-2 text-left outline-none transition-colors hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/50", i.id === selectedId && "bg-secondary font-semibold hover:bg-secondary")}

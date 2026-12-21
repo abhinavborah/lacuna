@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import seal from "@/assets/seal.webp";
 import { cn } from "@/lib/utils";
@@ -11,27 +11,20 @@ export type Gap = { item: string; happened: string; days: number };
 /** The step where the gap is listed, and the step where a person approves the letter. */
 const LISTED = 2, DECIDED = 3;
 
-/** One claim, told by scrolling. The file stays in view and the words that matter light up. */
+/** One claim in four steps. Choose a step and the words that matter light up in the file. */
 export function ClaimStory({ entries, steps, gap }: { entries: StoryEntry[]; steps: Step[]; gap: Gap }) {
   const [at, setAt] = useState(0);
-  const list = useRef<HTMLOListElement>(null);
-
-  useEffect(() => {
-    const seen = new IntersectionObserver(
-      (es) => es.forEach((e) => e.isIntersecting && setAt(Number((e.target as HTMLElement).dataset.step))),
-      { rootMargin: "-50% 0px -50% 0px" },
-    );
-    list.current?.querySelectorAll("[data-step]").forEach((el) => seen.observe(el));
-    return () => seen.disconnect();
-  }, []);
 
   return (
-    <div className="grid gap-x-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-      <ol ref={list}>
+    <div className="grid items-center gap-x-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+      <ol className="lg:divide-y">
         {steps.map((s, i) => (
-          <li key={s.title} data-step={i} aria-current={i === at ? "step" : undefined} className="flex flex-col justify-center py-10 lg:min-h-[64vh] lg:py-0">
-            <h3 className={cn("max-w-md font-serif text-3xl leading-tight font-medium text-balance transition-colors duration-500 md:text-4xl", i !== at && "lg:text-muted-foreground")}>{s.title}</h3>
-            <p className="mt-4 max-w-md text-[17px] leading-relaxed text-pretty text-muted-foreground">{s.body}</p>
+          <li key={s.title} aria-current={i === at ? "step" : undefined} onPointerEnter={() => setAt(i)} className="relative py-8 lg:py-6">
+            {i === at && <span aria-hidden className="absolute inset-y-6 -left-5 hidden w-0.5 rounded-full bg-foreground lg:block" />}
+            <h3 className={cn("font-serif text-3xl leading-tight font-medium text-balance transition-colors duration-300", i !== at && "lg:text-muted-foreground")}>
+              <button type="button" onClick={() => setAt(i)} onFocus={() => setAt(i)} className="rounded-sm text-left outline-none focus-visible:ring-3 focus-visible:ring-ring/50">{s.title}</button>
+            </h3>
+            <p className="mt-2 text-[17px] leading-relaxed text-pretty text-muted-foreground">{s.body}</p>
             {/* A phone has no room for the file beside the text, so each step carries its own piece. */}
             <div className="mt-6 lg:hidden">
               {i >= LISTED ? <GapSlip gap={gap} sealed={i >= DECIDED} /> : (
@@ -45,20 +38,18 @@ export function ClaimStory({ entries, steps, gap }: { entries: StoryEntry[]; ste
       </ol>
 
       <div aria-hidden className="hidden lg:block">
-        <div className="sticky top-0 flex h-screen items-center">
-          <div className="relative w-full">
-            <span className="paper absolute inset-0 rotate-[1.6deg] rounded-xl border opacity-70 shadow-md" />
-            <div className="paper relative rounded-xl border px-9 pt-7 pb-9 shadow-(--shadow-sheet)">
-              <p className="flex justify-between border-b pb-3 text-sm text-muted-foreground"><span>Claim C-0412, smoke damage</span><span>Synthetic</span></p>
-              <div className="mt-2">
-                {entries.map((e) => {
-                  const q = steps[at].quotes.find((x) => x.entry === e.id)?.quote;
-                  return <Entry key={e.id} entry={e} quote={q} dim={!q} />;
-                })}
-              </div>
+        <div className="relative">
+          <span className="paper absolute inset-0 rotate-[1.6deg] rounded-xl border opacity-70 shadow-md" />
+          <div className="paper relative rounded-xl border px-9 pt-7 pb-9 shadow-(--shadow-sheet)">
+            <p className="flex justify-between border-b pb-3 text-sm text-muted-foreground"><span>Claim C-0412, smoke damage</span><span>Synthetic</span></p>
+            <div className="mt-2">
+              {entries.map((e) => {
+                const q = steps[at].quotes.find((x) => x.entry === e.id)?.quote;
+                return <Entry key={e.id} entry={e} quote={q} dim={!q} />;
+              })}
             </div>
-            {at >= LISTED && <div className="absolute -right-4 -bottom-24 w-88 xl:-right-10"><GapSlip gap={gap} sealed={at >= DECIDED} /></div>}
           </div>
+          {at >= LISTED && <div className="absolute -right-4 -bottom-20 w-88"><GapSlip gap={gap} sealed={at >= DECIDED} /></div>}
         </div>
       </div>
     </div>
