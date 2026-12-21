@@ -4,11 +4,15 @@ import { c0701 } from "./C-0701";
 import { c0702 } from "./C-0702";
 import { c0703 } from "./C-0703";
 import { c0704 } from "./C-0704";
+import { c0705 } from "./C-0705";
+import { c0706 } from "./C-0706";
+import { c0707 } from "./C-0707";
+import { c0708 } from "./C-0708";
 import type { FreshClaim, LetterKey } from "./make";
 
 export type { LetterKey } from "./make";
 
-const all: FreshClaim[] = [c0701, c0702, c0703, c0704];
+const all: FreshClaim[] = [c0701, c0702, c0703, c0704, c0705, c0706, c0707, c0708];
 
 export const claims: ClaimFile[] = all.map((c) => c.claim);
 export const labels: ClaimLabel[] = all.map((c) => c.label);
