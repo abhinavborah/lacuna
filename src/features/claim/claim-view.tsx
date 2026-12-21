@@ -78,7 +78,7 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
 
   return (
     <>
-      <PageHeader title={file.title} actions={<>{run && buttons}<Button variant="outline" onClick={() => (setFocus(null), setFileOpen(true))}>Open the claim file</Button></>}>
+      <PageHeader title={file.title} actions={<>{run && buttons}<Button variant="outline" data-tour="file" onClick={() => (setFocus(null), setFileOpen(true))}>Open the claim file</Button></>}>
         <span className="tabular-nums">
           {file.id}, {file.state}, {file.status}. Loss on {formatDate(file.lossDate)}. {file.entries.length} entries in the file.
         </span>
@@ -87,7 +87,7 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
           {(running || state.phase === "error") && <RunPanel state={state} onCancel={cancel} onRetry={retry} />}
           {run ? (
             <div className="grid items-start gap-6 md:grid-cols-[15rem_minmax(0,1fr)] 2xl:grid-cols-[18rem_minmax(0,1fr)]">
-              <section aria-label="Items" className="min-w-0 md:-ml-3">
+              <section aria-label="Items" data-tour="items" className="min-w-0 md:-ml-3">
                 <button
                   type="button"
                   aria-expanded={listOpen}

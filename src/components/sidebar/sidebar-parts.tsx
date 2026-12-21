@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useState, useSyncExternalStore } from "react";
 import { ClipboardPaste, Compass, FlaskConical, Inbox, PanelLeftClose, ScrollText } from "lucide-react";
 import { formatDate } from "@/contract";
 import { SidebarGroup, SidebarGroupContent, SidebarGroupLabel, SidebarMenu, SidebarMenuBadge, SidebarMenuButton, SidebarMenuItem, useSidebar } from "@/components/ui/sidebar";
@@ -80,6 +81,10 @@ export function ClaimsNav({ side }: { side: SummaryProp }) {
 export function SideFooter({ side, onTour }: { side: SummaryProp; onTour: () => void }) {
   const { setOpenMobile, toggleSidebar } = useSidebar();
   const run = side.lastRun;
+  // A quiet dot on the first visit. It goes away once the tour has been taken.
+  const [taken, setTaken] = useState(false);
+  const unseen = useSyncExternalStore(() => () => {}, () => { try { return !localStorage.getItem("lacuna-tour"); } catch { return false; } }, () => false);
+  const hint = unseen && !taken;
   return (
     <>
       <p className="px-2 text-xs leading-snug text-muted-foreground group-data-[collapsible=icon]:hidden">
@@ -87,9 +92,10 @@ export function SideFooter({ side, onTour }: { side: SummaryProp; onTour: () => 
       </p>
       <SidebarMenu className="gap-0.5">
         <SidebarMenuItem>
-          <SidebarMenuButton tooltip="Take the tour" onClick={() => { setOpenMobile(false); onTour(); }}>
+          <SidebarMenuButton id="take-tour" tooltip="Take the tour" onClick={() => { setOpenMobile(false); try { localStorage.setItem("lacuna-tour", "1"); } catch {} setTaken(true); onTour(); }}>
             <Compass strokeWidth={1.6} />
             <span className="group-data-[collapsible=icon]:hidden">Take the tour</span>
+            {hint && <span aria-label="New" className="ml-auto size-1.5 rounded-full bg-primary group-data-[collapsible=icon]:hidden" />}
           </SidebarMenuButton>
         </SidebarMenuItem>
         <SidebarMenuItem className="max-md:hidden">
