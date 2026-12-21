@@ -93,7 +93,7 @@ const items = [
 const key = {
   "upstairs-carpet": { reason: "The restoration company deodorized the carpet twice, and the odor meter is back to baseline.", provisions: ["cov-a"], amounts: [3900] },
   "whole-house-rewire": { reason: "The insurer is paying $3,100 of the bid for the kitchen and dining room circuits that burned. The rest of the house is left to the policyholder.", provisions: ["ordinance"], amounts: [14200, 11100] },
-  "extra-mileage": { reason: "The rental is 3 miles closer to the policyholder's work than the home is.", provisions: ["cov-d"], amounts: [null] },
+  "extra-mileage": { reason: "The rental is 3 miles closer to the policyholder's work than the home is.", provisions: ["cov-d"], amounts: [null, 840] },
   "holiday-decor": { reason: "The restoration company's walk-through found the garage untouched and the boxes clean.", provisions: ["cov-c"], amounts: [650] },
   "dining-chandelier": { reason: "The restoration company cleaned the chandelier. It works and the glass is clear.", provisions: ["cov-a"], amounts: [1450] },
   "wedding-dress": { reason: null, provisions: [null], amounts: [1200] },

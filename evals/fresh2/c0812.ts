@@ -87,7 +87,7 @@ const items = [
 ];
 
 const key = {
-  "leaded-glass": { reason: "The leaded art glass was never scheduled on the policy, so the estimate carries clear glass in matching frames.", provisions: ["lld"], amounts: [5200] },
+  "leaded-glass": { reason: "The leaded art glass was never scheduled on the policy, so the estimate carries clear glass in matching frames.", provisions: ["lld"], amounts: [5200, null] },
   "steamer-trunk": { reason: null, provisions: [null], amounts: [900] },
   "cellar-wine": { reason: "The cellar temperature log shows 58 degrees the whole time, and the basement never got heat.", provisions: ["cov-c"], amounts: [3600] },
   "hearing-aids": { reason: "The policyholder's own text from June 14 says the mother wore the hearing aids out of the house and still has them.", provisions: ["cov-c"], amounts: [2800] },
