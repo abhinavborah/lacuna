@@ -44,7 +44,9 @@ export default function Landing() {
   const tile = heroItems.find((i) => i.id === HERO_ITEM)!;
   const wear = hero.policy.provisions.find((p) => p.id === "wear")!;
   const draft = draftFromRules(hero, [tile]);
-  Object.assign(draft.sections[0], { provisionId: wear.id, provisionQuote: wear.text, provisionFits: true });
+  Object.assign(draft.sections[0], { provisionId: wear.id, provisionQuote: wear.text, application: "The crack and the grout over it were there before the leak, so this exclusion applies to the tile.", provisionFits: true });
+  // A made up date for a made up claim. In the app a person types it.
+  draft.timeLimit = draft.timeLimit.replace("[date]", "14 August 2028");
   // The browser needs only the entries that the demo shows.
   const heroEntries = new Set([tile, heroItems.find((i) => i.tray === "needs_letter")!].flatMap((i) => i.events.map((e) => e.entryId)));
   const heroClaim = { ...hero, entries: hero.entries.filter((e) => e.kind === "letter" || heroEntries.has(e.id)) };

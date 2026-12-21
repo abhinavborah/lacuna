@@ -78,7 +78,7 @@ export function HeroDemo({ claim, items, itemId, letter, provision, entryCount }
       </div>
 
       <p className="sr-only">A demo of the claim page. The adjuster refused the {main.name.toLowerCase()} by phone and no letter followed. A letter is written from the reason in the file and the words of the policy, and a supervisor approves it.</p>
-      <div ref={stage} inert className="relative grid h-[38rem] overflow-hidden rounded-xl bg-card text-foreground shadow-2xl ring-1 ring-black/10 select-none md:grid-cols-[16rem_minmax(0,1fr)] xl:h-[36rem] xl:grid-cols-[12rem_17rem_minmax(0,1fr)]">
+      <div ref={stage} inert className="relative grid h-[47rem] overflow-hidden rounded-xl bg-card text-foreground shadow-2xl ring-1 ring-black/10 select-none md:h-[45rem] md:grid-cols-[16rem_minmax(0,1fr)] lg:h-[38rem] xl:h-[36rem] xl:grid-cols-[12rem_17rem_minmax(0,1fr)]">
         <div className="hidden bg-muted p-3 xl:block">
           <p className="flex items-center gap-2 px-1.5 pt-1 pb-4 font-serif text-xl font-medium"><Image src={seal} alt="" unoptimized className="size-8" />Lacuna</p>
           {NAV.map(([label, Icon], n) => (
@@ -98,11 +98,12 @@ export function HeroDemo({ claim, items, itemId, letter, provision, entryCount }
             </div>
           ) : (
             <div key="letter" className="relative overflow-hidden bg-muted p-4 md:p-6">
-              <div className="land paper min-h-full rounded-md bg-card px-5 pt-6 pb-32 shadow-(--shadow-sheet) md:px-8 md:pb-6">
+              <div className="land paper min-h-full rounded-md bg-card px-5 py-5 shadow-(--shadow-sheet) md:px-8">
                 <p className="border-b pb-3 text-xs text-muted-foreground">Claim {claim.id}. {claim.title}</p>
-                <p className="mt-4 font-serif text-[15px] leading-relaxed whitespace-pre-wrap md:text-base">{letter}</p>
+                <p className="mt-4 font-serif text-sm leading-relaxed whitespace-pre-wrap md:text-[15px]">{letter}</p>
+                {/* In the flow, so the seal never covers the text. */}
+                {step === 2 && <Image src={seal} alt="" unoptimized className="press mt-2 ml-auto size-20 md:size-24" />}
               </div>
-              {step === 2 && <Image src={seal} alt="" unoptimized className="press absolute right-8 bottom-8 size-24 md:right-12 md:size-32" />}
             </div>
           )}
           <div className="flex flex-col gap-5 border-t bg-card p-5 lg:border-t-0 lg:border-l md:p-6">
