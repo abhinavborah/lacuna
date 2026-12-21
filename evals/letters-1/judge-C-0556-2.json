@@ -1,0 +1,78 @@
+{
+  "reason": {
+    "lacuna:attic-fan": {
+      "pass": true,
+      "why": "Reason states the key facts: rusted through at the base, wear and not hail. Nothing added."
+    },
+    "plain:attic-fan": {
+      "pass": true,
+      "why": "States rust at the base and wear, not hail. 'Hail damage' is a harmless rewording; no new fact."
+    },
+    "plain:carport": {
+      "pass": true,
+      "why": "Contains the rust line, old patches, and minor dents, all in the key. Nothing added."
+    },
+    "lacuna:carport": {
+      "pass": false,
+      "why": "Leaves out that the dents are minor, a key fact the policyholder needs to understand the refusal."
+    },
+    "plain:garden-pieces": {
+      "pass": true,
+      "why": "States the key fact exactly: stone garden pieces are not covered for hail. Nothing added."
+    },
+    "lacuna:gutter-guards": {
+      "pass": true,
+      "why": "States cosmetic dents only and guards still in place, matching the key."
+    },
+    "plain:gutter-guards": {
+      "pass": true,
+      "why": "Same facts as the key with minor wording change. Nothing added or missing."
+    },
+    "plain:path-lights": {
+      "pass": true,
+      "why": "States that small yard lights are not something done on a roof claim, matching the key."
+    },
+    "lacuna:path-lights": {
+      "pass": false,
+      "why": "Omits that the items are small yard lights, so the policyholder cannot tell what is not done on a roof claim. A needed key fact is missing."
+    }
+  },
+  "explains": {
+    "lacuna:attic-fan": {
+      "pass": false,
+      "why": "Restates the reason ('rusted through, wear not hail') and the provision ('no pay for wear, tear or rust') side by side without linking them. It doesn't explain why rust at the base means this fan's dent/spin damage is excluded."
+    },
+    "plain:attic-fan": {
+      "pass": false,
+      "why": "Only restates the reason and the provision ('policy does not pay for wear, tear or rust') joined by 'and'. No link showing why this provision leads to this refusal."
+    },
+    "plain:carport": {
+      "pass": true,
+      "why": "Connects the rust line and old patches to the provision's exclusion of rust and damage present before the loss, so the policyholder can see why the carport is refused. It adds no unsupported facts."
+    },
+    "lacuna:carport": {
+      "pass": true,
+      "why": "Ties the rust line and old patches to the provision's exclusion for rust and pre-existing damage ('rust or damage that was there before the loss'). The link is visible and nothing new is added."
+    },
+    "plain:garden-pieces": {
+      "pass": false,
+      "why": "No provision and an empty explanation, so nothing links the reason to a provision. It fails."
+    },
+    "lacuna:gutter-guards": {
+      "pass": true,
+      "why": "Links the provision (covers direct physical loss from hail) to the reason (cosmetic dents only, guards still in place), concluding no such loss. It adds no unsupported fact."
+    },
+    "plain:gutter-guards": {
+      "pass": false,
+      "why": "The explanation is empty and there is no provision, so nothing is explained."
+    },
+    "plain:path-lights": {
+      "pass": false,
+      "why": "The explanation is empty and there is no provision, so nothing is explained."
+    },
+    "lacuna:path-lights": {
+      "pass": false,
+      "why": "The explanation is empty and there is no provision, so nothing is explained."
+    }
+  }
+}

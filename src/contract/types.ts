@@ -158,6 +158,8 @@ export const DraftSectionSchema = z.object({
   provisionId: z.string().nullable(),
   /** Must be a word for word part of the provision text. */
   provisionQuote: z.string().max(4000),
+  /** One or two sentences that say how the provision applies to this item. Empty when the file gives no reason. */
+  application: z.string().max(2000).default(""),
   /** A person ticks this. Code cannot tell if a provision fits. */
   provisionFits: z.boolean(),
 });
@@ -165,6 +167,8 @@ export const DraftSchema = z.object({
   claimId: z.string(),
   sections: z.array(DraftSectionSchema).max(100),
   reviewNotice: z.string().max(2000),
+  /** The last day for a lawsuit. A person fills in the date: it depends on the policy and the law. */
+  timeLimit: z.string().max(2000).default(""),
 });
 
 export const ACTIONS = [

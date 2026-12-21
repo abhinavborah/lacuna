@@ -1,0 +1,82 @@
+{
+  "claimId": "C-0556",
+  "method": "lacuna",
+  "run": 1,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Carport",
+      "entryIds": [
+        "E16",
+        "E18"
+      ],
+      "quote": "we are not paying for the carport",
+      "quoteEntryId": "E18",
+      "amount": 4700,
+      "reason": "rust line at the base of the posts and old patches",
+      "provisionId": "wear",
+      "provisionQuote": "wear, tear, rust, rot or damage that was there before the loss",
+      "application": "The file shows a rust line at the base of the posts and old patches. The provision says we do not pay for rust or damage that was there before the loss."
+    },
+    {
+      "name": "Attic fan",
+      "entryIds": [
+        "E20",
+        "E22"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E22",
+      "amount": 390,
+      "reason": "the fan is rusted through at the base, that is wear and not hail",
+      "provisionId": "wear",
+      "provisionQuote": "wear, tear, rust, rot or damage that was there before the loss",
+      "application": "The file shows the fan is rusted through at the base, which is wear and not hail. The provision says we do not pay for wear, tear or rust."
+    },
+    {
+      "name": "Path lights",
+      "entryIds": [
+        "E25",
+        "E27"
+      ],
+      "quote": "small yard lights are not something we do on a roof claim",
+      "quoteEntryId": "E27",
+      "amount": null,
+      "reason": "not something we do on a roof claim",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Stone garden pieces",
+      "entryIds": [
+        "E40",
+        "E42"
+      ],
+      "quote": "stone garden pieces are not covered for hail",
+      "quoteEntryId": "E42",
+      "amount": 350,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Gutter guards",
+      "entryIds": [
+        "E53",
+        "E55"
+      ],
+      "quote": "Told PH we are not paying",
+      "quoteEntryId": "E55",
+      "amount": 620,
+      "reason": "Gutter guards are cosmetic dents only and are still in place",
+      "provisionId": "hail",
+      "provisionQuote": "direct physical loss to the dwelling caused by hail",
+      "application": "The file shows the gutter guards have cosmetic dents only and are still in place. The provision covers direct physical loss caused by hail, and the file does not show such a loss to the gutter guards."
+    }
+  ],
+  "inputTokens": 24012,
+  "outputTokens": 3304,
+  "durationMs": 21822
+}

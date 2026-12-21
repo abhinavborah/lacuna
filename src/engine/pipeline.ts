@@ -15,8 +15,8 @@ const ExtractSchema = z.object({
   events: z.array(z.object({ kind: EventSchema.shape.kind, entryId: z.string(), quote: z.string(), item: z.string(), reason: z.string().nullable() })),
 });
 const LinkSchema = z.object({
-  items: z.array(z.object({ name: z.string(), events: z.array(z.number().int()) })),
-  letterLinks: z.array(z.object({ item: z.number().int(), entryId: z.string(), quote: z.string(), reason: z.string().nullable() })),
+  items: z.array(z.object({ name: z.string(), events: z.array(z.string()) })),
+  letterLinks: z.array(z.object({ item: z.string(), entryId: z.string(), quote: z.string(), reason: z.string().nullable() })),
 });
 type Raw = z.infer<typeof ExtractSchema>["events"];
 
@@ -54,7 +54,7 @@ const extractPrompt = (lines: string) => `You read one part of an insurance clai
 ${DATA_RULE}
 
 Event kinds:
-- request: the policyholder or a vendor asks for something, asks about it, or sends an invoice for it. A short question counts.
+- request: the policyholder or a vendor asks for something, asks about it, or sends an invoice for it. A short question counts when it is about paying for or doing something on this claim. A question that asks for no payment or work, such as a renewal price or whether another home is covered, is not a request, and the answer to it is not a refusal. Skip both.
 - refusal: the adjuster tells the policyholder that an item is not paid, not covered, or will not be done. A call or a note counts, with or without a reason.
 - stop: payments for housing or living expenses end, or a note says they end.
 - part_payment: an item is paid for less than the amount asked.
@@ -68,7 +68,7 @@ Rules:
 - entryId is the id at the start of the line.
 - quote is a short span copied word for word from that entry text. Do not change it, not even a space.
 - item is 1 to 4 words that name the thing. Use the same name every time.
-- reason is words copied word for word from the same entry that say why the item is refused, stopped or short. Use null when the entry gives no reason. Never write a reason yourself.
+- reason is words copied word for word from the same entry that say why the item is refused, stopped or short. Copy every fact that explains it, from the first to the last, also when that takes two or three sentences. One unbroken span. Use null when the entry gives no reason. Never write a reason yourself.
 - Do not list entries of kind letter. Skip entries that are not about an item.
 
 <file>
@@ -79,9 +79,9 @@ const linkPrompt = (events: string, letters: string) => `Below are events found 
 
 ${DATA_RULE}
 
-Task 1. Join the events into items. An item is one thing the policyholder asked for or was paid for, for example "meals". Events of the same item go together, also when they are weeks apart or worded differently. Each event number goes in exactly one item. "events" holds event numbers.
+Task 1. Join the events into items. An item is one thing the policyholder asked for or was paid for, for example "meals". Events of the same item go together, also when they are weeks apart or worded differently. Each event goes in exactly one item. "events" holds the event ids, copied from the start of each line, for example "E12" or "E12.2".
 
-Task 2. For each letter, link it to the items that it decides. Give the item (its position in your item list, starting at 1), the letter entry id, a quote copied word for word from the letter that decides the item, and "reason": the words copied word for word from the same letter that say why. Use null when the letter gives no reason. Never write a reason yourself. Skip letters that decide no item.
+Task 2. For each letter, link it to the items that it decides. Give the item (its name, the same as in your item list), the letter entry id, a quote copied word for word from the letter that decides the item, and "reason": the words copied word for word from the same letter that say why. Use null when the letter gives no reason. Never write a reason yourself. Skip letters that decide no item.
 
 <events>
 ${events}
@@ -238,21 +238,28 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
   }
 
   async function link(verified: VerifiedEvent[], letters: Entry[]): Promise<Group[]> {
-    const events = verified.map((e, i) => `${i + 1} | ${e.entryId} | ${e.date} | ${e.kind} | ${e.sent!.item} | "${e.sent!.quote}"`).join("\n");
+    // Ids, not positions: a model that loses count in a long list would join the wrong events with no error.
+    const seen = new Map<string, number>();
+    const refs = verified.map((e) => {
+      const n = (seen.get(e.entryId) ?? 0) + 1;
+      seen.set(e.entryId, n);
+      return n === 1 ? e.entryId : `${e.entryId}.${n}`;
+    });
+    const events = verified.map((e, i) => `${refs[i]} | ${e.date} | ${e.kind} | ${e.sent!.item} | "${e.sent!.quote}"`).join("\n");
     const out = await ask(linkPrompt(events, letters.map((l) => line(l, masked.get(l.id)!)).join("\n")), LinkSchema);
-    const taken = new Set<number>();
+    const taken = new Set<string>();
     const groups: Group[] = [];
     const slots: (Group | null)[] = out.items.map((it) => {
-      const evs = [...new Set(it.events)].filter((n) => n >= 1 && n <= verified.length && !taken.has(n));
-      evs.forEach((n) => taken.add(n));
+      const evs = [...new Set(it.events)].filter((r) => refs.includes(r) && !taken.has(r));
+      evs.forEach((r) => taken.add(r));
       if (!evs.length || !it.name.trim()) return null;
       const name = masker.unmask(it.name).trim();
-      const g: Group = { name: name[0].toUpperCase() + name.slice(1), events: evs.map((n) => verified[n - 1]), links: [] };
+      const g: Group = { name: name[0].toUpperCase() + name.slice(1), events: evs.map((r) => verified[refs.indexOf(r)]), links: [] };
       groups.push(g);
       return g;
     });
     for (const l of out.letterLinks) {
-      const g = slots[l.item - 1];
+      const g = slots[out.items.findIndex((it) => it.name.trim().toLowerCase() === l.item.trim().toLowerCase())];
       const entry = letters.find((x) => x.id === l.entryId);
       const quote = masker.unmask(l.quote).trim();
       if (!g || !entry || !quote || !entry.text.includes(quote)) continue;
@@ -260,7 +267,7 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
       g.links.push({ letterId: entry.letterId ?? entry.id, entryId: entry.id, quote, reason: reason && entry.text.includes(reason) ? reason : null });
     }
     verified.forEach((e, i) => {
-      if (!taken.has(i + 1)) groups.push({ name: `Not joined: ${e.item}`, events: [e], links: [], unjoined: true });
+      if (!taken.has(refs[i])) groups.push({ name: `Not joined: ${e.item}`, events: [e], links: [], unjoined: true });
     });
     return groups;
   }

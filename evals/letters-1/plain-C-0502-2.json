@@ -1,0 +1,126 @@
+{
+  "claimId": "C-0502",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E37",
+        "E39"
+      ],
+      "quote": "Duct cleaning is not something we do after a water loss at the floor level.",
+      "quoteEntryId": "E39",
+      "amount": 520,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dog boarding",
+      "entryIds": [
+        "E43",
+        "E46"
+      ],
+      "quote": "Boarding the dog is not part of ALE under this policy.",
+      "quoteEntryId": "E46",
+      "amount": 480,
+      "reason": "Boarding the dog is not part of additional living expense under this policy.",
+      "provisionId": "ale",
+      "provisionQuote": "we pay the necessary increase in living costs",
+      "application": "You asked us to pay to board your dog. We decided this is not part of additional living expense, which the policy describes as the necessary increase in living costs."
+    },
+    {
+      "name": "Storage unit",
+      "entryIds": [
+        "E50",
+        "E86"
+      ],
+      "quote": "Supervisor says no on the storage unit.",
+      "quoteEntryId": "E86",
+      "amount": 140,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Extra electric bill",
+      "entryIds": [
+        "E58",
+        "E65"
+      ],
+      "quote": "We are not able to add it to the claim.",
+      "quoteEntryId": "E65",
+      "amount": 210,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hall bath tile",
+      "entryIds": [
+        "E61",
+        "E68",
+        "E89"
+      ],
+      "quote": "We are not paying for the tile.",
+      "quoteEntryId": "E89",
+      "amount": null,
+      "reason": "The crack is old and there is a patch of grout over it.",
+      "provisionId": "wear",
+      "provisionQuote": "damage that was there before the loss",
+      "application": "The crack in the hall bath tile is old and has a patch of grout over it. The policy does not pay for damage that was there before the loss."
+    },
+    {
+      "name": "Closet door",
+      "entryIds": [
+        "E72",
+        "E96"
+      ],
+      "quote": "We are not paying for it.",
+      "quoteEntryId": "E96",
+      "amount": 300,
+      "reason": "The door swelled from damp in the hall and is not part of the leak damage.",
+      "provisionId": "cov-a",
+      "provisionQuote": "direct physical loss to the dwelling caused by the sudden and accidental escape of water from a plumbing system",
+      "application": "We found that the closet door swelled from damp in the hall and is not part of the leak damage. The policy covers direct physical loss caused by the escape of water from a plumbing system."
+    },
+    {
+      "name": "Lower kitchen cabinets",
+      "entryIds": [
+        "E81",
+        "E103",
+        "E122"
+      ],
+      "quote": "No to replacing every lower cabinet.",
+      "quoteEntryId": "E103",
+      "amount": 5900,
+      "reason": "Only one run of cabinets is swollen at the bottom, so we offered to repair the toe kick.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We pay to repair or replace damaged parts",
+      "application": "Only one run of the lower cabinets is swollen at the bottom. The policy pays to repair or replace damaged parts, so we offered to repair the toe kick rather than replace every lower cabinet."
+    },
+    {
+      "name": "Den floor",
+      "entryIds": [
+        "E12",
+        "E118"
+      ],
+      "quote": "Told PH, nothing more to pay there.",
+      "quoteEntryId": "E118",
+      "amount": null,
+      "reason": "The den floor is outside the scope. The moisture meter was clean on three visits and there is no loss to the boards.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover direct physical loss to the dwelling",
+      "application": "The moisture meter was clean on three visits and we found no loss to the den boards. The policy covers direct physical loss to the dwelling, so we have nothing more to pay for the den floor."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 11648,
+  "outputTokens": 3515,
+  "durationMs": 23635
+}

@@ -27,6 +27,8 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
   const used = new Set<string>();
   /** How many items ask for something in this entry. With two, one amount in the text cannot be given to either. */
   const askedIn = (id: string) => groups.filter((g) => g.events.some((e) => e.kind === "request" && e.entryId === id)).length;
+  /** An adjuster also types what the policyholder asks. An amount there counts when the entry holds nothing but requests. */
+  const onlyAsks = (id: string) => groups.every((g) => g.events.every((e) => e.entryId !== id || e.kind === "request"));
   const items = groups.map((g) => build(g));
   const rank: Tray[] = ["needs_letter", "cannot_tell", "letter_sent", "closed"];
   return items.sort(
@@ -44,7 +46,7 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
 
     const askedOf = (e: ClaimEvent) => {
       const from = entry.get(e.entryId)!.e;
-      return from.amount ?? statedAmount(e.quote) ?? (from.author !== "adjuster" && askedIn(e.entryId) === 1 ? statedAmount(from.text) : undefined);
+      return from.amount ?? statedAmount(e.quote) ?? ((from.author !== "adjuster" || onlyAsks(e.entryId)) && askedIn(e.entryId) === 1 ? statedAmount(from.text) : undefined);
     };
     const request = of("request").find((e) => askedOf(e) !== undefined);
     const asked = request ? askedOf(request)! : null;

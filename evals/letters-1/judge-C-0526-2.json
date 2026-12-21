@@ -1,0 +1,86 @@
+{
+  "reason": {
+    "plain:bedroom-carpet": {
+      "pass": true,
+      "why": "States the key fact; adds nothing not in the entries."
+    },
+    "lacuna:bedroom-carpet": {
+      "pass": true,
+      "why": "Same fact as the key; capitalization and punctuation do not matter."
+    },
+    "plain:maple-trees": {
+      "pass": true,
+      "why": "States the key limit; the added $500 per maple and $1,400 figures are in E81, so no fact is added."
+    },
+    "lacuna:maple-trees": {
+      "pass": true,
+      "why": "States the key fact exactly; nothing added or missing."
+    },
+    "lacuna:restaurant-meals": {
+      "pass": true,
+      "why": "States the key fact; adds nothing not in the entries."
+    },
+    "plain:restaurant-meals": {
+      "pass": true,
+      "why": "States the key fact; 'restaurant bills are not paid on this claim' is in E54, so no added fact."
+    },
+    "plain:satellite-dish": {
+      "pass": true,
+      "why": "States the key fact; nothing added."
+    },
+    "lacuna:satellite-dish": {
+      "pass": true,
+      "why": "Same fact as the key; formatting differences are fine."
+    },
+    "plain:shed": {
+      "pass": true,
+      "why": "States the landscaping side job and business structure; 'not covered by the policy' matches E56."
+    },
+    "lacuna:shed": {
+      "pass": false,
+      "why": "Leaves out the key fact that the shed holds tools for a landscaping side job, which explains why it is a business structure."
+    }
+  },
+  "explains": {
+    "plain:bedroom-carpet": {
+      "pass": false,
+      "why": "Links the windstorm-loss coverage to the carpet drying clean, but the provision says nothing about why dried carpet means no loss; it mostly restates the reason and the provision without a real link."
+    },
+    "lacuna:bedroom-carpet": {
+      "pass": false,
+      "why": "No provision and no explanation, so nothing links the reason to a provision."
+    },
+    "plain:maple-trees": {
+      "pass": true,
+      "why": "Applies the per-item limit to each maple being one item, giving $500 each versus $1,400. All figures are in the provision and entries."
+    },
+    "lacuna:maple-trees": {
+      "pass": false,
+      "why": "Only repeats the reason and the provision. It also says the maples were 'part paid', which does not explain how the limit applies to each tree."
+    },
+    "lacuna:restaurant-meals": {
+      "pass": false,
+      "why": "Cites the above-normal-costs rule and says normal meals are normal cost, but never connects this to why restaurant bills are not paid. It leaves the conclusion unstated."
+    },
+    "plain:restaurant-meals": {
+      "pass": true,
+      "why": "Links the above-normal-costs rule to meals being normal cost, so the restaurant bills are not paid. Everything comes from the provision, reason and entries."
+    },
+    "plain:satellite-dish": {
+      "pass": false,
+      "why": "No provision is given, so nothing links the reason to a provision. It also adds the suggestion to call the provider, which is not in the reason or a provision."
+    },
+    "lacuna:satellite-dish": {
+      "pass": false,
+      "why": "No provision and no explanation, so nothing links the reason to a provision."
+    },
+    "plain:shed": {
+      "pass": true,
+      "why": "Links the business-use exclusion to the shed holding tools for the landscaping side job, so the shed is not covered. All facts are in the provision and entries."
+    },
+    "lacuna:shed": {
+      "pass": false,
+      "why": "States the shed is a business structure and repeats the provision, but never says why the shed counts as business (the landscaping tools). It only repeats the reason and the provision."
+    }
+  }
+}

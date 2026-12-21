@@ -2,13 +2,14 @@ import { describe, expect, it } from "vitest";
 import { seedClaims } from "@/data";
 import { savedRuns } from "@/runs";
 import { exampleRun } from "@/runs/example";
-import { answersIn, applyDecisions, checkDraft, openingLine, renderLetter, keepIds, ClaimFileSchema, DecisionInputSchema, RunResultSchema, type Decision, type Draft } from ".";
+import { answersIn, applyDecisions, checkDraft, openingLine, renderLetter, keepIds, ClaimFileSchema, DecisionInputSchema, DraftSchema, RunResultSchema, type Decision, type Draft } from ".";
 
 const claim = seedClaims.find((c) => c.id === "C-0412")!;
 const draft: Draft = {
   claimId: claim.id,
   reviewNotice: "You may ask the Department of Insurance to review this.",
-  sections: [{ itemId: "meals", itemName: "Meals", opening: "We are not paying for this item: Meals.", reason: "Meals with family are a normal cost.", reasonSource: "E12", provisionId: "cov-d", provisionQuote: "any necessary increase in living expenses", provisionFits: true }],
+  timeLimit: "The last day for a lawsuit is 1 March 2029.",
+  sections: [{ itemId: "meals", itemName: "Meals", opening: "We are not paying for this item: Meals.", reason: "Meals with family are a normal cost.", reasonSource: "E12", provisionId: "cov-d", provisionQuote: "any necessary increase in living expenses", application: "Meals with family are not an increase in living expenses.", provisionFits: true }],
 };
 const decide = (action: Decision["action"], at: string, answers = answersIn(exampleRun.items.find((i) => i.id === "meals")!)): Decision => ({ id: at, claimId: claim.id, itemIds: ["meals"], action, note: "x", createdAt: at, seen: [{ itemId: "meals", name: "Meals", answers }] });
 
@@ -43,6 +44,21 @@ describe("letter text", () => {
   });
   it("writes full sentences", () => expect(renderLetter({ ...draft, sections: [{ ...draft.sections[0], reason: "meals are normal cost" }] }, claim)).toContain("Meals. Meals are normal cost. Section"));
   it("blocks a notice with an empty field", () => expect(checkDraft({ ...draft, reviewNotice: "Ask the state: [address]." }, claim).map((p) => p.code)).toEqual(["notice_not_filled"]));
+  it("puts the explanation after the quote and the time limit at the end", () => {
+    const text = renderLetter(draft, claim);
+    expect(text).toContain('living expenses." Meals with family are not an increase');
+    expect(text.endsWith("The last day for a lawsuit is 1 March 2029.")).toBe(true);
+  });
+  it("blocks a letter with no explanation, no time limit, or an open date", () => {
+    const codes = (p: Partial<Draft>) => checkDraft({ ...draft, ...p }, claim).map((x) => x.code);
+    expect(codes({ sections: [{ ...draft.sections[0], application: " " }] })).toEqual(["no_application"]);
+    expect(codes({ timeLimit: "" })).toEqual(["no_time_limit"]);
+    expect(codes({ timeLimit: "The last day is [date]." })).toEqual(["time_limit_not_filled"]);
+  });
+  it("reads an old saved draft that has neither field", () => {
+    const old = { ...draft, timeLimit: undefined, sections: [{ ...draft.sections[0], application: undefined }] };
+    expect(DraftSchema.parse(old)).toMatchObject({ timeLimit: "", sections: [{ application: "" }] });
+  });
 });
 
 describe("decisions", () => {

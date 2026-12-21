@@ -1,0 +1,102 @@
+{
+  "reason": {
+    "plain:deck": {
+      "pass": true,
+      "why": "States both key facts and adds nothing unsupported; E81 is the final reason."
+    },
+    "lacuna:deck": {
+      "pass": true,
+      "why": "Both key facts are stated and nothing is added."
+    },
+    "lacuna:hall-ceiling": {
+      "pass": true,
+      "why": "Matches the key exactly: 2025 photos show the same stain from an old roof leak."
+    },
+    "plain:hall-ceiling": {
+      "pass": true,
+      "why": "Matches the key exactly with no added facts."
+    },
+    "lacuna:north-siding": {
+      "pass": true,
+      "why": "States 2 cracked panels and the rest dented but sound, as in the key; no added facts."
+    },
+    "plain:north-siding": {
+      "pass": true,
+      "why": "'On the north wall' is supported by E94, so it adds no unsupported fact; both key facts are present."
+    },
+    "plain:shed-roof": {
+      "pass": true,
+      "why": "Gives both the $640 quote and the $1,000 threshold."
+    },
+    "lacuna:shed-roof": {
+      "pass": false,
+      "why": "Leaves out the $640 quote, which the policyholder needs to see why nothing is paid."
+    },
+    "plain:suv": {
+      "pass": true,
+      "why": "States the key fact; the SUV going to the auto insurer is in E33, so nothing is added."
+    },
+    "lacuna:suv": {
+      "pass": true,
+      "why": "Contains the key fact that vehicles are not on this policy; wording is brief but complete."
+    },
+    "lacuna:window-ac": {
+      "pass": true,
+      "why": "States bent fins and no hail marks on the case, matching the key."
+    },
+    "plain:window-ac": {
+      "pass": true,
+      "why": "Matches the key with no added facts."
+    }
+  },
+  "explains": {
+    "plain:deck": {
+      "pass": false,
+      "why": "Restates the reason (old, weathered, hail did not cause pitting) and the provision's words (weathering or age). It never connects why this provision leads to this refusal, such as that the pitting is wear and not hail loss."
+    },
+    "lacuna:deck": {
+      "pass": false,
+      "why": "Repeats the file's reason and then repeats the provision's wording on weathering or age. No link between the two is drawn."
+    },
+    "lacuna:hall-ceiling": {
+      "pass": true,
+      "why": "Reason says the same stain is in 2025 photos from an old leak. Provision excludes damage there before the loss. The explanation ties them: the stain predates the storm, so this provision applies."
+    },
+    "plain:hall-ceiling": {
+      "pass": false,
+      "why": "Links the 2025 photos and old leak to the provision on damage that was there before the loss. But 'so it came from an old roof leak' turns a finding into a conclusion from the photos, which reverses the reasoning. The stain being in 2025 photos does not show it came from a leak; that fact is stated separately in the reason. This misstates how the facts follow and does not clearly show why the provision applies."
+    },
+    "lacuna:north-siding": {
+      "pass": false,
+      "why": "Restates the inspector's finding and the cosmetic damage provision, but never says the dents are cosmetic and so fall under it. It also leaves out that the 2 cracked panels were paid. It does not show why this provision leads to refusing the rest."
+    },
+    "plain:north-siding": {
+      "pass": true,
+      "why": "Links the finding (only 2 panels cracked, rest dented but sound) to the provision (pay for the part hail damaged). It shows why 2 panels were paid and not the whole wall. This matches E94 and E95."
+    },
+    "plain:shed-roof": {
+      "pass": true,
+      "why": "Applies the provision to the facts. The shed is an other structure, the $640 quote is below the $1,000 the policy takes off first, so no payment is due. All figures come from the entries and provision."
+    },
+    "lacuna:shed-roof": {
+      "pass": false,
+      "why": "Only repeats the reason and then the provision's wording. It never applies the $1,000 threshold to the $640 quote, so the policyholder cannot see why the refusal follows."
+    },
+    "plain:suv": {
+      "pass": true,
+      "why": "Applies the provision to the facts: the SUV is a motor vehicle, the policy excludes motor vehicles, so the claim goes to the auto insurer. This matches E33."
+    },
+    "lacuna:suv": {
+      "pass": false,
+      "why": "Only repeats the reason (vehicles are not on this policy) and the provision (we do not cover motor vehicles). It never says the SUV is a motor vehicle."
+    },
+    "lacuna:window-ac": {
+      "pass": false,
+      "why": "Restates the photo finding and the hail coverage wording without connecting them. It never says that no hail marks on the case means hail did not cause the loss, so the refusal does not clearly follow."
+    },
+    "plain:window-ac": {
+      "pass": true,
+      "why": "Connects the photos (bent fins, no hail marks on the case) to the provision's requirement that hail caused the loss. The conclusion that the file does not show hail caused it follows and adds no new facts."
+    }
+  }
+}

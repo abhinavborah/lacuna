@@ -1,0 +1,102 @@
+{
+  "reason": {
+    "plain:deck": {
+      "pass": true,
+      "why": "Reason states both key facts and adds nothing. The E64 'still looking' entry was taken back by E81, and the letter uses E81's reason."
+    },
+    "lacuna:deck": {
+      "pass": true,
+      "why": "Both key facts are stated and nothing is added; the later entry E81 supports it."
+    },
+    "lacuna:hall-ceiling": {
+      "pass": true,
+      "why": "Both key facts are stated exactly, nothing added."
+    },
+    "plain:hall-ceiling": {
+      "pass": true,
+      "why": "Both key facts are stated exactly, nothing added."
+    },
+    "lacuna:north-siding": {
+      "pass": true,
+      "why": "States both key facts: 2 cracked panels and the rest dented but sound. Nothing added, and the earlier whole-wall requests are not used as a reason."
+    },
+    "plain:north-siding": {
+      "pass": true,
+      "why": "States both key facts. 'On the north wall' is held by the entries, so it is not an added fact."
+    },
+    "plain:shed-roof": {
+      "pass": true,
+      "why": "States both the $640 quote and the above $1,000 threshold, and both are in the entries."
+    },
+    "lacuna:shed-roof": {
+      "pass": false,
+      "why": "Leaves out the $640 quote, which the policyholder needs to see why nothing is paid. The key requires both facts."
+    },
+    "plain:suv": {
+      "pass": true,
+      "why": "States the key fact. The added line that the SUV goes to the auto insurer is held by E33."
+    },
+    "lacuna:suv": {
+      "pass": true,
+      "why": "States the key fact in full; wording differences are fine."
+    },
+    "lacuna:window-ac": {
+      "pass": true,
+      "why": "States both key facts: bent fins and no hail marks on the case. Nothing added."
+    },
+    "plain:window-ac": {
+      "pass": true,
+      "why": "States both key facts, nothing added."
+    }
+  },
+  "explains": {
+    "plain:deck": {
+      "pass": true,
+      "why": "Links the provision (no pay for weathering or age) to the facts (old, weathered boards, hail did not cause pitting), so the policyholder sees why the refusal follows. No added facts."
+    },
+    "lacuna:deck": {
+      "pass": false,
+      "why": "Only restates the reason and the provision side by side. It never says how the provision applies to the boards or that the refusal follows."
+    },
+    "lacuna:hall-ceiling": {
+      "pass": false,
+      "why": "Restates the reason and quotes part of the provision but never connects them, so it does not say that the stain is damage that existed before the loss and therefore is not payable."
+    },
+    "plain:hall-ceiling": {
+      "pass": true,
+      "why": "Links the 2025 photos and old leak to the provision's exclusion of damage that was there before the loss, and concludes the paint is not payable. Nothing added."
+    },
+    "lacuna:north-siding": {
+      "pass": true,
+      "why": "Ties the inspector's finding (2 cracked panels, the rest sound) to the provision paying for the part the hail damaged, so payment was limited to those panels. Facts match the entries."
+    },
+    "plain:north-siding": {
+      "pass": true,
+      "why": "Connects the 2 cracked panels and sound rest to the provision paying only for the part hail damaged, explaining why the 2 panels were paid and not the whole wall."
+    },
+    "plain:shed-roof": {
+      "pass": true,
+      "why": "Applies the over-$1,000 rule to the $640 quote, so nothing is payable. Calling the shed a separate structure fits the provision and entries."
+    },
+    "lacuna:shed-roof": {
+      "pass": false,
+      "why": "Repeats the reason and the provision but never applies them to the $640 quote, so the policyholder is not shown why nothing is payable."
+    },
+    "plain:suv": {
+      "pass": true,
+      "why": "Links the provision (motor vehicles not covered) to the SUV being a motor vehicle, so the dents are not payable. Nothing invented."
+    },
+    "lacuna:suv": {
+      "pass": false,
+      "why": "Restates the reason and the provision without applying them to the SUV, so it does not show why this provision leads to this refusal."
+    },
+    "lacuna:window-ac": {
+      "pass": false,
+      "why": "Repeats the photo findings and the coverage statement without connecting them or saying why the unit is not payable. The link from missing hail marks to no hail loss is left out."
+    },
+    "plain:window-ac": {
+      "pass": true,
+      "why": "Gives the photo findings and the hail coverage, then concludes the unit is not payable. This is a reasonable link, since no hail marks on the case means the provision's hail cause is not shown, and nothing is added."
+    }
+  }
+}

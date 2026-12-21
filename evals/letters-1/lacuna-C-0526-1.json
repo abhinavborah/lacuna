@@ -1,0 +1,145 @@
+{
+  "claimId": "C-0526",
+  "method": "lacuna",
+  "run": 1,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Rental",
+      "entryIds": [
+        "E9",
+        "E19",
+        "E44",
+        "E86",
+        "E103"
+      ],
+      "quote": "Rental payments end with this month's check.",
+      "quoteEntryId": "E103",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Tree removal",
+      "entryIds": [
+        "E22",
+        "E24",
+        "E30"
+      ],
+      "quote": "",
+      "quoteEntryId": "",
+      "amount": 3600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "East fence",
+      "entryIds": [
+        "E28",
+        "E33",
+        "E50",
+        "E52"
+      ],
+      "quote": "Not paying the fence.",
+      "quoteEntryId": "E33",
+      "amount": 2100,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Stump grinding",
+      "entryIds": [
+        "E37",
+        "E62"
+      ],
+      "quote": "We cannot pay $450 to grind the stump.",
+      "quoteEntryId": "E62",
+      "amount": 450,
+      "reason": "we pay to remove a fallen tree only when it damages a covered structure or blocks the driveway. The stump did neither.",
+      "provisionId": "trees",
+      "provisionQuote": "only when it damages a covered structure or blocks the driveway",
+      "application": "The policy pays to remove a fallen tree only when it damages a covered structure or blocks the driveway. The file shows the stump did neither."
+    },
+    {
+      "name": "Garden shed",
+      "entryIds": [
+        "E41",
+        "E56"
+      ],
+      "quote": "Told PH no on the shed.",
+      "quoteEntryId": "E56",
+      "amount": 2800,
+      "reason": "A business structure is not in the policy.",
+      "provisionId": "other",
+      "provisionQuote": "We do not cover a structure that is used for business",
+      "application": "The policy does not cover a structure that is used for business. The file shows the garden shed is a business structure."
+    },
+    {
+      "name": "Restaurant bills",
+      "entryIds": [
+        "E47",
+        "E54"
+      ],
+      "quote": "Restaurant bills are not paid on this claim.",
+      "quoteEntryId": "E54",
+      "amount": 1900,
+      "reason": "Groceries and normal meals are normal cost.",
+      "provisionId": "ale",
+      "provisionQuote": "above your normal costs",
+      "application": "Loss of Use pays the extra cost of living elsewhere above your normal costs. The file shows groceries and normal meals are normal cost."
+    },
+    {
+      "name": "Bedroom carpet",
+      "entryIds": [
+        "E59",
+        "E65"
+      ],
+      "quote": "The carpet stays.",
+      "quoteEntryId": "E65",
+      "amount": 1150,
+      "reason": "the bedroom carpet dried and tests clean",
+      "provisionId": "wind",
+      "provisionQuote": "direct physical loss to the dwelling",
+      "application": "The policy covers direct physical loss to the dwelling caused by windstorm. The file shows the bedroom carpet dried and tests clean."
+    },
+    {
+      "name": "Satellite dish",
+      "entryIds": [
+        "E68",
+        "E72"
+      ],
+      "quote": "so we do not pay for it",
+      "quoteEntryId": "E72",
+      "amount": 240,
+      "reason": "the dish belongs to the TV provider",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Maple trees",
+      "entryIds": [
+        "E77",
+        "E81",
+        "E83"
+      ],
+      "quote": "Plants, 2 maples, paid to the per item limit.",
+      "quoteEntryId": "E83",
+      "amount": null,
+      "reason": "Plants have a $500 limit for any one item.",
+      "provisionId": "trees",
+      "provisionQuote": "up to $500 for any one item",
+      "application": "The policy covers trees, shrubs and plants for windstorm loss up to $500 for any one item. The file shows this limit applies to the maple trees."
+    }
+  ],
+  "inputTokens": 36259,
+  "outputTokens": 5466,
+  "durationMs": 23218
+}

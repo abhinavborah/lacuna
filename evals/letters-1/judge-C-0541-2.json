@@ -1,0 +1,102 @@
+{
+  "reason": {
+    "plain:cash-above-limit": {
+      "pass": true,
+      "why": "States the $200 limit and that $600 of the $800 is over it. Both follow from the entries, so nothing is added."
+    },
+    "lacuna:cash-above-limit": {
+      "pass": false,
+      "why": "Never says the policy pays $200 for cash, which is the key fact. The reader is left without the limit."
+    },
+    "plain:hotel": {
+      "pass": true,
+      "why": "Gives both key facts: the home is fit to live in, and a stay out of fear is not covered."
+    },
+    "lacuna:hotel": {
+      "pass": false,
+      "why": "Leaves out that the home is locked and fit to live in again. The key lists it as a fact the policyholder needs."
+    },
+    "plain:laptop-above-limit": {
+      "pass": true,
+      "why": "States the work use and the $500 limit. The $500 payment follows from E13 and E14."
+    },
+    "lacuna:laptop-above-limit": {
+      "pass": false,
+      "why": "Gives the $500 limit but leaves out that the laptop is used for work, which is why the limit applies."
+    },
+    "plain:new-safe": {
+      "pass": true,
+      "why": "Matches the key exactly and adds nothing."
+    },
+    "lacuna:new-safe": {
+      "pass": true,
+      "why": "Matches the key exactly and adds nothing."
+    },
+    "lacuna:night-patrol": {
+      "pass": true,
+      "why": "States that a patrol is not something the insurer does, which is the key fact."
+    },
+    "plain:night-patrol": {
+      "pass": true,
+      "why": "Says a night security patrol is not something the insurer provides. The key fact is covered and 'night' comes from E26."
+    },
+    "plain:side-window": {
+      "pass": true,
+      "why": "States the pane was cracked before the break-in and that it is wear, not part of the theft. Both key facts are covered."
+    },
+    "lacuna:side-window": {
+      "pass": true,
+      "why": "Same facts as the key, with different punctuation. Nothing is missing or added."
+    }
+  },
+  "explains": {
+    "plain:cash-above-limit": {
+      "pass": true,
+      "why": "Links the $200 money limit to the $800 claim and explains why $200 was paid. Every fact is in the reason, provision or entries."
+    },
+    "lacuna:cash-above-limit": {
+      "pass": true,
+      "why": "Ties the $600 excess to the provision's $200 money limit, and the paid amount matches the entries."
+    },
+    "plain:hotel": {
+      "pass": true,
+      "why": "Connects the fit-to-live-in finding and the fear-only stay to the provision's exclusion of stays for comfort or fear, so the policyholder can see why the stay is refused."
+    },
+    "lacuna:hotel": {
+      "pass": true,
+      "why": "Says the stay was out of fear and the provision excludes stays for comfort or fear. The link is visible, and the file supports the fear fact."
+    },
+    "plain:laptop-above-limit": {
+      "pass": true,
+      "why": "Explains that work use puts the laptop under the business property limit of $500, which is the amount paid. All of it follows from the provision and the entries."
+    },
+    "lacuna:laptop-above-limit": {
+      "pass": true,
+      "why": "Says the laptop is business property with a $500 limit and that the provision sets that limit at $500, which is the amount paid. The provision's wording is covered and it follows."
+    },
+    "plain:new-safe": {
+      "pass": true,
+      "why": "Ties the provision (covers stolen property) to the safe being an upgrade and not a replacement of stolen property, so the refusal follows from the provision."
+    },
+    "lacuna:new-safe": {
+      "pass": false,
+      "why": "It says the provision pays to replace stolen property and the safe is an upgrade, but never states the conclusion that the safe is therefore not covered. It reads as two facts side by side and leaves the policyholder to draw the link."
+    },
+    "lacuna:night-patrol": {
+      "pass": false,
+      "why": "The explanation is empty, so nothing links the reason to a provision. The reason is only repeated."
+    },
+    "plain:night-patrol": {
+      "pass": false,
+      "why": "The explanation is empty and the reason is a bare statement with no link to a provision."
+    },
+    "plain:side-window": {
+      "pass": true,
+      "why": "Links the provision (damage caused by burglars) to the pane being cracked before the break-in, so it is wear and not burglar damage. It follows from the provision."
+    },
+    "lacuna:side-window": {
+      "pass": true,
+      "why": "States that the pane was cracked before the break-in and is wear, so it is not damage caused by burglars as the provision requires. The link is clear."
+    }
+  }
+}

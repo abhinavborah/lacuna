@@ -20,12 +20,13 @@ const emptySection = (i: Item): DraftSection => ({
   reasonSource: i.reason?.entryId ?? null,
   provisionId: null,
   provisionQuote: "",
+  application: "",
   provisionFits: false,
 });
 
 /** Falls back to the reasons in the file when the draft route fails. Never invents a reason. */
 async function loadDraft(claim: ClaimFile, items: Item[]): Promise<{ draft: Draft; note: string | null }> {
-  const fallback = (note: string) => ({ draft: { claimId: claim.id, sections: items.map(emptySection), reviewNotice: "" }, note });
+  const fallback = (note: string) => ({ draft: { claimId: claim.id, sections: items.map(emptySection), reviewNotice: "", timeLimit: "" }, note });
   try {
     const res = await api("/api/draft", { claimId: claim.id, itemIds: items.map((i) => i.id) });
     const parsed = DraftSchema.safeParse(await res.json());
@@ -39,7 +40,7 @@ async function loadDraft(claim: ClaimFile, items: Item[]): Promise<{ draft: Draf
 
 export type Seen = { runId: string; lastDecisionId: string | null };
 
-export function LetterEditor({ claim, items, seen, onClose, onOpenEntry }: { claim: ClaimFile; items: Item[]; seen: Seen; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
+export function LetterEditor({ claim, items, startWith, seen, onClose, onOpenEntry }: { claim: ClaimFile; items: Item[]; /** The item that is ticked at the start. The others can be added. */ startWith: string; seen: Seen; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
   const [loaded, setLoaded] = useState<{ draft: Draft; note: string | null } | null>(null);
   useEffect(() => {
     let live = true;
@@ -55,24 +56,25 @@ export function LetterEditor({ claim, items, seen, onClose, onOpenEntry }: { cla
         <Spinner /> Loading the draft
       </p>
     );
-  return <Form claim={claim} seen={seen} initial={loaded.draft} note={loaded.note} onClose={onClose} onOpenEntry={onOpenEntry} />;
+  return <Form claim={claim} startWith={startWith} seen={seen} initial={loaded.draft} note={loaded.note} onClose={onClose} onOpenEntry={onOpenEntry} />;
 }
 
-function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: ClaimFile; seen: Seen; initial: Draft; note: string | null; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
+function Form({ claim, startWith, seen, initial, note, onClose, onOpenEntry }: { claim: ClaimFile; startWith: string; seen: Seen; initial: Draft; note: string | null; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
   const router = useRouter();
   const uid = useId();
   const [sections, setSections] = useState(initial.sections);
-  const [included, setIncluded] = useState(() => new Set(initial.sections.map((s) => s.itemId)));
+  const [included, setIncluded] = useState(() => new Set([startWith]));
   const [notice, setNotice] = useState(initial.reviewNotice);
+  const [limit, setLimit] = useState(initial.timeLimit);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [leaving, setLeaving] = useState(false);
   const quoteBox = useRef<Record<string, HTMLElement | null>>({});
-  const [start] = useState(() => JSON.stringify([initial.sections, [...included], initial.reviewNotice]));
+  const [start] = useState(() => JSON.stringify([initial.sections, [...included], initial.reviewNotice, initial.timeLimit]));
 
-  const draft: Draft = { claimId: claim.id, sections: sections.filter((s) => included.has(s.itemId)), reviewNotice: notice };
+  const draft: Draft = { claimId: claim.id, sections: sections.filter((s) => included.has(s.itemId)), reviewNotice: notice, timeLimit: limit };
   const problems = checkDraft(draft, claim);
-  const dirty = JSON.stringify([sections, [...included], notice]) !== start;
+  const dirty = JSON.stringify([sections, [...included], notice, limit]) !== start;
 
   useEffect(() => {
     if (!dirty) return;
@@ -165,7 +167,7 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
                   </div>
                   <div className="flex flex-col gap-1.5">
                     <Label htmlFor={`${id}-prov`}>Policy provision</Label>
-                    <SelectBox id={`${id}-prov`} className="w-full" value={s.provisionId ?? ""} onChange={(e) => patch(s.itemId, { provisionId: e.target.value || null, provisionQuote: "", provisionFits: false })}>
+                    <SelectBox id={`${id}-prov`} className="w-full" value={s.provisionId ?? ""} onChange={(e) => patch(s.itemId, { provisionId: e.target.value || null, provisionQuote: "", application: "", provisionFits: false })}>
                       <option value="">Choose a provision</option>
                       {claim.policy.provisions.map((p) => (
                         <option key={p.id} value={p.id}>
@@ -189,6 +191,8 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
                       </div>
                       <Label htmlFor={`${id}-quote`}>Quote, word for word</Label>
                       <Textarea id={`${id}-quote`} rows={2} value={s.provisionQuote} onChange={(e) => changeQuote(s.itemId, e.target.value)} />
+                      <Label htmlFor={`${id}-app`}>How it applies</Label>
+                      <Textarea id={`${id}-app`} rows={2} value={s.application} onChange={(e) => patch(s.itemId, { application: e.target.value })} aria-invalid={!s.application.trim()} />
                       <div className="flex items-center gap-2">
                         <Checkbox id={`${id}-fits`} checked={s.provisionFits} onCheckedChange={(v) => patch(s.itemId, { provisionFits: v })} />
                         <Label htmlFor={`${id}-fits`}>This provision fits</Label>
@@ -205,6 +209,11 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
       <div className="flex flex-col gap-1.5">
         <Label htmlFor={`${uid}-notice`}>Review notice</Label>
         <Textarea id={`${uid}-notice`} rows={2} value={notice} onChange={(e) => setNotice(e.target.value)} aria-invalid={!notice.trim()} />
+      </div>
+      <div className="flex flex-col gap-1.5">
+        <Label htmlFor={`${uid}-limit`}>Time limit to sue</Label>
+        <Textarea id={`${uid}-limit`} rows={2} value={limit} onChange={(e) => setLimit(e.target.value)} aria-invalid={!limit.trim() || limit.includes("[")} />
+        <p className="text-xs text-muted-foreground">Take the date from the policy and the law. Lacuna does not guess it.</p>
       </div>
 
       <div className="flex flex-col gap-1.5">

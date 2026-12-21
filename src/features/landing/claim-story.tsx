@@ -1,6 +1,7 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import { Pause, Play } from "lucide-react";
 import seal from "@/assets/seal.webp";
 import { cn } from "@/lib/utils";
 
@@ -10,19 +11,43 @@ export type Gap = { item: string; happened: string; days: number };
 
 /** The step where the gap is listed, and the step where a person approves the letter. */
 const LISTED = 2, DECIDED = 3;
+const STEP_MS = 5000;
 
-/** One claim in four steps. Choose a step and the words that matter light up in the file. */
+/** One claim in four steps. It plays by itself while it is on the screen. A click starts it from that step. */
 export function ClaimStory({ entries, steps, gap }: { entries: StoryEntry[]; steps: Step[]; gap: Gap }) {
-  const [at, setAt] = useState(0);
+  // The turn grows on each click, so that a click on the open step starts its time again.
+  const [now, setNow] = useState({ at: 0, turn: 0 });
+  const [playing, setPlaying] = useState(true);
+  const [seen, setSeen] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+  const { at } = now;
+  const run = playing && seen;
+
+  useEffect(() => {
+    // Below lg every step shows its own piece, and with reduced motion nothing plays.
+    const wide = matchMedia("(min-width: 64rem) and (prefers-reduced-motion: no-preference)");
+    const eye = new IntersectionObserver(([e]) => setSeen(e.isIntersecting && wide.matches), { threshold: 0.4 });
+    eye.observe(box.current!);
+    return () => eye.disconnect();
+  }, []);
+  useEffect(() => {
+    if (!run) return;
+    const t = setTimeout(() => setNow((n) => ({ at: (n.at + 1) % steps.length, turn: n.turn + 1 })), STEP_MS);
+    return () => clearTimeout(t);
+  }, [now.turn, run, steps.length]);
 
   return (
-    <div className="grid items-center gap-x-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+    <div ref={box} className="grid items-center gap-x-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
       <ol className="lg:divide-y">
         {steps.map((s, i) => (
-          <li key={s.title} aria-current={i === at ? "step" : undefined} onPointerEnter={() => setAt(i)} className="relative py-8 lg:py-6">
-            {i === at && <span aria-hidden className="absolute inset-y-6 -left-5 hidden w-0.5 rounded-full bg-foreground lg:block" />}
+          <li key={s.title} aria-current={i === at ? "step" : undefined} className="relative py-8 lg:py-6">
+            {i === at && (
+              <span aria-hidden className="absolute inset-y-6 -left-5 hidden w-0.5 overflow-hidden rounded-full bg-border lg:block">
+                <span key={now.turn} className={cn("block size-full origin-top bg-foreground", run && "step-fill")} style={{ animationDuration: `${STEP_MS}ms` }} />
+              </span>
+            )}
             <h3 className={cn("font-serif text-3xl leading-tight font-medium text-balance transition-colors duration-300", i !== at && "lg:text-muted-foreground")}>
-              <button type="button" onClick={() => setAt(i)} onFocus={() => setAt(i)} className="rounded-sm text-left outline-none focus-visible:ring-3 focus-visible:ring-ring/50">{s.title}</button>
+              <button type="button" onClick={() => setNow((n) => ({ at: i, turn: n.turn + 1 }))} className="rounded-sm text-left outline-none focus-visible:ring-3 focus-visible:ring-ring/50 lg:after:absolute lg:after:inset-0 lg:after:cursor-pointer">{s.title}</button>
             </h3>
             <p className="mt-2 text-[17px] leading-relaxed text-pretty text-muted-foreground">{s.body}</p>
             {/* A phone has no room for the file beside the text, so each step carries its own piece. */}
@@ -35,6 +60,12 @@ export function ClaimStory({ entries, steps, gap }: { entries: StoryEntry[]; ste
             </div>
           </li>
         ))}
+        <li className="hidden border-0! lg:block motion-reduce:hidden">
+          <button type="button" onClick={() => setPlaying(!playing)} className="inline-flex h-9 items-center gap-2 rounded-sm text-sm text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50">
+            {playing ? <Pause aria-hidden className="size-3.5" /> : <Play aria-hidden className="size-3.5" />}
+            {playing ? "Pause" : "Play"}
+          </button>
+        </li>
       </ol>
 
       <div aria-hidden className="hidden lg:block">

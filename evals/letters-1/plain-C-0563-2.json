@@ -1,0 +1,54 @@
+{
+  "claimId": "C-0563",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Air purifiers",
+      "entryIds": [
+        "E12",
+        "E14"
+      ],
+      "quote": "We do not pay for them.",
+      "quoteEntryId": "E14",
+      "amount": 890,
+      "reason": "The new purifiers are an improvement and not a replacement.",
+      "provisionId": "equip",
+      "provisionQuote": "We do not pay for new devices or equipment that improve the home.",
+      "application": "The three new air purifiers would be new equipment that improves the home rather than replacing something that smoke damaged. The policy does not pay for new devices or equipment that improve the home."
+    },
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E21",
+        "E27"
+      ],
+      "quote": "Told PH we will not pay for a second duct cleaning.",
+      "quoteEntryId": "E27",
+      "amount": 690,
+      "reason": "The duct system was already cleaned as part of the whole house cleaning invoice.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Laundry costs",
+      "entryIds": [
+        "E30",
+        "E32"
+      ],
+      "quote": "We do not pay for laundromat bills.",
+      "quoteEntryId": "E32",
+      "amount": 240,
+      "reason": "Washing clothes is a normal cost.",
+      "provisionId": "ale",
+      "provisionQuote": "we pay the necessary increase in living costs while the home is cleaned",
+      "application": "Washing clothes and bedding is a normal living cost and not an increase in living costs. The policy pays only the necessary increase in living costs while the home is cleaned."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit about this claim. The last date to sue is [date].",
+  "inputTokens": 7229,
+  "outputTokens": 1324,
+  "durationMs": 9764
+}

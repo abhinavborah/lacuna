@@ -1,0 +1,434 @@
+{
+  "lacuna": {
+    "ready": [
+      15,
+      17,
+      14
+    ],
+    "items": 45,
+    "readyInEveryRun": 10,
+    "sameResult": 19,
+    "invented": 0,
+    "falseRows": 10,
+    "checks": {
+      "found": 128,
+      "entry": 124,
+      "amount": 110,
+      "reason": 95,
+      "provision": 123,
+      "quote": 124,
+      "explains": 72,
+      "notice": 128,
+      "limit": 128
+    },
+    "itemRuns": 135,
+    "costUsd": 2.48,
+    "minutes": 9.8,
+    "failed": [
+      {
+        "item": "C-0502 den-floor",
+        "runs": [
+          "3: reason, explains"
+        ]
+      },
+      {
+        "item": "C-0502 kennel",
+        "runs": [
+          "1: reason, explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0502 storage",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0502 closet-door",
+        "runs": [
+          "1: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0502 lower-cabinets",
+        "runs": [
+          "1: reason, explains",
+          "2: reason, explains",
+          "3: reason, explains"
+        ]
+      },
+      {
+        "item": "C-0517 patio-set",
+        "runs": [
+          "1: reason",
+          "2: reason",
+          "3: reason"
+        ]
+      },
+      {
+        "item": "C-0517 dry-cleaning",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0517 range-hood",
+        "runs": [
+          "1: reason, explains",
+          "2: reason",
+          "3: reason"
+        ]
+      },
+      {
+        "item": "C-0517 blinds",
+        "runs": [
+          "1: provision, quote, explains",
+          "2: provision, quote, explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0517 garage-freezer",
+        "runs": [
+          "1: explains",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0517 hall-rug",
+        "runs": [
+          "1: reason, provision, quote, explains",
+          "2: reason, explains",
+          "3: reason, explains"
+        ]
+      },
+      {
+        "item": "C-0526 housing-payments",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0526 tree-removal",
+        "runs": [
+          "1: entry",
+          "2: entry",
+          "3: entry"
+        ]
+      },
+      {
+        "item": "C-0526 shed",
+        "runs": [
+          "1: reason, explains",
+          "2: reason, explains",
+          "3: reason, explains"
+        ]
+      },
+      {
+        "item": "C-0526 restaurant-meals",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0526 bedroom-carpet",
+        "runs": [
+          "1: explains",
+          "2: provision, quote, explains"
+        ]
+      },
+      {
+        "item": "C-0526 maple-trees",
+        "runs": [
+          "1: amount, explains",
+          "2: amount, explains",
+          "3: amount, explains"
+        ]
+      },
+      {
+        "item": "C-0533 north-siding",
+        "runs": [
+          "2: explains",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0533 shed-roof",
+        "runs": [
+          "1: amount, reason, explains",
+          "2: amount, reason, explains",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0533 suv",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: entry, amount, reason, provision, explains"
+        ]
+      },
+      {
+        "item": "C-0533 trampoline",
+        "runs": [
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0533 deck",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0533 porch-swing",
+        "runs": [
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0533 hall-ceiling",
+        "runs": [
+          "1: explains",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0533 window-ac",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0541 hotel",
+        "runs": [
+          "1: reason, explains",
+          "2: reason",
+          "3: reason, explains"
+        ]
+      },
+      {
+        "item": "C-0541 laptop-above-limit",
+        "runs": [
+          "1: reason, explains",
+          "2: reason",
+          "3: reason, explains"
+        ]
+      },
+      {
+        "item": "C-0541 cash-above-limit",
+        "runs": [
+          "1: reason, explains",
+          "2: reason",
+          "3: reason"
+        ]
+      },
+      {
+        "item": "C-0541 side-window",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0541 new-safe",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0556 carport",
+        "runs": [
+          "1: reason",
+          "2: reason",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0556 attic-fan",
+        "runs": [
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0556 path-lights",
+        "runs": [
+          "1: amount, reason",
+          "2: amount, reason",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0563 air-purifiers",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0563 duct-cleaning",
+        "runs": [
+          "1: explains"
+        ]
+      }
+    ]
+  },
+  "plain": {
+    "ready": [
+      34,
+      34,
+      35
+    ],
+    "items": 45,
+    "readyInEveryRun": 29,
+    "sameResult": 34,
+    "invented": 0,
+    "falseRows": 0,
+    "checks": {
+      "found": 129,
+      "entry": 129,
+      "amount": 126,
+      "reason": 129,
+      "provision": 129,
+      "quote": 129,
+      "explains": 106,
+      "notice": 129,
+      "limit": 129
+    },
+    "itemRuns": 135,
+    "costUsd": 0.99,
+    "minutes": 6.2,
+    "failed": [
+      {
+        "item": "C-0502 kennel",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0502 closet-door",
+        "runs": [
+          "1: explains",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0502 lower-cabinets",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0517 dry-cleaning",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0517 blinds",
+        "runs": [
+          "1: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0517 garage-freezer",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0526 housing-payments",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0526 tree-removal",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0526 fence",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0526 bedroom-carpet",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0526 satellite-dish",
+        "runs": [
+          "1: explains",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0533 deck",
+        "runs": [
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0533 hall-ceiling",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0541 night-patrol",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0556 attic-fan",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0563 air-purifiers",
+        "runs": [
+          "3: explains"
+        ]
+      }
+    ]
+  }
+}

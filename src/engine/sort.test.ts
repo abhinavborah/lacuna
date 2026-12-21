@@ -95,3 +95,11 @@ describe("flags, days and counts", () => {
     expect(items.find((i) => i.name === "B")!.tray).toBe("cannot_tell");
   });
 });
+
+describe("an amount that the adjuster typed", () => {
+  const base = { id: "E1", date: "2027-01-20", kind: "call" as const, author: "adjuster" as const };
+  const asked = (text: string, more: { kind: "refusal"; quote: string }[] = []) =>
+    sortItems({ ...exampleClaim, entries: [{ ...base, text }] }, [{ name: "Ducts", links: [], events: [{ kind: "request", entryId: "E1", date: base.date, quote: "PH asks for duct cleaning", item: "Ducts", reason: null }, ...more.map((m) => ({ ...m, entryId: "E1", date: base.date, item: "Ducts", reason: null }))] }])[0].amountAsked;
+  it("counts when the entry only asks", () => expect(asked("PH asks for duct cleaning, quote is $520.")).toBe(520));
+  it("does not count when the entry also answers", () => expect(asked("PH asks for duct cleaning. No, the limit is $500.", [{ kind: "refusal", quote: "No, the limit is $500." }])).toBeNull());
+});

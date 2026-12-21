@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "plain:blinds": {
+      "pass": true,
+      "why": "Reason matches the key exactly and adds nothing."
+    },
+    "lacuna:blinds": {
+      "pass": true,
+      "why": "Same fact as the key; case and punctuation differences are fine."
+    },
+    "plain:dry-cleaning": {
+      "pass": true,
+      "why": "States both key facts (not something the insurer does; contents vendor handles damaged items) with no additions."
+    },
+    "lacuna:fire-bill": {
+      "pass": true,
+      "why": "States the key fact; missing period is irrelevant."
+    },
+    "plain:fire-bill": {
+      "pass": true,
+      "why": "Matches the key exactly."
+    },
+    "plain:garage-freezer": {
+      "pass": true,
+      "why": "States both facts: breaker tripped and fire did not reach the garage."
+    },
+    "lacuna:garage-freezer": {
+      "pass": true,
+      "why": "Both facts present, just split into two sentences."
+    },
+    "plain:hall-rug": {
+      "pass": true,
+      "why": "Covers old and flat, vendor says it cleans out, and not smoke damaged. 'A basic one' is in the entries, so nothing is added."
+    },
+    "lacuna:hall-rug": {
+      "pass": false,
+      "why": "Leaves out that smoke did not damage the rug, a key fact the policyholder needs to understand the refusal."
+    },
+    "lacuna:patio-set": {
+      "pass": false,
+      "why": "Omits the key facts that the set was about 20 feet from the kitchen with its cover on; only gives that the fire never reached that side."
+    },
+    "plain:patio-set": {
+      "pass": true,
+      "why": "States both key facts: distance and cover, and fire never reached that side."
+    },
+    "lacuna:range-hood": {
+      "pass": false,
+      "why": "Omits that the insurer pays for the same kind, which is the basis for paying only the 30 inch price."
+    },
+    "plain:range-hood": {
+      "pass": true,
+      "why": "States the old hood details and the same-kind rule; the 30 inch price only and not the 36 inch island mount is in E35, so nothing is added."
+    }
+  },
+  "explains": {
+    "plain:blinds": {
+      "pass": false,
+      "why": "The explanation restates the reason and the provision side by side. It does not say why photos of clean blinds mean the fire, smoke or heat did not damage them, so the link is thin."
+    },
+    "lacuna:blinds": {
+      "pass": false,
+      "why": "There is no provision and no explanation, so nothing links the reason to a provision."
+    },
+    "plain:dry-cleaning": {
+      "pass": false,
+      "why": "The explanation says the vendor handles damaged items and that the policy does not clean property the fire did not damage. That does not follow from the reason that the insurer does not do whole-house dry cleaning, and it implies the clothes were undamaged, which no entry says."
+    },
+    "lacuna:fire-bill": {
+      "pass": true,
+      "why": "The explanation sets the reason (a county charge, not a loss to the home) against the provision (direct physical loss to the dwelling from fire). This shows why a county bill falls outside the cover."
+    },
+    "plain:fire-bill": {
+      "pass": true,
+      "why": "A county charge is not a direct physical loss to the dwelling, which is what the provision covers. The link is clear and nothing is added."
+    },
+    "plain:garage-freezer": {
+      "pass": false,
+      "why": "The explanation restates the reason and then the provision. It does not say that a tripped breaker, not fire, smoke or heat, caused the loss, so the connection is left to the reader. It is close but only repeats both parts."
+    },
+    "lacuna:garage-freezer": {
+      "pass": false,
+      "why": "The explanation restates the reason and then the provision. It does not say that a tripped breaker, not fire, smoke or heat, caused the loss, so the connection is left to the reader."
+    },
+    "plain:hall-rug": {
+      "pass": true,
+      "why": "The explanation links the vendor saying the runner cleans out and the lack of smoke damage to the provision on property not damaged by fire, smoke or heat. It follows from the reason and adds nothing."
+    },
+    "lacuna:hall-rug": {
+      "pass": false,
+      "why": "There is no provision and no explanation, so nothing links the reason to a provision."
+    },
+    "lacuna:patio-set": {
+      "pass": true,
+      "why": "The reason says the fire never reached that side of the house, and the provision covers property the fire, smoke or heat did not damage. The explanation puts the two together and adds nothing."
+    },
+    "plain:patio-set": {
+      "pass": true,
+      "why": "The location, the cover and the fire not reaching that side of the house are tied to the provision on undamaged property. The explanation adds nothing."
+    },
+    "lacuna:range-hood": {
+      "pass": false,
+      "why": "The explanation says the old hood was a 30 inch wall mount, builder grade, and that the policy pays for like kind and quality. It does not say that the 36 inch island mount is a larger size that is not paid, so the link is only stated and not shown."
+    },
+    "plain:range-hood": {
+      "pass": true,
+      "why": "The explanation links the old hood being 30 inch builder grade to like kind and quality. It says the 36 inch island mount is a larger size or better grade whose extra cost is not paid, and adds nothing that is not in the file."
+    }
+  }
+}

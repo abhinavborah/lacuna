@@ -1,0 +1,139 @@
+{
+  "claimId": "C-0502",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Den flooring",
+      "entryIds": [
+        "E12",
+        "E118"
+      ],
+      "quote": "nothing more to pay there",
+      "quoteEntryId": "E118",
+      "amount": null,
+      "reason": "Moisture meter clean on three visits and no loss to the boards",
+      "provisionId": "cov-a",
+      "provisionQuote": "direct physical loss to the dwelling",
+      "application": "Coverage A pays for direct physical loss to the dwelling. The moisture meter was clean on three visits and there was no loss to the boards."
+    },
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E37",
+        "E39"
+      ],
+      "quote": "Duct cleaning is not something we do after a water loss at the floor level.",
+      "quoteEntryId": "E39",
+      "amount": 520,
+      "reason": "not something we do after a water loss at the floor level",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dog boarding",
+      "entryIds": [
+        "E43",
+        "E46"
+      ],
+      "quote": "Boarding the dog is not part of ALE under this policy.",
+      "quoteEntryId": "E46",
+      "amount": 480,
+      "reason": "not part of ALE under this policy",
+      "provisionId": "ale",
+      "provisionQuote": "the necessary increase in living costs",
+      "application": "Additional Living Expense pays the necessary increase in living costs. Dog boarding is not part of ALE under this policy."
+    },
+    {
+      "name": "Storage unit",
+      "entryIds": [
+        "E50",
+        "E86"
+      ],
+      "quote": "Supervisor says no on the storage unit. Called PH.",
+      "quoteEntryId": "E86",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Electric bill",
+      "entryIds": [
+        "E58",
+        "E65"
+      ],
+      "quote": "We are not able to add it to the claim.",
+      "quoteEntryId": "E65",
+      "amount": 210,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hall bath tile",
+      "entryIds": [
+        "E61",
+        "E89"
+      ],
+      "quote": "We are not paying for the tile.",
+      "quoteEntryId": "E89",
+      "amount": null,
+      "reason": "The crack is old, there is a patch of grout over it.",
+      "provisionId": "wear",
+      "provisionQuote": "damage that was there before the loss",
+      "application": "The policy does not pay for damage that was there before the loss. The crack in the hall bath tile is old, and there is a patch of grout over it."
+    },
+    {
+      "name": "Closet door",
+      "entryIds": [
+        "E72",
+        "E96"
+      ],
+      "quote": "We are not paying for it.",
+      "quoteEntryId": "E96",
+      "amount": 300,
+      "reason": "the door swelled from damp in the hall and is not part of the leak damage",
+      "provisionId": "cov-a",
+      "provisionQuote": "caused by the sudden and accidental escape of water from a plumbing system",
+      "application": "Coverage A applies to loss caused by the sudden and accidental escape of water from a plumbing system. The closet door swelled from damp in the hall and is not part of the leak damage."
+    },
+    {
+      "name": "Lower cabinets",
+      "entryIds": [
+        "E81",
+        "E103",
+        "E122"
+      ],
+      "quote": "No to replacing every lower cabinet",
+      "quoteEntryId": "E103",
+      "amount": 5900,
+      "reason": "only one run is swollen at the bottom",
+      "provisionId": "match",
+      "provisionQuote": "We pay to replace damaged surfaces in the area of the loss.",
+      "application": "The policy pays to replace damaged surfaces in the area of the loss. Only one run of the lower cabinets is swollen at the bottom."
+    },
+    {
+      "name": "Renewal price",
+      "entryIds": [
+        "E111",
+        "E113"
+      ],
+      "quote": "the claim office does not set renewal prices",
+      "quoteEntryId": "E113",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "inputTokens": 41395,
+  "outputTokens": 6979,
+  "durationMs": 35154
+}
