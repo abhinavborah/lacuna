@@ -9,12 +9,13 @@ import { seedClaims } from "@/data";
 import { savedRuns } from "@/runs";
 import summary from "@/features/tests/summary.json";
 import { ClaimStory, type Step } from "@/features/landing/claim-story";
-import { RefusalSlips } from "@/features/worklist/refusal-slips";
-import { noOf } from "@/features/worklist/worklist-view";
+import { AnswerWindow, type Answer } from "@/features/landing/answer-window";
 import { cn } from "@/lib/utils";
 
 const EXAM = "https://consumerwatchdog.org/wp-content/uploads/2026/06/250696-State-Farm-General-Insurance-Company-07-31-25-Report.pdf";
 const SHOWN = ["E4", "E12", "E55", "E64", "E70", "E140"];
+const HERO = "C-0502";
+const HERO_ITEMS = ["duct-cleaning", "dog-boarding", "granite-counters", "electric-bill", "lower-cabinets"];
 const day = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
 
 const STEPS: Step[] = [
@@ -37,10 +38,14 @@ const arrow = "size-4 transition-transform duration-200 ease-out group-hover/go:
 export default function Landing() {
   const runs = savedRuns;
   const meals = runs.find((r) => r.claimId === "C-0412")!.items.find((i) => i.id === "meals")!;
-  const slips = runs.flatMap((r) => {
-    const item = r.items.find((i) => i.tray === "needs_letter" && noOf(i));
-    const claim = seedClaims.find((c) => c.id === r.claimId);
-    return item && claim ? [{ href: `/claims/${claim.id}?item=${encodeURIComponent(item.id)}`, quote: noOf(item)!, item: item.name, claim: claim.title, days: item.days }] : [];
+  const hero = seedClaims.find((c) => c.id === HERO)!;
+  const heroItems = runs.find((r) => r.claimId === HERO)!.items;
+  const answers: Answer[] = HERO_ITEMS.map((id) => {
+    const item = heroItems.find((i) => i.id === id)!;
+    const no = item.events.find((e) => e.kind === "refusal")!;
+    const entry = hero.entries.find((e) => e.id === no.entryId)!;
+    const when = day.format(new Date(entry.date));
+    return { id, when, kind: entry.kind, quote: no.quote, item: item.name, sent: item.tray === "letter_sent" ? when : null, days: item.days };
   });
   const entries = exampleClaim.entries.filter((e) => SHOWN.includes(e.id)).map((e) => ({ id: e.id, when: day.format(new Date(e.date)), kind: e.kind, text: e.text }));
   const { noletter, plain } = summary.methods;
@@ -51,7 +56,7 @@ export default function Landing() {
       <div className="grain relative isolate flex min-h-svh flex-col overflow-hidden bg-ink text-white">
         <div aria-hidden className="absolute inset-0 -z-10">
           <Image src={fire} alt="" priority sizes="100vw" className="drift size-full object-cover object-[55%_35%]" />
-          <div className="absolute inset-0 bg-[linear-gradient(to_top,rgb(23_24_28/0.94)_4%,rgb(23_24_28/0.55)_42%,transparent_72%),linear-gradient(to_bottom,rgb(23_24_28/0.6),transparent_22%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(to_right,rgb(23_24_28/0.86)_0%,rgb(23_24_28/0.62)_40%,rgb(23_24_28/0.12)_85%),linear-gradient(to_bottom,rgb(23_24_28/0.55),transparent_22%)]" />
         </div>
         <header className="flex items-center justify-between gap-4 px-5 py-5 md:px-10">
           <Link href="/" className="group/logo flex items-center gap-2.5 rounded-md font-serif text-2xl font-medium outline-none focus-visible:ring-3 focus-visible:ring-white/60">
@@ -59,21 +64,21 @@ export default function Landing() {
             Lacuna
           </Link>
           <nav aria-label="Main" className="flex items-center gap-6 text-[15px] font-medium">
-            <a href="#claim" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60 sm:block">One claim</a>
+            <a href="#claim" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60 sm:block">How it works</a>
             <a href="#test" className="hidden rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60 sm:block">The test</a>
             <Link href="/worklist" className={cn(button, "h-10 bg-white px-4 text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </nav>
         </header>
-        <div id="main" className="mt-auto flex items-end justify-between gap-12 px-5 pt-40 pb-12 md:px-10 md:pb-16">
-          <div className="rise max-w-3xl">
-            <h1 className="font-serif text-5xl leading-[1.02] font-medium tracking-[-0.02em] text-balance md:text-7xl xl:text-[5.5rem]">Some refusals never get a letter</h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-pretty text-white/90">Lacuna reads a property claim file, finds each request that was refused with no letter, and shows a supervisor the exact words.</p>
+        <div id="main" className="my-auto grid items-center gap-x-14 gap-y-12 px-5 pt-8 pb-14 md:px-10 xl:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] 2xl:gap-x-20">
+          <div className="rise">
+            <h1 className="font-serif text-5xl leading-[1.03] font-medium tracking-[-0.02em] text-balance md:text-6xl 2xl:text-[5.25rem]">Find the refusals that never got a letter</h1>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-pretty text-white/90">For claims supervisors at property insurers. Lacuna reads the whole claim file, copies each no word for word, and checks if a letter went out.</p>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
               <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
-              <a href="#claim" className="group/down inline-flex h-11 items-center gap-2 rounded-md text-[15px] font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60">See one claim <ArrowDown aria-hidden className="size-4 transition-transform duration-200 ease-out group-hover/down:translate-y-1" /></a>
+              <a href="#claim" className="group/down inline-flex h-11 items-center gap-2 rounded-md text-[15px] font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60">See how it works <ArrowDown aria-hidden className="size-4 transition-transform duration-200 ease-out group-hover/down:translate-y-1" /></a>
             </div>
           </div>
-          <div className="mr-10 mb-2 hidden shrink-0 xl:block"><RefusalSlips slips={slips} /></div>
+          <AnswerWindow claim={{ id: hero.id, title: hero.title, entries: hero.entries.length }} answers={answers} open={heroItems.filter((i) => i.tray === "needs_letter").length} />
         </div>
       </div>
 

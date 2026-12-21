@@ -180,3 +180,6 @@
   .gap-in { animation: gap-in cubic-bezier(0.16, 1, 0.3, 1) both; animation-timeline: view(); animation-range: entry 60% cover 40%; }
 }
 @media (prefers-reduced-motion: reduce) { .stroke-in, .gap-in { animation: none; } }
+/* The product picture plays once: the words light up, then the answer lands. */
+@utility ink-row { background: linear-gradient(#f3dccb, #f3dccb) no-repeat 0 0 / 100% 100%; animation: ink-in 700ms cubic-bezier(0.16, 1, 0.3, 1) calc(500ms + var(--i, 0) * 420ms) backwards; }
+@utility answer-row { animation: rise 420ms cubic-bezier(0.16, 1, 0.3, 1) calc(800ms + var(--i, 0) * 420ms) backwards; }
