@@ -18,9 +18,11 @@ const kindLabel = (k: string) => KIND[k] ?? k.replace(/_/g, " ");
 export function letterHeadline({ data: d }: LetterTest) {
   const l = sum(d.lacuna.ready);
   const p = sum(d.plain.ready);
-  const a = `${l === p ? "The two gave the same number of ready letters" : `The ${p > l ? "plain prompt" : "Lacuna"} gave more ready letters`}: Lacuna ${l}, plain prompt ${p}, of ${d.lacuna.itemRuns} item runs.`;
-  if (l === p) return a;
-  return `${a} ${d.paired.p < 0.05 ? "The gap is unlikely to be chance." : "The gap could be chance."}`;
+  const counts = `Lacuna ${l}, plain prompt ${p}, of ${d.lacuna.itemRuns} item runs.`;
+  if (l === p) return `The two gave the same number of ready letters: ${counts}`;
+  // Name a winner only when the sign flip test says the gap is unlikely to be chance.
+  if (d.paired.p >= 0.05) return `No clear winner: ${counts} A gap this size could be chance.`;
+  return `${p > l ? "The plain prompt" : "Lacuna"} gave more ready letters: ${counts} The gap is unlikely to be chance.`;
 }
 
 /** A bar per method for each kind, with its number at the end. Same scale for all bars. */

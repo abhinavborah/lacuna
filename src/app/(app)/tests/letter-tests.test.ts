@@ -3,18 +3,26 @@ import { letterTests, sum } from "./letter-tests";
 import { letterHeadline } from "./letter-test";
 
 describe("letter tests", () => {
-  const [first] = letterTests();
-  it("reads the 12 claim test from the data file", () => {
-    expect(first.id).toBe("letters-fresh");
-    expect(first.title).toContain("12 new synthetic claims");
-    expect(first.label).toBe("12 new claims");
-    expect(sum(first.data.plain.ready)).toBe(345);
-    expect(sum(first.data.lacuna.ready)).toBe(316);
+  const tests = letterTests();
+  const set1 = tests.find((t) => t.id === "letters-fresh")!;
+  const set2 = tests.find((t) => t.id === "letters-fresh2")!;
+  it("shows the newest test first", () => expect(tests[0].id).toBe("letters-fresh2"));
+  it("reads the first 12 claim test from the data file", () => {
+    expect(set1.title).toContain("12 new synthetic claims");
+    expect(set1.label).toBe("12 new claims");
+    expect(sum(set1.data.plain.ready)).toBe(345);
+    expect(sum(set1.data.lacuna.ready)).toBe(316);
   });
-  it("says who did better and whether chance could explain it", () => {
-    const h = letterHeadline(first);
-    expect(h).toContain("plain prompt gave more ready letters");
+  it("names a winner when the gap is unlikely to be chance", () => {
+    const h = letterHeadline(set1);
+    expect(h).toContain("The plain prompt gave more ready letters");
     expect(h).toContain("Lacuna 316, plain prompt 345");
     expect(h).toContain("unlikely to be chance");
+  });
+  it("names no winner when the gap could be chance", () => {
+    const h = letterHeadline(set2);
+    expect(h).toContain("No clear winner");
+    expect(h).toContain("Lacuna 290, plain prompt 281");
+    expect(h).not.toContain("gave more");
   });
 });
