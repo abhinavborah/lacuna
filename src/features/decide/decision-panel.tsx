@@ -2,13 +2,15 @@
 import { useId, useState } from "react";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
-import { TrayBadge } from "@/components/tray-badge";
+import { ChevronDown } from "lucide-react";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
+import { ItemTrail } from "./item-trail";
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Spinner } from "@/components/ui/spinner";
 import { Textarea } from "@/components/ui/textarea";
-import { approvedHere, FLAG_LABEL, ACTION_LABEL, formatDate, formatMoney, NOTE_REQUIRED, type Action, type ClaimFile, type Decision, type Item } from "@/contract";
+import { FLAG_LABEL, ACTION_LABEL, formatDate, formatMoney, NOTE_REQUIRED, type Action, type ClaimFile, type Decision, type Item } from "@/contract";
 import { api } from "@/lib/api";
 import { LetterEditor, type Seen } from "./letter-editor";
 
@@ -27,7 +29,7 @@ export type DecisionPanelProps = {
   onOpenEntry: (entryId: string) => void;
 };
 
-const OTHER: Action[] = ["pay_instead", "correct_claim", "reject_row", "send_to_counsel", "send_to_fraud", "not_now"];
+const OTHER: Action[] = ["correct_claim", "reject_row", "send_to_counsel", "send_to_fraud", "not_now"];
 const LINK = "rounded-sm text-link underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50";
 const WHY: Partial<Record<Action, string>> = { send_to_counsel: "Question for counsel", reject_row: "Reason for rejecting the row" };
 const EFFECT: Partial<Record<Action, string>> = {
@@ -63,78 +65,47 @@ export function DecisionPanel({ claim, runId, items, decisions, selectedItemId, 
 }
 
 function ItemView({ claim, seen, item, decisions, onOpenEntry, onWrite }: { claim: ClaimFile; seen: Seen; item: Item; decisions: Decision[]; onOpenEntry: (id: string) => void; onWrite: () => void }) {
-  const letters = claim.entries.filter((e) => e.kind === "letter");
+  const facts = [
+    item.amountOpen !== null && ["Open amount", formatMoney(item.amountOpen)],
+    item.days !== null && ["Days open", String(item.days)],
+  ].filter((f) => f !== false);
+  // The trail shows whole entries, so a reason needs its own line only when it is in another entry.
+  const reason = item.reason && !item.events.some((e) => e.entryId === item.reason!.entryId) ? item.reason : null;
   const past = decisions.filter((d) => d.itemIds.includes(item.id)).reverse();
   return (
-    <div className="flex flex-col gap-5 p-4">
+    <div className="grid xl:min-h-[calc(100vh-11rem)] xl:grid-cols-[minmax(0,1fr)_19rem]">
+    <div className="flex min-w-0 flex-col gap-7 p-5 md:p-7">
       <div>
-        <div className="flex flex-wrap items-center gap-2">
-          <h2 className="text-lg font-semibold">{item.name}</h2>
-          <TrayBadge tray={item.tray} />
-        </div>
-        <p className="mt-1 text-sm">{item.whatHappened}</p>
+        <h2 className="font-serif text-3xl leading-tight font-medium">{item.name}</h2>
       </div>
 
-      <dl className="grid grid-cols-3 gap-3 text-sm">
-        <Fact label="Amount open" value={formatMoney(item.amountOpen)} />
-        <Fact label="Days since request" value={item.days === null ? "Not stated" : String(item.days)} />
-        <Fact label="Flags" value={item.flags.length ? item.flags.map((f) => FLAG_LABEL[f]).join(", ") : "None"} />
-      </dl>
+      <ItemTrail claim={claim} item={item} onOpenEntry={onOpenEntry} />
 
-      <section aria-labelledby={`${item.id}-reason`}>
-        <h3 id={`${item.id}-reason`} className="text-sm font-medium">
-          Reason on file
-        </h3>
-        {item.reason ? (
-          <p className="mt-1 text-sm">
-            <q className="font-serif text-base italic">{item.reason.text}</q>&ensp;
-            <button type="button" className={LINK} onClick={() => onOpenEntry(item.reason!.entryId)}>
-              Open {item.reason.entryId}
-            </button>
-          </p>
-        ) : (
-          <p className="mt-1 text-sm text-muted-foreground">No entry gives a reason. You must type one in the letter.</p>
-        )}
-      </section>
+      {reason && (
+        <p className="text-sm">
+          Reason on file: <q className="font-serif text-base">{reason.text}</q>&ensp;
+          <button type="button" className={LINK} onClick={() => onOpenEntry(reason.entryId)}>
+            Open {reason.entryId}
+          </button>
+        </p>
+      )}
+      {!item.reason && item.tray === "needs_letter" && <p className="text-sm text-muted-foreground">No entry gives a reason. You must type one in the letter.</p>}
 
-      <section aria-labelledby={`${item.id}-letters`}>
-        <h3 id={`${item.id}-letters`} className="text-sm font-medium">
-          Letters checked
-        </h3>
-        {item.letterLinks.length ? (
-          <ul className="mt-1 text-sm">
-            {item.letterLinks.map((l) => (
-              <li key={l.letterId}>
-                {l.letterId}, {l.namesReason ? "gives a reason" : "gives no reason"}{" "}
-                <button type="button" className={LINK} onClick={() => onOpenEntry(l.entryId)}>
-                  Open {l.entryId}
-                </button>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p className="mt-1 text-sm text-muted-foreground">
-            {approvedHere(item) ? "A letter was approved here. This prototype did not send it." : "No letter found for this item."}
-            {letters.length > 0 && " Letters checked: "}
-            {letters.map((e, i) => (
-              <span key={e.id}>
-                {i > 0 && ", "}
-                <button type="button" className={LINK} onClick={() => onOpenEntry(e.id)}>
-                  {e.letterId} ({formatDate(e.date)})
-                </button>
-              </span>
-            ))}
-          </p>
-        )}
-      </section>
-
+    </div>
+    <aside aria-label="Your decision" className="flex flex-col gap-6 border-t bg-muted p-5 xl:rounded-r-xl xl:border-t-0 xl:border-l md:p-7">
+      {facts.length > 0 && (
+        <dl className="text-sm">
+          {facts.map(([k, v]) => (
+            <div key={v} className="flex justify-between gap-4 border-b py-2 first:pt-0"><dt className="text-muted-foreground">{k}</dt><dd className="font-medium tabular-nums">{v}</dd></div>
+          ))}
+        </dl>
+      )}
+      {item.flags.length > 0 && <p className="-mt-3 text-sm text-amber-ink">{item.flags.map((f) => FLAG_LABEL[f]).join(". ")}.</p>}
       <Actions item={item} claim={claim} seen={seen} onWrite={onWrite} />
 
-      <section aria-labelledby={`${item.id}-past`}>
-        <h3 id={`${item.id}-past`} className="text-sm font-medium">
-          Past decisions
-        </h3>
-        {past.length ? (
+      {past.length > 0 && (
+        <section aria-labelledby={`${item.id}-past`}>
+          <h3 id={`${item.id}-past`} className="text-sm font-medium">Past decisions</h3>
           <ul className="mt-1 divide-y divide-border text-sm">
             {past.map((d) => (
               <li key={d.id} className="py-2">
@@ -143,20 +114,12 @@ function ItemView({ claim, seen, item, decisions, onOpenEntry, onWrite }: { clai
               </li>
             ))}
           </ul>
-        ) : (
-          <p className="mt-1 text-sm text-muted-foreground">No decision yet.</p>
-        )}
-      </section>
+        </section>
+      )}
+    </aside>
     </div>
   );
 }
-
-const Fact = ({ label, value }: { label: string; value: string }) => (
-  <div>
-    <dt className="text-xs text-muted-foreground">{label}</dt>
-    <dd className="mt-0.5 font-medium tabular-nums">{value}</dd>
-  </div>
-);
 
 function Actions({ item, claim, seen, onWrite }: { item: Item; claim: ClaimFile; seen: Seen; onWrite: () => void }) {
   const router = useRouter();
@@ -189,17 +152,17 @@ function Actions({ item, claim, seen, onWrite }: { item: Item; claim: ClaimFile;
 
   return (
     <section aria-label="Decide" className="flex flex-col gap-3">
-      {item.tray !== "letter_sent" && (
-        <Button size="lg" className="w-fit" onClick={onWrite}>
-          Write the letter
-        </Button>
-      )}
-      <div className="flex flex-wrap gap-2">
-        {OTHER.map((a) => (
-          <Button key={a} variant="outline" size="sm" onClick={() => (a === "not_now" ? submit(a, "") : setPending(a))}>
-            {ACTION_LABEL[a]}
-          </Button>
-        ))}
+      <div className="flex flex-wrap items-center gap-2 xl:flex-col xl:items-stretch">
+        {item.tray !== "letter_sent" && <Button size="lg" onClick={onWrite}>Write the letter</Button>}
+        <Button variant="outline" size="lg" onClick={() => setPending("pay_instead")}>{ACTION_LABEL.pay_instead}</Button>
+        <DropdownMenu>
+          <DropdownMenuTrigger render={<Button variant="ghost" size="lg" />}>More <ChevronDown aria-hidden /></DropdownMenuTrigger>
+          <DropdownMenuContent className="w-48">
+            {OTHER.map((a) => (
+              <DropdownMenuItem key={a} onClick={() => (a === "not_now" ? submit(a, "") : setPending(a))}>{ACTION_LABEL[a]}</DropdownMenuItem>
+            ))}
+          </DropdownMenuContent>
+        </DropdownMenu>
       </div>
       {error && !pending && (
         <p role="alert" className="text-sm text-destructive">
