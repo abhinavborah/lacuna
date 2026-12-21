@@ -78,7 +78,7 @@ export const c0703 = fresh(
     { kind: "short_pay", id: "ceiling", name: "Ceiling repair", keys: "ceil1 ceil2 ceil3", no: "ceil2", note: "Asked $2,600, paid $1,950. She says that nobody told her why.", reason: null, provisions: [null], amounts: [2600, 650] },
     { kind: "short_pay", id: "inn-stay", name: "Inn stay", keys: "inn1 inn2", no: "inn2", note: "Asked $1,044, paid $696, no words.", aliases: ["inn", "hotel"], reason: null, provisions: [null], amounts: [1044, 348] },
     { kind: "turned", id: "lower-cabinets", name: "Lower kitchen cabinets", keys: "cab1 cab2 cab3", no: "cab3", note: "Approved on 16 Sept, reversed on 5 Nov.", aliases: ["cabinets"], reason: "Only the toe kick was wet, and it has dried. The boxes and doors are sound.", provisions: ["W3"], amounts: [3100] },
-    { kind: "turned", id: "meals-out", name: "Meals out", keys: "meal1 cook meal2", no: "meal2", note: "Approved at a daily rate, then stopped by phone. She asked for more days.", aliases: ["meals"], reason: "The power to the kitchen is restored and the cooktop works, so the kitchen is back in use.", provisions: ["W4"], amounts: [null] },
+    { kind: "turned", id: "meals-out", name: "Meals out", keys: "meal1 cook meal2", no: "meal2", note: "Approved at a daily rate, then stopped by phone. She asked for more days.", aliases: ["meals"], reason: "The power to the kitchen is restored and the cooktop works, so the kitchen is back in use.", provisions: ["W4"], amounts: [null, 40] },
   ],
   [
     item("heated-floor", "Heated bath floor", "letter_sent", "list1 L1", "L1 refuses it and gives the reason."),

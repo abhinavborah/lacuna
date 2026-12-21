@@ -25,3 +25,8 @@ On claim files that neither method has seen, does Lacuna give more letters that 
 
 ## Report
 The result is published as it is, also when it is a tie or a loss.
+
+## Labels, settled on 2026-12-22 before the first run
+- A second worker labelled the 12 claims without the key. Both found the same 144 items and no other.
+- Five items with a vague reason ("we do not pay for fences"): the second worker read this as no reason. The key already accepts an open reason there.
+- Six items where the file gives only a rate: the key now accepts the rate or an open amount, for both methods.

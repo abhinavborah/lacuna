@@ -77,7 +77,7 @@ export const c0708 = fresh(
     { kind: "two_names", id: "choir-robes", name: "Choir robes", keys: "robe1 robe2", no: "robe2", note: "The five choir robes from the closet are the five singing gowns from the closet.", aliases: ["singing gowns"], reason: "The gowns are the property of the church. The church has claimed them with its own insurer.", provisions: [null], amounts: [450] },
     { kind: "short_pay", id: "wall-washing", name: "Washing of walls and ceilings", keys: "wash1 wash2 wash3", no: "wash2", note: "Asked $1,760, paid $1,210, no words.", aliases: ["walls and ceilings"], reason: null, provisions: [null], amounts: [1760, 550] },
     { kind: "short_pay", id: "window-cleaning", name: "Window cleaning", keys: "glass1 glass2", no: "glass2", note: "Asked $345, paid $210, no words.", reason: null, provisions: [null], amounts: [345, 135] },
-    { kind: "turned", id: "sitter", name: "Sitter", keys: "sit1 sit2 sit3", no: "sit3", note: "Approved on 20 Nov, stopped by phone on 9 Jan.", aliases: ["child care"], reason: "The school is open again and the evacuation order is over.", provisions: ["S4"], amounts: [null] },
+    { kind: "turned", id: "sitter", name: "Sitter", keys: "sit1 sit2 sit3", no: "sit3", note: "Approved on 20 Nov, stopped by phone on 9 Jan.", aliases: ["child care"], reason: "The school is open again and the evacuation order is over.", provisions: ["S4"], amounts: [null, 25] },
     { kind: "turned", id: "pool-cleaning", name: "Pool drain and clean", keys: "pool1 pool2 pool3", no: "pool3", note: "Approved on 3 Dec, taken back on 31 March.", aliases: ["pool"], reason: "The pool pump had been dead since last spring and the muck is old algae. Ash is the smallest part of it.", provisions: ["S1"], amounts: [750] },
   ],
   [
