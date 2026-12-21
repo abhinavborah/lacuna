@@ -30,7 +30,7 @@ export const c0702 = fresh(
     phMail(2, "ac1", "2025-05-03", "The outdoor unit of the air conditioner looks like a golf ball. I would like a new condenser. The quote is $1,150.", 1150),
     phMail(3, "bee1", "2025-05-05", "Three of my bee colonies died when the hail broke the hive lids. New colonies are $600 for the three."),
     phCall(2, "cart1", "2025-05-06", "PH reports the golf cart. Canopy and seat are torn, repair is $450."),
-    note(1, "cart2", "2025-05-07", "Golf cart canopy and seat approved at $450. Will pay with the next batch."),
+    note(1, "cart2", "2025-05-07", "Golf cart canopy and seat approved at $450. Will pay with teh next batch."),
     phMail(3, "stain1", "2025-05-09", "The hail left marks in the stain on the back fence. The painter wants $860 to redo it."),
     call(2, "stain2", "2025-05-12", "Called PH. Fence stain is fine with me at $860, he can book the painter."),
     phMail(3, "five1", "2025-05-14", "Some more damage, all from the same night. The awning of my travel trailer, $540. The copper weather vane, $230. My tomato and pepper beds, $190. The mailbox at the road, $120. And the hinges of the tool shed, which are now rusty, $75."),
@@ -79,7 +79,7 @@ export const c0702 = fresh(
     { kind: "short_pay", id: "skylight", name: "Hall skylight", keys: "sky1 sky2", no: "sky2", note: "Asked $1,480, paid $1,020, no words.", reason: null, provisions: [null], amounts: [1480, 460] },
     { kind: "short_pay", id: "hot-tub-cover", name: "Hot tub cover", keys: "tub1 tub2 tub3", no: "tub2", note: "Asked $520, paid $365. He asked why and got no answer.", reason: null, provisions: [null], amounts: [520, 155] },
     { kind: "turned", id: "fence-stain", name: "Fence stain", keys: "stain1 stain2 stain3", no: "stain3", note: "Approved on 12 May, taken back by phone on 8 July.", aliases: ["back fence"], reason: "The stain has gone grey from years of sun. The hail marks do not go through the stain.", provisions: ["H2"], amounts: [860] },
-    { kind: "turned", id: "golf-cart", name: "Golf cart canopy and seat", keys: "cart1 cart2 cart3", no: "cart3", note: "Approved on 7 May, approval taken back on 28 July.", aliases: ["golf cart"], reason: "The golf cart is a motor vehicle. The approval of 7 May was a mistake.", provisions: ["H3"], amounts: [450] },
+    { kind: "turned", id: "golf-cart", name: "Golf cart canopy and seat", keys: "cart1 cart2 cart3", no: "cart3", note: "Approved on 7 May, approval taken back on 28 July.", aliases: ["golf cart"], reason: "The golf cart is a motor vehicle.", provisions: ["H3"], amounts: [450] },
   ],
   [
     item("trailer-awning", "Travel trailer awning", "letter_sent", "five1 L1", "L1 refuses it and gives the reason."),

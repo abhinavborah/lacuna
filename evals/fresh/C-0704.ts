@@ -42,7 +42,7 @@ export const c0704 = fresh(
     phMail(1, "bike1", "2025-12-12", "The road bike from the garage, $1,250."),
     letter(3, "L1", "2025-12-16", "L1", "Dear Tobias, we cannot pay for the cash from the kitchen jar, because the policy does not cover money. We cannot pay for the car stereo, because equipment made for a motor vehicle is not covered. We cannot pay for the boxes of candles, because they were goods held for sale."),
     phMail(2, "spy1", "2025-12-18", "The old brass spyglass from the mantel is gone as well. It was my grandfather's. An antique dealer says $310."),
-    call(1, "drone2", "2025-12-19", "PH says the drone was in the office, not in the yard, and the photos back him up. So scrap what I wrote on the 9th. Still not paying: no receipt, no picture of it, and he can't name the maker or model."),
+    call(1, "drone2", "2025-12-19", "PH says the drone was in the office, not in the yard, and his neighbor backs him up. So scrap what I wrote on the 9th. Still not paying: no receipt, no picture of it, and he can't name the maker or model."),
     letter(3, "L2", "2025-12-22", "L2", "Dear Tobias, your requests for the steel watch and the road bike are with us. We have not decided on them. A further letter will follow."),
     phMail(2, "sew3", "2025-12-29", "Found the receipt for the sewing machine, $360, attached."),
     pay(2, "sew4", "2026-01-02", "Payment issued: sewing machine, $360, in full.", 360),

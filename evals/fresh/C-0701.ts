@@ -28,7 +28,7 @@ export const c0701 = fresh(
     phCall(4, "store1", "2026-01-16", "PH wants to move the boxed clothes and toys out of the smoky rooms. Storage unit costs $165 a month."),
     call(1, "store2", "2026-01-16", "Storage unit, gave PH the OK. We cover the monthly charge while the house is being cleaned."),
     phMail(5, "duct1", "2026-01-19", "The heating man says the air ducts should be cleaned before we come back. He wants $700 for it.", 700),
-    note(2, "duct2", "2026-01-20", "Duct cleaning agreed w/ PH, $700. Go ahead given."),
+    note(2, "duct2", "2026-01-20", "Duct cleaning agreed w/ PH, $700. Go ahead givn."),
     phMail(4, "hotel1", "2026-01-24", "We were at the hotel for 14 nights, 9 to 23 January. The bill is attached, $2,380.", 2380),
     pay(3, "hotel2", "2026-01-26", "Payment issued: hotel, 14 nights, $2,380.", 2380),
     phMail(2, "cat1", "2026-01-26", "While we were at the hotel our cat Paloma stayed at the cattery for 14 nights. That was $490. Please add it to the claim.", 490),
