@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+import seal from "@/assets/seal.webp";
 import { useEffect, useRef, useState } from "react";
 import { TRAY_LABEL, approvedHere, formatMoney, type Item } from "@/contract";
 import { formatDate } from "@/contract/labels";
@@ -109,7 +111,9 @@ function Row({ item, selected, quiet, onSelect, onOpenEntry }: { item: Item; sel
             <p className="rounded-lg border border-dashed border-stamp bg-amber px-2.5 py-1 text-sm font-medium text-amber-ink">No letter</p>
           )}
           {approvedHere(item) && (
-            <p className="rounded-lg border bg-mint px-2.5 py-1 text-sm font-medium text-mint-ink">Approved, not sent</p>
+            <p className="flex items-center gap-1.5 rounded-lg border bg-mint px-2.5 py-1 text-sm font-medium text-mint-ink">
+              <Image src={seal} alt="" unoptimized className="press -my-1 size-6" /> Approved, not sent
+            </p>
           )}
         </Cell>
       </div>

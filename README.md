@@ -1,4 +1,4 @@
-# NoLetter
+# Lacuna
 
 Finds the refusals in a claim file that never got a letter. A model reads the file and quotes it. Fixed rules list what has no letter. A person decides.
 
