@@ -79,6 +79,10 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
         </div>
       </div>
 
+      {rows.some((r) => r.example) && (
+        <p className="text-sm text-muted-foreground">These example decisions show what the record holds. Your own decisions appear here too.</p>
+      )}
+
       {rows.length === 0 ? (
         <Empty>
           <EmptyHeader>
@@ -121,7 +125,10 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
                     ACTION_LABEL[r.action]
                   )}
                 </TableCell>
-                <TableCell className="max-w-xs whitespace-normal text-muted-foreground">{r.note || "None"}</TableCell>
+                <TableCell className="max-w-xs whitespace-normal text-muted-foreground">
+                  {r.example && <span className="mr-2 rounded-sm border px-1.5 py-0.5 text-xs font-medium text-foreground">Example</span>}
+                  {r.note || "None"}
+                </TableCell>
               </TableRow>
             ))}
           </TableBody>
@@ -144,7 +151,7 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
         <AlertDialogContent>
           <AlertDialogHeader>
             <AlertDialogTitle>Reset demo data?</AlertDialogTitle>
-            <AlertDialogDescription>This deletes every decision and every claim you added. The sample claims and their saved runs come back as they were. You cannot undo this.</AlertDialogDescription>
+            <AlertDialogDescription>This deletes every decision and every claim you added. The sample claims, their saved runs and the example decisions come back as they were. You cannot undo this.</AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
             <AlertDialogCancel>Cancel</AlertDialogCancel>
