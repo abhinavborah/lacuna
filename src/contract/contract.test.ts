@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { seedClaims } from "@/data";
 import { savedRuns } from "@/runs";
+import { exampleRun } from "@/runs/example";
 import { applyDecisions, checkDraft, keepIds, ClaimFileSchema, DecisionInputSchema, RunResultSchema, type Decision, type Draft } from ".";
 
 const claim = seedClaims.find((c) => c.id === "C-0412")!;
@@ -34,7 +35,7 @@ describe("checkDraft", () => {
 });
 
 describe("decisions", () => {
-  const items = savedRuns.find((r) => r.id === "example-C-0412")!.items;
+  const items = exampleRun.items;
   const tray = (ds: Decision[]) => applyDecisions(items, ds).find((i) => i.id === "meals")!.tray;
   it("uses the latest decision, in time order", () => {
     expect(tray([decide("pay_instead", "2027-03-16T02:00:00Z"), decide("send_to_counsel", "2027-03-16T01:00:00Z")])).toBe("closed");
@@ -46,7 +47,7 @@ describe("decisions", () => {
 });
 
 describe("keepIds", () => {
-  const old = savedRuns.find((r) => r.id === "example-C-0412")!.items;
+  const old = exampleRun.items;
   it("keeps the old id when the name changes and the answer is the same", () => {
     const next = old.map((i) => (i.id === "meals" ? { ...i, id: "food-at-sister", name: "Food at sister" } : i));
     expect(keepIds(next, old).map((i) => i.id)).toEqual(old.map((i) => i.id));
