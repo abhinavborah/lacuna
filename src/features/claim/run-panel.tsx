@@ -66,7 +66,7 @@ export function RunPanel({ state, onCancel, onRetry }: { state: RunState; onCanc
                 <span className="text-xs text-muted-foreground tabular-nums">
                   {f.entryId}, {KIND_LABEL[f.kind as keyof typeof KIND_LABEL] ?? f.kind}
                 </span>
-                <q className="block break-words">{f.quote}</q>
+                <q className="block font-serif text-base leading-snug break-words">{f.quote}</q>
               </li>
             ))}
           </ul>

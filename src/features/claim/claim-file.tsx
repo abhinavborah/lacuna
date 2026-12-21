@@ -24,7 +24,7 @@ export function ClaimFile({ claim, query, onQuery, marked, focus }: { claim: Cla
   }, [focus]);
 
   return (
-    <section aria-labelledby="file-title" className="flex min-h-0 flex-col rounded-lg border bg-card">
+    <section aria-labelledby="file-title" className="flex min-h-0 flex-col overflow-hidden rounded-xl border bg-card">
       <div className="flex flex-col gap-2 border-b p-4">
         <div className="flex items-baseline justify-between gap-2">
           <h2 id="file-title" className="text-base font-semibold">Claim file</h2>
@@ -54,11 +54,11 @@ export function ClaimFile({ claim, query, onQuery, marked, focus }: { claim: Cla
                   <span>{e.author}</span>
                   {e.amount !== undefined && <span className="ml-auto font-medium text-foreground">{formatMoney(e.amount)}</span>}
                 </p>
-                <p className="mt-1 whitespace-pre-wrap break-words">
+                <p className="mt-1 font-serif text-base leading-snug whitespace-pre-wrap break-words">
                   {parts ? (
                     <>
                       {parts[0]}
-                      <mark className="rounded-sm bg-mint px-0.5 text-foreground">{parts[1]}</mark>
+                      <mark className="rounded-sm bg-[#cfd6ff] px-0.5 text-foreground">{parts[1]}</mark>
                       {parts[2]}
                     </>
                   ) : (

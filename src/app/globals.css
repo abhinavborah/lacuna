@@ -1,14 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "@radix-ui/colors/slate.css";
-@import "@radix-ui/colors/sage.css";
-@import "@radix-ui/colors/iris.css";
-@import "@radix-ui/colors/teal.css";
-@import "@radix-ui/colors/orange.css";
-@import "@radix-ui/colors/green.css";
-@import "@radix-ui/colors/red.css";
-@import "@radix-ui/colors/blue.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -18,11 +10,14 @@
   --color-amber: var(--amber);
   --color-amber-ink: var(--amber-ink);
   --color-mint-ink: var(--mint-ink);
+  --color-stamp: var(--stamp);
+  --color-ink: var(--ink);
+  --font-serif: var(--font-newsreader);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-inter);
+  --font-sans: var(--font-instrument);
   --font-mono: var(--font-geist-mono);
-  --font-heading: var(--font-inter);
+  --font-heading: var(--font-instrument);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -62,131 +57,55 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-/* Radix Colors. Steps: 1-2 backgrounds, 3-5 parts, 6-8 borders, 9-10 solid, 11-12 text. */
+/*
+ * Ink, paper and post.
+ * Ink blue: the frame and every action. Stamp red: only a letter that is missing. Serif: only words from the claim file, the policy or a letter.
+ */
 :root {
+  --ink: #11143a;
   --background: #ffffff;
-  --foreground: var(--slate-12);
+  --foreground: #15183a;
   --card: #ffffff;
-  --card-foreground: var(--slate-12);
+  --card-foreground: #15183a;
   --popover: #ffffff;
-  --popover-foreground: var(--slate-12);
-  --primary: var(--slate-12);
+  --popover-foreground: #15183a;
+  --primary: #2c3ed4;
   --primary-foreground: #ffffff;
-  --link: var(--blue-11);
-  --secondary: var(--slate-3);
-  --secondary-foreground: var(--slate-12);
-  --muted: var(--slate-2);
-  --muted-foreground: var(--slate-11);
-  --accent: var(--slate-3);
-  --accent-foreground: var(--slate-12);
-  --destructive: var(--red-11);
-  --border: var(--slate-5);
-  --input: var(--slate-7);
-  --ring: var(--blue-11);
-  --sand: var(--slate-3);
-  --mint: var(--green-3);
-  --mint-ink: var(--green-11);
+  --link: #2c3ed4;
+  --secondary: #eef0f9;
+  --secondary-foreground: #15183a;
+  --muted: #f6f7fc;
+  --muted-foreground: #5a5f80;
+  --accent: #eaedfd;
+  --accent-foreground: #2130a8;
+  --destructive: #b4231a;
+  --border: #e2e5f1;
+  --input: #cdd2e6;
+  --ring: #2c3ed4;
+  --sand: #eef0f9;
+  --mint: #def3e9;
+  --mint-ink: #0d6847;
   /* Used only for a refusal that has no letter. */
-  --amber: var(--orange-3);
-  --amber-ink: var(--orange-11);
-  --chart-1: var(--slate-12);
-  --chart-2: var(--orange-9);
-  --chart-3: var(--slate-9);
-  --chart-4: var(--slate-7);
-  --chart-5: var(--red-9);
-  --radius: 0.5rem;
-  --sidebar: var(--slate-2);
-  --sidebar-foreground: var(--slate-11);
-  --sidebar-primary: var(--slate-12);
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: var(--slate-4);
-  --sidebar-accent-foreground: var(--slate-12);
-  --sidebar-border: var(--slate-5);
-  --sidebar-ring: var(--blue-11);
+  --amber: #ffebe5;
+  --amber-ink: #bb3413;
+  --stamp: #e9491f;
+  --chart-1: #2c3ed4;
+  --chart-2: #e9491f;
+  --chart-3: #8a90b4;
+  --chart-4: #cdd2e6;
+  --chart-5: #b4231a;
+  --radius: 0.625rem;
+  --sidebar: var(--ink);
+  --sidebar-foreground: #b4b9e0;
+  --sidebar-primary: #ffffff;
+  --sidebar-primary-foreground: var(--ink);
+  --sidebar-accent: #262b66;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #262b66;
+  --sidebar-ring: #8d99ff;
+  --shadow-control: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 1px 2px rgb(17 20 58 / 0.28);
+  --shadow-sheet: 0 1px 2px rgb(17 20 58 / 0.06), 0 8px 24px -12px rgb(17 20 58 / 0.18);
 }
-html[data-theme="iris"] {
-  --background: #ffffff;
-  --foreground: var(--slate-12);
-  --card: #ffffff;
-  --card-foreground: var(--slate-12);
-  --popover: #ffffff;
-  --popover-foreground: var(--slate-12);
-  --primary: var(--iris-9);
-  --primary-foreground: #ffffff;
-  --link: var(--iris-11);
-  --secondary: var(--slate-3);
-  --secondary-foreground: var(--slate-12);
-  --muted: var(--slate-2);
-  --muted-foreground: var(--slate-11);
-  --accent: var(--iris-3);
-  --accent-foreground: var(--iris-11);
-  --destructive: var(--red-11);
-  --border: var(--slate-5);
-  --input: var(--slate-7);
-  --ring: var(--iris-11);
-  --sand: var(--slate-3);
-  --mint: var(--green-3);
-  --mint-ink: var(--green-11);
-  /* Used only for a refusal that has no letter. */
-  --amber: var(--orange-3);
-  --amber-ink: var(--orange-11);
-  --chart-1: var(--iris-9);
-  --chart-2: var(--orange-9);
-  --chart-3: var(--slate-9);
-  --chart-4: var(--slate-7);
-  --chart-5: var(--red-9);
-  --radius: 0.5rem;
-  --sidebar: var(--slate-2);
-  --sidebar-foreground: var(--slate-11);
-  --sidebar-primary: var(--iris-9);
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: var(--slate-4);
-  --sidebar-accent-foreground: var(--slate-12);
-  --sidebar-border: var(--slate-5);
-  --sidebar-ring: var(--iris-11);
-}
-html[data-theme="teal"] {
-  --background: #ffffff;
-  --foreground: var(--sage-12);
-  --card: #ffffff;
-  --card-foreground: var(--sage-12);
-  --popover: #ffffff;
-  --popover-foreground: var(--sage-12);
-  --primary: var(--teal-11);
-  --primary-foreground: #ffffff;
-  --link: var(--teal-11);
-  --secondary: var(--sage-3);
-  --secondary-foreground: var(--sage-12);
-  --muted: var(--sage-2);
-  --muted-foreground: var(--sage-11);
-  --accent: var(--teal-3);
-  --accent-foreground: var(--teal-11);
-  --destructive: var(--red-11);
-  --border: var(--sage-5);
-  --input: var(--sage-7);
-  --ring: var(--teal-11);
-  --sand: var(--sage-3);
-  --mint: var(--green-3);
-  --mint-ink: var(--green-11);
-  /* Used only for a refusal that has no letter. */
-  --amber: var(--orange-3);
-  --amber-ink: var(--orange-11);
-  --chart-1: var(--teal-11);
-  --chart-2: var(--orange-9);
-  --chart-3: var(--sage-9);
-  --chart-4: var(--sage-7);
-  --chart-5: var(--red-9);
-  --radius: 0.5rem;
-  --sidebar: var(--sage-2);
-  --sidebar-foreground: var(--sage-11);
-  --sidebar-primary: var(--teal-11);
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: var(--sage-4);
-  --sidebar-accent-foreground: var(--sage-12);
-  --sidebar-border: var(--sage-5);
-  --sidebar-ring: var(--teal-11);
-}
-
 
 @layer base {
   * {
@@ -203,8 +122,15 @@ html[data-theme="teal"] {
   }
 }
 @layer base {
-  h1, h2, h3 { letter-spacing: -0.012em; }
+  h1, h2, h3 { letter-spacing: -0.018em; }
+  ::selection { background: #cfd6ff; }
   @media (prefers-reduced-motion: reduce) {
     *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
   }
+}
+
+/* The one moment with motion: a letter is approved and the stamp comes down. */
+@keyframes stamp {
+  from { opacity: 0; transform: rotate(-14deg) scale(1.7); filter: blur(2px); }
+  to { opacity: 1; transform: rotate(-4deg) scale(1); filter: blur(0); }
 }

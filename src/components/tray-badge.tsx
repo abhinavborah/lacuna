@@ -14,9 +14,9 @@ const TONE: Record<Tray, string> = {
 
 /** Small gray label: flags and claim status. */
 export function Tag({ children }: { children: React.ReactNode }) {
-  return <span className="inline-flex h-5 items-center whitespace-nowrap rounded bg-sand px-1.5 text-xs font-medium text-muted-foreground">{children}</span>;
+  return <span className="inline-flex h-5.5 items-center whitespace-nowrap rounded-md bg-sand px-2 text-xs font-medium text-muted-foreground">{children}</span>;
 }
 
 export function TrayBadge({ tray, className }: { tray: Tray; className?: string }) {
-  return <span className={cn("inline-flex h-5 items-center whitespace-nowrap rounded px-1.5 text-xs font-medium", TONE[tray], className)}>{TRAY_LABEL[tray]}</span>;
+  return <span className={cn("inline-flex h-5.5 items-center whitespace-nowrap rounded-md px-2 text-xs font-medium", TONE[tray], className)}>{TRAY_LABEL[tray]}</span>;
 }

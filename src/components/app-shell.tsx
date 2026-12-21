@@ -21,9 +21,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <TooltipProvider>
       <SidebarProvider>
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:m-2 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground">Skip to content</a>
-        <Sidebar>
-          <SidebarHeader className="h-14 justify-center px-4">
-            <Link href="/" className="flex items-center gap-2 text-[15px] font-semibold tracking-tight text-foreground">
+        <Sidebar variant="inset">
+          <SidebarHeader className="h-14 justify-center px-3">
+            <Link href="/" className="flex w-fit items-center gap-2.5 rounded-md text-base font-semibold tracking-tight text-white outline-none focus-visible:ring-2 focus-visible:ring-sidebar-ring">
               <Mark />
               NoLetter
             </Link>
@@ -45,7 +45,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </SidebarGroup>
           </SidebarContent>
         </Sidebar>
-        <SidebarInset id="main" className="min-w-0">
+        <SidebarInset id="main" className="min-w-0 overflow-clip">
           <div className="flex h-12 items-center border-b px-3 md:hidden">
             <SidebarTrigger />
             <span className="ml-2 font-semibold">NoLetter</span>
@@ -59,13 +59,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   );
 }
 
-/** An envelope, and the dot that says something in it is still open. */
+/** An open envelope with the letter gone. The red edge is where it should be. */
 function Mark() {
   return (
-    <svg viewBox="0 0 24 24" className="size-6 shrink-0" aria-hidden>
-      <rect x="1.5" y="5" width="19" height="15" rx="3.5" className="fill-foreground" />
-      <path d="M5.5 10l5.5 4 5.5-4" fill="none" className="stroke-sidebar" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="19.5" cy="5.5" r="4.25" className="fill-(--orange-9) stroke-sidebar" strokeWidth="2" />
+    <svg viewBox="0 0 26 20" className="h-5 w-6.5 shrink-0" aria-hidden>
+      <path d="M1.5 5.5V15A3.5 3.5 0 0 0 5 18.5h16a3.5 3.5 0 0 0 3.5-3.5V5.5L13 13 1.5 5.5z" fill="#fff" />
+      <path d="M3.2 3.1 13 9.4l9.8-6.3" fill="none" className="stroke-stamp" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }

@@ -87,7 +87,7 @@ function ItemView({ claim, seen, item, decisions, onOpenEntry, onWrite }: { clai
         </h3>
         {item.reason ? (
           <p className="mt-1 text-sm">
-            &ldquo;{item.reason.text}&rdquo;{" "}
+            <q className="font-serif text-base italic">{item.reason.text}</q>&ensp;
             <button type="button" className={LINK} onClick={() => onOpenEntry(item.reason!.entryId)}>
               Open {item.reason.entryId}
             </button>
@@ -190,7 +190,7 @@ function Actions({ item, claim, seen, onWrite }: { item: Item; claim: ClaimFile;
   return (
     <section aria-label="Decide" className="flex flex-col gap-3">
       {item.tray !== "letter_sent" && (
-        <Button size="lg" onClick={onWrite}>
+        <Button size="lg" className="w-fit" onClick={onWrite}>
           Write the letter
         </Button>
       )}

@@ -30,7 +30,7 @@ function Rows({ title, rows, empty }: { title: string; rows: { claimId: string; 
                 {r.name}
                 {r.note && <span className="text-muted-foreground"> ({r.note})</span>}
               </span>
-              <span className="text-muted-foreground">&ldquo;{r.text}&rdquo;</span>
+              <span className="font-serif text-base text-muted-foreground italic">&ldquo;{r.text}&rdquo;</span>
             </li>
           ))}
         </ul>
@@ -59,7 +59,7 @@ export default function Page() {
       <div className="flex w-full min-w-0 max-w-4xl flex-col gap-8 px-4 pb-12 md:px-8">
         <section className="flex min-w-0 flex-col gap-3" aria-labelledby="measures">
           <h2 id="measures" className="text-lg font-semibold">Measures</h2>
-          <div className="overflow-hidden rounded-lg border bg-card"><Table>
+          <div className="overflow-hidden rounded-xl border bg-card"><Table>
             <TableHeader>
               <TableRow>
                 <TableHead>Measure</TableHead>
@@ -84,7 +84,7 @@ export default function Page() {
 
         <section className="flex min-w-0 flex-col gap-3" aria-labelledby="claims">
           <h2 id="claims" className="text-lg font-semibold">Held-out claims</h2>
-          <div className="overflow-hidden rounded-lg border bg-card"><Table>
+          <div className="overflow-hidden rounded-xl border bg-card"><Table>
             <TableHeader>
               <TableRow>
                 <TableHead>Claim</TableHead>

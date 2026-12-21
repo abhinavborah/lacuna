@@ -1,7 +1,9 @@
 import Link from "next/link";
-import { FLAG_LABEL, TRAYS, TRAY_LABEL, formatDate, formatMoney, type Tray } from "@/contract";
+import { FLAG_LABEL, TRAYS, TRAY_LABEL, formatDate, formatMoney, type Item, type Tray } from "@/contract";
 import type { ClaimRecord } from "@/db/queries";
 import { Search } from "lucide-react";
+import { Envelope } from "@/components/envelope";
+import { SelectBox } from "@/components/select-box";
 import { Tag, TrayBadge } from "@/components/tray-badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
@@ -11,7 +13,7 @@ import { PAGE_SIZE, filterRows, rowsOf, sortRows, summarize, toCsv, trayCounts }
 
 export type Params = { view?: string; tab?: string; q?: string; status?: string; state?: string; page?: string };
 
-const field = "h-8 rounded-md border border-input bg-card px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
+const field = "h-8 rounded-lg border border-input bg-card shadow-xs px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
 
 function href(p: Params, change: Params) {
   const next = Object.entries({ ...p, ...change }).filter(([, v]) => v);
@@ -22,24 +24,77 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
   const s = summarize(claims);
   if (s.total === 0) return <p className="px-4 md:px-8">There are no claims yet. Add a claim to start.</p>;
   if (s.read === 0) return <p className="px-4 md:px-8">No claim is read yet. Open a claim and run it.</p>;
-  const facts = [
-    { label: "Refusals with no letter", value: s.refusals, of: null, gap: s.refusals > 0 },
-    { label: "Claims that hold one", value: s.claimsWithRefusal, of: `of ${s.read} read` },
-    { label: "Of these, marked paid", value: s.paidWithRefusal, of: `of ${s.claimsWithRefusal}` },
-    { label: "Not read yet, not counted as clean", value: s.unread, of: `of ${s.total}` },
-  ];
   return (
-    <dl className="mx-4 grid grid-cols-2 gap-px overflow-hidden rounded-lg border bg-border md:mx-8 lg:grid-cols-4">
-      {facts.map((f) => (
-        <div key={f.label} className="flex flex-col-reverse justify-end gap-1 bg-card px-4 py-3">
-          <dt className="text-sm text-muted-foreground">{f.label}</dt>
-          <dd className="flex items-baseline gap-1.5 tabular-nums">
-            <span className={cn("text-2xl font-semibold tracking-tight", f.gap && "text-amber-ink")}>{f.value}</span>
-            {f.of && <span className="text-sm text-muted-foreground">{f.of}</span>}
-          </dd>
-        </div>
-      ))}
-    </dl>
+    <div className="px-4 md:px-8">
+      <p className="max-w-2xl text-lg leading-snug text-pretty text-muted-foreground">
+        <strong className="font-semibold text-foreground">
+          {s.refusals} {s.refusals === 1 ? "refusal" : "refusals"}
+        </strong>{" "}
+        never got a letter. They sit in <strong className="font-semibold text-foreground">{s.claimsWithRefusal} of {s.read}</strong> claims read, and {s.paidWithRefusal} of those {s.paidWithRefusal === 1 ? "is" : "are"} marked paid.
+      </p>
+      <Rack claims={claims} />
+    </div>
+  );
+}
+
+const RACK = 12;
+
+/** One slot per claim, like a mail rack. Most empty envelopes first, claims nobody read last. */
+function Rack({ claims }: { claims: ClaimRecord[] }) {
+  const slots = claims
+    .map((c) => ({ c, gaps: c.items.filter((i) => i.tray === "needs_letter").length, sent: c.items.filter((i) => i.tray === "letter_sent").length }))
+    .sort((a, b) => Number(!a.c.run) - Number(!b.c.run) || b.gaps - a.gaps || a.c.file.id.localeCompare(b.c.file.id))
+    .slice(0, RACK);
+  return (
+    <section aria-label="Claims by letters" className="mt-5">
+      <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border bg-border sm:grid-cols-3 xl:grid-cols-6">
+        {slots.map(({ c, gaps, sent }) => (
+          <li key={c.file.id} className="bg-card">
+            <Link href={`/claims/${c.file.id}`} className="flex h-full min-h-24 flex-col justify-between gap-3 px-3.5 py-3 outline-none hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/40 focus-visible:ring-inset">
+              <span className="flex min-w-0 flex-col">
+                <span className="line-clamp-2 text-sm leading-snug font-medium text-pretty">{c.file.title}</span>
+                <span className="text-xs text-muted-foreground tabular-nums">
+                  {c.file.id}, {c.file.status}
+                </span>
+              </span>
+              {c.run ? (
+                <span className="flex flex-wrap gap-1" role="img" aria-label={`${gaps} with no letter, ${sent} with a letter`}>
+                  {Array.from({ length: gaps }, (_, i) => <Envelope key={`g${i}`} kind="empty" />)}
+                  {Array.from({ length: sent }, (_, i) => <Envelope key={`s${i}`} kind="full" />)}
+                  {gaps + sent === 0 && <span className="text-xs text-muted-foreground">No refusal found</span>}
+                </span>
+              ) : (
+                <span className="text-xs font-medium text-link">Not read yet</span>
+              )}
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted-foreground">
+        <span className="flex items-center gap-1.5"><Envelope kind="empty" /> Refused, no letter</span>
+        <span className="flex items-center gap-1.5"><Envelope kind="full" /> Refused, has a letter</span>
+        {claims.length > RACK && <Link href="/?view=claims" className="text-link underline underline-offset-2">All {claims.length} claims</Link>}
+      </p>
+    </section>
+  );
+}
+
+/** The words in the file that say no. */
+const noOf = (i: Item) => (i.events.find((e) => e.kind === "refusal" || e.kind === "stop") ?? i.events.find((e) => e.kind === "part_payment") ?? i.events.at(-1))?.quote;
+
+/** Request, answer, letter. Shows where the trail breaks. */
+function Trail({ item }: { item: Item }) {
+  const asked = item.events.some((e) => e.kind === "request");
+  const answered = item.events.some((e) => e.kind !== "request");
+  const kind = item.tray === "needs_letter" ? "empty" : item.tray === "letter_sent" ? "full" : "blank";
+  return (
+    <span className="flex items-center" role="img" aria-label={`${asked ? "Asked" : "No request found"}, ${answered ? "answered" : "no answer found"}, ${kind === "empty" ? "no letter" : kind === "full" ? "has a letter" : "no letter needed or not known"}`}>
+      <span className={cn("size-2.5 rounded-full border-[1.5px]", asked ? "border-primary bg-primary" : "border-input")} />
+      <span className={cn("h-px w-4", asked && answered ? "bg-primary" : "bg-input")} />
+      <span className={cn("size-2.5 rounded-full border-[1.5px]", answered ? "border-primary bg-primary" : "border-input")} />
+      <span className={cn("w-4 border-t", kind === "empty" ? "border-dashed border-stamp" : kind === "full" ? "border-primary" : "border-input")} />
+      <Envelope kind={kind} />
+    </span>
   );
 }
 
@@ -86,8 +141,8 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
     <section aria-label="Items" className="space-y-4">
       <nav aria-label="Trays" className="mx-4 flex gap-5 overflow-x-auto overflow-y-hidden shadow-[inset_0_-1px_0_var(--border)] md:mx-8">
         {TRAYS.filter((t) => t === "needs_letter" || counts[t] > 0 || t === tray).map((t) => (
-          <Link key={t} href={href({ ...base, tab: undefined, page: undefined }, { tab: t === "needs_letter" ? undefined : t })} aria-current={t === tray ? "page" : undefined} className={cn("flex shrink-0 items-center gap-1.5 border-b-2 pb-2 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50", t === tray ? "border-foreground" : "border-transparent text-muted-foreground hover:text-foreground")}>
-            {TRAY_LABEL[t]} <span className="rounded bg-sand px-1.5 text-xs leading-5 tabular-nums text-muted-foreground">{counts[t]}</span>
+          <Link key={t} href={href({ ...base, tab: undefined, page: undefined }, { tab: t === "needs_letter" ? undefined : t })} aria-current={t === tray ? "page" : undefined} className={cn("flex shrink-0 items-center gap-2 border-b-2 pb-2.5 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50", t === tray ? "border-primary" : "border-transparent text-muted-foreground hover:text-foreground")}>
+            {TRAY_LABEL[t]} <span className={cn("rounded-md px-1.5 text-xs leading-5 tabular-nums", t === "needs_letter" ? "bg-amber text-amber-ink" : "bg-sand text-muted-foreground")}>{counts[t]}</span>
           </Link>
         ))}
       </nav>
@@ -98,17 +153,17 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
           <Search aria-hidden className="pointer-events-none absolute top-2 left-2.5 size-4 text-muted-foreground" />
           <input type="search" name="q" defaultValue={q} aria-label="Search items and claims" placeholder="Search items and claims" className={cn(field, "w-full pl-8")} />
         </div>
-        <select name="status" defaultValue={status} aria-label="Claim status" className={field}>
+        <SelectBox submit name="status" defaultValue={status} aria-label="Claim status">
           <option value="">Any claim status</option>
           <option value="open">Open</option>
           <option value="paid">Paid</option>
           <option value="closed">Closed</option>
-        </select>
-        <select name="state" defaultValue={state} aria-label="State" className={field}>
+        </SelectBox>
+        <SelectBox submit name="state" defaultValue={state} aria-label="State">
           <option value="">Any state</option>
           {states.map((s) => <option key={s} value={s}>{s}</option>)}
-        </select>
-        <button type="submit" className={buttonVariants({ variant: "secondary" })}>Apply</button>
+        </SelectBox>
+        <button type="submit" className="sr-only">Search</button>
         {(q || status || state) && <Link href={href({}, { tab: base.tab })} className={buttonVariants({ variant: "ghost" })}>Clear</Link>}
         <div className="ml-auto"><ExportButton csv={toCsv(all)} disabled={all.length === 0} /></div>
       </form>
@@ -117,14 +172,14 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
         <p className="px-4 text-muted-foreground md:px-8">{counts[tray] === 0 ? `Nothing is in "${TRAY_LABEL[tray]}".` : "No item matches these filters."}</p>
       ) : (
         <>
-          <div className="mx-4 overflow-hidden rounded-lg border bg-card md:mx-8">
+          <div className="mx-4 overflow-hidden rounded-xl border bg-card md:mx-8">
             <Table>
               <TableHeader>
                 <TableRow>
                   <TableHead className="pl-4">Item</TableHead>
+                  <TableHead>Asked, answered, letter</TableHead>
                   <TableHead>What happened</TableHead>
                   <TableHead>Claim</TableHead>
-                  <TableHead>Claim status</TableHead>
                   <TableHead className="text-right">Open amount</TableHead>
                   <TableHead className="text-right">Days</TableHead>
                   <TableHead className="pr-4">Flags</TableHead>
@@ -133,16 +188,20 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
               <TableBody>
                 {rows.map(({ item, claim }) => (
                   <TableRow key={`${claim.id}/${item.id}`}>
-                    <TableCell className="pl-4 font-medium">
-                      <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="rounded-sm underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">
+                    <TableCell className="max-w-64 min-w-50 pl-4 whitespace-normal">
+                      <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="rounded-sm font-semibold underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">
                         {item.name}
                       </Link>
+                      {noOf(item) && <p className="mt-0.5 line-clamp-1 font-serif text-[15px] leading-snug text-muted-foreground italic">&ldquo;{noOf(item)}&rdquo;</p>}
+                    </TableCell>
+                    <TableCell>
+                      <Trail item={item} />
                     </TableCell>
                     <TableCell className="min-w-44 whitespace-normal">{item.whatHappened}</TableCell>
-                    <TableCell className="min-w-52 whitespace-normal">
-                      <span className="tabular-nums">{claim.id}</span> <span className="text-muted-foreground">{claim.title}</span>
+                    <TableCell>
+                      <span className="block max-w-42 truncate" title={claim.title}>{claim.title}</span>
+                      <span className="block text-xs text-muted-foreground tabular-nums">{claim.id}, {claim.status}</span>
                     </TableCell>
-                    <TableCell className="text-muted-foreground capitalize">{claim.status}</TableCell>
                     <TableCell className="text-right tabular-nums">{formatMoney(item.amountOpen)}</TableCell>
                     <TableCell className="text-right tabular-nums">{item.days ?? "Not stated"}</TableCell>
                     <TableCell className="pr-4">
@@ -175,7 +234,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
 function ClaimsTable({ claims }: { claims: ClaimRecord[] }) {
   if (claims.length === 0) return <p className="px-4 text-muted-foreground md:px-8">There are no claims yet.</p>;
   return (
-    <section aria-label="Claims" className="mx-4 overflow-hidden rounded-lg border bg-card md:mx-8">
+    <section aria-label="Claims" className="mx-4 overflow-hidden rounded-xl border bg-card md:mx-8">
       <Table>
         <TableHeader>
           <TableRow>

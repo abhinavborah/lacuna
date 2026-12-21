@@ -107,7 +107,7 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
               </section>
             )
           )}
-          {run && <div className="rounded-lg border bg-card"><DecisionPanel claim={file} runId={run.id} items={items} decisions={decisions} selectedItemId={selected?.id ?? null} onSelectItem={select} onOpenEntry={(id) => openEntry(id, quoteOf(id))} /></div>}
+          {run && <div className="rounded-xl border bg-card shadow-(--shadow-sheet)"><DecisionPanel claim={file} runId={run.id} items={items} decisions={decisions} selectedItemId={selected?.id ?? null} onSelectItem={select} onOpenEntry={(id) => openEntry(id, quoteOf(id))} /></div>}
         </div>
         <div className={cn("min-w-0 xl:sticky xl:top-4 xl:flex xl:h-[calc(100vh-2rem)] xl:flex-col", view === "map" && "hidden xl:flex")}>
           <ClaimFile claim={file} query={query} onQuery={setQuery} marked={selected ? entryIdsOf(selected) : new Set()} focus={focus} />

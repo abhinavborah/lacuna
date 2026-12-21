@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { TRAY_LABEL, approvedHere, formatMoney, type Item } from "@/contract";
 import { formatDate } from "@/contract/labels";
-import { TrayBadge } from "@/components/tray-badge";
+import { Envelope } from "@/components/envelope";
+import { Tag, TrayBadge } from "@/components/tray-badge";
 import { cn } from "@/lib/utils";
 import { KIND_LABEL, answersOf, groupItems, hasLetterGap, lettersOf, requestsOf } from "./map-model";
 
@@ -77,14 +78,14 @@ function Row({ item, selected, quiet, onSelect, onOpenEntry }: { item: Item; sel
   const gap = hasLetterGap(item);
   const facts = [item.amountOpen !== null && `${formatMoney(item.amountOpen)} open`, item.days !== null && `${item.days} days`, item.repeatCount > 1 && `asked ${item.repeatCount} times`].filter(Boolean);
   return (
-    <article ref={row} className={cn("rounded-lg border px-4 py-2.5", quiet ? "bg-background" : "bg-card", selected && "border-link ring-1 ring-link")}>
+    <article ref={row} className={cn("rounded-xl border px-4 py-3", quiet ? "bg-background" : "bg-card", selected && "border-primary shadow-(--shadow-sheet) ring-1 ring-primary")}>
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <button type="button" aria-pressed={selected} onClick={() => onSelect(item.id)} className="rounded-md text-left text-base font-semibold outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">
           {item.name}
         </button>
         <TrayBadge tray={item.tray} />
         {item.flags.map((f) => (
-          <span key={f} className="inline-flex h-5 items-center rounded bg-sand px-1.5 text-xs font-medium text-muted-foreground">{FLAG_LABEL[f]}</span>
+          <Tag key={f}>{FLAG_LABEL[f]}</Tag>
         ))}
       </div>
       <p className="mt-0.5 text-sm text-muted-foreground tabular-nums">{[item.whatHappened, facts.join(", ")].filter(Boolean).join(". ")}</p>
@@ -101,11 +102,18 @@ function Row({ item, selected, quiet, onSelect, onOpenEntry }: { item: Item; sel
           ))}
         </Cell>
         <Line solid={answers.length > 0 && letters.length > 0} gap={gap} />
-        <Cell title="Letter" empty={gap ? undefined : approvedHere(item) ? "Approved here, not sent" : "None"}>
+        <Cell title="Letter" empty={gap || approvedHere(item) ? undefined : "None"}>
           {letters.map((l) => (
             <Node key={`${l.letterId}-${l.entryId}`} label={`Letter ${l.letterId}`} note={l.namesReason ? undefined : "Letter gives no reason"} entryId={l.entryId} onClick={() => onOpenEntry(item.id, l.entryId, l.quote)} />
           ))}
-          {gap && <p className="rounded-lg border border-dashed border-(--orange-8) bg-amber px-3 py-1 text-sm font-medium text-amber-ink">No letter</p>}
+          {gap && (
+            <p className="flex items-center gap-2 rounded-lg border border-dashed border-stamp bg-amber px-2.5 py-1 text-sm font-medium text-amber-ink">
+              <Envelope kind="empty" /> No letter
+            </p>
+          )}
+          {approvedHere(item) && (
+            <p className="w-fit origin-center -rotate-4 rounded-md border-2 border-primary px-2 py-0.5 text-sm font-semibold text-primary motion-safe:animate-[stamp_260ms_cubic-bezier(0.16,1,0.3,1)]">Approved, not sent</p>
+          )}
         </Cell>
       </div>
     </article>
@@ -129,7 +137,7 @@ function Node({ label, note, entryId, onClick }: { label: string; note?: string;
       type="button"
       onClick={onClick}
       aria-label={`${label}${note ? `, ${note}` : ""}. Open entry ${entryId} in the claim file`}
-      className="flex min-w-0 flex-wrap items-baseline gap-x-2 rounded-md border bg-background px-2.5 py-1 text-left text-sm outline-none hover:bg-muted focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50"
+      className="flex min-w-0 flex-wrap items-baseline gap-x-2 rounded-lg border bg-background px-2.5 py-1 text-left text-sm outline-none hover:bg-muted focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50"
     >
       <span className="truncate font-medium">{label}</span>
       <span className="truncate text-xs text-muted-foreground tabular-nums">
@@ -143,7 +151,7 @@ function Node({ label, note, entryId, onClick }: { label: string; note?: string;
 /** The line between two columns. Dashed amber when a refusal has no letter. Hidden on a phone. */
 function Line({ solid, gap }: { solid: boolean; gap?: boolean }) {
   return (
-    <svg aria-hidden className={cn("hidden h-6 w-full md:block", gap ? "text-(--orange-8)" : "text-border")} preserveAspectRatio="none">
+    <svg aria-hidden className={cn("hidden h-6 w-full md:block", gap ? "text-stamp" : "text-border")} preserveAspectRatio="none">
       {(solid || gap) && <line x1="0" x2="100%" y1="50%" y2="50%" stroke="currentColor" strokeWidth="2" strokeDasharray={gap ? "4 4" : undefined} />}
     </svg>
   );

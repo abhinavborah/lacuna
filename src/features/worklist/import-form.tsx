@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
+import { SelectBox } from "@/components/select-box";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -10,8 +11,6 @@ import { api, ApiError } from "@/lib/api";
 import { SAMPLE, checkLines } from "./entries";
 
 const MAX_BYTES = 2_000_000;
-const select = "h-8 w-full rounded-lg border border-input bg-transparent px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
-
 export function ImportForm() {
   const router = useRouter();
   const [form, setForm] = useState({ title: "", state: "", status: "open", lossDate: "", noticeDate: "", runDate: "" });
@@ -61,7 +60,7 @@ export function ImportForm() {
 
   return (
     <form onSubmit={submit} className="grid max-w-3xl gap-6 px-4 pb-10 md:px-8">
-      <p className="rounded-lg border bg-secondary px-4 py-3 text-sm">Use synthetic text only. Do not paste real customer data. Hiding of names and contacts is partial, and everyone who can open this site can read what you add and decide.</p>
+      <p className="rounded-xl border bg-muted px-4 py-3 text-sm">Use synthetic text only. Do not paste real customer data. Hiding of names and contacts is partial, and everyone who can open this site can read what you add and decide.</p>
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div className="grid gap-1.5 sm:col-span-2">
@@ -74,11 +73,11 @@ export function ImportForm() {
         </div>
         <div className="grid gap-1.5">
           <Label htmlFor="status">Status in the claim system</Label>
-          <select id="status" className={select} value={form.status} onChange={set("status")}>
+          <SelectBox id="status" className="w-full" value={form.status} onChange={set("status")}>
             <option value="open">Open</option>
             <option value="paid">Paid</option>
             <option value="closed">Closed</option>
-          </select>
+          </SelectBox>
         </div>
         <div className="grid gap-1.5">
           <Label htmlFor="lossDate">Loss date</Label>

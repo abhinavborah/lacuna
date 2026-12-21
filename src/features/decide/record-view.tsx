@@ -6,6 +6,7 @@ import stamp from "@/assets/rubber-stamp.webp";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
+import { SelectBox } from "@/components/select-box";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
 import { Label } from "@/components/ui/label";
@@ -15,8 +16,6 @@ import { ACTION_LABEL, ACTIONS } from "@/contract";
 import { api } from "@/lib/api";
 import { cn } from "@/lib/utils";
 import { formatTime, type RecordRow } from "./record-rows";
-
-const SELECT = "h-8 rounded-lg border border-input bg-transparent px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
 
 export function RecordView({ rows }: { rows: RecordRow[] }) {
   const router = useRouter();
@@ -47,25 +46,25 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
       <div className="flex flex-wrap items-end gap-3">
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="f-action">Action</Label>
-          <select id="f-action" className={SELECT} value={action} onChange={(e) => setAction(e.target.value)}>
+          <SelectBox id="f-action" value={action} onChange={(e) => setAction(e.target.value)}>
             <option value="">All actions</option>
             {ACTIONS.map((a) => (
               <option key={a} value={a}>
                 {ACTION_LABEL[a]}
               </option>
             ))}
-          </select>
+          </SelectBox>
         </div>
         <div className="flex flex-col gap-1.5">
           <Label htmlFor="f-claim">Claim</Label>
-          <select id="f-claim" className={SELECT} value={claim} onChange={(e) => setClaim(e.target.value)}>
+          <SelectBox id="f-claim" value={claim} onChange={(e) => setClaim(e.target.value)}>
             <option value="">All claims</option>
             {claims.map((c) => (
               <option key={c} value={c}>
                 {c}
               </option>
             ))}
-          </select>
+          </SelectBox>
         </div>
         <p className="text-sm text-muted-foreground tabular-nums" aria-live="polite">
           {shown.length} of {rows.length} decisions
