@@ -85,7 +85,7 @@ export function HeroDemo({ claim, items, itemId, letter, provision, entryCount }
             <p key={label} className={cn("flex h-9 items-center gap-2 rounded-lg px-2 text-sm", n === 0 ? "bg-secondary font-medium" : "text-muted-foreground")}><Icon className="size-4" strokeWidth={1.6} />{label}</p>
           ))}
         </div>
-        <div className="hidden min-h-0 overflow-hidden border-r p-3 md:block xl:border-l">
+        <div className="hidden min-h-0 overflow-hidden border-r p-3 [mask-image:linear-gradient(#000_calc(100%-3rem),transparent)] md:block xl:border-l">
           <p className="px-3 pt-2 font-serif text-lg leading-tight font-medium whitespace-nowrap">{claim.title}</p>
           <p className="px-3 pt-1 pb-3 text-sm text-muted-foreground">{entryCount} entries read</p>
           <ItemList items={shown} selectedId={item.id} onSelect={none} />
@@ -98,7 +98,7 @@ export function HeroDemo({ claim, items, itemId, letter, provision, entryCount }
             </div>
           ) : (
             <div key="letter" className="relative overflow-hidden bg-muted p-4 md:p-6">
-              <div className="land paper min-h-full rounded-md bg-card px-5 py-6 shadow-(--shadow-sheet) md:px-8">
+              <div className="land paper min-h-full rounded-md bg-card px-5 pt-6 pb-32 shadow-(--shadow-sheet) md:px-8 md:pb-6">
                 <p className="border-b pb-3 text-xs text-muted-foreground">Claim {claim.id}. {claim.title}</p>
                 <p className="mt-4 font-serif text-[15px] leading-relaxed whitespace-pre-wrap md:text-base">{letter}</p>
               </div>

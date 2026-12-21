@@ -55,8 +55,8 @@ export default function Landing() {
   return (
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:m-2 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground">Skip to content</a>
-      <div className="relative isolate px-5 text-white md:px-10">
-        <div aria-hidden className="grain absolute inset-x-0 top-0 bottom-52 -z-10 overflow-hidden bg-ink">
+      <div className="relative isolate px-5 pb-20 text-white md:px-10 md:pb-28">
+        <div aria-hidden className="grain hero-fade absolute inset-x-0 top-0 bottom-0 -z-10 overflow-hidden bg-ink">
           <Image src={fire} alt="" priority sizes="100vw" className="drift size-full object-cover object-[55%_35%]" />
           <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgb(23_24_28/0.8),rgb(23_24_28/0.62)_45%,rgb(23_24_28/0.05)_80%)]" />
         </div>
