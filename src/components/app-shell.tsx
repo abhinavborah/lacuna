@@ -21,6 +21,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <TooltipProvider>
       <SidebarProvider>
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:m-2 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground">Skip to content</a>
+        <svg aria-hidden className="absolute size-0">
+          <linearGradient id="post-blue" x1="0" y1="0" x2="0" y2="1">
+            <stop stopColor="#5c6df6" />
+            <stop offset="1" stopColor="#2432b4" />
+          </linearGradient>
+        </svg>
         <Sidebar variant="inset">
           <SidebarHeader className="h-14 justify-center px-3">
             <Link href="/" className="flex w-fit items-center gap-2.5 rounded-md text-base font-semibold tracking-tight text-white outline-none focus-visible:ring-2 focus-visible:ring-sidebar-ring">

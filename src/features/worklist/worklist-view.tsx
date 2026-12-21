@@ -1,4 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
+import rack from "@/assets/letter-rack.webp";
+import { InkShader } from "@/components/ink-shader";
 import { FLAG_LABEL, TRAYS, TRAY_LABEL, formatDate, formatMoney, type Item, type Tray } from "@/contract";
 import type { ClaimRecord } from "@/db/queries";
 import { Search } from "lucide-react";
@@ -22,18 +25,36 @@ function href(p: Params, change: Params) {
 
 export function Summary({ claims }: { claims: ClaimRecord[] }) {
   const s = summarize(claims);
-  if (s.total === 0) return <p className="px-4 md:px-8">There are no claims yet. Add a claim to start.</p>;
-  if (s.read === 0) return <p className="px-4 md:px-8">No claim is read yet. Open a claim and run it.</p>;
   return (
-    <div className="px-4 md:px-8">
-      <p className="max-w-2xl text-lg leading-snug text-pretty text-muted-foreground">
-        <strong className="font-semibold text-foreground">
-          {s.refusals} {s.refusals === 1 ? "refusal" : "refusals"}
-        </strong>{" "}
-        never got a letter. They sit in <strong className="font-semibold text-foreground">{s.claimsWithRefusal} of {s.read}</strong> claims read, and {s.paidWithRefusal} of those {s.paidWithRefusal === 1 ? "is" : "are"} marked paid.
-      </p>
-      <Rack claims={claims} />
-    </div>
+    <>
+      <header className="ink-field relative isolate m-2 overflow-hidden rounded-2xl text-white md:m-3">
+        <InkShader className="absolute inset-0 -z-20" />
+        <Image
+          src={rack}
+          alt=""
+          priority
+          sizes="(min-width: 768px) 70vw, 100vw"
+          className="absolute top-0 right-0 -z-10 h-44 w-full object-cover object-[35%_40%] mask-b-from-40% md:h-full md:w-[68%] md:object-[50%_42%] md:mask-b-from-100% md:mask-l-from-55% md:mask-r-from-80%"
+        />
+        <div className="flex flex-col justify-end px-5 pt-40 pb-6 md:min-h-76 md:max-w-[27rem] md:px-8 md:py-9">
+          <h1 className="font-serif text-4xl leading-[1.08] font-medium text-balance md:text-5xl">
+            {s.total === 0 ? "There are no claims yet" : s.read === 0 ? "No claim is read yet" : `${s.refusals} ${s.refusals === 1 ? "refusal" : "refusals"} never got a letter`}
+          </h1>
+          <p className="mt-3 max-w-sm text-[15px] leading-relaxed text-pretty text-white/85">
+            {s.total === 0
+              ? "Add a claim to start."
+              : s.read === 0
+                ? "Open a claim and run it."
+                : `They sit in ${s.claimsWithRefusal} of ${s.read} claims read, and ${s.paidWithRefusal} of those ${s.paidWithRefusal === 1 ? "is" : "are"} marked paid. All claims here are synthetic.`}
+          </p>
+        </div>
+      </header>
+      {s.total > 0 && (
+        <div className="px-4 md:px-8">
+          <Rack claims={claims} />
+        </div>
+      )}
+    </>
   );
 }
 
@@ -142,7 +163,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
       <nav aria-label="Trays" className="mx-4 flex gap-5 overflow-x-auto overflow-y-hidden shadow-[inset_0_-1px_0_var(--border)] md:mx-8">
         {TRAYS.filter((t) => t === "needs_letter" || counts[t] > 0 || t === tray).map((t) => (
           <Link key={t} href={href({ ...base, tab: undefined, page: undefined }, { tab: t === "needs_letter" ? undefined : t })} aria-current={t === tray ? "page" : undefined} className={cn("flex shrink-0 items-center gap-2 border-b-2 pb-2.5 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50", t === tray ? "border-primary" : "border-transparent text-muted-foreground hover:text-foreground")}>
-            {TRAY_LABEL[t]} <span className={cn("rounded-md px-1.5 text-xs leading-5 tabular-nums", t === "needs_letter" ? "bg-amber text-amber-ink" : "bg-sand text-muted-foreground")}>{counts[t]}</span>
+            {TRAY_LABEL[t]} <span className={cn("rounded-md px-1.5 text-xs leading-5 tabular-nums", t === "needs_letter" ? "bg-amber bg-(image:--fill-missing) text-amber-ink" : "bg-sand text-muted-foreground")}>{counts[t]}</span>
           </Link>
         ))}
       </nav>

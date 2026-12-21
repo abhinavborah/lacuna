@@ -6,7 +6,7 @@ export function Envelope({ kind, className }: { kind: "full" | "empty" | "blank"
     <svg viewBox="0 0 20 14" aria-hidden className={cn("h-3.5 w-5 shrink-0", className)}>
       {kind === "full" && (
         <>
-          <rect width="20" height="14" rx="2.5" className="fill-primary" />
+          <rect width="20" height="14" rx="2.5" fill="url(#post-blue)" />
           <path d="M3.5 4l6.5 4.6L16.5 4" fill="none" stroke="#fff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
         </>
       )}

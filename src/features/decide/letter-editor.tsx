@@ -211,7 +211,7 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
       <div className="flex flex-col gap-1.5">
         <h4 className="text-sm font-medium">Preview</h4>
         <div className="rounded-xl bg-muted p-3 sm:p-5">
-          <article className="mx-auto max-w-prose rounded-md bg-card px-6 py-7 shadow-(--shadow-sheet) sm:px-9">
+          <article className="mx-auto paper max-w-prose rounded-md bg-card px-6 py-7 shadow-(--shadow-sheet) sm:px-9">
             <p className="flex items-center justify-between gap-3 border-b pb-3 text-xs text-muted-foreground tabular-nums">
               <span>
                 Claim {claim.id}. {claim.title}

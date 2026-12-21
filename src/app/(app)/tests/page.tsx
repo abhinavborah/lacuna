@@ -134,7 +134,7 @@ export default function Page() {
             <li>Costs use the engine price per token. The plain prompt is one call per claim, so it is cheaper and faster.</li>
             <li>Nothing here says how the tool does on a real insurer file.</li>
           </ul>
-          <p className="text-sm text-muted-foreground">3D icons in this app: <a href="https://www.thiings.co" className="text-link underline underline-offset-2">Thiings</a>.</p>
+          <p className="text-sm text-muted-foreground">Paintings in this app: Cornelius Norbertus Gijsbrechts, 1668 to 1672, <a href="https://open.smk.dk/artwork/image/KMS3059" className="text-link underline underline-offset-2">KMS3059</a> and <a href="https://open.smk.dk/artwork/image/KMS1989" className="text-link underline underline-offset-2">KMS1989</a>, SMK. Public domain.</p>
         </section>
       </div>
     </>
