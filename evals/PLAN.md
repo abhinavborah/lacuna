@@ -30,3 +30,6 @@ The result is published as it is, also when it is a tie or a loss.
 - A second worker labelled the 12 claims without the key. Both found the same 144 items and no other.
 - Five items with a vague reason ("we do not pay for fences"): the second worker read this as no reason. The key already accepts an open reason there.
 - Six items where the file gives only a rate: the key now accepts the rate or an open amount, for both methods.
+
+## Stop on 2026-12-22, about 00:40
+The account reached its usage limit during the runs. The limit resets at 04:10. The saved runs stay. A run that failed only because of the limit is started again and does not count as one of its tries, for both methods. No result was scored before this note.

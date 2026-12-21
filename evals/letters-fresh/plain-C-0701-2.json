@@ -1,0 +1,186 @@
+{
+  "claimId": "C-0701",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Cattery stay",
+      "entryIds": [
+        "E61",
+        "E69"
+      ],
+      "quote": "Explained that a stay they had planned anyway is for the household to carry.",
+      "quoteEntryId": "E69",
+      "amount": 490,
+      "reason": "The cattery stay was booked back in November, before the smoke, and is a stay the household had planned anyway, so it is not a cost caused by the loss.",
+      "provisionId": "P1",
+      "provisionQuote": "We do not pay a cost that the household would have had without the loss.",
+      "application": "The cattery stay was planned and booked before the smoke, so it is a cost the household would have had without the loss. The policy does not pay such a cost."
+    },
+    {
+      "name": "Violin bow and case",
+      "entryIds": [
+        "E74",
+        "E135"
+      ],
+      "quote": "Violin shop cleaned the bow and the case for free and finds no residue on either.",
+      "quoteEntryId": "E135",
+      "amount": 640,
+      "reason": "The violin shop cleaned the bow and the case and found no residue on either.",
+      "provisionId": "P2",
+      "provisionQuote": "We pay to replace an item only when cleaning cannot restore it.",
+      "application": "The bow and the case were cleaned and no residue was found on either. Cleaning restored them, so the policy does not pay to replace them."
+    },
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E34",
+        "E39",
+        "E145"
+      ],
+      "quote": "Taking back my go ahead for the duct cleaning.",
+      "quoteEntryId": "E145",
+      "amount": 700,
+      "reason": "The duct report found years of household dust and no soot in any duct.",
+      "provisionId": "P4",
+      "provisionQuote": "dust or dirt that builds up over time",
+      "application": "The duct report found only years of household dust and no soot in any duct. The policy does not cover dust or dirt that builds up over time."
+    },
+    {
+      "name": "Wool blankets",
+      "entryIds": [
+        "E83",
+        "E119",
+        "E281"
+      ],
+      "quote": "the wool blankets are not something we will pay for",
+      "quoteEntryId": "E281",
+      "amount": 420,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Furnace filters",
+      "entryIds": [
+        "E83",
+        "E124"
+      ],
+      "quote": "Told PH by phone that we don't do filters.",
+      "quoteEntryId": "E124",
+      "amount": 96,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Restaurant bills",
+      "entryIds": [
+        "E102",
+        "E114",
+        "E201",
+        "E268"
+      ],
+      "quote": "It is a no, the rental has a full kitchen, so eating out was a choice and not a need.",
+      "quoteEntryId": "E201",
+      "amount": 1130,
+      "reason": "The rental has a full kitchen, so eating out was a choice and not a need.",
+      "provisionId": "P1",
+      "provisionQuote": "we pay the necessary increase in living costs of the household.",
+      "application": "The rental has a full kitchen, so eating out was a choice and not a need. The policy pays only the necessary increase in living costs."
+    },
+    {
+      "name": "Sofa",
+      "entryIds": [
+        "E107",
+        "E114",
+        "E219"
+      ],
+      "quote": "Rang PH, the sofa is turned down.",
+      "quoteEntryId": "E219",
+      "amount": 2150,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Nursery humidifier",
+      "entryIds": [
+        "E140",
+        "E206"
+      ],
+      "quote": "Declined, PH told.",
+      "quoteEntryId": "E206",
+      "amount": 85,
+      "reason": "The white dust is minerals from tap water and has nothing to do with smoke.",
+      "provisionId": "P2",
+      "provisionQuote": "We pay to clean personal property that smoke has soiled.",
+      "application": "The white dust comes from minerals in tap water and not from smoke. The policy covers property that smoke has soiled."
+    },
+    {
+      "name": "Wardrobe",
+      "entryIds": [
+        "E161",
+        "E237"
+      ],
+      "quote": "Not replacing it, said so to PH at the door.",
+      "quoteEntryId": "E237",
+      "amount": 900,
+      "reason": "After the ozone treatment there is no smell left in the wardrobe.",
+      "provisionId": "P2",
+      "provisionQuote": "We pay to replace an item only when cleaning cannot restore it.",
+      "application": "After the ozone treatment no smell is left in the wardrobe. Cleaning restored it, so the policy does not pay to replace it."
+    },
+    {
+      "name": "Carpet cleaning",
+      "entryIds": [
+        "E166",
+        "E187"
+      ],
+      "quote": "Payment issued: carpet cleaning, $880.",
+      "quoteEntryId": "E187",
+      "amount": 1240,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hotel laundry",
+      "entryIds": [
+        "E212",
+        "E228"
+      ],
+      "quote": "Payment issued: hotel laundry service, $190.",
+      "quoteEntryId": "E228",
+      "amount": 312,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Storage unit",
+      "entryIds": [
+        "E20",
+        "E23",
+        "E181"
+      ],
+      "quote": "Told PH the storage unit stops on our side at the end of Feb.",
+      "quoteEntryId": "E181",
+      "amount": null,
+      "reason": "The family has been back in the home since 24 February and the boxes can go home.",
+      "provisionId": "P1",
+      "provisionQuote": "These payments end when the home is fit to live in again.",
+      "application": "The family moved back into the home on 24 February and the boxes can go home. The policy ends these payments when the home is fit to live in again."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 19314,
+  "outputTokens": 3880,
+  "durationMs": 27148
+}

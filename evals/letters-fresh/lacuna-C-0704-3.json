@@ -1,0 +1,154 @@
+{
+  "claimId": "C-0704",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Gift cards",
+      "entryIds": [
+        "E42",
+        "E89"
+      ],
+      "quote": "Gift cards. Read the money clause aloud to PH, stored value is right there in it.",
+      "quoteEntryId": "E89",
+      "amount": 200,
+      "reason": "Read the money clause aloud to PH, stored value is right there in it.",
+      "provisionId": "T2",
+      "provisionQuote": "gift cards and other stored value are not covered",
+      "application": "Your gift cards, $200 in all, are stored value, which our policy leaves out of cover. We therefore cannot pay for them."
+    },
+    {
+      "name": "Laptop",
+      "entryIds": [
+        "E48",
+        "E145"
+      ],
+      "quote": "Renzo should ring his own renter insurer",
+      "quoteEntryId": "E145",
+      "amount": 1100,
+      "reason": "Turns out the laptop belongs to Renzo, who rents the spare room. Gave PH the tip that Renzo should ring his own renter insurer, since ours only looks after what the family owns.",
+      "provisionId": "T3",
+      "provisionQuote": "We do not cover the property of a roommate, tenant or guest.",
+      "application": "The $1,100 laptop belongs to Renzo, who rents your spare room, and our policy pays only for property that you or a relative in your household owns. We therefore cannot pay for it, and Renzo should contact his own renter insurer."
+    },
+    {
+      "name": "Drone",
+      "entryIds": [
+        "E67",
+        "E79",
+        "E114"
+      ],
+      "quote": "Still not paying",
+      "quoteEntryId": "E114",
+      "amount": 780,
+      "reason": "it was left out in the yard overnight",
+      "provisionId": "T6",
+      "provisionQuote": "You must show us that you owned each stolen item at the time of the theft.",
+      "application": "We can pay for your $780 drone only if you show that you owned it, for example with a receipt, a photo, a manual or a bank record. You have no receipt or picture of it and cannot name its maker or model, so we cannot pay for it."
+    },
+    {
+      "name": "Golf bag",
+      "entryIds": [
+        "E67",
+        "E157"
+      ],
+      "quote": "Golf bag and clubs, refused.",
+      "quoteEntryId": "E157",
+      "amount": 390,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Steel watch",
+      "entryIds": [
+        "E92",
+        "E201"
+      ],
+      "quote": "Steel watch: nothing left to pay from. Jewelry and watches share one limit of $1,500 and the ring took all of it.",
+      "quoteEntryId": "E201",
+      "amount": 900,
+      "reason": "Jewelry and watches share one limit of $1,500 and the ring took all of it.",
+      "provisionId": "T1",
+      "provisionQuote": "we pay up to $1,500 in total for each loss, whatever the number of pieces",
+      "application": "Your steel watch, which cost $900, falls under the single $1,500 limit that covers all jewelry and watches stolen in this loss. The ring already used up that whole limit, so nothing is left to pay for the watch."
+    },
+    {
+      "name": "Road bike",
+      "entryIds": [
+        "E96",
+        "E251"
+      ],
+      "quote": "No payment.",
+      "quoteEntryId": "E251",
+      "amount": 1250,
+      "reason": "His own messages show he sold it on 9 Nov, five days before the break-in, buyer picked it up the same day.",
+      "provisionId": "T6",
+      "provisionQuote": "You must show us that you owned each stolen item at the time of the theft.",
+      "application": "Your messages show that you sold the $1,250 road bike on 9 November and the buyer picked it up that day, five days before the break-in. You did not own it at the time of the theft, so we cannot pay for it."
+    },
+    {
+      "name": "Brass spyglass",
+      "entryIds": [
+        "E111",
+        "E216"
+      ],
+      "quote": "Refused, PH accepts.",
+      "quoteEntryId": "E216",
+      "amount": 310,
+      "reason": "The brass telescope from the mantel was never stolen. PH's sister has had it since the summer, she told me herself.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Studio cans",
+      "entryIds": [
+        "E139",
+        "E240"
+      ],
+      "quote": "So no payment for them.",
+      "quoteEntryId": "E240",
+      "amount": 260,
+      "reason": "They belong to the sound studio he works for, he only takes them home.",
+      "provisionId": "T5",
+      "provisionQuote": "tools or devices that belong to an employer, are not covered",
+      "application": "The $260 studio headphones belong to the sound studio you work for, and you only take them home. Our policy leaves out devices that belong to an employer, so we cannot pay for them."
+    },
+    {
+      "name": "Game console",
+      "entryIds": [
+        "E151",
+        "E173"
+      ],
+      "quote": "Payment issued: game console set, $410.",
+      "quoteEntryId": "E173",
+      "amount": 640,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Suits",
+      "entryIds": [
+        "E195",
+        "E210",
+        "E276"
+      ],
+      "quote": "I got $700",
+      "quoteEntryId": "E276",
+      "amount": 980,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "inputTokens": 75951,
+  "outputTokens": 8853,
+  "durationMs": 41325
+}

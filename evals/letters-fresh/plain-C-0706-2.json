@@ -1,0 +1,186 @@
+{
+  "claimId": "C-0706",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Storm plywood",
+      "entryIds": [
+        "E54",
+        "E163",
+        "E545"
+      ],
+      "quote": "getting a house ready is the owner's own expense",
+      "quoteEntryId": "E163",
+      "amount": 620,
+      "reason": "The plywood receipt is dated 7 Oct, two days before the storm. Preparing a house for a storm is the owner's own expense.",
+      "provisionId": "10.7",
+      "provisionQuote": "Boards, sandbags and other work to prepare for a storm are a cost of owning the home.",
+      "application": "Your plywood was bought to prepare for the storm, and the policy treats work of that kind as a cost of owning the home, so we cannot pay for it."
+    },
+    {
+      "name": "Dining room wall",
+      "entryIds": [
+        "E67",
+        "E75",
+        "E348"
+      ],
+      "quote": "Cannot stand by my approval of 29 Oct.",
+      "quoteEntryId": "E348",
+      "amount": 1300,
+      "reason": "An engineer took the wall apart and found that water came up from the ground through the slab, with no rain from above.",
+      "provisionId": "10.1",
+      "provisionQuote": "We do not pay for damage by flood, tide, canal or ground water",
+      "application": "The engineer found that ground water coming up through the slab caused the damage to the dining room wall, and the policy does not pay for damage by ground water."
+    },
+    {
+      "name": "Generator rental",
+      "entryIds": [
+        "E92",
+        "E138"
+      ],
+      "quote": "Payment issued: generator rental, $540.",
+      "quoteEntryId": "E138",
+      "amount": 900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Freezer food",
+      "entryIds": [
+        "E104",
+        "E268"
+      ],
+      "quote": "something to raise with them and not with us",
+      "quoteEntryId": "E268",
+      "amount": 410,
+      "reason": "The power company says the power cut began at their substation four miles away.",
+      "provisionId": "10.6",
+      "provisionQuote": "We do not pay for a loss that comes from a power cut when the cause of the cut is away from your lot.",
+      "application": "The power cut that spoiled the freezer food began at a substation four miles away, which is away from your lot, so the policy does not pay for this loss."
+    },
+    {
+      "name": "Front hall carpet",
+      "entryIds": [
+        "E151",
+        "E319"
+      ],
+      "quote": "Not payable, I said.",
+      "quoteEntryId": "E319",
+      "amount": 880,
+      "reason": "The hall window had been left open that night. The wind broke nothing there and the rain just blew in.",
+      "provisionId": "10.2",
+      "provisionQuote": "We pay for rain damage inside the home only when the wind first breaks open a wall, a window or the top of the home and the rain comes in there.",
+      "application": "The hall window was left open and the wind broke nothing there, so the rain did not come in through an opening the wind first broke, and the policy does not pay for this rain damage."
+    },
+    {
+      "name": "Lanai ceiling fan",
+      "entryIds": [
+        "E151",
+        "E476"
+      ],
+      "quote": "I said that it has been refused.",
+      "quoteEntryId": "E476",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "AC unit stand",
+      "entryIds": [
+        "E176",
+        "E184",
+        "E492"
+      ],
+      "quote": "My yes of 10 Dec is withdrawn.",
+      "quoteEntryId": "E492",
+      "amount": 560,
+      "reason": "Your flood insurer has already paid the full $560 for the AC stand.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Your flood insurer has already paid the full $560 for the AC stand, so we have withdrawn our earlier approval."
+    },
+    {
+      "name": "Irrigation well pump",
+      "entryIds": [
+        "E235",
+        "E256",
+        "E377"
+      ],
+      "quote": "we can't pay for it",
+      "quoteEntryId": "E377",
+      "amount": 1050,
+      "reason": "The motor is full of canal silt and the housing has a water line above it, so the canal killed the pump and not the wind.",
+      "provisionId": "10.1",
+      "provisionQuote": "We do not pay for damage by flood, tide, canal or ground water",
+      "application": "The silt in the motor and the water line on the housing show that canal water caused the damage to the pump, and the policy does not pay for damage by canal water."
+    },
+    {
+      "name": "White vinyl fence",
+      "entryIds": [
+        "E243",
+        "E256",
+        "E525"
+      ],
+      "quote": "Told her we do not pay for fences.",
+      "quoteEntryId": "E525",
+      "amount": 3400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Driveway metal cover",
+      "entryIds": [
+        "E294",
+        "E509",
+        "E566"
+      ],
+      "quote": "No payment on this.",
+      "quoteEntryId": "E509",
+      "amount": 1700,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Kids' play set",
+      "entryIds": [
+        "E331",
+        "E422"
+      ],
+      "quote": "so this one is declined",
+      "quoteEntryId": "E422",
+      "amount": 690,
+      "reason": "The play set floated off when the canal came over the bank, so high water took it.",
+      "provisionId": "10.1",
+      "provisionQuote": "We do not pay for damage by flood, tide, canal or ground water",
+      "application": "The play set was carried away when the canal came over the bank, and the policy does not pay for damage by canal water."
+    },
+    {
+      "name": "Motel stay",
+      "entryIds": [
+        "E360",
+        "E393"
+      ],
+      "quote": "Payment issued: motel, four nights, $498.",
+      "quoteEntryId": "E393",
+      "amount": 712,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Florida Department of Insurance for a review: [address] [telephone]",
+  "timeLimit": "There is a time limit to bring a lawsuit about this decision. The last day to sue is [date].",
+  "inputTokens": 32155,
+  "outputTokens": 3713,
+  "durationMs": 23532
+}

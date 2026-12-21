@@ -1,0 +1,152 @@
+{
+  "claimId": "C-0702",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Texas Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Air conditioner condenser",
+      "entryIds": [
+        "E31",
+        "E79"
+      ],
+      "quote": "So from our side the condenser stays where it is.",
+      "quoteEntryId": "E79",
+      "amount": 1150,
+      "reason": "His AC man combed out the fins under the service plan and it cools to spec. What is left is dents that you can see and nothing more.",
+      "provisionId": "H1",
+      "provisionQuote": "dents or marks in metal that change only the look of a part",
+      "application": "Your air conditioner condenser had its fins combed out under the service plan and it cools to spec, so the dents that remain change only its look while it still does its work. We therefore will not pay the $1,150 for a new condenser."
+    },
+    {
+      "name": "Bee colonies",
+      "entryIds": [
+        "E39",
+        "E118"
+      ],
+      "quote": "insects are not something this policy looks after",
+      "quoteEntryId": "E118",
+      "amount": 600,
+      "reason": "insects are not something this policy looks after, and the colonies are a loss he will have to bear himself.",
+      "provisionId": "H4",
+      "provisionQuote": "insects, crops and garden plants are not covered property",
+      "application": "Your policy does not treat insects as covered property, and your three bee colonies that died when the hail broke the hive lids are insects. We therefore cannot pay the $600 for new colonies."
+    },
+    {
+      "name": "Weather vane",
+      "entryIds": [
+        "E68",
+        "E95"
+      ],
+      "quote": "Not paying for it.",
+      "quoteEntryId": "E95",
+      "amount": 230,
+      "reason": "It has a few dings but it turns and points as it should.",
+      "provisionId": "H1",
+      "provisionQuote": "dents or marks in metal that change only the look of a part, when the part still does its work",
+      "application": "Your copper weather vane has a few dings, but it still turns and points as it should, so the damage changes only its look while it still does its work. We therefore will not pay the $230 for it."
+    },
+    {
+      "name": "Mailbox",
+      "entryIds": [
+        "E68",
+        "E148"
+      ],
+      "quote": "Mailbox at the road: that one is a no.",
+      "quoteEntryId": "E148",
+      "amount": 120,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Deck boards",
+      "entryIds": [
+        "E73",
+        "E160"
+      ],
+      "quote": "Told PH on site that we will not pay for the deck.",
+      "quoteEntryId": "E160",
+      "amount": 1900,
+      "reason": "Boards are soft with rot, I could push a screwdriver right through, and that takes years. Hail did not do this.",
+      "provisionId": "H2",
+      "provisionQuote": "rot, rust, fading or any other slow change that comes with age or weather over time",
+      "application": "Your deck boards are soft with rot, and rot is a slow change that takes years, so hail did not cause it. We therefore will not pay the $1,900 to replace the row of boards."
+    },
+    {
+      "name": "Satellite dish",
+      "entryIds": [
+        "E87",
+        "E213"
+      ],
+      "quote": "we decline the $350",
+      "quoteEntryId": "E213",
+      "amount": 350,
+      "reason": "Dish on the wall is the property of the TV company, and they swap it at no charge.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Patio stove",
+      "entryIds": [
+        "E131",
+        "E261"
+      ],
+      "quote": "Told him we can't pay for that.",
+      "quoteEntryId": "E261",
+      "amount": 210,
+      "reason": "the crack is already there in the picture from last fall that he sent himself.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Skylight",
+      "entryIds": [
+        "E153",
+        "E174"
+      ],
+      "quote": "Payment issued: hall skylight, $1,020.",
+      "quoteEntryId": "E174",
+      "amount": 1480,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Honey shed panels",
+      "entryIds": [
+        "E182"
+      ],
+      "quote": "That building is out, no payment for the panels.",
+      "quoteEntryId": "E182",
+      "amount": null,
+      "reason": "He sells the jars at the market every Saturday and fills them in there.",
+      "provisionId": "H5",
+      "provisionQuote": "We do not cover a structure in which goods are made or packed for sale",
+      "application": "Your honey shed is where you fill the jars that you sell at the market every Saturday, so it is a structure in which goods are packed for sale. We therefore will not pay for the panels."
+    },
+    {
+      "name": "Hot tub cover",
+      "entryIds": [
+        "E200",
+        "E221",
+        "E275"
+      ],
+      "quote": "The hot tub cover was $520, not $365. Was that a mistake?",
+      "quoteEntryId": "E275",
+      "amount": 520,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "inputTokens": 75313,
+  "outputTokens": 8843,
+  "durationMs": 41557
+}

@@ -1,0 +1,153 @@
+{
+  "claimId": "C-0705",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Range hood",
+      "entryIds": [
+        "E63",
+        "E167"
+      ],
+      "quote": "Declined, PH told on site.",
+      "quoteEntryId": "E167",
+      "amount": 480,
+      "reason": "Installer's sheet shows it was hung 10 inches too low and with no duct, long before the fire, and the maker calls that unsafe.",
+      "provisionId": "F-F",
+      "provisionQuote": "a wrong installation",
+      "application": "Your range hood was melted, but our policy does not pay to correct a wrong installation that was there before the fire. The installer's sheet shows it was hung 10 inches too low and with no duct long before the fire, so we cannot pay to put it back the same way."
+    },
+    {
+      "name": "Dog walker",
+      "entryIds": [
+        "E80",
+        "E222"
+      ],
+      "quote": "so it stays there",
+      "quoteEntryId": "E222",
+      "amount": 340,
+      "reason": "the same person has come every weekday for two years, same price. Pointed out that this was in the family budget well before June and so it stays there.",
+      "provisionId": "F-B",
+      "provisionQuote": "A cost that you had before the fire stays with you.",
+      "application": "We pay only the part of your living costs that is higher than your normal costs, and a cost you had before the fire stays with you. The same person has walked your dog every weekday for two years at the same price, so the $340 for the dog walker stays with you and we cannot add it to the claim."
+    },
+    {
+      "name": "Wall scrubbing labor",
+      "entryIds": [
+        "E96",
+        "E536"
+      ],
+      "quote": "Family time is something the policy leaves with the family.",
+      "quoteEntryId": "E536",
+      "amount": 1500,
+      "reason": "I looked for a bill but there is none. Family time is something the policy leaves with the family.",
+      "provisionId": "F-E",
+      "provisionQuote": "We do not pay for the time that you, your family or your friends give.",
+      "application": "We pay for work that is billed to you, but not for time that your family gives. The three weekends your brother and cousins spent scrubbing the walls were not billed, so we cannot pay the $1,500 for that labor."
+    },
+    {
+      "name": "Oak floor repair",
+      "entryIds": [
+        "E109",
+        "E151",
+        "E577"
+      ],
+      "quote": "Your payment did not cover his invoice.",
+      "quoteEntryId": "E577",
+      "amount": 1870,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Recliner",
+      "entryIds": [
+        "E138",
+        "E302"
+      ],
+      "quote": "Told him it isn't part of the loss and I won't pay for it.",
+      "quoteEntryId": "E302",
+      "amount": 720,
+      "reason": "no burn, no stain, no smell. The front room door was shut the whole time.",
+      "provisionId": "F-C",
+      "provisionQuote": "Property without fire damage is not part of the loss.",
+      "application": "We pay for personal property that the fire has burned, melted or stained, and not for property without fire damage. Your recliner has no burn, no stain and no smell, and the front room door was shut the whole time, so we cannot pay the $720 for it."
+    },
+    {
+      "name": "Spice rack and spices",
+      "entryIds": [
+        "E138",
+        "E386"
+      ],
+      "quote": "I'm turning that one down.",
+      "quoteEntryId": "E386",
+      "amount": 85,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Bedroom TV",
+      "entryIds": [
+        "E196",
+        "E348"
+      ],
+      "quote": "PH got a no from me on that.",
+      "quoteEntryId": "E348",
+      "amount": 610,
+      "reason": "Picture is weak because the backlight is worn out from age, and there is no soot inside the case.",
+      "provisionId": "F-F",
+      "provisionQuote": "wear that was there before the fire",
+      "application": "We do not pay to correct wear that was there before the fire. A repair shop found that the weak picture on your bedroom TV comes from a backlight worn out from age, and there is no soot inside the case, so we cannot pay the $610 for a new one."
+    },
+    {
+      "name": "Chef knives",
+      "entryIds": [
+        "E205",
+        "E556"
+      ],
+      "quote": "Not paying for a new set, PH was there.",
+      "quoteEntryId": "E556",
+      "amount": 380,
+      "reason": "PH was there",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Seat pads",
+      "entryIds": [
+        "E310",
+        "E490"
+      ],
+      "quote": "No payment for these, both of them know.",
+      "quoteEntryId": "E490",
+      "amount": 195,
+      "reason": "PH's wife says they were at the laundromat the night of the fire, and the brown marks are coffee.",
+      "provisionId": "F-C",
+      "provisionQuote": "Property without fire damage is not part of the loss.",
+      "application": "We pay for personal property that the fire has burned, melted or stained, and not for property without fire damage. The pads on your kitchen seat were at the laundromat the night of the fire and the brown marks are coffee, so we cannot pay the $195 for new pads."
+    },
+    {
+      "name": "Parking fee",
+      "entryIds": [
+        "E399",
+        "E432"
+      ],
+      "quote": "Payment issued: apartment parking, $225.",
+      "quoteEntryId": "E432",
+      "amount": 360,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "inputTokens": 152039,
+  "outputTokens": 10133,
+  "durationMs": 58937
+}
