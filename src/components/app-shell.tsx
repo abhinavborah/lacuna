@@ -1,6 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
+import seal from "@/assets/wax-seal-stamp.webp";
 import { usePathname } from "next/navigation";
 import { ClipboardPaste, FlaskConical, Inbox, ScrollText } from "lucide-react";
 import { AccessDialog } from "@/components/access-dialog";
@@ -59,12 +61,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   );
 }
 
-/** A page where one line stops short. */
+/** The seal goes on a letter only after a person signs it. */
 function Mark() {
-  return (
-    <svg viewBox="0 0 24 24" aria-hidden className="size-6 shrink-0">
-      <rect x="3" y="1" width="18" height="22" rx="4" className="fill-primary" />
-      <path d="M7.5 7h9M7.5 12h2M7.5 17h9" stroke="#fff" strokeWidth="1.7" strokeLinecap="round" />
-    </svg>
-  );
+  return <Image src={seal} alt="" unoptimized className="size-8 shrink-0" />;
 }
