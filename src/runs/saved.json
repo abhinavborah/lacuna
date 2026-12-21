@@ -283,9 +283,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 1650,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 1650,
         "days": 48,
         "flags": [
           "may_be_late",
@@ -404,7 +404,7 @@
         "id": "hotel",
         "name": "Hotel",
         "tray": "closed",
-        "whatHappened": "Paid in full, 26 Mar",
+        "whatHappened": "Paid, 26 Mar",
         "events": [
           {
             "kind": "request",
@@ -460,16 +460,13 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 890,
+        "amountPaid": 890,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
-        "reason": {
-          "text": "the sofa looks like a cleaning job",
-          "entryId": "E29"
-        }
+        "reason": null
       }
     ],
     "errors": [],
@@ -546,9 +543,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 520,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 520,
         "days": 137,
         "flags": [
           "may_be_late",
@@ -580,9 +577,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 480,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 480,
         "days": 131,
         "flags": [
           "may_be_late",
@@ -645,9 +642,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 210,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 210,
         "days": 118,
         "flags": [
           "may_be_late",
@@ -716,9 +713,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 300,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 300,
         "days": 107,
         "flags": [
           "may_be_late",
@@ -750,9 +747,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 5900,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 5900,
         "days": 96,
         "flags": [
           "may_be_late",
@@ -841,9 +838,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 4100,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 4100,
         "days": 141,
         "flags": [],
         "repeatCount": 1,
@@ -873,9 +870,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 640,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 640,
         "days": 107,
         "flags": [],
         "repeatCount": 1,
@@ -905,9 +902,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 720,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 720,
         "days": 107,
         "flags": [],
         "repeatCount": 1,
@@ -920,7 +917,7 @@
         "id": "hotel",
         "name": "Hotel",
         "tray": "closed",
-        "whatHappened": "Paid in full, 10 Sept",
+        "whatHappened": "Paid, 10 Sept",
         "events": [
           {
             "kind": "request",
@@ -995,10 +992,7 @@
         "days": null,
         "flags": [],
         "repeatCount": 2,
-        "reason": {
-          "text": "Detection fee is the cost of finding the leak.",
-          "entryId": "E21"
-        }
+        "reason": null
       },
       {
         "id": "freezer-food",
@@ -1020,9 +1014,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 260,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -1032,7 +1026,7 @@
         "id": "drying",
         "name": "Drying",
         "tray": "closed",
-        "whatHappened": "Paid in full, 18 Dec",
+        "whatHappened": "Paid, 18 Dec",
         "events": [
           {
             "kind": "payment",
@@ -1091,9 +1085,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 2250,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 2250,
         "days": 139,
         "flags": [
           "may_be_late",
@@ -1104,6 +1098,49 @@
           "text": "The fire never reached that side of the house.",
           "entryId": "E12"
         }
+      },
+      {
+        "id": "cabinets",
+        "name": "Cabinets",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $5,200 of $12,400",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E15",
+            "date": "2026-11-17",
+            "quote": "Please replace them all, $12,400."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E19",
+            "date": "2026-11-20",
+            "quote": "we will not replace the dining room cabinets"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E114",
+            "date": "2027-02-26",
+            "quote": "The dining room cabinets will be replaced as well"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E116",
+            "date": "2027-02-27",
+            "quote": "Dining room cabinets, added to the kitchen cabinet payment"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 12400,
+        "amountPaid": 5200,
+        "amountOpen": 7200,
+        "days": 134,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
       },
       {
         "id": "dry-cleaning",
@@ -1156,9 +1193,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 2900,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 2900,
         "days": 118,
         "flags": [
           "may_be_late",
@@ -1190,9 +1227,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 860,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 860,
         "days": 93,
         "flags": [
           "may_be_late",
@@ -1224,9 +1261,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 540,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 540,
         "days": 85,
         "flags": [
           "may_be_late",
@@ -1258,9 +1295,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 430,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 430,
         "days": 75,
         "flags": [
           "may_be_late",
@@ -1298,9 +1335,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 450,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 450,
         "days": 47,
         "flags": [
           "may_be_late",
@@ -1457,9 +1494,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 3300,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 3300,
         "days": 57,
         "flags": [],
         "repeatCount": 1,
@@ -1472,7 +1509,7 @@
         "id": "housing-ale",
         "name": "Housing / ALE",
         "tray": "closed",
-        "whatHappened": "Paid in full, 1 Dec",
+        "whatHappened": "Paid, 1 Dec",
         "events": [
           {
             "kind": "request",
@@ -1503,49 +1540,6 @@
         "reason": null
       },
       {
-        "id": "cabinets",
-        "name": "Cabinets",
-        "tray": "closed",
-        "whatHappened": "Paid in full, 26 Feb",
-        "events": [
-          {
-            "kind": "request",
-            "entryId": "E15",
-            "date": "2026-11-17",
-            "quote": "Please replace them all, $12,400."
-          },
-          {
-            "kind": "refusal",
-            "entryId": "E19",
-            "date": "2026-11-20",
-            "quote": "we will not replace the dining room cabinets"
-          },
-          {
-            "kind": "payment",
-            "entryId": "E114",
-            "date": "2027-02-26",
-            "quote": "The dining room cabinets will be replaced as well"
-          },
-          {
-            "kind": "payment",
-            "entryId": "E116",
-            "date": "2027-02-27",
-            "quote": "Dining room cabinets, added to the kitchen cabinet payment"
-          }
-        ],
-        "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
-        "days": null,
-        "flags": [],
-        "repeatCount": 1,
-        "reason": {
-          "text": "Only the kitchen run is fire damaged.",
-          "entryId": "E19"
-        }
-      },
-      {
         "id": "quilt",
         "name": "Quilt",
         "tray": "closed",
@@ -1571,9 +1565,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 1800,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -1583,7 +1577,7 @@
         "id": "smoke-damaged-contents",
         "name": "Smoke damaged contents",
         "tray": "closed",
-        "whatHappened": "Paid in full, 30 Jan",
+        "whatHappened": "Paid, 30 Jan",
         "events": [
           {
             "kind": "payment",
@@ -1709,6 +1703,49 @@
         "reason": null
       },
       {
+        "id": "east-fence",
+        "name": "East fence",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $1,900 of $2,100",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E28",
+            "date": "2027-02-10",
+            "quote": "Please add it, $2,100."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E33",
+            "date": "2027-02-13",
+            "quote": "Not paying the fence."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E50",
+            "date": "2027-03-02",
+            "quote": "Fence is covered, paying it."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E52",
+            "date": "2027-03-03",
+            "quote": "East fence paid."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2100,
+        "amountPaid": 1900,
+        "amountOpen": 200,
+        "days": 99,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
         "id": "garden-shed",
         "name": "Garden shed",
         "tray": "needs_letter",
@@ -1728,9 +1765,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 2800,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 2800,
         "days": 87,
         "flags": [
           "may_be_late",
@@ -1762,9 +1799,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 1900,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 1900,
         "days": 80,
         "flags": [
           "may_be_late",
@@ -1793,9 +1830,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 1150,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 1150,
         "days": 74,
         "flags": [
           "may_be_late",
@@ -1827,9 +1864,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 240,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 240,
         "days": 69,
         "flags": [
           "may_be_late",
@@ -1929,9 +1966,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 3900,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 3900,
         "days": 40,
         "flags": [],
         "repeatCount": 1,
@@ -1986,9 +2023,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 450,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 450,
         "days": 91,
         "flags": [],
         "repeatCount": 1,
@@ -2032,49 +2069,6 @@
         "reason": null
       },
       {
-        "id": "east-fence",
-        "name": "East fence",
-        "tray": "closed",
-        "whatHappened": "Paid in full, 2 Mar",
-        "events": [
-          {
-            "kind": "request",
-            "entryId": "E28",
-            "date": "2027-02-10",
-            "quote": "Please add it, $2,100."
-          },
-          {
-            "kind": "refusal",
-            "entryId": "E33",
-            "date": "2027-02-13",
-            "quote": "Not paying the fence."
-          },
-          {
-            "kind": "payment",
-            "entryId": "E50",
-            "date": "2027-03-02",
-            "quote": "Fence is covered, paying it."
-          },
-          {
-            "kind": "payment",
-            "entryId": "E52",
-            "date": "2027-03-03",
-            "quote": "East fence paid."
-          }
-        ],
-        "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
-        "days": null,
-        "flags": [],
-        "repeatCount": 1,
-        "reason": {
-          "text": "Photos from the estimate show the east fence was already down before the storm.",
-          "entryId": "E33"
-        }
-      },
-      {
         "id": "window-screens",
         "name": "Window screens",
         "tray": "closed",
@@ -2094,9 +2088,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 175,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -2128,9 +2122,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 300,
+        "amountPaid": 300,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -2161,7 +2155,7 @@
         "id": "north-wall-siding",
         "name": "North wall siding",
         "tray": "needs_letter",
-        "whatHappened": "Refused in a note, 20 Aug",
+        "whatHappened": "Paid $410 of $7,900",
         "events": [
           {
             "kind": "request",
@@ -2201,9 +2195,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 7900,
+        "amountPaid": 410,
+        "amountOpen": 7490,
         "days": 144,
         "flags": [
           "may_be_late",
@@ -2269,9 +2263,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 2300,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 2300,
         "days": 127,
         "flags": [
           "may_be_late",
@@ -2303,9 +2297,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 620,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 620,
         "days": 97,
         "flags": [
           "may_be_late",
@@ -2340,9 +2334,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 4800,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 4800,
         "days": 92,
         "flags": [
           "may_be_late",
@@ -2374,9 +2368,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 310,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 310,
         "days": 84,
         "flags": [
           "may_be_late",
@@ -2470,9 +2464,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 380,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 380,
         "days": 35,
         "flags": [],
         "repeatCount": 1,
@@ -2495,9 +2489,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 540,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 540,
         "days": 51,
         "flags": [],
         "repeatCount": 1,
@@ -2558,9 +2552,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 1360,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 1360,
         "days": 115,
         "flags": [],
         "repeatCount": 1,
@@ -2573,7 +2567,7 @@
         "id": "roof",
         "name": "Roof",
         "tray": "closed",
-        "whatHappened": "Paid in full, 16 May",
+        "whatHappened": "Approved, 16 May",
         "events": [
           {
             "kind": "request",
@@ -2655,16 +2649,13 @@
             "namesReason": false
           }
         ],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 1050,
+        "amountPaid": 1050,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
-        "reason": {
-          "text": "the gutters are dented only and they still drain",
-          "entryId": "E14"
-        }
+        "reason": null
       },
       {
         "id": "pool-liner",
@@ -2686,9 +2677,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 1900,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -2720,9 +2711,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 200,
+        "amountPaid": 200,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -2787,7 +2778,7 @@
         "id": "laptop",
         "name": "Laptop",
         "tray": "needs_letter",
-        "whatHappened": "Part paid, 29 Sept",
+        "whatHappened": "Paid $500 of $1,900",
         "events": [
           {
             "kind": "request",
@@ -2803,9 +2794,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 1900,
+        "amountPaid": 500,
+        "amountOpen": 1400,
         "days": 77,
         "flags": [
           "may_be_late",
@@ -2818,7 +2809,7 @@
         "id": "cash",
         "name": "Cash",
         "tray": "needs_letter",
-        "whatHappened": "Part paid, 5 Oct",
+        "whatHappened": "Paid $200 of $800",
         "events": [
           {
             "kind": "request",
@@ -2840,9 +2831,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 800,
+        "amountPaid": 200,
+        "amountOpen": 600,
         "days": 69,
         "flags": [
           "may_be_late",
@@ -2874,9 +2865,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 390,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 390,
         "days": 63,
         "flags": [
           "may_be_late",
@@ -2914,9 +2905,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 600,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 600,
         "days": 55,
         "flags": [
           "may_be_late",
@@ -2945,9 +2936,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 740,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 740,
         "days": 23,
         "flags": [],
         "repeatCount": 1,
@@ -2970,9 +2961,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 1300,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 1300,
         "days": 38,
         "flags": [],
         "repeatCount": 1,
@@ -3020,9 +3011,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 165,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 165,
         "days": 28,
         "flags": [],
         "repeatCount": 1,
@@ -3061,9 +3052,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 330,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 330,
         "days": 49,
         "flags": [],
         "repeatCount": 1,
@@ -3126,9 +3117,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 420,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -3232,9 +3223,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 3100,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 3100,
         "days": 38,
         "flags": [],
         "repeatCount": 1,
@@ -3270,9 +3261,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 480,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 480,
         "days": 38,
         "flags": [],
         "repeatCount": 1,
@@ -3285,7 +3276,7 @@
         "id": "hotel",
         "name": "Hotel",
         "tray": "closed",
-        "whatHappened": "Paid in full, 28 Feb",
+        "whatHappened": "Paid, 28 Feb",
         "events": [
           {
             "kind": "request",
@@ -3335,16 +3326,13 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 2040,
+        "amountPaid": 2040,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
-        "reason": {
-          "text": "carpet was dried and may be saved",
-          "entryId": "E18"
-        }
+        "reason": null
       },
       {
         "id": "boxes",
@@ -3366,9 +3354,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 900,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -3394,9 +3382,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 350,
+        "amountPaid": 350,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -3428,9 +3416,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 280,
+        "amountPaid": 280,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -3477,9 +3465,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 4700,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 4700,
         "days": 83,
         "flags": [
           "may_be_late",
@@ -3511,9 +3499,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 390,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 390,
         "days": 77,
         "flags": [
           "may_be_late",
@@ -3576,9 +3564,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 350,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 350,
         "days": 44,
         "flags": [
           "may_be_late",
@@ -3619,9 +3607,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 620,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 620,
         "days": 18,
         "flags": [],
         "repeatCount": 1,
@@ -3678,9 +3666,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 410,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 410,
         "days": 24,
         "flags": [],
         "repeatCount": 1,
@@ -3713,9 +3701,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 720,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 720,
         "days": 63,
         "flags": [],
         "repeatCount": 1,
@@ -3728,7 +3716,7 @@
         "id": "roof",
         "name": "Roof",
         "tray": "closed",
-        "whatHappened": "Paid in full, 27 Jun",
+        "whatHappened": "Approved, 27 Jun",
         "events": [
           {
             "kind": "request",
@@ -3806,9 +3794,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 260,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,
@@ -3855,9 +3843,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 890,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 890,
         "days": 59,
         "flags": [
           "may_be_late",
@@ -3895,9 +3883,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 690,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 690,
         "days": 42,
         "flags": [
           "may_be_late",
@@ -3929,9 +3917,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 240,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 240,
         "days": 35,
         "flags": [],
         "repeatCount": 1,
@@ -3960,9 +3948,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
+        "amountAsked": 1350,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 1350,
         "days": 29,
         "flags": [],
         "repeatCount": 1,
@@ -4017,9 +4005,9 @@
             "namesReason": true
           }
         ],
-        "amountAsked": null,
+        "amountAsked": 520,
         "amountPaid": null,
-        "amountOpen": null,
+        "amountOpen": 520,
         "days": 23,
         "flags": [],
         "repeatCount": 1,
@@ -4032,7 +4020,7 @@
         "id": "rental-housing",
         "name": "Rental housing",
         "tray": "closed",
-        "whatHappened": "Paid in full, 12 Nov",
+        "whatHappened": "Paid, 12 Nov",
         "events": [
           {
             "kind": "request",
@@ -4104,9 +4092,9 @@
           }
         ],
         "letterLinks": [],
-        "amountAsked": null,
-        "amountPaid": null,
-        "amountOpen": null,
+        "amountAsked": 64,
+        "amountPaid": 64,
+        "amountOpen": 0,
         "days": null,
         "flags": [],
         "repeatCount": 1,

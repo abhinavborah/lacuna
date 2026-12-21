@@ -1,6 +1,6 @@
 {
   "model": "claude-sonnet-5-5",
-  "n": 44,
+  "n": 45,
   "claims": [
     {
       "claimId": "C-0502",
@@ -38,7 +38,7 @@
       "claimId": "C-0526",
       "title": "Oak on the roof after a windstorm",
       "entries": 130,
-      "labels": 7,
+      "labels": 8,
       "noletter": {
         "found": 7,
         "rows": 7,
@@ -134,10 +134,10 @@
   "methods": {
     "noletter": {
       "found": 44,
-      "n": 44,
+      "n": 45,
       "range": {
-        "low": 0.919701682217986,
-        "high": 0.9999999999999998
+        "low": 0.8843305361128118,
+        "high": 0.9960665024772426
       },
       "rows": 45,
       "falseRowCount": 1,
@@ -150,7 +150,13 @@
       "costUsd": 0.72,
       "seconds": 138,
       "tieBreaks": 0,
-      "missed": [],
+      "missed": [
+        {
+          "claimId": "C-0526",
+          "name": "East fence",
+          "text": "East fence paid."
+        }
+      ],
       "falseRows": [
         {
           "claimId": "C-0533",
@@ -164,10 +170,10 @@
     },
     "plain": {
       "found": 43,
-      "n": 44,
+      "n": 45,
       "range": {
-        "low": 0.8819202086846235,
-        "high": 0.9959768516143628
+        "low": 0.8517222081611939,
+        "high": 0.9877261309595557
       },
       "rows": 43,
       "falseRowCount": 0,
@@ -185,6 +191,11 @@
           "claimId": "C-0526",
           "name": "Tree removal, rest of the invoice",
           "text": "Tree removal paid."
+        },
+        {
+          "claimId": "C-0526",
+          "name": "East fence",
+          "text": "East fence paid."
         }
       ],
       "falseRows": []
@@ -194,7 +205,7 @@
     "both": 43,
     "onlyNoletter": 1,
     "onlyPlain": 0,
-    "neither": 0,
+    "neither": 1,
     "p": 1
   }
 }

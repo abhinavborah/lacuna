@@ -57,7 +57,7 @@ const items = [
   item("tarp", "Emergency tarp", "closed", "tarp-ask tarp-pay", "Asked and paid in full."),
   item("housing-payments", "Housing payments", "needs_letter", "ale-ask ale-pay3 ale-stop ale-mail", "Payments stopped on 14 Apr while PH still cannot move back. No letter.", ["rental", "ALE"]),
   item("tree-removal", "Tree removal, rest of the invoice", "needs_letter", "tree-inv tree-ask tree-pay", "$2,400 paid of $3,600. No words about the $1,200 left.", ["tree service"]),
-  item("fence", "East fence", "closed", "fence-ask fence-no fence-turn fence-pay", "Refused first, then paid."),
+  item("fence", "East fence", "needs_letter", "fence-ask fence-no fence-turn fence-pay", "Refused first, then $1,900 paid of $2,100. No words about the $200 left. Label corrected after the test run, on review."),
   item("stump", "Stump grinding", "letter_sent", "stump-ask stump-letter", "L1 refuses it and names the reason."),
   item("shed", "Garden shed", "needs_letter", "shed-ask shed-no", "Refused by note, no letter."),
   item("restaurant-meals", "Restaurant meals", "needs_letter", "meals-ask meals-no", "Refused by phone, no letter.", ["meals"]),

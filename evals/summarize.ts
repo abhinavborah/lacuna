@@ -5,6 +5,7 @@ import type { RunResult } from "@/contract";
 import { seedClaims } from "@/data";
 import { labels } from "@/data/labels";
 import type { PlainRun } from "./baseline";
+import { resort } from "./resort";
 import { mcnemar, score, wilson, type Found } from "./score";
 
 const PRICE_IN = 2 / 1e6; // the same price as the engine
@@ -118,6 +119,8 @@ const methods = Object.fromEntries(
 const summary = { model: read<RunResult>("noletter", heldout[0].claimId)!.model, n, claims: claimsOut, methods, paired: { ...paired, p: mcnemar(paired.onlyNoletter, paired.onlyPlain) } };
 writeFileSync(new URL("../src/features/tests/summary.json", import.meta.url), JSON.stringify(summary, null, 2) + "\n");
 
-const saved = ["C-0412", "C-0388", ...heldout.map((l) => l.claimId)].map((id) => read<RunResult>("noletter", id)).filter((r): r is RunResult => r !== null);
+const saved = ["C-0412", "C-0388", ...heldout.map((l) => l.claimId)].map((id) => read<RunResult>("noletter", id)).filter((r): r is RunResult => r !== null)
+  // The app shows the runs with today's tray rules. The score above keeps the rules of the test run.
+  .map((r) => resort(r, seedClaims.find((c) => c.id === r.claimId)!));
 writeFileSync(new URL("../src/runs/saved.json", import.meta.url), JSON.stringify(saved, null, 2) + "\n");
 console.log(JSON.stringify({ n, noletter: [acc.noletter.found, acc.noletter.rows], plain: [acc.plain.found, acc.plain.rows], paired: summary.paired, saved: saved.length }));
