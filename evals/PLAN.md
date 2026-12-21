@@ -33,3 +33,12 @@ The result is published as it is, also when it is a tie or a loss.
 
 ## Stop on 2026-12-22, about 00:40
 The account reached its usage limit during the runs. The limit resets at 04:10. The saved runs stay. A run that failed only because of the limit is started again and does not count as one of its tries, for both methods. No result was scored before this note.
+
+## Result, 2026-12-22
+- Ready letters of 432 item runs: plain prompt 345 (118, 115, 112 per run), Lacuna 316 (104, 104, 108).
+- Sign flip test over 12 claims: p = 0.033. The plain prompt was better on this test.
+- Refusals found: plain 429 of 432, Lacuna 366. Lacuna found only 7 of 72 items that were approved first and refused later.
+- Lacuna was more stable: the same result in all three runs for 124 of 144 items, the plain prompt for 101.
+- False rows: Lacuna 3, plain 0. Letters with a reason that the file does not hold: Lacuna 3, plain 0.
+- Cost of three runs: Lacuna $14.09, plain $3.77.
+- Judge check: a second model, without the judge's answers and the method names, read 30 random marks. It agreed on 28. Both differences were plain letters that the judge failed. No person checked the marks.
