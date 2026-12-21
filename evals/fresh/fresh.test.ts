@@ -7,7 +7,7 @@ const dollars = (text: string) => [...text.matchAll(/\$(\d[\d,]*)/g)].map((m) =>
 const kindOf = (note: string) => /^\[(\w+)\] /.exec(note)?.[1];
 
 describe("fresh claims", () => {
-  it("has 12 claims with ids C-0701 to C-0712, 8 in CA, two for each peril", () => {
+  it("has 12 claims with ids C-0701 to C-0712, 8 in CA", () => {
     expect(claims.map((c) => c.id)).toEqual(Array.from({ length: 12 }, (_, i) => `C-${701 + i}`.replace("C-", "C-0")));
     expect(labels.map((l) => l.claimId)).toEqual(claims.map((c) => c.id));
     expect(Object.keys(letterKey)).toEqual(claims.map((c) => c.id));
