@@ -32,3 +32,12 @@ The result is published as it is. If v2 does not win, the pack keeps the plain p
 
 ## Labels, settled before the first run (2026-12-22)
 - A blind labeller (no key, no code) found all 144 needs_letter items. Two amount keys were widened: C-0805 extra-mileage [null, 840] (the text gives 1,200 miles at 70 cents) and C-0812 leaded-glass [5200, null] (the estimate pays clear glass, so the refused part is not stated). C-0804 lost-wages keeps its soft reason. No other change.
+
+## Result (2026-12-22, about 05:50)
+- Ready letters of 432 item runs: Lacuna v2 290 (96, 98, 96), plain prompt 281 (95, 90, 96). Exact sign flip test over 12 claims: p = 0.70. The test cannot tell the two apart. By the rule above, v2 is not called better.
+- Refusals found: 415 against 425. False rows: 1 against 0. Invented reasons: 0 and 0. Same result in all runs: 114 against 99 of 144.
+- Turned items: v2 found 72 of 72 (v1 found 7 of 72 on set 1), but only 18 were ready; the plain prompt 40.
+- Other kinds, ready of 72 (v2 / plain): implied 46/57, later_promise 56/43, partial_letter 56/35, short_pay 69/72, two_names 45/34.
+- Cost of all runs: $13.82 against $3.87. Time 34 against 16.3 minutes.
+- One Lacuna run failed once (no usable answer) and was run again, as the plan says.
+- Set 2 is now spent for tuning. It becomes a development set for engine v3; set 3 is the held-out test.
