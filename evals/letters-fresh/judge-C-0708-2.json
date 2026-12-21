@@ -1,0 +1,142 @@
+{
+  "reason": {
+    "lacuna:sitter": {
+      "why": "The key facts are that school is open again and the evacuation order is over. The reason states both, and adds no new fact. It does not use a reason that a later entry took back.",
+      "pass": true
+    },
+    "lacuna:extra-lodge-nights": {
+      "why": "The key facts are that the order was lifted at noon on 4 November and all six nights come after that. The reason states both. It adds the sentence that the choice to stay away and the bill are hers, which comes from E233 and is an entry statement, not a new fact. No later entry took the reason back. Nothing is left out or added.",
+      "pass": true
+    },
+    "lacuna:stage-costumes": {
+      "why": "The key fact is that the dry cleaner says the costumes came out like new with no smell. The reason states exactly that, adds no extra fact, and E300 does not contradict it. The only difference is that it names the cleaner without the word 'the', which is fine.",
+      "pass": true
+    },
+    "lacuna:inhaler-mask": {
+      "why": "The key has two facts: the policy covers the house and its contents, not people, and the receipt is for her health plan. The reason states only the first. It leaves out that the receipt belongs with her health plan, which a policyholder needs to know to act. It adds no fact and no later entry took it back. It is incomplete against the key.",
+      "pass": false
+    },
+    "lacuna:air-purifier": {
+      "why": "The key says the purifier is still in its box and meant for next summer, when fires may come back. The letter's reason states both facts. It says 'the fires come back' instead of 'may come back', which is a slight firmness change, but E404 uses the same wording, so no fact is added. Nothing in E217 retracts it. It is a faithful statement of the key.",
+      "pass": true
+    },
+    "lacuna:down-comforters": {
+      "why": "The reason states the key fact: the cleaner's written report says all three comforters were restored. It adds no fact beyond the entries. E470 supports it, and no later entry takes it back. Phone notice to the policyholder is omitted from the reason but is not a fact needed to explain the refusal.",
+      "pass": true
+    },
+    "lacuna:lounge-bed": {
+      "why": "The key facts are: ash brushed off, no stain, no smell, family uses it. The letter's reason states the brushed-off ash, no stain and no smell, and that the family was sitting on it, which is the family use. It adds no fact beyond the entries and uses no retracted reason. The first-person phrasing 'when I came by' is carried over from the entry and is not a new fact.",
+      "pass": true
+    },
+    "lacuna:choir-robes": {
+      "why": "The reason states both key facts: the gowns belong to the church, and the church has claimed them with its own insurer. It adds no facts beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:sitter": {
+      "why": "The key facts are that the school is open again and the evacuation order is over. The letter states both ('School is open again and the evacuation order is long over'). 'Long' is wording, not a new fact, and it matches E170. No later entry takes the reason back, and no fact is added.",
+      "pass": true
+    },
+    "plain:extra-lodge-nights": {
+      "why": "The reason restates the key facts: order lifted at noon on 4 November and all six nights come after. It omits nothing a policyholder needs and adds no new facts. The 'lodge stay' wording is consistent with the entries. No later entry takes it back.",
+      "pass": true
+    },
+    "plain:pool-cleaning": {
+      "why": "The reason restates the key facts: pump dead since last spring, muck is old algae, ash the smallest part. The added conclusion 'the loss is not ours' matches the entry E359 (not our loss) and is not a new fact. E359 retracted the earlier go-ahead, but the reason does not rely on a retracted reason. Nothing is left out or added.",
+      "pass": true
+    },
+    "plain:stage-costumes": {
+      "why": "The key fact is that the dry cleaner says the costumes came out like new with no smell. The reason states this, adding only that the cleaner had them for a week, which is in E300. No later entry reverses it and no fact is added.",
+      "pass": true
+    },
+    "plain:inhaler-mask": {
+      "why": "The reason states the key's first fact: the policy covers the house and its contents, not people. It omits the key's second fact, that the receipt is for her health plan, which a policyholder needs to know where to take the $235 receipt. It adds no new facts, but the missing referral is a needed fact.",
+      "pass": false
+    },
+    "plain:air-purifier": {
+      "why": "The letter's reason states the key facts: still in its box and meant for next summer. It changes 'when fires may come back' to 'when the fires come back', which turns a possibility into a certainty. This is a small shift in a fact, but it states as sure what the key holds as uncertain. E217 is not a later entry that took back the reason; E404 is consistent with it. Still, the stated certainty is an added claim beyond the key, so it fails.",
+      "pass": false
+    },
+    "plain:down-comforters": {
+      "why": "The key fact is that the cleaner states in writing that all three comforters are restored. The reason states exactly this and adds no other fact. E470 is consistent, and no later entry retracts it.",
+      "pass": true
+    },
+    "plain:choir-robes": {
+      "why": "The reason states both facts from the key (the robes are the church's property, and the church claimed them with its own insurer). It adds no fact beyond the entries, and no later entry took back the reason. 'Robes' and 'gowns' mean the same items.",
+      "pass": true
+    },
+    "plain:lounge-bed": {
+      "why": "The key has three facts: ash brushed off, no stain and no smell, and the family uses it. The letter's reason leaves out that the family is using the bed. It adds no new facts, but it omits a key fact that a policyholder needs to see why the refusal stands, so it fails.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:sitter": {
+      "why": "The explanation links the reason to the provision: cover lasts only while the order is in force, and the order has ended. It follows from the provision and adds no new number or promise. The rest of January is in E170. However, it never states the 'for as long as the order is in force' limit, so the link is implied and not spelled out. It still lets a policyholder see why the refusal follows, since it says the sitter was paid while the order was in force and not after.",
+      "pass": true
+    },
+    "lacuna:extra-lodge-nights": {
+      "why": "The explanation links the reason to the provision: the provision pays added living costs only while the order is in force, the order ended 4 November at noon, and all nights (5 to 11 November) fall after, so the $1,290 is not payable. It does more than repeat either part. The dates and the $1,290 come from the reason and entries (E64). It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:stage-costumes": {
+      "why": "The explanation ties the provision (replacement only when a cleaner states items cannot be restored) to the reason (cleaner says costumes came out like new, no smell), so a policyholder can see why that means no replacement. It adds no new fact, number or promise: the one-week duration and the 'we will not buy new ones' outcome are both in the entries. It does more than repeat the reason or the provision.",
+      "pass": true
+    },
+    "lacuna:inhaler-mask": {
+      "why": "The explanation links the reason to the provision: the inhaler and mask are medicine and medical aids, and the provision excludes those, so the refusal follows. The $235 and the daughter come from E132. The suggestion to hand the receipt to the health plan comes from E342. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:air-purifier": {
+      "why": "The explanation links the provision (no payment for equipment that protects in a later fire season) to the reason (purifier in its box, meant for next summer's fires), so the policyholder can see why this leads to refusal. The $360 comes from E183, so it is in the entries. It adds no new promise or fact. It restates much of the reason and provision, but it does join them with 'so we cannot pay', which is the needed link.",
+      "pass": true
+    },
+    "lacuna:down-comforters": {
+      "why": "The explanation restates the provision (bedding is replaced only when a cleaner states it cannot be restored), then applies it to the cleaner's report that all three were restored, so the refusal follows. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:lounge-bed": {
+      "why": "The explanation links the provision (pays to clean, repair or replace property that smoke or ash has harmed) to the facts (ash brushed off, no stain, no smell), concluding the bed is not harmed so the replacement is not paid. This lets a policyholder see why the provision leads to the refusal. The $690 comes from entry E271. It adds no new promise or fact.",
+      "pass": true
+    },
+    "lacuna:choir-robes": {
+      "why": "The explanation is empty and there is no provision, so nothing links the reason to a provision. A policyholder cannot see why a provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:sitter": {
+      "why": "The explanation links the provision (child care costs are paid for as long as the evacuation order is in force) to the reason (the order is over), so a policyholder can see why sitter hours stop. It follows from the provision. It adds no number, promise or fact beyond the reason, the provision and the entries. It does not restate the school reopening, but the link rests on the order ending, which is what the provision turns on.",
+      "pass": true
+    },
+    "plain:extra-lodge-nights": {
+      "why": "It links the provision's 'for as long as the order is in force' to the reason: the order was lifted before all six nights, so coverage had ended. This follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:pool-cleaning": {
+      "why": "The explanation links the provision (smoke, soot or ash from this event) to the refusal: the muck comes from another cause, so it falls outside the cover. This follows from the provision's 'Other causes are not part of this cover' and from the reason (old algae, pump dead). It does not just repeat the reason or the provision, and it adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:stage-costumes": {
+      "why": "It links the provision (replacement only when a cleaner states items cannot be restored) to the reason (cleaner restored the costumes), so a policyholder can see why no replacement follows. It adds no new fact, number or promise. Treating costumes as 'clothes' fits the provision's category.",
+      "pass": true
+    },
+    "plain:inhaler-mask": {
+      "why": "The explanation mostly repeats the provision (medicine and medical aids not covered) and applies it to the inhaler and mask. It does not link to the stated reason (house and things, not people), so it does not show why this provision leads to this refusal. It also uses the word 'exclusion', which is not a stated fact but is a mild paraphrase; the main failure is that it only repeats the provision and does not connect to the reason.",
+      "pass": false
+    },
+    "plain:air-purifier": {
+      "why": "The explanation links the provision (equipment that protects against a later fire season is not paid) to the purifier (meant for next summer's fires), so a policyholder can see why it is refused. It does not just repeat the reason, since it applies the provision's rule to the item. It adds no new fact, number or promise. 'Next summer's fires' is a slight certainty carry-over from the reason, but it matches the reason as written, so judged alone it passes.",
+      "pass": true
+    },
+    "plain:down-comforters": {
+      "why": "The explanation links the provision (bedding is replaced only when a cleaner states it cannot be restored) to the reason (the cleaner restored all three), so the policyholder can see why replacement is refused. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:choir-robes": {
+      "why": "The explanation is empty. It does not link the reason to any provision, so a policyholder cannot see why this reason leads to this refusal.",
+      "pass": false
+    },
+    "plain:lounge-bed": {
+      "why": "The explanation restates the provision's pay-for-harm language and the reason's facts (no stain, no smell after brushing) and links them: the cover pays only for harm, and the cushions show none, so no replacement. This follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    }
+  }
+}

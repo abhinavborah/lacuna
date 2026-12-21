@@ -1,0 +1,118 @@
+{
+  "reason": {
+    "lacuna:deposit": {
+      "why": "The key fact is that the landlord returns the deposit on the day he leaves, so he loses nothing. The reason states this and adds nothing beyond the entries (E170). No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:flat-couch": {
+      "why": "The reason restates the key exactly: he bought the couch, will take it home, so it is his own furniture. It adds no fact. E757 is consistent and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:dough-mixer": {
+      "why": "The reason states the key facts (bakes with the mixer for two cafes, bills them weekly) and matches the entries. The added sentence about needing a separate policy comes from E498, so it is not a new fact. No fact from the key is missing and no later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:dining-table": {
+      "why": "The key says the contents shop sanded and oiled the table as part of the cleaning job, leaving the top even with no mark. The reason states all of these facts and adds nothing beyond the entries. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:balcony-door": {
+      "why": "The reason restates the key fact: bylaws page 9 make the association responsible for keeping up the balcony doors, frame and glass. It adds no new fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:butcher-block": {
+      "why": "The letter states both key facts: the rings are from hot pans and already appear in the pictures of the 2023 sale listing. It adds no fact beyond the entries. The only change is 'your' for 'his', which is just wording.",
+      "pass": true
+    },
+    "plain:internet": {
+      "why": "The key says the insurer does not pay for internet. The letter states this and does not rely on the earlier approval as a reason to pay. Saying the earlier approval was a mistake matches E667, where the adjuster says they should not have said yes in March and that internet is not covered. It adds no new fact and keeps the later correction instead of the withdrawn approval. Nothing a policyholder needs is missing.",
+      "pass": true
+    },
+    "plain:deposit": {
+      "why": "The reason states the key fact: the landlord returns the deposit when he leaves, so he does not lose the money. It adds no fact beyond E170 and the key, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:tile-floor": {
+      "why": "The reason states both facts in the key: the 2019 inspection listed the same tiles as loose, and the glue bed shows no heat. It adds nothing beyond the entries; 'owners association' matches the association in E571. It does not rely on the cancelled approval.",
+      "pass": true
+    },
+    "plain:flat-couch": {
+      "why": "The key says he bought the couch and will take it home, so it is his own furniture. The reason states both facts. It says 'policyholder' and 'him', which matches the entries (PH, He). It adds no fact beyond the key and does not rely on a retracted reason. Only E757 gives the refusal, and nothing later takes it back.",
+      "pass": true
+    },
+    "plain:dining-table": {
+      "why": "The key facts are that the contents shop sanded and oiled the table as part of the cleaning job, the top is even, and no mark is left. The reason states all of these and adds no fact beyond the entries. The shop is not named, but the cleaning job is, which is enough.",
+      "pass": true
+    },
+    "plain:dough-mixer": {
+      "why": "The key fact is that he bakes with the mixer for two cafes and bills them each week. The reason states both and adds only the conclusion that the mixer 'belongs to the bakery side of his life', which comes from E498. No fact is added and no fact from the key is left out.",
+      "pass": true
+    },
+    "plain:butcher-block": {
+      "why": "The letter restates both facts from the key: the black rings are from hot pans, and they are already in the pictures of the 2023 sale listing for the cart. It adds no fact beyond the entries, and no later entry took back the reason. E813 is the only entry that gives the cause and the listing, and the letter matches it.",
+      "pass": true
+    },
+    "plain:balcony-door": {
+      "why": "The key fact is that the bylaws make the association responsible for maintaining the balcony doors, frame and glass. The reason states this (bylaws page 9, association keeps up balcony doors, frame and glass) and adds no fact beyond the entries. E730 supports the page number and wording. No later entry retracts it.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:deposit": {
+      "why": "It links the reason to the provision only loosely: it says the deposit comes back so the policyholder loses nothing, and that we therefore will not pay it. It never mentions that the provision excludes deposits that you get back, so it does not show why this provision leads to the refusal. It mostly repeats the reason. The $1,900 figure and the temporary flat come from E102, so no new fact is added, but the missing link to the provision's wording makes it fail.",
+      "pass": false
+    },
+    "lacuna:flat-couch": {
+      "why": "It links the reason to the provision's exclusion of 'furniture that you keep': the couch goes home with the policyholder, so it falls under furniture they keep. The $1,150 and the temporary flat come from E216, so no new fact or promise is added. It also switches to 'you', which is fine in a letter to the policyholder.",
+      "pass": true
+    },
+    "lacuna:dough-mixer": {
+      "why": "The explanation links the reason to the provision: baking for two cafes and billing them weekly makes the mixer equipment used to earn money, which the provision excludes, so the $2,200 is refused. The $2,200 comes from E335. The note about a separate policy for bakery work comes from E498. It adds no unsupported fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:dining-table": {
+      "why": "The explanation links the already-repaired table to the provision's 'repair or replace' wording, so the reader can see that the harm was fixed. However, it adds a fact not in the reason, the provision or the entries: that the marks were from heat is in E352, but it also says 'the table has already been repaired' and 'we will not buy a new one' as a firm decision. The 'will not buy' is in E628 as an internal note, so that part is supported. The weak point is that it never says the provision covers repair OR replacement, so a repaired table needs no replacement. It mostly restates the reason and does not connect it to what the provision says. It fails for this reason.",
+      "pass": false
+    },
+    "lacuna:balcony-door": {
+      "why": "It links the bylaws duty to the provision: the association must maintain the balcony doors, so the door is a part of the building the association maintains, which the shared parts provision excludes. It then concludes with the $1,600 refusal, which is in E459. No new fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:butcher-block": {
+      "why": "It links the reason to the provision: the provision covers harm by the fire, and rings from hot pans that predate the fire mean the fire did not cause them, so the refusal follows. However, it adds a fact not in the reason, provision or entries as written: that the rings 'appear in the pictures' is fine, but the refusal is of '$275 for a new one', which is in E549, so that is supported. Nothing new is invented, so it holds.",
+      "pass": true
+    },
+    "plain:internet": {
+      "why": "The explanation links the provision's exclusion of services that are not part of the rent to internet service, so the policyholder can see why the internet is not paid. It adds no number or promise beyond the reason and provision. However, it asserts that internet is not part of the rent, which is a fact not stated in the entries, reason or provision. E68 only says the flat has no internet and the plan costs $80 a month, and nothing says whether the rent includes services. This is an added fact, so it fails.",
+      "pass": false
+    },
+    "plain:deposit": {
+      "why": "The explanation links the reason to the provision: the deposit comes back on leaving, and the provision excludes deposits that you get back. This shows why the refusal follows, and it adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:tile-floor": {
+      "why": "The explanation restates the provision (property harmed by the fire) and then repeats the reason's facts. It never links them, e.g. that loose tiles from 2019 and no heat in the glue bed mean the damage was not caused by the fire, so the provision does not apply. A policyholder is left to infer why this leads to a refusal, so it only repeats the provision and the reason.",
+      "pass": false
+    },
+    "plain:flat-couch": {
+      "why": "The explanation links the facts to the provision: the provision excludes furniture that you keep, and the couch will be taken home, so it is kept. It adds no new fact, number or promise. It is a little close to a restatement, but it shows how the provision leads to the refusal, so a policyholder can follow it. The letter says 'you' for the policyholder, which is fine.",
+      "pass": true
+    },
+    "plain:dining-table": {
+      "why": "The explanation restates the provision (property harmed by the fire is paid for) and repeats the reason (sanded and oiled, no mark left). It never links the two. It does not say that the table is no longer harmed, so there is nothing left to repair or replace. A policyholder cannot see why this provision leads to a refusal. It adds no new fact, but it only repeats the provision and the reason.",
+      "pass": false
+    },
+    "plain:dough-mixer": {
+      "why": "The explanation restates the reason and then quotes the provision, but it never links the two. It does not say that billing the cafes counts as earning money, so a policyholder cannot see why this use makes the mixer excluded. It only repeats the reason and the provision side by side.",
+      "pass": false
+    },
+    "plain:butcher-block": {
+      "why": "The explanation restates the provision loosely ('we pay for property harmed by the fire') and then repeats the reason. It never links the two, for example by saying that hot-pan rings are not harm by fire, smoke or water used to put it out, so the policyholder cannot see why this provision leads to a refusal. It only repeats the provision and the reason.",
+      "pass": false
+    },
+    "plain:balcony-door": {
+      "why": "The explanation links the bylaw duty (association maintains balcony doors) to the shared parts provision (no payment for parts the association must maintain), so a policyholder can see why the balcony door is excluded. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    }
+  }
+}

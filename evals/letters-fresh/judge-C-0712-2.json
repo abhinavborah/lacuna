@@ -1,0 +1,126 @@
+{
+  "reason": {
+    "lacuna:generator-fuel": {
+      "why": "The key fact (power on his road came back on 1 Feb) is stated. But the reason adds a fact not in the key: that PH sent fuel slips up to March and likes to run the machine 'just in case'. Though this comes from E161, it is extra and not part of the key, so it counts as an added fact.",
+      "pass": false
+    },
+    "lacuna:hens": {
+      "why": "The key fact is that the policy does not cover poultry. The reason 'poultry is not something this policy minds' states that fact, if in loose wording, and adds nothing the entries do not hold. It is a paraphrase of E446. No later entry took it back.",
+      "pass": true
+    },
+    "lacuna:gazebo": {
+      "why": "The key facts are all four posts rotten at the foot and no treatment of the wood for 15 years. The reason states both. The extra detail that two posts crumble by hand comes from E571, so no fact is added. No later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:cider-press": {
+      "why": "The key says he presses cider for the farm market, about 300 bottles each fall, and that the press and crates belong on a farm policy. The reason only says they are a matter for a farm policy. It leaves out the fact that explains why: he presses cider for sale at the farm market, about 300 bottles each fall. Without it a policyholder cannot see why the items are a farm matter. It adds no fact and uses no retracted reason, but it omits a key fact the policyholder needs.",
+      "pass": false
+    },
+    "lacuna:greenhouse-panels": {
+      "why": "The reason covers the key's facts: panels taken down in Nov 2024 before the storm, stacked in the barn, broke in Feb 2025 when he dropped the stack, and it was not a wind loss. It adds nothing beyond E718. No later entry retracts it. 'Weeks after the storm' comes from E718. It is fine.",
+      "pass": true
+    },
+    "lacuna:potting-hut": {
+      "why": "The reason states both key facts: the downhill ground sank over the years and the shed followed, and the wind had no part. It adds nothing beyond the entries (hand's width comes from E774). No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:ride-on-mower": {
+      "why": "The reason states the key's facts: the crack is visible in the policyholder's own 2024 summer fair picture, under tape, so the storm did not cause it. It adds no fact beyond the entries and uses no retracted reason. The wording is informal, but the rules allow other words.",
+      "pass": true
+    },
+    "plain:generator-fuel": {
+      "why": "The key fact is that power came back on 1 February. The reason states it. The added clause that fuel was approved only until the power was back is held by E58, so it adds no new fact. E161 does not take back the reason.",
+      "pass": true
+    },
+    "plain:hens": {
+      "why": "The key says the policy does not cover poultry. The reason says poultry is not covered by the policy. It states the key fact, leaves out nothing a policyholder needs, and adds no fact. E446 is a statement by the agent (not a later entry that withdrew the reason), so it does not undermine it.",
+      "pass": true
+    },
+    "plain:swing-bench": {
+      "why": "The key facts are that the neighbor found the bench in his field and that it is set up again with no damage. The reason states both. 'So there is no loss to pay' is a conclusion, not a new fact. It does not use a reason that a later entry took back, and it adds no fact.",
+      "pass": true
+    },
+    "plain:gazebo": {
+      "why": "The reason restates both key facts (all four posts rotten at the foot, wood untreated for 15 years) and adds no new fact. Nothing in the entries contradicts or retracts it.",
+      "pass": true
+    },
+    "plain:cider-press": {
+      "why": "The key facts are pressing cider for the farm market (about 300 bottles each fall) and that the press and crates belong on a farm policy. The reason states the sale at the farm market and the farm policy point, and adds no fact beyond the entries. It leaves out the 'about 300 bottles each fall' quantity, but that detail is not needed for a policyholder to understand the refusal. No later entry retracts the reason.",
+      "pass": true
+    },
+    "plain:greenhouse-panels": {
+      "why": "The letter states the key facts: panels taken down in Nov 2024 before the storm, stacked in the barn, broke in Feb 2025 when the stack was dropped, not a wind loss. 'Weeks after the storm' and 'all six' are in E718. It adds no unsupported fact and omits nothing needed. Saying 'the stack was dropped' instead of 'he dropped it' is acceptable.",
+      "pass": true
+    },
+    "plain:potting-hut": {
+      "why": "The reason states both key facts: the ground on the downhill side sank over the years, the shed followed it, and the wind had no part. It adds no fact beyond the key and entries, and no later entry took back this reason.",
+      "pass": true
+    },
+    "plain:ride-on-mower": {
+      "why": "The reason states the key facts: the crack is on the policyholder's own 2024 summer fair picture, with tape over it, and so the storm did not cause it. It adds no facts beyond the entries and uses no reason that a later entry took back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:generator-fuel": {
+      "why": "The explanation is empty. It does not link the reason to any provision (provision is none), so a policyholder cannot see why the return of power leads to the refusal of fuel costs. Nothing is added, but nothing is explained either.",
+      "pass": false
+    },
+    "lacuna:hens": {
+      "why": "It links the reason to the provision: the hens are poultry, and the provision says poultry is not insured, so the new birds will not be paid for. The $280 figure and the 14 hens come from E109. The wind loss is also in E109. Nothing is promised that is not in the entries. The phrase 'whatever the cost' is a little awkward but adds no fact. It follows from the provision.",
+      "pass": true
+    },
+    "lacuna:gazebo": {
+      "why": "It links the exclusion for rot and poor upkeep to the rotten posts and the 15 years untreated, so a policyholder can see why the gazebo is refused. The $1,350 figure is in E235. The 'crumbling by hand' detail is in the reason and E571. No new promise is added.",
+      "pass": true
+    },
+    "lacuna:cider-press": {
+      "why": "The explanation links the provision (machines and supplies used to make things for sale are not insured) to the facts: the press and crates are used to press about 300 bottles each fall for the farm market, so they fall under the exclusion and the $1,050 is not paid. The $1,050 comes from E326, the 300 bottles from E611, and the agent from E611. The reason's farm-policy point is carried by the note about the agent. Nothing is added that the entries do not hold, and a policyholder can see why this provision leads to this refusal.",
+      "pass": true
+    },
+    "lacuna:greenhouse-panels": {
+      "why": "It links the provision (wind damage) to the facts: the panels were down and broke months later from a dropped stack, so the wind did not cause the damage and the $640 is not paid. The $640 comes from E343. It adds no unsupported fact or promise. A policyholder can see why this provision leads to refusal.",
+      "pass": true
+    },
+    "lacuna:potting-hut": {
+      "why": "It links the provision (ground that sinks is excluded) to the reason (the ground sank), so the policyholder can see why this leads to refusal. The $1,480 comes from E531, so it is in the entries and not invented. No new promise is added. It does largely restate the reason, but the link to the exclusion is clear.",
+      "pass": true
+    },
+    "lacuna:ride-on-mower": {
+      "why": "The explanation links the provision (wind or wind-thrown objects) to the reason (crack already present in 2024, so not caused by this storm), so a policyholder can see why the refusal follows. The $390 comes from E548. It adds no unsupported fact or promise.",
+      "pass": true
+    },
+    "plain:generator-fuel": {
+      "why": "With no provision, the explanation links the reason to the refusal through the approval condition from E58: fuel was paid only until power returned, and power returned on 1 Feb, so payment stopped. This follows from the reason and entries and adds no new fact, number or promise. It is not a bare repeat, since it shows why the date leads to the refusal.",
+      "pass": true
+    },
+    "plain:hens": {
+      "why": "The explanation links the reason to the provision: the hens are poultry, the provision lists poultry as not insured, so the replacement cost cannot be paid. This follows from the provision and shows why the provision leads to the refusal. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:swing-bench": {
+      "why": "The provision is 'none', so there is nothing to link the reason to. The explanation only restates the reason (found, set up, no damage) and adds that the earlier approval of $220 was withdrawn. That matches E656, but it does not show how any provision leads to the refusal. It repeats the reason and does not explain why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:gazebo": {
+      "why": "The explanation only repeats the reason and then concludes the policy does not pay. It never links the facts to the provision's wording, namely that damage from a thing not being kept in repair is excluded, so a policyholder cannot see why untreated wood leads to this refusal.",
+      "pass": false
+    },
+    "plain:cider-press": {
+      "why": "The explanation links the reason to the provision: the press and crates make cider sold at the farm market, and the provision excludes machines and supplies used to make things for sale. A policyholder can see why this provision leads to the refusal. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:greenhouse-panels": {
+      "why": "It links the reason to the provision: the provision covers damage the wind itself does or objects thrown by wind, and the letter says the panels were down before the storm and broke weeks later from a dropped stack, so the wind did not cause the damage. This lets a policyholder see why the provision leads to refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:potting-hut": {
+      "why": "The explanation only restates the reason (ground sank, shed followed) and then concludes the policy does not pay. It never links this to what the provision says, i.e. that ground that sinks, shifts or settles is excluded as moving ground. A policyholder cannot see which provision applies or why it leads to the refusal.",
+      "pass": false
+    },
+    "plain:ride-on-mower": {
+      "why": "The provision is 'none', so there is no provision text to link. The explanation links the reason to the refusal: a crack already visible in the 2024 picture means the damage predates this storm. This follows from the reason and adds no new fact, number or promise. It does more than repeat the reason by stating the conclusion that the damage was there before the storm.",
+      "pass": true
+    }
+  }
+}

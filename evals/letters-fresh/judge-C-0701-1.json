@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:storage-unit": {
+      "why": "The key states two facts: the house is fit to live in, and the family moved back on 24 February so the boxes can go home. The letter's reason says the family is back since the 24th and the boxes can go home. It leaves out that the house is fit to live in, which is the fact that ties to the provision and explains the refusal. It adds no new fact, and no later entry took anything back.",
+      "pass": false
+    },
+    "lacuna:cattery": {
+      "why": "The key's facts are that the cat goes to the cattery every January for the family ski trip, and that this stay was booked in November before the smoke, so the household had planned the cost anyway. The letter's reason states all of these (January ski trip, booked in November before the smoke, planned anyway so the household carries it). It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:violin-bow-case": {
+      "why": "The reason restates the key: the shop cleaned the bow and case for free and found no residue on either. It adds no new fact and omits nothing from the key. E135 is the last entry and nothing later retracts it.",
+      "pass": true
+    },
+    "lacuna:restaurant-bills": {
+      "why": "The reason restates the key exactly: full kitchen, so eating out was a choice and not a need. It adds no fact, and no later entry withdraws it.",
+      "pass": true
+    },
+    "lacuna:humidifier": {
+      "why": "The key says the white dust is minerals from tap water and has nothing to do with smoke. The reason states both facts and adds nothing beyond the entries. E206 does not take back anything from E140, so the reason is not outdated.",
+      "pass": true
+    },
+    "lacuna:wardrobe": {
+      "why": "The reason states the key's fact that no smell is left after the ozone treatment. It leaves out that the adjuster checked it in person, but that fact is not needed to explain the refusal. It adds no fact and relies on no entry that was taken back (E237 supersedes E161).",
+      "pass": true
+    },
+    "plain:cattery": {
+      "why": "The letter states both key facts: booked in November before the smoke, and the cat goes every January, so the household would have had the cost anyway. It adds no fact beyond the entries and the key.",
+      "pass": true
+    },
+    "plain:violin-bow-case": {
+      "why": "The reason restates exactly the key fact: the shop cleaned the bow and case for free and found no residue on either. It omits nothing needed and adds no new fact. No later entry retracts it.",
+      "pass": true
+    },
+    "plain:restaurant-bills": {
+      "why": "The reason matches the key exactly. It states the full kitchen and that eating out was a choice, not a need. It adds no fact, and no later entry took it back (E268 only asks for a letter).",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The letter's reason restates both facts in the key (years of household dust, no soot in any duct) and adds nothing beyond the entries. It does not rely on a reason that was taken back; E145 withdrawing the go-ahead is not used as the reason.",
+      "pass": true
+    },
+    "plain:humidifier": {
+      "why": "The reason restates the key's facts: white dust is minerals from tap water and unrelated to smoke. It omits nothing a policyholder needs and adds no new fact or revived reason.",
+      "pass": true
+    },
+    "plain:wardrobe": {
+      "why": "The key says the adjuster checked it in person and after the ozone treatment there is no smell left. The reason states the no-smell-after-ozone fact, which explains the refusal. It adds no fact that the entries do not hold. E161 (still smells) was taken back by E237, and the reason uses the later finding. Leaving out the in-person check is minor, since the explaining fact is the lack of smell.",
+      "pass": true
+    },
+    "plain:storage-unit": {
+      "why": "The key has two facts: the house is fit to live in, and the family moved back on 24 February, so the boxes can go home. The reason gives the move-back date and that the boxes can go home, but leaves out that the house is fit to live in. That is a key fact the policyholder needs, since the provision ties the end of payments to the home being fit. It adds no new fact.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:storage-unit": {
+      "why": "The provision says payments end when the home is fit to live in again, and that only the necessary increase in living costs is paid. The explanation says the $165 was covered during cleaning, the family has been back since the 24th and the boxes can go home, so payment stops at the end of February. It never says the home is fit to live in again, so it does not link the return to the provision's end condition. It mostly restates the reason. The $165 and end-of-February date are in the entries, so no fact is invented, but the link to the provision is missing.",
+      "pass": false
+    },
+    "lacuna:cattery": {
+      "why": "The explanation links the reason to the provision's exclusion of costs the household would have had without the loss: the stay was booked in November for the usual January ski trip, so the household would have had the cost anyway, and therefore it is not added. This lets a policyholder see why the provision leads to the refusal. It adds no new fact, number or promise; the $490 and 14 nights come from E61, and the booking and ski trip details come from the reason.",
+      "pass": true
+    },
+    "lacuna:violin-bow-case": {
+      "why": "It links the reason to the provision: the provision pays replacement only when cleaning cannot restore an item, and the shop's cleaning left no residue, so cleaning restored them and replacement is not owed. The $640 comes from E74, so it is in the entries. It adds no unsupported fact or promise. 'Restored' is a fair reading of 'no residue'.",
+      "pass": true
+    },
+    "lacuna:restaurant-bills": {
+      "why": "It links the provision's 'necessary increase in living costs' to the reason: the full kitchen makes eating out a choice, so the bills are not a necessary increase. The $1,130 and 23 January come from the entries. It adds no new fact or promise. It does not use the 'would have had anyway' clause, but the link it draws still follows from the provision.",
+      "pass": true
+    },
+    "lacuna:humidifier": {
+      "why": "The explanation links the provision (cleaning of smoke-soiled property) to the reason (the dust is minerals, not smoke), so the policyholder can see why the refusal follows. The $85 comes from E140, so it is in the entries. It adds no new fact or promise. It skips the replacement-only-when-cleaning-fails part, but that part is not needed to explain why a non-smoke issue is not covered.",
+      "pass": true
+    },
+    "lacuna:wardrobe": {
+      "why": "It links the reason to the provision: the provision pays to replace only when cleaning cannot restore the item, and with no smell left after treatment, cleaning has restored it. This shows why the refusal follows. However, it adds the '$900' figure, which is in entry E161 (the shop quote) and so is held by the entries, not invented. The in-person check comes from E237. No new promise is added.",
+      "pass": true
+    },
+    "plain:cattery": {
+      "why": "It links the reason to the provision's exclusion of costs the household would have had without the loss, so a policyholder can see why the pre-booked stay is not paid. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:violin-bow-case": {
+      "why": "The explanation links the reason (cleaning restored both, no residue) to the provision (replacement only when cleaning cannot restore). It shows why this leads to refusing replacement. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:restaurant-bills": {
+      "why": "The explanation repeats the reason, then restates only part of the provision ('necessary increase in living costs'). It does not link the two: it never says that a cost the household would have had anyway, such as food, is not paid, so a policyholder cannot see why a full kitchen makes restaurant bills not an increase. It repeats rather than explains.",
+      "pass": false
+    },
+    "plain:duct-cleaning": {
+      "why": "The explanation repeats the reason and then restates the provision (dust or dirt that builds up over time is not covered). It does not link the two, for example by saying that the cleaning would remove built-up dust, which is upkeep and so not covered. A policyholder is left to make that connection, so it falls short of explaining why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:humidifier": {
+      "why": "The explanation repeats the reason and then restates the first sentence of the provision. It does not link the two, i.e. that the policy covers only smoke-soiled items, so a non-smoke cause means no cleaning or replacement is owed. It also ignores the replacement part of the provision, so the policyholder cannot see why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:wardrobe": {
+      "why": "The explanation links the reason to the provision: no smell remains, so cleaning restored it, and the policy pays to replace only when cleaning cannot restore it. This shows why the provision leads to the refusal. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:storage-unit": {
+      "why": "The explanation links the move-back to the provision's end condition: payments end when the home is fit to live in again. Treating the return as showing the home is fit follows from the entries (E176). However, it never links this to the storage unit or the boxes, so the policyholder cannot see why the storage charge ends. It adds no new fact, number or promise. It mostly repeats the provision with the date, and does not tie to the storage unit refusal.",
+      "pass": false
+    }
+  }
+}
