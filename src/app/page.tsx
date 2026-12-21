@@ -36,7 +36,7 @@ const FAULTS = [
 ];
 
 const WHO = [
-  ["The model", "reads the file and copies the exact words. No quote, no row."],
+  ["The model", "reads the file and copies the exact words. A refusal with no quote does not become a row."],
   ["Code", "matches each no to a letter, counts the days and picks the list."],
   ["The supervisor", "makes every decision. Nothing is approved without a person."],
 ];
@@ -158,7 +158,7 @@ export default function Landing() {
                 </div>
               ))}
             </dl>
-            <p className="mt-10 max-w-3xl text-[17px] leading-relaxed text-pretty">In a test on 12 new synthetic claims, one plain prompt gave more letters ready to approve than our multi-step reader: 345 against 316 of 432. So reading is the easy part. Lacuna&rsquo;s value is the check of every refusal against every letter, the approval and the record. <Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the first test and the plain prompt next to it</Link></p>
+            <p className="mt-10 max-w-3xl text-[17px] leading-relaxed text-pretty">In a test on 12 new synthetic claims, one plain prompt gave more letters ready to approve than our multi-step reader: 345 against 316 of 432. Reading is the easy part. Lacuna also checks every refusal against every letter, asks a person to approve, and keeps the record.<Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the first test and the plain prompt next to it</Link></p>
           </div>
         </section>
       </main>
