@@ -70,7 +70,7 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
           {shown.length} of {rows.length} decisions
         </p>
         <div className="ml-auto flex gap-2">
-          <a href="/api/record" download className={cn(buttonVariants({ variant: "outline" }))}>
+          <a href="/api/record" download data-tour="csv" className={cn(buttonVariants({ variant: "outline" }))}>
             Download CSV
           </a>
           <Button variant="outline" onClick={() => setResetting(true)}>
