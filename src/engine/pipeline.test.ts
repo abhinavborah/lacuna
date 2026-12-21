@@ -57,6 +57,14 @@ describe("runClaim on the example claim", () => {
     expect(events.some((e) => e.type === "finish")).toBe(false);
   });
 
+  it("shows the link step the entry text of request events only", async () => {
+    const { client, prompts } = fakeModel({ events: (ids) => pick(ids, exampleEvents), links: letter });
+    await runClaim(exampleClaim, { model: client });
+    const lines = prompts.find((p) => p.includes("<events>"))!.split("\n");
+    expect(lines.find((l) => l.startsWith("E55 | "))).toContain("| entry: Please replace the 2 mattresses. They still smell of smoke. Cost is $2,380.");
+    expect(lines.find((l) => l.startsWith("E4 | "))).not.toContain("entry:");
+  });
+
   it("keeps token counts null when the model gives none", async () => {
     const { client } = fakeModel({ events: (ids) => pick(ids, exampleEvents), tokens: null });
     const run = await runClaim(exampleClaim, { model: client });

@@ -80,7 +80,7 @@ const linkPrompt = (events: string, letters: string) => `Below are events found 
 
 ${DATA_RULE}
 
-Task 1. Join the events into items. An item is one thing the policyholder asked for or was paid for, for example "meals". Events of the same item go together, also when they are weeks apart or worded differently. Each event goes in exactly one item. "events" holds the event ids, copied from the start of each line, for example "E12" or "E12.2".
+Task 1. Join the events into items. An item is one thing the policyholder asked for or was paid for, for example "meals". Events of the same item go together, also when they are weeks apart or worded differently. A request line also shows the text of its entry after "entry:", so you can see when two names mean one thing. Each event goes in exactly one item. "events" holds the event ids, copied from the start of each line, for example "E12" or "E12.2".
 
 Task 2. For each letter, link it to the items that it decides. Give the item (its name, the same as in your item list), the letter entry id, a quote copied word for word from the letter that decides the item, and "reason": the words copied word for word from the same letter that say why. Use null when the letter gives no reason. Never write a reason yourself. Skip letters that decide no item.
 
@@ -246,7 +246,9 @@ export async function runClaim(claim: ClaimFile, opts: RunOptions): Promise<RunR
       seen.set(e.entryId, n);
       return n === 1 ? e.entryId : `${e.entryId}.${n}`;
     });
-    const events = verified.map((e, i) => `${refs[i]} | ${e.date} | ${e.kind} | ${e.sent!.item} | "${e.sent!.quote}"`).join("\n");
+    // The entry text of a request shows what the thing is, so the model can join two names for it.
+    const text = (e: VerifiedEvent) => (e.kind === "request" ? ` | entry: ${masked.get(e.entryId)!.replace(/\s+/g, " ")}` : "");
+    const events = verified.map((e, i) => `${refs[i]} | ${e.date} | ${e.kind} | ${e.sent!.item} | "${e.sent!.quote}"${text(e)}`).join("\n");
     const out = await ask(linkPrompt(events, letters.map((l) => line(l, masked.get(l.id)!)).join("\n")), LinkSchema);
     const taken = new Set<string>();
     const groups: Group[] = [];
