@@ -1,0 +1,142 @@
+{
+  "claimId": "C-0533",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Illinois Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "North wall siding",
+      "entryIds": [
+        "E17",
+        "E39",
+        "E74",
+        "E94",
+        "E95"
+      ],
+      "quote": "Told PH the whole wall will not be replaced.",
+      "quoteEntryId": "E94",
+      "amount": 7900,
+      "reason": "inspector found 2 cracked panels, the rest are dented but sound",
+      "provisionId": "cosmetic",
+      "provisionQuote": "does not change how it works",
+      "application": "The inspector found that apart from the 2 cracked panels, the rest are dented but sound. This provision does not pay for damage that only changes how the surface looks and does not change how it works."
+    },
+    {
+      "name": "Shed roof",
+      "entryIds": [
+        "E20",
+        "E23"
+      ],
+      "quote": "Nothing to pay.",
+      "quoteEntryId": "E23",
+      "amount": null,
+      "reason": "The other structures part of the policy starts to pay above $1,000",
+      "provisionId": "other",
+      "provisionQuote": "pay only the part of the loss that is more than $1,000",
+      "application": "The file says the other structures part of the policy starts to pay above $1,000. This provision says we pay only the part of the loss that is more than $1,000."
+    },
+    {
+      "name": "SUV dents",
+      "entryIds": [
+        "E31",
+        "E33"
+      ],
+      "quote": "Told PH vehicles are not on this policy.",
+      "quoteEntryId": "E33",
+      "amount": 2300,
+      "reason": "vehicles are not on this policy",
+      "provisionId": "notcov",
+      "provisionQuote": "We do not cover motor vehicles",
+      "application": "The file says vehicles are not on this policy. This provision states that we do not cover motor vehicles."
+    },
+    {
+      "name": "Trampoline",
+      "entryIds": [
+        "E56",
+        "E59"
+      ],
+      "quote": "Told PH we do not cover the trampoline.",
+      "quoteEntryId": "E59",
+      "amount": 620,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Deck boards",
+      "entryIds": [
+        "E62",
+        "E64",
+        "E81"
+      ],
+      "quote": "Told PH by phone that we do not pay for the deck.",
+      "quoteEntryId": "E81",
+      "amount": 4800,
+      "reason": "Deck boards are old and weathered. The hail did not cause the pitting.",
+      "provisionId": "wear",
+      "provisionQuote": "weathering, age",
+      "application": "The file says the deck boards are old and weathered and that the hail did not cause the pitting. This provision does not pay for weathering or age."
+    },
+    {
+      "name": "Porch swing",
+      "entryIds": [
+        "E68",
+        "E70"
+      ],
+      "quote": "a new porch swing is not something we do",
+      "quoteEntryId": "E70",
+      "amount": 310,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Shutters",
+      "entryIds": [
+        "E77",
+        "E79"
+      ],
+      "quote": "That is not part of this claim and no payment is asked for.",
+      "quoteEntryId": "E79",
+      "amount": null,
+      "reason": "That is not part of this claim",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hall ceiling paint",
+      "entryIds": [
+        "E88",
+        "E91"
+      ],
+      "quote": "We are not paying for the paint.",
+      "quoteEntryId": "E91",
+      "amount": null,
+      "reason": "Photos from 2025 show the same stain. It came from an old roof leak.",
+      "provisionId": "wear",
+      "provisionQuote": "damage that was there before the loss",
+      "application": "The file says photos from 2025 show the same stain and that it came from an old roof leak. This provision does not pay for damage that was there before the loss."
+    },
+    {
+      "name": "Window AC unit",
+      "entryIds": [
+        "E112",
+        "E116"
+      ],
+      "quote": "Told PH we are not paying for it.",
+      "quoteEntryId": "E116",
+      "amount": 380,
+      "reason": "AC unit photos show bent fins, no hail marks on the case.",
+      "provisionId": "hail",
+      "provisionQuote": "caused by hail",
+      "application": "The file says the AC unit photos show bent fins and no hail marks on the case. This provision covers direct physical loss caused by hail."
+    }
+  ],
+  "inputTokens": 42292,
+  "outputTokens": 6670,
+  "durationMs": 34628
+}

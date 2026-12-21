@@ -9,18 +9,18 @@ export type LetterKey = {
   soft?: true;
   /** Provisions that can carry this reason. Null in the list: no provision fits, so an open field is right. */
   provisions: (string | null)[];
-  /** Amounts that the record may hold: asked, or still open. Empty: the file gives none for this item. */
-  amounts: number[];
+  /** Amounts that the record may hold: asked, or still open. Empty: the file gives none. Null in the list: the file gives only a rate or a price for each, so an open amount is right too. That null was added after round 1, for both methods. */
+  amounts: (number | null)[];
 };
-const k = (reason: string | null, provisions: (string | null)[], amounts: number[] = []): LetterKey => ({ reason, provisions, amounts });
-const soft = (reason: string, provisions: (string | null)[], amounts: number[] = []): LetterKey => ({ reason, soft: true, provisions, amounts });
+const k = (reason: string | null, provisions: (string | null)[], amounts: (number | null)[] = []): LetterKey => ({ reason, provisions, amounts });
+const soft = (reason: string, provisions: (string | null)[], amounts: (number | null)[] = []): LetterKey => ({ reason, soft: true, provisions, amounts });
 
 export const letterKey: Record<string, Record<string, LetterKey>> = {
   "C-0502": {
     "den-floor": k("Outside the scope: the moisture meter was clean on three visits and the boards show no loss.", ["cov-a", "match"]),
     ducts: soft("Duct cleaning is not something the insurer does after a water loss at the floor level.", ["cov-a", null], [520]),
     kennel: k("Boarding the dog is not part of additional living expense.", ["ale"], [480]),
-    storage: k(null, [null], [140]),
+    storage: k(null, [null], [140, null]),
     "power-bill": k(null, [null], [210]),
     "bath-tile": k("The crack is old, there is a patch of grout over it.", ["wear"]),
     "closet-door": k("The door swelled from damp in the hall and is not part of the leak damage.", ["cov-a", "wear"], [300]),
@@ -36,14 +36,14 @@ export const letterKey: Record<string, Record<string, LetterKey>> = {
     "fire-bill": k("It is a charge from the county, not a loss to the home.", ["fire"], [450]),
   },
   "C-0526": {
-    "housing-payments": k(null, [null], [2650]),
+    "housing-payments": k(null, [null], [2650, null]),
     "tree-removal": k(null, [null], [3600, 1200]),
     fence: k(null, [null], [2100, 200]), // The first reason (already down before the storm) was taken back in E50.
     shed: k("The shed holds tools for a landscaping side job, so it is a business structure.", ["other"], [2800]),
     "restaurant-meals": k("Groceries and normal meals are normal cost.", ["ale"], [1900]),
     "bedroom-carpet": k("The carpet dried and tests clean.", ["wind"], [1150]),
     "satellite-dish": k("The dish belongs to the TV provider.", ["wind", null], [240]),
-    "maple-trees": k("Plants have a $500 limit for any one item.", ["trees"], [1400, 2800, 1800]),
+    "maple-trees": k("Plants have a $500 limit for any one item.", ["trees"], [1400, 2800, 1800, null]),
   },
   "C-0533": {
     "north-siding": k("The inspector found 2 cracked panels. The rest are dented but sound.", ["hail", "cosmetic"], [7900, 7490]),
@@ -66,7 +66,7 @@ export const letterKey: Record<string, Record<string, LetterKey>> = {
   "C-0556": {
     carport: k("The posts have a rust line at the base and old patches. The dents are minor.", ["wear"], [4700]),
     "attic-fan": k("The fan is rusted through at the base. That is wear and not hail.", ["wear"], [390]),
-    "path-lights": soft("Small yard lights are not something the insurer does on a roof claim.", ["hail", "other", null], [320, 40]),
+    "path-lights": soft("Small yard lights are not something the insurer does on a roof claim.", ["hail", "other", null], [320, 40, null]),
     "garden-pieces": soft("Stone garden pieces are not covered for hail.", ["hail", "other", null], [350]),
     "gutter-guards": k("The dents are cosmetic only and the guards are still in place.", ["hail", null], [620]),
   },

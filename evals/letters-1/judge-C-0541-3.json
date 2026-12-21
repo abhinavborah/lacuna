@@ -1,0 +1,94 @@
+{
+  "reason": {
+    "plain:cash-above-limit": {
+      "pass": true,
+      "why": "Key fact ($200 paid for cash) is stated. The extra '$600 of the $800 is over the limit' is held by E17, so no added fact."
+    },
+    "lacuna:cash-above-limit": {
+      "pass": false,
+      "why": "Omits the key fact that the policy pays $200 for cash. The $600 over the limit is supported but the key fact is missing."
+    },
+    "plain:hotel": {
+      "pass": true,
+      "why": "States both key facts: home is locked and fit to live in, and a stay out of fear is not covered."
+    },
+    "lacuna:hotel": {
+      "pass": false,
+      "why": "Leaves out that the home is locked and fit to live in again, which the policyholder needs."
+    },
+    "plain:laptop-above-limit": {
+      "pass": true,
+      "why": "States both key facts: laptop used for work and $500 business property limit."
+    },
+    "lacuna:laptop-above-limit": {
+      "pass": false,
+      "why": "Says only 'to the limit'; omits that the laptop is used for work and the $500 limit."
+    },
+    "plain:new-safe": {
+      "pass": true,
+      "why": "States the key fact that a new safe is an upgrade and not a replacement of anything stolen."
+    },
+    "lacuna:new-safe": {
+      "pass": true,
+      "why": "States the key fact that a new safe is an upgrade and not a replacement of anything stolen."
+    },
+    "plain:night-patrol": {
+      "pass": true,
+      "why": "States that a night security patrol is not something the insurer does, matching the key and E27."
+    },
+    "plain:side-window": {
+      "pass": true,
+      "why": "States both key facts: pane cracked before the break-in, and it is wear and not part of the theft."
+    },
+    "lacuna:side-window": {
+      "pass": true,
+      "why": "Same facts as the key in different capitalization and punctuation; nothing added or missing."
+    }
+  },
+  "explains": {
+    "plain:cash-above-limit": {
+      "pass": true,
+      "why": "Links the $200 money limit to the $800 claim, so the $600 refusal follows from the provision. No new facts."
+    },
+    "lacuna:cash-above-limit": {
+      "pass": true,
+      "why": "Says $200 of $800 was paid, $600 is over the limit, and the provision sets the money limit at $200. The link is clear and nothing is added."
+    },
+    "plain:hotel": {
+      "pass": true,
+      "why": "Ties the fear-only stay exclusion in the provision to the reason that the home is fit to live in again, so the hotel refusal follows."
+    },
+    "lacuna:hotel": {
+      "pass": false,
+      "why": "Says the stay was out of fear and quotes the provision, but never shows how the provision applies. It mostly repeats the reason and the provision. The file wording also does not add the home being fit to live in."
+    },
+    "plain:laptop-above-limit": {
+      "pass": true,
+      "why": "Links the work use of the laptop to the $500 business property limit and explains why no more is paid. Nothing is added."
+    },
+    "lacuna:laptop-above-limit": {
+      "pass": false,
+      "why": "The explanation is empty, so nothing links the reason to the provision."
+    },
+    "plain:new-safe": {
+      "pass": true,
+      "why": "Connects the theft provision (covers stolen property) to the safe being an upgrade, not a replacement of anything stolen, so the refusal follows."
+    },
+    "lacuna:new-safe": {
+      "pass": false,
+      "why": "Restates the reason and the provision but does not connect them, so it does not say why an upgrade fails to meet the replacement rule."
+    },
+    "plain:night-patrol": {
+      "pass": false,
+      "why": "The explanation is empty, so nothing links the reason to a provision."
+    },
+    "plain:side-window": {
+      "pass": true,
+      "why": "Links the burglar-damage provision to the pane being cracked beforehand, so it was not caused by burglars. Follows from the provision with nothing added."
+    },
+    "lacuna:side-window": {
+      "pass": true,
+      "why": "Repeats the reason, then adds that the provision pays only for damage caused by burglars. This links the wear reason to the provision so the policyholder can see why the refusal follows."
+    }
+  }
+}

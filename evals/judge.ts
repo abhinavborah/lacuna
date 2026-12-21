@@ -9,6 +9,9 @@ import { letterKey } from "./letter-key";
 import { matchLetters, reasonIsOpen } from "./letter-score";
 import type { LetterRun } from "./letters";
 
+/** The results folder, for example ROUND=letters-2. */
+const ROUND = process.env.ROUND ?? "letters-1";
+
 const RULE = {
   reason: `Pass when the reason states the facts in the key that explain the refusal, and adds no fact that the entries do not hold. Other words are fine. Fail when it leaves out a fact from the key that a policyholder needs, uses a reason that a later entry took back, or adds a fact.`,
   explains: `Pass when the explanation links the reason to what the provision says, so that a policyholder can see why this provision leads to this refusal. Fail when it only repeats the reason or the provision, does not follow from the provision, or adds a fact, number or promise that is not in the reason, the provision or the entries.`,
@@ -19,7 +22,7 @@ export type JudgeFile = Record<"reason" | "explains", Record<string, { pass: boo
 delete process.env.ANTHROPIC_API_KEY; // the cli mode only
 const model = getModel();
 if (!model || model.mode !== "cli") throw new Error("The cli model is not available");
-const dir = new URL("./letters/", import.meta.url);
+const dir = new URL(`./${ROUND}/`, import.meta.url);
 const read = (m: string, id: string, n: string) => JSON.parse(readFileSync(new URL(`${m}-${id}-${n}.json`, dir), "utf8")) as LetterRun;
 const pairs = readdirSync(dir).flatMap((f) => f.match(/^lacuna-(C-\d+)-(\d+)\.json$/)?.slice(1, 3) as [string, string] | undefined ?? []).reduce<[string, string][]>((a, x, i, all) => (i % 2 ? a : [...a, [x, all[i + 1]]]), []);
 

@@ -1,0 +1,130 @@
+{
+  "claimId": "C-0526",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Rental",
+      "entryIds": [
+        "E9",
+        "E19",
+        "E44",
+        "E86",
+        "E103"
+      ],
+      "quote": "Rental payments end with this month's check.",
+      "quoteEntryId": "E103",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Tree removal",
+      "entryIds": [
+        "E22",
+        "E24",
+        "E30"
+      ],
+      "quote": "",
+      "quoteEntryId": "",
+      "amount": 3600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "East fence",
+      "entryIds": [
+        "E28",
+        "E33",
+        "E52"
+      ],
+      "quote": "Not paying the fence.",
+      "quoteEntryId": "E33",
+      "amount": 2100,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Garden shed",
+      "entryIds": [
+        "E41",
+        "E56"
+      ],
+      "quote": "Told PH no on the shed.",
+      "quoteEntryId": "E56",
+      "amount": 2800,
+      "reason": "A business structure is not in the policy.",
+      "provisionId": "other",
+      "provisionQuote": "We do not cover a structure that is used for business.",
+      "application": "Our file shows the garden shed is a business structure. The policy states that we do not cover a structure that is used for business."
+    },
+    {
+      "name": "Restaurant bills",
+      "entryIds": [
+        "E47",
+        "E54"
+      ],
+      "quote": "Restaurant bills are not paid on this claim.",
+      "quoteEntryId": "E54",
+      "amount": 1900,
+      "reason": "Groceries and normal meals are normal cost.",
+      "provisionId": "ale",
+      "provisionQuote": "above your normal costs",
+      "application": "Our file shows that groceries and normal meals are normal cost. The policy pays only the extra cost of living elsewhere above your normal costs."
+    },
+    {
+      "name": "Bedroom carpet",
+      "entryIds": [
+        "E59",
+        "E65"
+      ],
+      "quote": "The carpet stays.",
+      "quoteEntryId": "E65",
+      "amount": 1150,
+      "reason": "the bedroom carpet dried and tests clean",
+      "provisionId": "wind",
+      "provisionQuote": "direct physical loss to the dwelling",
+      "application": "Our file shows the bedroom carpet dried and tests clean. The policy covers direct physical loss to the dwelling, and the file shows no such loss remaining in the carpet."
+    },
+    {
+      "name": "Satellite dish",
+      "entryIds": [
+        "E68",
+        "E72"
+      ],
+      "quote": "so we do not pay for it",
+      "quoteEntryId": "E72",
+      "amount": 240,
+      "reason": "the dish belongs to the TV provider",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Maple trees",
+      "entryIds": [
+        "E77",
+        "E81",
+        "E83"
+      ],
+      "quote": "Plants, 2 maples, paid to the per item limit.",
+      "quoteEntryId": "E83",
+      "amount": null,
+      "reason": "Plants have a $500 limit for any one item",
+      "provisionId": "trees",
+      "provisionQuote": "up to $500 for any one item",
+      "application": "Our file shows the maple trees are plants, which have a $500 limit for any one item. The policy covers trees for windstorm loss up to $500 for any one item."
+    }
+  ],
+  "inputTokens": 36228,
+  "outputTokens": 6202,
+  "durationMs": 25810
+}

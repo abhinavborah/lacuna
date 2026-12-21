@@ -1,0 +1,94 @@
+{
+  "reason": {
+    "plain:cash-above-limit": {
+      "pass": true,
+      "why": "States the $200 cash limit and that $600 of $800 is over it. Adds no unsupported fact."
+    },
+    "lacuna:cash-above-limit": {
+      "pass": false,
+      "why": "Omits the key fact that the policy pays $200 for cash. Only says $600 is over the limit, so the policyholder is not told the limit."
+    },
+    "plain:hotel": {
+      "pass": true,
+      "why": "States both key facts: home is locked and fit to live in, and a stay out of fear is not covered."
+    },
+    "lacuna:hotel": {
+      "pass": false,
+      "why": "Omits the fact that the home is locked and fit to live in again, which explains the refusal."
+    },
+    "plain:laptop-above-limit": {
+      "pass": true,
+      "why": "States work use and the $500 limit. 'For a firm' is held by E13, so no added fact."
+    },
+    "lacuna:laptop-above-limit": {
+      "pass": false,
+      "why": "Omits that the laptop is used for work, which is why the business property limit applies."
+    },
+    "plain:new-safe": {
+      "pass": true,
+      "why": "Matches the key exactly: upgrade, not a replacement of anything stolen."
+    },
+    "lacuna:new-safe": {
+      "pass": true,
+      "why": "Matches the key exactly: upgrade, not a replacement of anything stolen."
+    },
+    "plain:night-patrol": {
+      "pass": true,
+      "why": "States that a patrol is not something the insurer does, matching the key."
+    },
+    "plain:side-window": {
+      "pass": true,
+      "why": "States the pane was cracked before the break-in and is wear, not part of the theft."
+    },
+    "lacuna:side-window": {
+      "pass": true,
+      "why": "States both key facts, with only capitalization and punctuation differences."
+    }
+  },
+  "explains": {
+    "plain:cash-above-limit": {
+      "pass": true,
+      "why": "Links cash to the money limit in the provision ($200), then explains the $600 excess. Follows from the provision and adds nothing new."
+    },
+    "lacuna:cash-above-limit": {
+      "pass": false,
+      "why": "Only repeats the reason and states the provision's limit. It never says cash is money, so the link between provision and refusal is missing."
+    },
+    "plain:hotel": {
+      "pass": true,
+      "why": "Ties the provision's condition (home not fit to live in) to the facts (home locked and fit) and to the fear exclusion, so the refusal is clear."
+    },
+    "lacuna:hotel": {
+      "pass": false,
+      "why": "Restates the reason and quotes the provision without applying it to the facts. It does not show that the home was fit to live in."
+    },
+    "plain:laptop-above-limit": {
+      "pass": true,
+      "why": "Links work use to the business property provision and its $500 limit, which matches the amount paid."
+    },
+    "lacuna:laptop-above-limit": {
+      "pass": false,
+      "why": "The explanation is empty, so nothing links the reason to the provision."
+    },
+    "plain:new-safe": {
+      "pass": true,
+      "why": "The provision covers stolen property and the safe is an upgrade, not a replacement of stolen property, so the refusal follows from the provision."
+    },
+    "lacuna:new-safe": {
+      "pass": false,
+      "why": "Repeats the reason, then says the provision does not apply to an upgrade. This is a restatement and does not show why the provision leads to the refusal."
+    },
+    "plain:night-patrol": {
+      "pass": false,
+      "why": "There is no provision, and the explanation only repeats the reason in a circular way. It does not link anything to a provision."
+    },
+    "plain:side-window": {
+      "pass": true,
+      "why": "States what the provision covers (damage caused by burglars) and shows that a pane cracked before the break-in is not such damage."
+    },
+    "lacuna:side-window": {
+      "pass": false,
+      "why": "Repeats the reason, then says the damage was not caused by burglars. It does not explain how the pre-existing crack takes the pane outside the provision."
+    }
+  }
+}

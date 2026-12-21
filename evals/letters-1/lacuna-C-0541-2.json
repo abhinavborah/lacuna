@@ -1,0 +1,98 @@
+{
+  "claimId": "C-0541",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Hotel stay",
+      "entryIds": [
+        "E8",
+        "E9"
+      ],
+      "quote": "A stay out of fear is not covered.",
+      "quoteEntryId": "E9",
+      "amount": null,
+      "reason": "A stay out of fear is not covered",
+      "provisionId": "ale",
+      "provisionQuote": "We do not pay for a stay that is only for comfort or fear.",
+      "application": "The file shows your hotel stay was out of fear, and this provision says we do not pay for a stay that is only for comfort or fear."
+    },
+    {
+      "name": "Laptop",
+      "entryIds": [
+        "E11",
+        "E13",
+        "E14"
+      ],
+      "quote": "Business property, laptop, paid to the limit.",
+      "quoteEntryId": "E14",
+      "amount": 1900,
+      "reason": "Business property has a $500 limit",
+      "provisionId": "business",
+      "provisionQuote": "Our limit for property used for business is $500",
+      "application": "The file shows your laptop is business property with a $500 limit, and this provision sets our limit for property used for business at $500, which is the amount we paid."
+    },
+    {
+      "name": "Cash",
+      "entryIds": [
+        "E16",
+        "E17",
+        "E18"
+      ],
+      "quote": "Cash, to the policy limit.",
+      "quoteEntryId": "E18",
+      "amount": 800,
+      "reason": "$600 of the $800 is over the limit",
+      "provisionId": "money",
+      "provisionQuote": "Our limit for money, bank notes and coins is $200.",
+      "application": "The file shows $600 of the $800 is over the limit, and this provision sets our limit for money at $200, which is the amount we paid."
+    },
+    {
+      "name": "Window pane",
+      "entryIds": [
+        "E20",
+        "E21"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E21",
+      "amount": 390,
+      "reason": "the window pane was cracked before the break-in, it is wear and not part of the theft",
+      "provisionId": "burglar",
+      "provisionQuote": "We pay for damage to the dwelling caused by burglars",
+      "application": "The file shows the window pane was cracked before the break-in and is wear, not part of the theft, so it is not damage caused by burglars as this provision requires."
+    },
+    {
+      "name": "Security patrol",
+      "entryIds": [
+        "E26",
+        "E27"
+      ],
+      "quote": "Told PH a patrol is not something we do.",
+      "quoteEntryId": "E27",
+      "amount": 600,
+      "reason": "a patrol is not something we do",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "New safe",
+      "entryIds": [
+        "E42",
+        "E44"
+      ],
+      "quote": "Told PH we do not pay for it.",
+      "quoteEntryId": "E44",
+      "amount": 740,
+      "reason": "A new safe is an upgrade and not a replacement of anything stolen.",
+      "provisionId": "theft",
+      "provisionQuote": "We pay the cost to replace it",
+      "application": "The file shows a new safe is an upgrade and not a replacement of anything stolen, and this provision pays the cost to replace personal property that was stolen."
+    }
+  ],
+  "inputTokens": 19615,
+  "outputTokens": 2291,
+  "durationMs": 15963
+}

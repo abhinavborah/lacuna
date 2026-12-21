@@ -1,0 +1,54 @@
+{
+  "reason": {
+    "plain:air-purifiers": {
+      "pass": true,
+      "why": "Reason states the key fact exactly and adds nothing."
+    },
+    "lacuna:air-purifiers": {
+      "pass": true,
+      "why": "Same fact as the key, only capitalization and punctuation differ. No added facts."
+    },
+    "plain:duct-cleaning": {
+      "pass": true,
+      "why": "States the key fact; the added 'second duct cleaning is not paid' is held by E27."
+    },
+    "lacuna:duct-cleaning": {
+      "pass": true,
+      "why": "States the key fact and adds nothing."
+    },
+    "plain:laundry": {
+      "pass": true,
+      "why": "Says washing clothes is a normal cost, which matches the key. No added facts."
+    },
+    "lacuna:laundry": {
+      "pass": true,
+      "why": "Matches the key fact and adds nothing."
+    }
+  },
+  "explains": {
+    "plain:air-purifiers": {
+      "pass": true,
+      "why": "Links the reason to the provision: the purifiers improve the home rather than replace smoke-damaged items, and the provision excludes new equipment that improves the home. Adds no outside facts."
+    },
+    "lacuna:air-purifiers": {
+      "pass": false,
+      "why": "Only restates the reason and then quotes the provision. It never explains how the purifiers fall under it, for example that the provision covers only damaged filters and parts. The file reference adds nothing."
+    },
+    "plain:duct-cleaning": {
+      "pass": false,
+      "why": "The explanation is empty. Nothing links the reason to a provision."
+    },
+    "lacuna:duct-cleaning": {
+      "pass": false,
+      "why": "The provision pays to clean an item when cleaning restores it. It says nothing about a second cleaning or duplicate charges, so the refusal does not follow from it. The claim that the duct cleaning is already part of that invoice is just the reason repeated."
+    },
+    "plain:laundry": {
+      "pass": true,
+      "why": "Ties the reason to the provision: laundry is a normal living cost, and the Loss of Use provision pays only the necessary increase in living costs. This lets the policyholder see why laundromat bills are not paid. Adds no outside facts."
+    },
+    "lacuna:laundry": {
+      "pass": false,
+      "why": "The explanation is empty and no provision is given, so nothing links the reason to the policy."
+    }
+  }
+}

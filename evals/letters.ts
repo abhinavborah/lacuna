@@ -12,6 +12,9 @@ import { getModel, type ModelClient } from "@/engine/model";
 import { runClaim } from "@/engine/pipeline";
 import { plainPrompt, PlainSchema } from "./baseline";
 
+/** The results folder, for example ROUND=letters-2. */
+const ROUND = process.env.ROUND ?? "letters-1";
+
 export type LetterItem = {
   name: string;
   entryIds: string[];
@@ -86,7 +89,7 @@ async function lacuna(claim: ClaimFile, model: ModelClient) {
     timeLimit: draft.timeLimit,
     items: items.map((i, n): LetterItem => {
       const s = draft.sections[n];
-      const no = i.events.filter((e) => e.kind === "refusal" || e.kind === "stop" || e.kind === "part_payment").at(-1);
+      const no = i.events.filter((e) => e.kind === "refusal" || e.kind === "stop" || e.kind === "part_payment").at(-1) ?? i.events.at(-1);
       return { name: i.name, entryIds: [...new Set(i.events.map((e) => e.entryId))], quote: no?.quote ?? "", quoteEntryId: no?.entryId ?? "", amount: i.amountAsked, reason: s.reason, provisionId: s.provisionId, provisionQuote: s.provisionQuote, application: s.application };
     }),
   };
@@ -107,11 +110,11 @@ if (process.argv[1]?.endsWith("letters.ts")) {
   const run = Number(process.argv[2]);
   if (!(run >= 1)) throw new Error("Give a run number");
   const only = process.argv.slice(3);
-  mkdirSync(new URL("./letters", import.meta.url), { recursive: true });
+  mkdirSync(new URL(`./${ROUND}`, import.meta.url), { recursive: true });
   const jobs = labels.filter((l) => l.split === "heldout" && (!only.length || only.includes(l.claimId))).flatMap((l) => (["lacuna", "plain"] as const).map((method) => ({ id: l.claimId, method })));
   const work = async () => {
     for (let j = jobs.shift(); j; j = jobs.shift()) {
-      const file = new URL(`./letters/${j.method}-${j.id}-${run}.json`, import.meta.url);
+      const file = new URL(`./${ROUND}/${j.method}-${j.id}-${run}.json`, import.meta.url);
       if (existsSync(file)) continue;
       const claim = seedClaims.find((c) => c.id === j!.id)!;
       const { client, t } = counted(model);

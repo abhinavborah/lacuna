@@ -7,9 +7,12 @@ import { letterKey } from "./letter-key";
 import { CHECKS, matchLetters, scoreItem, type ItemScore } from "./letter-score";
 import type { LetterRun } from "./letters";
 
+/** The results folder, for example ROUND=letters-2. */
+const ROUND = process.env.ROUND ?? "letters-1";
+
 const PRICE_IN = 2 / 1e6; // the same price as the engine
 const PRICE_OUT = 10 / 1e6;
-const dir = new URL("./letters/", import.meta.url);
+const dir = new URL(`./${ROUND}/`, import.meta.url);
 const files = readdirSync(dir);
 const json = <T>(f: string) => JSON.parse(readFileSync(new URL(f, dir), "utf8")) as T;
 const summary: Record<string, unknown> = {};

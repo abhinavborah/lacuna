@@ -1,0 +1,126 @@
+{
+  "claimId": "C-0517",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Patio set",
+      "entryIds": [
+        "E10",
+        "E12"
+      ],
+      "quote": "Nothing to pay there, told PH on the call.",
+      "quoteEntryId": "E12",
+      "amount": 2250,
+      "reason": "The fire never reached that side of the house.",
+      "provisionId": "undamaged",
+      "provisionQuote": "property that the fire, smoke or heat did not damage",
+      "application": "Your file shows the fire never reached that side of the house. The policy says we do not pay to replace or clean property that the fire, smoke or heat did not damage."
+    },
+    {
+      "name": "Cabinets",
+      "entryIds": [
+        "E15",
+        "E19",
+        "E114",
+        "E116"
+      ],
+      "quote": "we will not replace the dining room cabinets",
+      "quoteEntryId": "E19",
+      "amount": 12400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dry cleaning",
+      "entryIds": [
+        "E22",
+        "E25"
+      ],
+      "quote": "Dry cleaning of the whole house is not something we do.",
+      "quoteEntryId": "E25",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Range hood",
+      "entryIds": [
+        "E32",
+        "E35"
+      ],
+      "quote": "We pay for the same kind. Told PH we pay the 30 inch price only, not the 36 inch island mount.",
+      "quoteEntryId": "E35",
+      "amount": 2900,
+      "reason": "Old hood was a 30 inch wall mount, builder grade.",
+      "provisionId": "kind",
+      "provisionQuote": "the extra cost of a better grade or a larger size",
+      "application": "Your file describes the old hood as a 30 inch wall mount, builder grade. The policy pays for items of like kind and quality and does not pay the extra cost of a better grade or a larger size."
+    },
+    {
+      "name": "Blinds",
+      "entryIds": [
+        "E58",
+        "E61"
+      ],
+      "quote": "We will not pay for new blinds.",
+      "quoteEntryId": "E61",
+      "amount": 860,
+      "reason": "the blinds look wiped clean in the vendor photos",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Freezer food",
+      "entryIds": [
+        "E65",
+        "E68"
+      ],
+      "quote": "I told PH no on the food.",
+      "quoteEntryId": "E68",
+      "amount": 540,
+      "reason": "the garage freezer was off because the breaker tripped. The fire did not reach the garage.",
+      "provisionId": "cov-c",
+      "provisionQuote": "when a covered peril damages it",
+      "application": "Your file shows the garage freezer was off because the breaker tripped, and the fire did not reach the garage. The policy covers personal property when a covered peril damages it."
+    },
+    {
+      "name": "Hall runner",
+      "entryIds": [
+        "E78",
+        "E81"
+      ],
+      "quote": "Told PH we will not pay for a new one.",
+      "quoteEntryId": "E81",
+      "amount": 430,
+      "reason": "Rug runner is old and flat, a basic one.",
+      "provisionId": "cov-c",
+      "provisionQuote": "less a deduction for age and wear",
+      "application": "Your file describes the runner as old and flat, a basic one. The policy pays the cost to repair or replace an item less a deduction for age and wear unless the declarations show replacement cost."
+    },
+    {
+      "name": "County fire bill",
+      "entryIds": [
+        "E105",
+        "E108"
+      ],
+      "quote": "No cover for the county fire bill",
+      "quoteEntryId": "E108",
+      "amount": 450,
+      "reason": "It is a charge from the county, not a loss to the home.",
+      "provisionId": "fire",
+      "provisionQuote": "direct physical loss to the dwelling caused by fire",
+      "application": "Your file shows this is a charge from the county, not a loss to the home. The policy covers direct physical loss to the dwelling caused by fire."
+    }
+  ],
+  "inputTokens": 41251,
+  "outputTokens": 5159,
+  "durationMs": 29889
+}

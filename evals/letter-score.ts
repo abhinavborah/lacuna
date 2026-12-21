@@ -33,7 +33,7 @@ export function scoreItem(label: LabelItem, key: LetterKey, item: LetterItem | u
   const checks: Record<Check, boolean> = {
     found: true,
     entry: label.entryIds.includes(item.quoteEntryId) && !!item.quote && !!entry && flat(entry.text).includes(flat(item.quote)),
-    amount: key.amounts.length ? item.amount !== null && key.amounts.includes(item.amount) : item.amount === null,
+    amount: key.amounts.length ? key.amounts.includes(item.amount) : item.amount === null,
     reason: open || (hasReason && key.reason !== null && !!verdict?.reason),
     // An open reason has no provision to check yet. A person picks it with the reason.
     provision: open || key.provisions.includes(item.provisionId),

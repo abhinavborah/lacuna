@@ -1,0 +1,70 @@
+{
+  "reason": {
+    "plain:deck": {
+      "pass": true,
+      "why": "Reason matches the key. E64 said still looking, but E81 later gave the refusal, so it was not taken back. No added facts."
+    },
+    "plain:hall-ceiling": {
+      "pass": true,
+      "why": "Reason matches the key exactly and adds nothing."
+    },
+    "plain:north-siding": {
+      "pass": true,
+      "why": "Reason states the 2 cracked panels and that the rest are dented but sound. 'On the north wall' is supported by E94. The earlier requests are not a reason that was taken back."
+    },
+    "plain:shed-roof": {
+      "pass": true,
+      "why": "Reason states the $640 quote and the $1,000 threshold, matching the key with no added facts."
+    },
+    "plain:suv": {
+      "pass": true,
+      "why": "Reason states vehicles are not on this policy. 'The SUV goes to the auto insurer' is held by E33, so no added fact."
+    },
+    "lacuna:suv": {
+      "pass": false,
+      "why": "Reason about an old roof leak is unrelated to the SUV. It leaves out the key fact that vehicles are not on this policy and adds a fact the entries do not hold."
+    },
+    "plain:trampoline": {
+      "pass": true,
+      "why": "Reason says the trampoline is not covered, which matches the key and adds no fact."
+    },
+    "plain:window-ac": {
+      "pass": true,
+      "why": "Reason matches the key exactly: bent fins and no hail marks on the case. No added facts."
+    }
+  },
+  "explains": {
+    "plain:deck": {
+      "pass": false,
+      "why": "Only repeats the reason after stating the provision. It does not show why weathering or age applies to the deck boards beyond restating the reason, and does not link what the provision says to the boards' condition in a way that follows. It reads as provision plus reason with 'so'."
+    },
+    "plain:hall-ceiling": {
+      "pass": true,
+      "why": "The provision covers damage that was there before the loss, and the 2025 photos show the stain existed before. This links the provision's wording to the reason, so the policyholder can see why it is refused."
+    },
+    "plain:north-siding": {
+      "pass": true,
+      "why": "The provision pays for the part the hail damaged. The inspector found 2 cracked panels, so only those are paid and not the whole wall. The link is clear and nothing is added."
+    },
+    "plain:shed-roof": {
+      "pass": true,
+      "why": "Links the provision (pay only the part above $1,000, for structures set apart) to the $640 quote and shows why nothing is owed. No added facts."
+    },
+    "plain:suv": {
+      "pass": true,
+      "why": "The provision excludes motor vehicles, and the SUV is a motor vehicle, so the refusal follows. Pointing to the auto insurer comes from the entries."
+    },
+    "lacuna:suv": {
+      "pass": false,
+      "why": "The explanation uses an 'old roof leak' reason that is not in the entries for the SUV. It also does not follow from the provision, since nothing shows the dents were there before the loss."
+    },
+    "plain:trampoline": {
+      "pass": true,
+      "why": "The provision excludes trampolines, and the item is a trampoline, so the refusal follows. The net and frame are the trampoline's parts, from the entries."
+    },
+    "plain:window-ac": {
+      "pass": true,
+      "why": "The provision covers loss caused by hail. Bent fins with no hail marks on the case point away from hail, so the explanation links the provision to the reason and the refusal follows."
+    }
+  }
+}

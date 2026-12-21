@@ -1,0 +1,54 @@
+{
+  "reason": {
+    "plain:air-purifiers": {
+      "pass": true,
+      "why": "Reason states the key fact exactly and adds nothing."
+    },
+    "lacuna:air-purifiers": {
+      "pass": true,
+      "why": "Lowercase and no period, but it states the key fact and adds nothing."
+    },
+    "plain:duct-cleaning": {
+      "pass": true,
+      "why": "States the duct system was already cleaned in the whole house cleaning invoice; no added facts."
+    },
+    "lacuna:duct-cleaning": {
+      "pass": true,
+      "why": "Matches the key fact; no added facts."
+    },
+    "plain:laundry": {
+      "pass": true,
+      "why": "States that washing clothes is a normal cost; no added facts."
+    },
+    "lacuna:laundry": {
+      "pass": true,
+      "why": "Matches the key exactly; no added facts."
+    }
+  },
+  "explains": {
+    "plain:air-purifiers": {
+      "pass": true,
+      "why": "Links the reason to the provision: the purifiers are new equipment that improves the home, not replacement of smoke-damaged parts, so the provision excludes them. No added facts."
+    },
+    "lacuna:air-purifiers": {
+      "pass": false,
+      "why": "Only repeats the reason and then quotes the provision side by side. It does not connect them or explain why these purifiers fall under the provision."
+    },
+    "plain:duct-cleaning": {
+      "pass": false,
+      "why": "No provision and an empty explanation, so nothing links the reason to a provision."
+    },
+    "lacuna:duct-cleaning": {
+      "pass": false,
+      "why": "No provision and an empty explanation, so nothing links the reason to a provision."
+    },
+    "plain:laundry": {
+      "pass": true,
+      "why": "Explains that washing clothes is a normal living cost and not an increase, and the Loss of Use provision pays only the necessary increase. Follows from the provision with no added facts. 'Bedding' appears in the entries."
+    },
+    "lacuna:laundry": {
+      "pass": true,
+      "why": "Links the reason to the provision: the section pays only the necessary increase in living costs, so a normal cost is not covered. Follows from the provision with no added facts."
+    }
+  }
+}

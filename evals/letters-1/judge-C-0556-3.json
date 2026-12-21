@@ -1,0 +1,78 @@
+{
+  "reason": {
+    "lacuna:attic-fan": {
+      "pass": true,
+      "why": "The reason states the key facts (rusted through at the base, wear and not hail) and adds nothing."
+    },
+    "plain:attic-fan": {
+      "pass": true,
+      "why": "The reason states the same facts in slightly different words; 'hail damage' is a wording change, not a new fact."
+    },
+    "plain:carport": {
+      "pass": true,
+      "why": "The reason matches the key: rust line at the base of the posts, old patches, minor dents. Nothing is added or left out."
+    },
+    "lacuna:carport": {
+      "pass": true,
+      "why": "The reason matches the key: rust line at the base of the posts, old patches, minor dents. Nothing is added or left out."
+    },
+    "plain:garden-pieces": {
+      "pass": true,
+      "why": "The reason states the key fact that stone garden pieces are not covered for hail and adds nothing."
+    },
+    "lacuna:gutter-guards": {
+      "pass": true,
+      "why": "The reason states that the dents are cosmetic only and the guards are still in place, which matches the key."
+    },
+    "plain:gutter-guards": {
+      "pass": true,
+      "why": "The reason states that the dents are cosmetic only and the guards are still in place, which matches the key."
+    },
+    "plain:path-lights": {
+      "pass": true,
+      "why": "The reason states that small yard lights are not something done on a roof claim, which matches the key."
+    },
+    "lacuna:path-lights": {
+      "pass": true,
+      "why": "The reason states that small yard lights are not something done on a roof claim, which matches the key."
+    }
+  },
+  "explains": {
+    "lacuna:attic-fan": {
+      "pass": false,
+      "why": "Restates the reason and quotes the provision side by side, but never links them: it does not say that rust through at the base is the 'rust' the provision excludes, or why that means no payment."
+    },
+    "plain:attic-fan": {
+      "pass": true,
+      "why": "Connects the reason to the provision: rust at the base is the wear and rust the policy excludes, so a new fan is not paid. Adds nothing outside the reason or provision."
+    },
+    "plain:carport": {
+      "pass": true,
+      "why": "Links the rust line and old patches to the provision's wear, rust or pre-existing damage language, and says why this leads to refusal. Nothing added."
+    },
+    "lacuna:carport": {
+      "pass": false,
+      "why": "Restates the file note and quotes the provision without linking them. It does not say that the rust and old patches are what the provision excludes."
+    },
+    "plain:garden-pieces": {
+      "pass": false,
+      "why": "No provision and no explanation given, so nothing links the reason to a provision. The explanation is missing."
+    },
+    "lacuna:gutter-guards": {
+      "pass": false,
+      "why": "No provision and no explanation given, so the reason is not linked to any provision. The explanation is missing."
+    },
+    "plain:gutter-guards": {
+      "pass": false,
+      "why": "No provision and no explanation given, so the reason is not linked to any provision. The explanation is missing."
+    },
+    "plain:path-lights": {
+      "pass": false,
+      "why": "No provision and no explanation given, so the reason is not linked to any provision. The explanation is missing."
+    },
+    "lacuna:path-lights": {
+      "pass": false,
+      "why": "No provision and no explanation given, so the reason is not linked to any provision. The explanation is missing."
+    }
+  }
+}

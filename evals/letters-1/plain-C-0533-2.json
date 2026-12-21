@@ -1,0 +1,130 @@
+{
+  "claimId": "C-0533",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "North wall siding",
+      "entryIds": [
+        "E4",
+        "E17",
+        "E39",
+        "E74",
+        "E94",
+        "E95"
+      ],
+      "quote": "Paying the 2 panels only.",
+      "quoteEntryId": "E94",
+      "amount": 7900,
+      "reason": "The inspector found 2 cracked panels on the north wall. The rest of the panels are dented but sound.",
+      "provisionId": "hail",
+      "provisionQuote": "We pay to repair or replace the part that the hail damaged.",
+      "application": "The inspector found only 2 cracked panels, while the other panels are dented but sound. We paid for those 2 panels, the part that the hail damaged, and not for the whole wall."
+    },
+    {
+      "name": "Shed roof",
+      "entryIds": [
+        "E20",
+        "E23"
+      ],
+      "quote": "Nothing to pay.",
+      "quoteEntryId": "E23",
+      "amount": 640,
+      "reason": "The quote for the shed roof is $640. The other structures part of the policy starts to pay above $1,000.",
+      "provisionId": "other",
+      "provisionQuote": "we pay only the part of the loss that is more than $1,000.",
+      "application": "The shed is an other structure, and the quote of $640 is below the $1,000 that the policy takes off first. So no payment is due for it."
+    },
+    {
+      "name": "Family SUV dents",
+      "entryIds": [
+        "E31",
+        "E33"
+      ],
+      "quote": "Told PH vehicles are not on this policy.",
+      "quoteEntryId": "E33",
+      "amount": 2300,
+      "reason": "Vehicles are not on this policy. The SUV goes to the auto insurer.",
+      "provisionId": "notcov",
+      "provisionQuote": "We do not cover motor vehicles",
+      "application": "The dents are on a motor vehicle, and the policy does not cover motor vehicles. The auto insurer is the place to claim for the SUV."
+    },
+    {
+      "name": "Trampoline",
+      "entryIds": [
+        "E56",
+        "E59"
+      ],
+      "quote": "Told PH we do not cover the trampoline.",
+      "quoteEntryId": "E59",
+      "amount": 620,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Deck boards",
+      "entryIds": [
+        "E62",
+        "E64",
+        "E81"
+      ],
+      "quote": "Told PH by phone that we do not pay for the deck.",
+      "quoteEntryId": "E81",
+      "amount": 4800,
+      "reason": "The deck boards are old and weathered. The hail did not cause the pitting.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for wear, tear, weathering, age or damage that was there before the loss.",
+      "application": "The deck boards are old and weathered, and the hail did not cause the pitting. The policy does not pay for weathering or age."
+    },
+    {
+      "name": "Porch swing",
+      "entryIds": [
+        "E68",
+        "E70"
+      ],
+      "quote": "Told PH a new porch swing is not something we do.",
+      "quoteEntryId": "E70",
+      "amount": 310,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hall ceiling paint",
+      "entryIds": [
+        "E1",
+        "E88",
+        "E91"
+      ],
+      "quote": "We are not paying for the paint.",
+      "quoteEntryId": "E91",
+      "amount": null,
+      "reason": "Photos from 2025 show the same stain. It came from an old roof leak.",
+      "provisionId": "wear",
+      "provisionQuote": "damage that was there before the loss",
+      "application": "Photos from 2025 show the same stain, so it came from an old roof leak. The policy does not pay for damage that was there before the loss."
+    },
+    {
+      "name": "Den AC unit",
+      "entryIds": [
+        "E112",
+        "E116"
+      ],
+      "quote": "Told PH we are not paying for it.",
+      "quoteEntryId": "E116",
+      "amount": 380,
+      "reason": "The AC unit photos show bent fins and no hail marks on the case.",
+      "provisionId": "hail",
+      "provisionQuote": "caused by hail",
+      "application": "The photos show bent fins but no hail marks on the case. So the file does not show that hail caused the loss."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Illinois Department of Insurance for a review: [address] [telephone]",
+  "timeLimit": "There is a time limit to sue us on this claim. The last date to file a suit is [date].",
+  "inputTokens": 11013,
+  "outputTokens": 2851,
+  "durationMs": 18266
+}

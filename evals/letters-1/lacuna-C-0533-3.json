@@ -1,0 +1,41 @@
+{
+  "claimId": "C-0533",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Illinois Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "SUV dents",
+      "entryIds": [
+        "E85",
+        "E91"
+      ],
+      "quote": "We are not paying for the paint.",
+      "quoteEntryId": "E91",
+      "amount": null,
+      "reason": "It came from an old roof leak.",
+      "provisionId": "wear",
+      "provisionQuote": "damage that was there before the loss",
+      "application": "The file says the dents came from an old roof leak. The provision says we do not pay for damage that was there before the loss."
+    },
+    {
+      "name": "Roof",
+      "entryIds": [
+        "E23",
+        "E28",
+        "E95"
+      ],
+      "quote": "Siding, 2 panels, north wall, paid.",
+      "quoteEntryId": "E95",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "inputTokens": 36486,
+  "outputTokens": 5119,
+  "durationMs": 31268
+}

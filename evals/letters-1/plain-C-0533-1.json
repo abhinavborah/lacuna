@@ -1,0 +1,128 @@
+{
+  "claimId": "C-0533",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Shed roof",
+      "entryIds": [
+        "E20",
+        "E23"
+      ],
+      "quote": "Nothing to pay.",
+      "quoteEntryId": "E23",
+      "amount": 640,
+      "reason": "The quote for the shed roof is $640. The other structures part of the policy starts to pay above $1,000.",
+      "provisionId": "other",
+      "provisionQuote": "we pay only the part of the loss that is more than $1,000",
+      "application": "The shed is a separate structure, and the policy pays only the part of a loss above $1,000. The quote of $640 is below that amount, so nothing is payable."
+    },
+    {
+      "name": "Family SUV dents",
+      "entryIds": [
+        "E31",
+        "E33"
+      ],
+      "quote": "Told PH vehicles are not on this policy.",
+      "quoteEntryId": "E33",
+      "amount": 2300,
+      "reason": "Vehicles are not on this policy. The SUV goes to the auto insurer.",
+      "provisionId": "notcov",
+      "provisionQuote": "We do not cover motor vehicles",
+      "application": "The policy does not cover motor vehicles, and the SUV is a motor vehicle. For this reason the dents on it are not payable under this policy."
+    },
+    {
+      "name": "Trampoline",
+      "entryIds": [
+        "E56",
+        "E59"
+      ],
+      "quote": "Told PH we do not cover the trampoline.",
+      "quoteEntryId": "E59",
+      "amount": 620,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Deck boards",
+      "entryIds": [
+        "E62",
+        "E64",
+        "E81"
+      ],
+      "quote": "Told PH by phone that we do not pay for the deck.",
+      "quoteEntryId": "E81",
+      "amount": 4800,
+      "reason": "The deck boards are old and weathered. The hail did not cause the pitting.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for wear, tear, weathering, age",
+      "application": "The file shows the deck boards are old and weathered and that the hail did not cause the pitting. The policy does not pay for weathering or age, so the deck boards are not payable."
+    },
+    {
+      "name": "Porch swing",
+      "entryIds": [
+        "E68",
+        "E70"
+      ],
+      "quote": "Told PH a new porch swing is not something we do.",
+      "quoteEntryId": "E70",
+      "amount": 310,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hall ceiling stain",
+      "entryIds": [
+        "E88",
+        "E91"
+      ],
+      "quote": "We are not paying for the paint.",
+      "quoteEntryId": "E91",
+      "amount": null,
+      "reason": "Photos from 2025 show the same stain. It came from an old roof leak.",
+      "provisionId": "wear",
+      "provisionQuote": "damage that was there before the loss",
+      "application": "Photos from 2025 show the same stain, which came from an old roof leak. The policy does not pay for damage that was there before the loss, so the paint is not payable."
+    },
+    {
+      "name": "North wall siding",
+      "entryIds": [
+        "E17",
+        "E39",
+        "E74",
+        "E94",
+        "E95"
+      ],
+      "quote": "Paying the 2 panels only.",
+      "quoteEntryId": "E94",
+      "amount": 7900,
+      "reason": "The inspector found 2 cracked panels on the north wall. The rest are dented but sound.",
+      "provisionId": "hail",
+      "provisionQuote": "We pay to repair or replace the part that the hail damaged.",
+      "application": "The inspector found only 2 cracked panels on the north wall, and the rest are dented but sound. The policy pays to repair or replace the part that the hail damaged, so we paid the 2 panels and not the whole wall."
+    },
+    {
+      "name": "Window AC unit",
+      "entryIds": [
+        "E112",
+        "E116"
+      ],
+      "quote": "Told PH we are not paying for it.",
+      "quoteEntryId": "E116",
+      "amount": 380,
+      "reason": "The AC unit photos show bent fins and no hail marks on the case.",
+      "provisionId": "hail",
+      "provisionQuote": "We cover direct physical loss to the dwelling caused by hail.",
+      "application": "The photos show bent fins but no hail marks on the case. The policy covers direct physical loss caused by hail, so the AC unit is not payable."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Illinois Department of Insurance for a review: [address] [telephone]",
+  "timeLimit": "There is a time limit to sue us on this claim. The date is [date].",
+  "inputTokens": 11013,
+  "outputTokens": 2959,
+  "durationMs": 18641
+}

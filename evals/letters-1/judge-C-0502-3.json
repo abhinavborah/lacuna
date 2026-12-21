@@ -1,0 +1,102 @@
+{
+  "reason": {
+    "lacuna:bath-tile": {
+      "pass": true,
+      "why": "Reason states the key fact exactly and adds nothing."
+    },
+    "plain:bath-tile": {
+      "pass": true,
+      "why": "Adds only the word 'and'; same facts as the key."
+    },
+    "plain:closet-door": {
+      "pass": true,
+      "why": "Matches the key fact exactly, nothing added."
+    },
+    "lacuna:closet-door": {
+      "pass": true,
+      "why": "Same words as the key, only capitalization and punctuation differ."
+    },
+    "lacuna:den-floor": {
+      "pass": false,
+      "why": "States the meter and no-loss facts but leaves out that the den floor is outside the scope, which the key includes and the policyholder needs."
+    },
+    "plain:den-floor": {
+      "pass": true,
+      "why": "States the scope point, the clean meter on three visits and no loss to the boards; matches the key."
+    },
+    "plain:ducts": {
+      "pass": true,
+      "why": "States the key fact; 'we' stands for the insurer."
+    },
+    "lacuna:ducts": {
+      "pass": true,
+      "why": "Fragment carries the same fact as the key, though it does not name duct cleaning, the item header supplies it and no fact is lost or added."
+    },
+    "plain:kennel": {
+      "pass": true,
+      "why": "States the key fact; 'under this policy' comes from E46 and is not a new fact."
+    },
+    "lacuna:kennel": {
+      "pass": true,
+      "why": "Says 'not part of ALE under this policy', which matches the key, with the item as subject; no fact lost or added."
+    },
+    "plain:lower-cabinets": {
+      "pass": true,
+      "why": "States both key facts (one run swollen, toe kick repair offered) and 'that is all we pay' is in E103."
+    },
+    "lacuna:lower-cabinets": {
+      "pass": false,
+      "why": "Leaves out that the insurer offered to repair the toe kick, a key fact the policyholder needs."
+    }
+  },
+  "explains": {
+    "lacuna:bath-tile": {
+      "pass": true,
+      "why": "Links the old crack to the exclusion of damage that was there before the loss, so the policyholder can see why this provision leads to the refusal."
+    },
+    "plain:bath-tile": {
+      "pass": true,
+      "why": "Connects the old crack to the policy not paying for damage that was there before the loss, which follows from the provision and adds nothing new."
+    },
+    "plain:closet-door": {
+      "pass": true,
+      "why": "Ties the swelling from damp, which is not leak damage, to the provision's cover for direct physical loss caused by escape of water from plumbing. The $300 comes from the entries."
+    },
+    "lacuna:closet-door": {
+      "pass": false,
+      "why": "Quotes the provision's cause requirement (sudden and accidental escape of water) next to the finding, but never says the door's damage does not meet it. It leaves the link to the reader."
+    },
+    "lacuna:den-floor": {
+      "pass": false,
+      "why": "Quotes 'direct physical loss to the dwelling' beside the clean meter and no loss to the boards, but it says only 'covers only', and the link is left implicit. It does not state the conclusion that no loss means nothing is covered, so it only places the reason next to the provision."
+    },
+    "plain:den-floor": {
+      "pass": true,
+      "why": "States that the clean meter and no loss to the boards mean there is no direct physical loss to cover, which follows from the provision."
+    },
+    "plain:ducts": {
+      "pass": false,
+      "why": "No provision and no explanation in the letter. The key reason is a stated practice, not a provision link, so there is nothing to evaluate and no explanation linking the reason to a provision."
+    },
+    "lacuna:ducts": {
+      "pass": false,
+      "why": "Explanation is empty and there is no provision, so no link is shown between a reason and a provision."
+    },
+    "plain:kennel": {
+      "pass": false,
+      "why": "Explains that dog boarding is not a necessary increase in living costs as the provision describes it, but this is only asserted ('We have decided'). It does not show why boarding falls outside the provision, so it mostly restates the reason and the provision."
+    },
+    "lacuna:kennel": {
+      "pass": false,
+      "why": "Repeats the reason and quotes the provision side by side without saying why dog boarding is not a necessary increase in living costs."
+    },
+    "plain:lower-cabinets": {
+      "pass": false,
+      "why": "Says 'we paid to repair the toe kick', but the entries say the insurer only offered it, so this adds a fact not in the entries. It also does not use the provision's text."
+    },
+    "lacuna:lower-cabinets": {
+      "pass": false,
+      "why": "Cites a Matching provision that is about undamaged surfaces, but the reason says only one run is swollen and does not say the other cabinets are undamaged or being replaced only to match. It does not link the reason to the provision."
+    }
+  }
+}

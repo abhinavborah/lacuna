@@ -1,0 +1,86 @@
+{
+  "reason": {
+    "plain:bedroom-carpet": {
+      "pass": true,
+      "why": "Reason states the key fact and adds nothing."
+    },
+    "lacuna:bedroom-carpet": {
+      "pass": true,
+      "why": "Same fact as the key; capitalization and punctuation differ only."
+    },
+    "plain:maple-trees": {
+      "pass": true,
+      "why": "States the key limit; the $500 per maple and $1,400 figures are in E81."
+    },
+    "lacuna:maple-trees": {
+      "pass": true,
+      "why": "States the key fact and adds nothing."
+    },
+    "lacuna:restaurant-meals": {
+      "pass": true,
+      "why": "States the key fact; nothing added."
+    },
+    "plain:restaurant-meals": {
+      "pass": true,
+      "why": "Key fact stated; the added point that restaurant bills are not paid is in E54."
+    },
+    "plain:satellite-dish": {
+      "pass": true,
+      "why": "States the key fact and adds nothing."
+    },
+    "lacuna:satellite-dish": {
+      "pass": true,
+      "why": "Same fact as the key; only formatting differs."
+    },
+    "plain:shed": {
+      "pass": true,
+      "why": "States the side job and business structure; the policy exclusion is in E56."
+    },
+    "lacuna:shed": {
+      "pass": false,
+      "why": "Leaves out the landscaping side job that explains why the shed is a business structure; the policyholder needs it."
+    }
+  },
+  "explains": {
+    "plain:bedroom-carpet": {
+      "pass": false,
+      "why": "Cites the dwelling-loss coverage and the dry carpet, but never links them: it does not say why a dried carpet means no direct physical loss remains. The provision also names windstorm, and the explanation does not mention it. It reads as two restated facts joined by 'so'."
+    },
+    "lacuna:bedroom-carpet": {
+      "pass": true,
+      "why": "Links the provision to the reason: coverage is for direct physical loss, and the file shows no such loss remaining in the carpet because it dried and tests clean. A policyholder can see why this provision leads to the refusal. The added 'Our file shows' is supported by the entries."
+    },
+    "plain:maple-trees": {
+      "pass": true,
+      "why": "Connects the $500 per-item limit in the provision to paying $500 for each maple instead of $1,400. The figures come from the entries and the provision. The reasoning is clear and follows from the provision."
+    },
+    "lacuna:maple-trees": {
+      "pass": false,
+      "why": "Restates the $500 limit twice and adds that the maples are plants. Nothing shows how the limit leads to the $500 payment per maple. The 'maple trees are plants' statement is also not in the entries, though the provision covers trees and plants together."
+    },
+    "lacuna:restaurant-meals": {
+      "pass": false,
+      "why": "States that groceries and normal meals are normal cost and that the policy pays extra cost above normal costs. It never connects the two to the restaurant bills or the refusal, so the reader is left to infer why this provision leads to this refusal."
+    },
+    "plain:restaurant-meals": {
+      "pass": true,
+      "why": "Links the provision to the refusal: the policy pays only extra cost above normal costs, meals are normal costs, so restaurant bills are not paid. This follows from the provision and adds nothing unsupported."
+    },
+    "plain:satellite-dish": {
+      "pass": true,
+      "why": "No provision applies. The explanation restates the reason, adds a referral to the provider that the entries support, and invents nothing. With no provision, there is nothing to link, and the refusal is clear."
+    },
+    "lacuna:satellite-dish": {
+      "pass": false,
+      "why": "The explanation is empty, so it links nothing for the policyholder. Nothing explains why the dish is not paid."
+    },
+    "plain:shed": {
+      "pass": true,
+      "why": "Ties the facts to the provision: the shed holds tools for the side job, and the policy excludes a structure used for business, so the shed is not paid. The reason follows from the provision and adds nothing outside the entries and provision."
+    },
+    "lacuna:shed": {
+      "pass": false,
+      "why": "Says the shed is a business structure and quotes the exclusion, but does not say why it is a business structure: the tools for the landscaping side job are left out. The link between the facts and the provision is missing, so it only repeats the reason and the provision."
+    }
+  }
+}
