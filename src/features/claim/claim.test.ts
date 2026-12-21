@@ -74,10 +74,17 @@ describe("reduceRun", () => {
 describe("map model", () => {
   const refused = item({ events: [{ kind: "refusal", entryId: "E3", date: "2026-01-02", quote: "no" }] });
 
-  it("shows a gap only for a refusal with no letter", () => {
+  it("shows a gap for every needs_letter item with no letter", () => {
+    const ev = (kind: Item["events"][number]["kind"]) => [{ kind, entryId: "E3", date: "2026-01-02", quote: "q" }];
     expect(hasLetterGap(refused)).toBe(true);
+    expect(hasLetterGap(item({ events: ev("stop") }))).toBe(true);
+    expect(hasLetterGap(item({ events: ev("part_payment") }))).toBe(true);
+    expect(hasLetterGap(item({ events: [] }))).toBe(true);
+  });
+
+  it("shows no gap with a letter, or in another tray", () => {
     expect(hasLetterGap({ ...refused, letterLinks: [{ letterId: "L1", entryId: "E9", quote: "q", namesReason: true }] })).toBe(false);
-    expect(hasLetterGap(item({ events: [{ kind: "request", entryId: "E1", date: "2026-01-01", quote: "q" }] }))).toBe(false);
+    expect(hasLetterGap({ ...refused, tray: "closed" })).toBe(false);
   });
 
   it("lists every entry of an item", () => {

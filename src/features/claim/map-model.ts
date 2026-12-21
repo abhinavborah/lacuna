@@ -14,8 +14,8 @@ export const requestsOf = (item: Item): ClaimEvent[] => item.events.filter((e) =
 export const answersOf = (item: Item): ClaimEvent[] => item.events.filter((e) => e.kind !== "request");
 export const lettersOf = (item: Item): LetterLink[] => item.letterLinks;
 
-/** A refusal with no letter. This is the only thing that is amber. */
-export const hasLetterGap = (item: Item) => item.letterLinks.length === 0 && item.events.some((e) => e.kind === "refusal");
+/** An item that needs a letter and has none, whatever its events are (refusal, stop or part payment). The only amber. */
+export const hasLetterGap = (item: Item) => item.tray === "needs_letter" && item.letterLinks.length === 0;
 
 /** Every claim entry that the item rests on. */
 export function entryIdsOf(item: Item): Set<string> {

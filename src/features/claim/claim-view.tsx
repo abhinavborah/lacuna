@@ -87,10 +87,12 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
                 {buttons}
               </div>
               <section aria-labelledby="map-title" className="flex flex-col gap-3">
-                <h2 id="map-title" className="font-heading text-lg font-semibold">
+                <h2 id="map-title" className="sr-only">
                   Request, answer and letter
                 </h2>
-                <ClaimMap items={items} selectedId={selected?.id ?? null} onSelect={select} onOpenEntry={(id, entryId, quote) => (select(id), openEntry(entryId, quote))} />
+                <div tabIndex={0} aria-label="Map of items" className="min-w-0 rounded-lg outline-none focus-visible:ring-3 focus-visible:ring-ring/50 xl:max-h-[calc(100vh-17rem)] xl:overflow-y-auto">
+                  <ClaimMap items={items} selectedId={selected?.id ?? null} onSelect={select} onOpenEntry={(id, entryId, quote) => (select(id), openEntry(entryId, quote))} />
+                </div>
               </section>
             </>
           ) : (
