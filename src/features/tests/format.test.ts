@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { headline, pValue, range } from "./format";
+import { better, chanceWords, headline, pValue, range } from "./format";
 
 const r = { low: 0.5, high: 0.9 };
 describe("format", () => {
@@ -15,5 +15,17 @@ describe("format", () => {
   it("uses the p value only when Lacuna is ahead", () => {
     expect(headline({ found: 40, n: 44, range: r }, { found: 30, n: 44, range: r }, 0.01)).toContain("larger than chance");
     expect(headline({ found: 32, n: 44, range: r }, { found: 30, n: 44, range: r }, 0.6)).toContain("chance could explain");
+  });
+});
+
+describe("plain words", () => {
+  it("states the p value as a count out of 100", () => {
+    expect(chanceWords(0.033)).toContain("about 3 of 100");
+    expect(chanceWords(0.0004)).toContain("fewer than 1 of 100");
+  });
+  it("marks the better side, none on a tie", () => {
+    expect(better(3, 5)).toEqual([false, true]);
+    expect(better(3, 5, false)).toEqual([true, false]);
+    expect(better(4, 4)).toEqual([false, false]);
   });
 });

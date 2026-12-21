@@ -1,7 +1,8 @@
 import Link from "next/link";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import summary from "@/features/tests/summary.json";
-import { headline, pct, pValue, range } from "@/features/tests/format";
-import { Compare, type CompareRow } from "./compare";
+import { better, chanceWords, headline, pValue, range } from "@/features/tests/format";
+import { Compare, Headline, LINK, money, Stat, StatOne, type Row } from "./parts";
 
 type Miss = { claimId: string; name: string; text: string };
 type Wrong = { claimId: string; name: string; quote: string; label: string | null };
@@ -9,8 +10,7 @@ type Side = { missed: Miss[]; falseRows: Wrong[] };
 const { methods: m, paired: p, claims } = summary;
 const nl: Side = m.noletter as unknown as Side;
 const pl: Side = m.plain as unknown as Side;
-const money = (n: number) => `$${n.toFixed(2)}`;
-const LINK = "font-medium text-link underline-offset-2 hover:underline focus-visible:rounded focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none";
+const tok = (n: number) => n.toLocaleString("en-US");
 
 function Rows({ title, rows, empty }: { title: string; rows: { claimId: string; name: string; text: string; note?: string }[]; empty: string }) {
   return (
@@ -38,65 +38,86 @@ function Rows({ title, rows, empty }: { title: string; rows: { claimId: string; 
   );
 }
 
-/** The 8 claim test, kept below the newer one. */
+/** The 8 claim test, kept as the last tab. */
 export function FirstTest() {
-  const measures: [string, string, string][] = [
-    ["Unwritten refusals found", `${m.noletter.found} of ${m.noletter.n} (${range(m.noletter.range)})`, `${m.plain.found} of ${m.plain.n} (${range(m.plain.range)})`],
-    ["Rows listed", String(m.noletter.rows), String(m.plain.rows)],
-    ["Correct rows, share of all rows", pct(m.noletter.correctShare ?? 0), pct(m.plain.correctShare ?? 0)],
-    ["False rows", String(m.noletter.falseRowCount), String(m.plain.falseRowCount)],
-    ["Cannot tell items listed as refusals", String(m.noletter.cannotTellListed), String(m.plain.cannotTellListed)],
-    ["Quotes not in the file", `${m.noletter.badQuotes} of ${m.noletter.quotes}`, `${m.plain.badQuotes} of ${m.plain.quotes}`],
-    ["Tokens in and out", `${m.noletter.inputTokens.toLocaleString("en-US")} / ${m.noletter.outputTokens.toLocaleString("en-US")}`, `${m.plain.inputTokens.toLocaleString("en-US")} / ${m.plain.outputTokens.toLocaleString("en-US")}`],
-    ["Cost", money(m.noletter.costUsd), money(m.plain.costUsd)],
-    ["Time", `${m.noletter.seconds} s`, `${m.plain.seconds} s`],
+  const n = (label: string, x: number, y: number, fmt: (v: number) => string, higher = true): Row => {
+    const [wa, wb] = better(x, y, higher);
+    return { key: label, label, a: fmt(x), b: fmt(y), winA: wa, winB: wb };
+  };
+  const measures: Row[] = [
+    { ...n("Unwritten refusals found", m.noletter.found, m.plain.found, (v) => `${v} of ${m.noletter.n}`), a: `${m.noletter.found} of ${m.noletter.n} (${range(m.noletter.range)})`, b: `${m.plain.found} of ${m.plain.n} (${range(m.plain.range)})` },
+    { key: "rows", label: "Rows listed", a: String(m.noletter.rows), b: String(m.plain.rows) },
+    { key: "share", label: "Correct rows, share of all rows", a: `${Math.round((m.noletter.correctShare ?? 0) * 100)}%`, b: `${Math.round((m.plain.correctShare ?? 0) * 100)}%`, ...(() => { const [x, y] = better(m.noletter.correctShare ?? 0, m.plain.correctShare ?? 0); return { winA: x, winB: y }; })() },
+    n("False rows", m.noletter.falseRowCount, m.plain.falseRowCount, String, false),
+    n("Cannot tell items listed as refusals", m.noletter.cannotTellListed, m.plain.cannotTellListed, String, false),
+    n("Quotes not in the file", m.noletter.badQuotes, m.plain.badQuotes, (v) => `${v} of ${m.noletter.quotes}`, false),
+    { key: "tokens", label: "Tokens in and out", a: `${tok(m.noletter.inputTokens)} / ${tok(m.noletter.outputTokens)}`, b: `${tok(m.plain.inputTokens)} / ${tok(m.plain.outputTokens)}` },
+    n("Cost", m.noletter.costUsd, m.plain.costUsd, money, false),
+    n("Time", m.noletter.seconds, m.plain.seconds, (v) => `${v} s`, false),
   ];
-  const rows: CompareRow[] = measures.map(([k, a, b]) => ({ key: k, label: k, a, b }));
-  const claimRows: CompareRow[] = claims.map((c) => ({
-    key: c.claimId,
-    label: (
-      <span>
-        <Link className={LINK} href={`/claims/${c.claimId}`}>
-          {c.claimId}
-        </Link>
-        <span className="block text-sm text-muted-foreground">
-          {c.entries} entries, {c.labels} to find
+  const claimRows: Row[] = claims.map((c) => {
+    const fa = c.noletter.rows - c.noletter.correctRows;
+    const fb = c.plain.rows - c.plain.correctRows;
+    const [wa, wb] = better(c.noletter.found, c.plain.found);
+    return {
+      key: c.claimId,
+      label: (
+        <span>
+          <Link className={LINK} href={`/claims/${c.claimId}`}>
+            {c.claimId}
+          </Link>
+          <span className="block text-xs text-muted-foreground">
+            {c.entries} entries, {c.labels} to find
+          </span>
         </span>
-      </span>
-    ),
-    a: `${c.noletter.found} found, ${c.noletter.rows - c.noletter.correctRows} false`,
-    b: `${c.plain.found} found, ${c.plain.rows - c.plain.correctRows} false`,
-  }));
+      ),
+      a: `${c.noletter.found} found, ${fa} false`,
+      b: `${c.plain.found} found, ${fb} false`,
+      winA: wa,
+      winB: wb,
+    };
+  });
+  const [fa, fb] = better(m.noletter.found, m.plain.found);
+  const [xa, xb] = better(m.noletter.falseRowCount, m.plain.falseRowCount, false);
+  const [ca, cb] = better(m.noletter.costUsd, m.plain.costUsd, false);
+  const missed = nl.missed.length + pl.missed.length;
+  const wrong = nl.falseRows.length + pl.falseRows.length;
   return (
-    <section aria-labelledby="first-test" className="flex min-w-0 flex-col gap-8">
-      <div className="flex flex-col gap-1.5">
-        <h2 id="first-test" className="font-serif text-2xl font-medium">First test, earlier</h2>
-        <p className="max-w-prose text-base">
-          {headline(m.noletter, m.plain, p.p)} The test used {claims.length} held-out claims.
-        </p>
-      </div>
-      <div className="flex flex-col gap-3">
-        <h3 className="text-lg font-semibold">Measures</h3>
-        <Compare rows={rows} first="Measure" />
-        <p className="max-w-prose text-sm text-muted-foreground">
-          Paired by item: {p.both} found by both, {p.onlyNoletter} only by Lacuna, {p.onlyPlain} only by the plain prompt, {p.neither} by neither. Exact McNemar p value: {pValue(p.p)}. With so few differing items, this test cannot tell the two apart.
-        </p>
-      </div>
-      <div className="flex flex-col gap-3">
-        <h3 className="text-lg font-semibold">Held-out claims</h3>
-        <Compare rows={claimRows} first="Claim" />
-      </div>
-        <div className="flex flex-col gap-4">
-          <h3 className="text-lg font-semibold">Missed items and false rows</h3>
-          <Rows title="Lacuna, missed" rows={nl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="Lacuna missed none." />
-          <Rows title="Lacuna, false rows" rows={nl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}, which has a different answer in the key` : "matches no item in the key" }))} empty="Lacuna listed no false rows." />
-          <Rows title="Plain prompt, missed" rows={pl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="The plain prompt missed none." />
-          <Rows title="Plain prompt, false rows" rows={pl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}` : "matches no item in the key" }))} empty="The plain prompt listed no false rows." />
-        </div>
-
-        <div className="flex flex-col gap-2">
-          <h3 className="text-lg font-semibold">How the test was done and its limits</h3>
-          <ul className="flex list-disc flex-col gap-1.5 pl-5 text-sm">
+    <section aria-label="First test" className="flex min-w-0 flex-col gap-6">
+      <Headline title={`First test on ${claims.length} held-out claims`} verdict={headline(m.noletter, m.plain, p.p)}>
+        <Stat label={`Refusals found, of ${m.noletter.n}`} a={{ text: String(m.noletter.found), win: fa }} b={{ text: String(m.plain.found), win: fb }} />
+        <StatOne label="McNemar test" value={`p = ${pValue(p.p)}`} note={`${chanceWords(p.p)} With so few differing items, this test cannot tell the two apart.`} />
+        <Stat label="False rows" a={{ text: String(m.noletter.falseRowCount), win: xa }} b={{ text: String(m.plain.falseRowCount), win: xb }} />
+        <Stat label="Cost" a={{ text: money(m.noletter.costUsd), win: ca }} b={{ text: money(m.plain.costUsd), win: cb }} note={`${m.noletter.seconds} and ${m.plain.seconds} seconds`} />
+      </Headline>
+      <Accordion multiple>
+        <AccordionItem value="claims">
+          <AccordionTrigger summary={`${claims.length} claims. Paired by item: ${p.both} found by both, ${p.onlyNoletter} only by Lacuna, ${p.onlyPlain} only by the plain prompt, ${p.neither} by neither.`}>By claim</AccordionTrigger>
+          <AccordionContent>
+            <Compare rows={claimRows} first="Claim" wrap />
+          </AccordionContent>
+        </AccordionItem>
+        <AccordionItem value="measures">
+          <AccordionTrigger summary="All nine measures, side by side.">All measures</AccordionTrigger>
+          <AccordionContent>
+            <Compare rows={measures} first="Measure" wrap />
+          </AccordionContent>
+        </AccordionItem>
+        <AccordionItem value="missed">
+          <AccordionTrigger summary={`${missed} missed items and ${wrong} false rows, with the quotes.`}>Missed items and false rows</AccordionTrigger>
+          <AccordionContent>
+            <div className="flex flex-col gap-4 p-4 pt-1">
+              <Rows title="Lacuna, missed" rows={nl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="Lacuna missed none." />
+              <Rows title="Lacuna, false rows" rows={nl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}, which has a different answer in the key` : "matches no item in the key" }))} empty="Lacuna listed no false rows." />
+              <Rows title="Plain prompt, missed" rows={pl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="The plain prompt missed none." />
+              <Rows title="Plain prompt, false rows" rows={pl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}` : "matches no item in the key" }))} empty="The plain prompt listed no false rows." />
+            </div>
+          </AccordionContent>
+        </AccordionItem>
+        <AccordionItem value="how">
+          <AccordionTrigger summary="Same model and files for both. One pass, so the ranges are wide.">How the test was done and its limits</AccordionTrigger>
+          <AccordionContent>
+            <ul className="m-0 flex list-disc flex-col gap-1.5 px-4 pt-1 pb-4 pl-9 text-sm">
             <li>Both methods used the same model, {summary.model}, through the claude command, on the same masked files.</li>
             <li>The plain prompt reads the whole file in one call. It was told what an unwritten refusal is and was not given the answer key.</li>
             <li>A refusal counts as found when its item shares an entry id with the key, or has the same name or an alias. One row takes one key item.</li>
@@ -108,7 +129,9 @@ export function FirstTest() {
             <li>Costs use the engine price per token. The plain prompt is one call per claim, so it is cheaper and faster.</li>
             <li>Nothing here says how the tool does on a real insurer file.</li>
           </ul>
-        </div>
+          </AccordionContent>
+        </AccordionItem>
+      </Accordion>
     </section>
   );
 }

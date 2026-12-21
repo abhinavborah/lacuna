@@ -17,3 +17,10 @@ export function headline(nl: Side, plain: Side, p: number): string {
           : "This test shows no real difference between them: chance could explain the gap.";
   return `${a} ${verdict}`;
 }
+
+/** The p value in plain words. */
+export const chanceWords = (p: number) =>
+  p < 0.01 ? "Chance alone gives a gap this large in fewer than 1 of 100 samples." : `Chance alone gives a gap this large in about ${Math.round(p * 100)} of 100 samples.`;
+
+/** Which side is better. A tie marks neither. Weight shows it, never colour. */
+export const better = (a: number, b: number, higherIsBetter = true): [boolean, boolean] => (a === b ? [false, false] : higherIsBetter === a > b ? [true, false] : [false, true]);

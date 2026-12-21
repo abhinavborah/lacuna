@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { pValue } from "@/features/tests/format";
-import { Compare, type CompareRow } from "./compare";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { better, chanceWords, pValue } from "@/features/tests/format";
 import { sum, type LetterTest } from "./letter-tests";
+import { Compare, Headline, LINK, METHODS, money, Stat, StatOne, type Row } from "./parts";
 
 const KIND: Record<string, string> = {
   implied: "Implied (a no in other words)",
@@ -11,79 +12,124 @@ const KIND: Record<string, string> = {
   turned: "Approved first, refused later",
   two_names: "One item under two names",
 };
-const money = (n: number) => `$${n.toFixed(2)}`;
 const kindLabel = (k: string) => KIND[k] ?? k.replace(/_/g, " ");
 
 /** The one sentence a reader needs first. It says plainly who gave more ready letters. */
 export function letterHeadline({ data: d }: LetterTest) {
   const l = sum(d.lacuna.ready);
   const p = sum(d.plain.ready);
-  const n = d.lacuna.itemRuns;
-  const claims = Object.keys(d.paired.readyByClaim.lacuna).length;
-  const a = `Of ${n} item runs, one plain prompt gave ${p} letters ready to approve. Lacuna gave ${l}.`;
-  if (l === p) return `${a} The two are level.`;
-  const better = p > l ? "plain prompt" : "Lacuna";
-  return d.paired.p < 0.05
-    ? `${a} The ${better} did better, and the gap is larger than chance usually gives (sign flip test over ${claims} claims, p = ${pValue(d.paired.p)}).`
-    : `${a} The gap could be chance (sign flip test over ${claims} claims, p = ${pValue(d.paired.p)}).`;
+  const a = `${l === p ? "The two gave the same number of ready letters" : `The ${p > l ? "plain prompt" : "Lacuna"} gave more ready letters`}: Lacuna ${l}, plain prompt ${p}, of ${d.lacuna.itemRuns} item runs.`;
+  if (l === p) return a;
+  return `${a} ${d.paired.p < 0.05 ? "The gap is unlikely to be chance." : "The gap could be chance."}`;
 }
 
-export function LetterTestSection({ test, headingId }: { test: LetterTest; headingId: string }) {
+/** A bar per method for each kind, with its number at the end. Same scale for all bars. */
+function KindBars({ kinds }: { kinds: [string, { lacuna: { found: number; ready: number }; plain: { found: number; ready: number }; of: number }][] }) {
+  return (
+    <ul className="m-0 flex list-none flex-col gap-4 p-4">
+      {kinds.map(([k, v]) => (
+        <li key={k} className="flex flex-col gap-1.5">
+          <span className="text-sm">{kindLabel(k)}</span>
+          {([[METHODS[0], v.lacuna, "bg-foreground"], [METHODS[1], v.plain, "bg-muted-foreground/45"]] as const).map(([name, s, fill]) => (
+            <div key={name} className="grid grid-cols-[5.5rem_minmax(0,1fr)_auto] items-center gap-3 text-xs">
+              <span className="text-muted-foreground">{name}</span>
+              <span className="h-2 rounded-full bg-muted" role="img" aria-label={`${name}: ${s.ready} of ${v.of} letters ready`}>
+                <span className={`block h-full rounded-full ${fill}`} style={{ width: `${(s.ready / v.of) * 100}%` }} />
+              </span>
+              <span className="w-24 text-right text-sm tabular-nums">
+                {s.ready} of {v.of}
+              </span>
+            </div>
+          ))}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+export function LetterTestSection({ test }: { test: LetterTest }) {
   const { lacuna: a, plain: b, paired } = test.data;
   const n = a.itemRuns;
   const runs = n / a.items;
-  const both = (f: (s: typeof a) => string): [string, string] => [f(a), f(b)];
-  const rows: [string, [string, string]][] = [
-    ["Letters ready to approve", both((s) => `${sum(s.ready)} of ${n}`)],
-    ["Ready, in each of the three runs", both((s) => s.ready.join(", "))],
-    ["Items ready in all runs", both((s) => `${s.readyInEveryRun} of ${s.items}`)],
-    ["Items with the same result in all runs", both((s) => `${s.sameResult} of ${s.items}`)],
-    ["Refusals found", both((s) => `${s.checks.found} of ${n}`)],
-    ["False rows", both((s) => String(s.falseRows))],
-    ["Letters with a reason the file does not hold", both((s) => String(s.invented))],
-    ["Cost of all runs", both((s) => money(s.costUsd))],
-    ["Time of all runs", both((s) => `${s.minutes} min`)],
-  ];
-  const measures: CompareRow[] = rows.map(([k, [x, y]]) => ({ key: k, label: k, a: x, b: y }));
-  const kinds = Object.keys(a.kinds ?? {});
-  const byKind: CompareRow[] = kinds.map((k) => {
-    const f = (s: typeof a) => `${s.kinds![k].ready} ready, ${s.kinds![k].found} found, of ${s.kinds![k].of}`;
-    return { key: k, label: kindLabel(k), a: f(a), b: f(b) };
-  });
   const ids = Object.keys(paired.readyByClaim.lacuna);
-  const perClaim: CompareRow[] = ids.map((id) => ({
-    key: id,
-    label: (
-      <Link className="font-medium text-link underline-offset-2 hover:underline focus-visible:rounded focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none" href={`/claims/${id}`}>
-        {id}
-      </Link>
-    ),
-    a: `${paired.readyByClaim.lacuna[id]} of ${n / ids.length}`,
-    b: `${paired.readyByClaim.plain[id]} of ${n / ids.length}`,
-  }));
+  const perClaimN = n / ids.length;
+  const la = sum(a.ready);
+  const lb = sum(b.ready);
+
+  const num = (label: string, x: number, y: number, fmt: (v: number) => string, higher = true): Row => {
+    const [wa, wb] = better(x, y, higher);
+    return { key: label, label, a: fmt(x), b: fmt(y), winA: wa, winB: wb };
+  };
+  const of = (v: number) => `${v} of ${n}`;
+  const measures: Row[] = [
+    num("Letters ready to approve", la, lb, of),
+    { key: "runs", label: "Ready, in each of the three runs", a: a.ready.join(", "), b: b.ready.join(", ") },
+    num("Items ready in all runs", a.readyInEveryRun, b.readyInEveryRun, (v) => `${v} of ${a.items}`),
+    num("Items with the same result in all runs", a.sameResult, b.sameResult, (v) => `${v} of ${a.items}`),
+    num("Refusals found", a.checks.found, b.checks.found, of),
+    num("False rows", a.falseRows, b.falseRows, String, false),
+    num("Letters with a reason the file does not hold", a.invented, b.invented, String, false),
+    num("Cost of all runs", a.costUsd, b.costUsd, money, false),
+    num("Time of all runs", a.minutes, b.minutes, (v) => `${v} min`, false),
+  ];
+
+  const kinds = Object.entries(a.kinds ?? {}).map(([k, s]) => [k, { lacuna: s, plain: b.kinds![k], of: s.of }] as const);
+  const gap = [...kinds].sort((x, y) => Math.abs(y[1].lacuna.ready - y[1].plain.ready) - Math.abs(x[1].lacuna.ready - x[1].plain.ready))[0];
+  const kindSummary = gap && `Biggest gap: ${kindLabel(gap[0]).toLowerCase()}. Lacuna ${gap[1].lacuna.ready}, plain prompt ${gap[1].plain.ready}, of ${gap[1].of}.`;
+
+  const perClaim: Row[] = ids.map((id) => {
+    const x = paired.readyByClaim.lacuna[id];
+    const y = paired.readyByClaim.plain[id];
+    const [wa, wb] = better(x, y);
+    return { key: id, label: <Link className={LINK} href={`/claims/${id}`}>{id}</Link>, a: `${x} of ${perClaimN}`, b: `${y} of ${perClaimN}`, winA: wa, winB: wb };
+  });
+  const behind = ids.filter((id) => paired.readyByClaim.plain[id] > paired.readyByClaim.lacuna[id]).length;
+  const ahead = ids.filter((id) => paired.readyByClaim.plain[id] < paired.readyByClaim.lacuna[id]).length;
+
+  const [wl, wp] = better(la, lb);
+  const [fl, fp] = better(a.checks.found, b.checks.found);
+  const [cl, cp] = better(a.costUsd, b.costUsd, false);
   return (
-    <section aria-labelledby={headingId} className="flex min-w-0 flex-col gap-6">
-      <div className="flex flex-col gap-1.5">
-        <h2 id={headingId} className="font-serif text-2xl font-medium">{test.title}</h2>
-        <p className="max-w-prose text-base">{letterHeadline(test)}</p>
-      </div>
-      <div className="flex flex-col gap-3">
-        <h3 className="text-lg font-semibold">Measures</h3>
-        <Compare rows={measures} first="Measure" />
-        <p className="max-w-prose text-sm text-muted-foreground">
-          Each method read {ids.length} claims, {a.items} items that need a letter, {runs} times. A letter is ready when it passes all nine checks. The judge is a model, not a person.
-        </p>
-      </div>
-      {byKind.length > 0 && (
-        <div className="flex flex-col gap-3">
-          <h3 className="text-lg font-semibold">By kind of refusal</h3>
-          <Compare rows={byKind} first="Kind" />
-        </div>
-      )}
-      <div className="flex flex-col gap-3">
-        <h3 className="text-lg font-semibold">By claim</h3>
-        <Compare rows={perClaim} first="Claim, ready letters" />
-      </div>
+    <section aria-label={test.title} className="flex min-w-0 flex-col gap-6">
+      <Headline title={test.title} verdict={letterHeadline(test)}>
+        <Stat label={`Letters ready, of ${n}`} a={{ text: String(la), win: wl }} b={{ text: String(lb), win: wp }} />
+        <StatOne label="Sign flip test" value={`p = ${pValue(paired.p)}`} note={chanceWords(paired.p)} />
+        <Stat label={`Refusals found, of ${n}`} a={{ text: String(a.checks.found), win: fl }} b={{ text: String(b.checks.found), win: fp }} />
+        <Stat label="Cost of all runs" a={{ text: money(a.costUsd), win: cl }} b={{ text: money(b.costUsd), win: cp }} note={`${a.minutes} and ${b.minutes} minutes`} />
+      </Headline>
+      <Accordion multiple>
+        {kinds.length > 0 && (
+          <AccordionItem value="kind">
+            <AccordionTrigger summary={kindSummary}>By kind of refusal</AccordionTrigger>
+            <AccordionContent>
+              <KindBars kinds={kinds.map(([k, v]) => [k, v])} />
+            </AccordionContent>
+          </AccordionItem>
+        )}
+        <AccordionItem value="claim">
+          <AccordionTrigger summary={`${ids.length} claims. The plain prompt is ahead on ${behind}, Lacuna on ${ahead}.`}>By claim</AccordionTrigger>
+          <AccordionContent>
+            <Compare rows={perClaim} first="Claim, ready letters" />
+          </AccordionContent>
+        </AccordionItem>
+        <AccordionItem value="measures">
+          <AccordionTrigger summary="All nine measures, side by side.">All measures</AccordionTrigger>
+          <AccordionContent>
+            <Compare rows={measures} first="Measure" />
+          </AccordionContent>
+        </AccordionItem>
+        <AccordionItem value="how">
+          <AccordionTrigger summary="What was read, what counts as ready, and the judge.">How the test was done and its limits</AccordionTrigger>
+          <AccordionContent>
+            <ul className="m-0 flex list-disc flex-col gap-1.5 px-4 pt-1 pb-4 pl-9 text-sm">
+              <li>Each method read {ids.length} claims, {a.items} items that need a letter, {runs} times.</li>
+              <li>A letter is ready when it passes all nine checks.</li>
+              <li>The judge is a model, not a person.</li>
+              <li>The claims are synthetic.</li>
+            </ul>
+          </AccordionContent>
+        </AccordionItem>
+      </Accordion>
     </section>
   );
 }
