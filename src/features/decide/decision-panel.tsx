@@ -8,13 +8,15 @@ import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Spinner } from "@/components/ui/spinner";
 import { Textarea } from "@/components/ui/textarea";
-import { FLAG_LABEL, ACTION_LABEL, formatDate, formatMoney, NOTE_REQUIRED, type Action, type ClaimFile, type Decision, type Item } from "@/contract";
+import { approvedHere, FLAG_LABEL, ACTION_LABEL, formatDate, formatMoney, NOTE_REQUIRED, type Action, type ClaimFile, type Decision, type Item } from "@/contract";
 import { api } from "@/lib/api";
-import { LetterEditor } from "./letter-editor";
+import { LetterEditor, type Seen } from "./letter-editor";
 
 /** Contract between the claim packet (renders it) and the decide packet (writes it). */
 export type DecisionPanelProps = {
   claim: ClaimFile;
+  /** The run on the screen. */
+  runId: string;
   /** Items with decisions applied. */
   items: Item[];
   /** Oldest first. */
@@ -37,16 +39,17 @@ const EFFECT: Partial<Record<Action, string>> = {
   not_now: "The item stays where it is.",
 };
 
-export function DecisionPanel({ claim, items, decisions, selectedItemId, onOpenEntry }: DecisionPanelProps) {
+export function DecisionPanel({ claim, runId, items, decisions, selectedItemId, onOpenEntry }: DecisionPanelProps) {
   const [writing, setWriting] = useState(false);
   const item = items.find((i) => i.id === selectedItemId) ?? null;
+  const seen: Seen = { runId, lastDecisionId: decisions.at(-1)?.id ?? null };
   // The letter covers every item that needs one, and the selected item.
   const forLetter = items.filter((i) => i.tray === "needs_letter" || i.id === item?.id);
 
   if (writing)
     return (
       <div className="p-4">
-        <LetterEditor key={forLetter.map((i) => i.id).join()} claim={claim} items={forLetter} onClose={() => setWriting(false)} onOpenEntry={onOpenEntry} />
+        <LetterEditor key={forLetter.map((i) => i.id).join()} claim={claim} items={forLetter} seen={seen} onClose={() => setWriting(false)} onOpenEntry={onOpenEntry} />
       </div>
     );
   if (!item)
@@ -56,10 +59,10 @@ export function DecisionPanel({ claim, items, decisions, selectedItemId, onOpenE
         <p className="mt-1">Select a row in the list to see what happened and to decide.</p>
       </div>
     );
-  return <ItemView key={item.id} claim={claim} item={item} decisions={decisions} onOpenEntry={onOpenEntry} onWrite={() => setWriting(true)} />;
+  return <ItemView key={item.id} claim={claim} seen={seen} item={item} decisions={decisions} onOpenEntry={onOpenEntry} onWrite={() => setWriting(true)} />;
 }
 
-function ItemView({ claim, item, decisions, onOpenEntry, onWrite }: { claim: ClaimFile; item: Item; decisions: Decision[]; onOpenEntry: (id: string) => void; onWrite: () => void }) {
+function ItemView({ claim, seen, item, decisions, onOpenEntry, onWrite }: { claim: ClaimFile; seen: Seen; item: Item; decisions: Decision[]; onOpenEntry: (id: string) => void; onWrite: () => void }) {
   const letters = claim.entries.filter((e) => e.kind === "letter");
   const past = decisions.filter((d) => d.itemIds.includes(item.id)).reverse();
   return (
@@ -111,7 +114,7 @@ function ItemView({ claim, item, decisions, onOpenEntry, onWrite }: { claim: Cla
           </ul>
         ) : (
           <p className="mt-1 text-sm text-muted-foreground">
-            No letter found for this item.
+            {approvedHere(item) ? "A letter was approved here. This prototype did not send it." : "No letter found for this item."}
             {letters.length > 0 && " Letters checked: "}
             {letters.map((e, i) => (
               <span key={e.id}>
@@ -125,7 +128,7 @@ function ItemView({ claim, item, decisions, onOpenEntry, onWrite }: { claim: Cla
         )}
       </section>
 
-      <Actions item={item} claim={claim} onWrite={onWrite} />
+      <Actions item={item} claim={claim} seen={seen} onWrite={onWrite} />
 
       <section aria-labelledby={`${item.id}-past`}>
         <h3 id={`${item.id}-past`} className="text-sm font-medium">
@@ -155,7 +158,7 @@ const Fact = ({ label, value }: { label: string; value: string }) => (
   </div>
 );
 
-function Actions({ item, claim, onWrite }: { item: Item; claim: ClaimFile; onWrite: () => void }) {
+function Actions({ item, claim, seen, onWrite }: { item: Item; claim: ClaimFile; seen: Seen; onWrite: () => void }) {
   const router = useRouter();
   const uid = useId();
   const [pending, setPending] = useState<Action | null>(null);
@@ -173,7 +176,7 @@ function Actions({ item, claim, onWrite }: { item: Item; claim: ClaimFile; onWri
     setBusy(true);
     setError(null);
     try {
-      await api("/api/decisions", { claimId: claim.id, itemIds: [item.id], action, note: text });
+      await api("/api/decisions", { claimId: claim.id, itemIds: [item.id], ...seen, action, note: text });
       toast.success(`${ACTION_LABEL[action]}: ${item.name}`);
       router.refresh();
       close();
@@ -186,9 +189,11 @@ function Actions({ item, claim, onWrite }: { item: Item; claim: ClaimFile; onWri
 
   return (
     <section aria-label="Decide" className="flex flex-col gap-3">
-      <Button size="lg" onClick={onWrite}>
-        Write the letter
-      </Button>
+      {item.tray !== "letter_sent" && (
+        <Button size="lg" onClick={onWrite}>
+          Write the letter
+        </Button>
+      )}
       <div className="flex flex-wrap gap-2">
         {OTHER.map((a) => (
           <Button key={a} variant="outline" size="sm" onClick={() => (a === "not_now" ? submit(a, "") : setPending(a))}>

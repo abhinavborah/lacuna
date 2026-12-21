@@ -1,11 +1,12 @@
 import { expect, it } from "vitest";
+import { answersIn } from "@/contract";
 import { exampleClaim } from "@/data/example";
 import { addClaim, addDecision, getClaim, listClaims, listDecisions, resetDemo } from "./queries";
 
 it("stores a decision, moves the item and resets", async () => {
   const before = await getClaim("C-0412");
   expect(before?.items.find((i) => i.id === "meals")?.tray).toBe("needs_letter");
-  const d = await addDecision({ claimId: "C-0412", itemIds: ["meals"], action: "pay_instead", note: "" });
+  const d = await addDecision({ claimId: "C-0412", itemIds: ["meals"], runId: "r", lastDecisionId: null, action: "pay_instead", note: "" }, [{ itemId: "meals", name: "Meals", answers: answersIn(before!.items.find((i) => i.id === "meals")!) }]);
   expect((await getClaim("C-0412"))?.items.find((i) => i.id === "meals")?.tray).toBe("closed");
   expect((await listDecisions())[0].id).toBe(d.id);
 

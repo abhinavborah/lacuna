@@ -8,7 +8,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Label } from "@/components/ui/label";
 import { Spinner } from "@/components/ui/spinner";
 import { Textarea } from "@/components/ui/textarea";
-import { ACTION_LABEL, checkDraft, DraftSchema, renderLetter, type ClaimFile, type Draft, type DraftSection, type Item } from "@/contract";
+import { ACTION_LABEL, checkDraft, DraftSchema, openingLine, renderLetter, type ClaimFile, type Draft, type DraftSection, type Item } from "@/contract";
 import { api } from "@/lib/api";
 
 const SELECT = "h-8 w-full rounded-lg border border-input bg-transparent px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50";
@@ -16,6 +16,7 @@ const SELECT = "h-8 w-full rounded-lg border border-input bg-transparent px-2.5 
 const emptySection = (i: Item): DraftSection => ({
   itemId: i.id,
   itemName: i.name,
+  opening: openingLine(i),
   reason: i.reason?.text ?? "",
   reasonSource: i.reason?.entryId ?? null,
   provisionId: null,
@@ -37,7 +38,9 @@ async function loadDraft(claim: ClaimFile, items: Item[]): Promise<{ draft: Draf
   }
 }
 
-export function LetterEditor({ claim, items, onClose, onOpenEntry }: { claim: ClaimFile; items: Item[]; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
+export type Seen = { runId: string; lastDecisionId: string | null };
+
+export function LetterEditor({ claim, items, seen, onClose, onOpenEntry }: { claim: ClaimFile; items: Item[]; seen: Seen; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
   const [loaded, setLoaded] = useState<{ draft: Draft; note: string | null } | null>(null);
   useEffect(() => {
     let live = true;
@@ -53,10 +56,10 @@ export function LetterEditor({ claim, items, onClose, onOpenEntry }: { claim: Cl
         <Spinner /> Loading the draft
       </p>
     );
-  return <Form claim={claim} initial={loaded.draft} note={loaded.note} onClose={onClose} onOpenEntry={onOpenEntry} />;
+  return <Form claim={claim} seen={seen} initial={loaded.draft} note={loaded.note} onClose={onClose} onOpenEntry={onOpenEntry} />;
 }
 
-function Form({ claim, initial, note, onClose, onOpenEntry }: { claim: ClaimFile; initial: Draft; note: string | null; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
+function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: ClaimFile; seen: Seen; initial: Draft; note: string | null; onClose: () => void; onOpenEntry: (entryId: string) => void }) {
   const router = useRouter();
   const uid = useId();
   const [sections, setSections] = useState(initial.sections);
@@ -107,7 +110,7 @@ function Form({ claim, initial, note, onClose, onOpenEntry }: { claim: ClaimFile
     setBusy(true);
     setError(null);
     try {
-      await api("/api/decisions", { claimId: claim.id, itemIds: draft.sections.map((s) => s.itemId), action: "approve_letter", note: "", draft });
+      await api("/api/decisions", { claimId: claim.id, itemIds: draft.sections.map((s) => s.itemId), ...seen, action: "approve_letter", note: "", draft });
       toast.success("Letter approved and recorded. Nothing was sent.");
       router.refresh();
       onClose();

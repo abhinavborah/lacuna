@@ -2,15 +2,15 @@ import { describe, expect, it } from "vitest";
 import { seedClaims } from "@/data";
 import { savedRuns } from "@/runs";
 import { exampleRun } from "@/runs/example";
-import { applyDecisions, checkDraft, keepIds, ClaimFileSchema, DecisionInputSchema, RunResultSchema, type Decision, type Draft } from ".";
+import { answersIn, applyDecisions, checkDraft, openingLine, renderLetter, keepIds, ClaimFileSchema, DecisionInputSchema, RunResultSchema, type Decision, type Draft } from ".";
 
 const claim = seedClaims.find((c) => c.id === "C-0412")!;
 const draft: Draft = {
   claimId: claim.id,
   reviewNotice: "You may ask the Department of Insurance to review this.",
-  sections: [{ itemId: "meals", itemName: "Meals", reason: "Meals with family are a normal cost.", reasonSource: "E12", provisionId: "cov-d", provisionQuote: "any necessary increase in living expenses", provisionFits: true }],
+  sections: [{ itemId: "meals", itemName: "Meals", opening: "We are not paying for this item: Meals.", reason: "Meals with family are a normal cost.", reasonSource: "E12", provisionId: "cov-d", provisionQuote: "any necessary increase in living expenses", provisionFits: true }],
 };
-const decide = (action: Decision["action"], at: string): Decision => ({ id: at, claimId: claim.id, itemIds: ["meals"], action, note: "x", createdAt: at });
+const decide = (action: Decision["action"], at: string, answers = answersIn(exampleRun.items.find((i) => i.id === "meals")!)): Decision => ({ id: at, claimId: claim.id, itemIds: ["meals"], action, note: "x", createdAt: at, seen: [{ itemId: "meals", name: "Meals", answers }] });
 
 describe("shipped data", () => {
   it.each(seedClaims)("claim $id fits the schema", (c) => void ClaimFileSchema.parse(c));
@@ -34,6 +34,17 @@ describe("checkDraft", () => {
   it("blocks an empty letter", () => expect(checkDraft({ ...draft, sections: [] }, claim)[0].code).toBe("no_items"));
 });
 
+describe("letter text", () => {
+  const item = (id: string) => exampleRun.items.find((i) => i.id === id)!;
+  it("says what the file shows", () => {
+    expect(openingLine(item("cleaning"))).toBe("We paid $1,700 of the $2,300 asked for this item: Cleaning. We are not paying the other $600.");
+    expect(openingLine(item("housing-payments"))).toBe("We stopped paying for this item on 8 Mar 2027: Housing payments.");
+    expect(openingLine(item("meals"))).toBe("We are not paying for this item: Meals.");
+  });
+  it("writes full sentences", () => expect(renderLetter({ ...draft, sections: [{ ...draft.sections[0], reason: "meals are normal cost" }] }, claim)).toContain("Meals. Meals are normal cost. Section"));
+  it("blocks a notice with an empty field", () => expect(checkDraft({ ...draft, reviewNotice: "Ask the state: [address]." }, claim).map((p) => p.code)).toEqual(["notice_not_filled"]));
+});
+
 describe("decisions", () => {
   const items = exampleRun.items;
   const tray = (ds: Decision[]) => applyDecisions(items, ds).find((i) => i.id === "meals")!.tray;
@@ -41,8 +52,10 @@ describe("decisions", () => {
     expect(tray([decide("pay_instead", "2027-03-16T02:00:00Z"), decide("send_to_counsel", "2027-03-16T01:00:00Z")])).toBe("closed");
   });
   it("keeps the tray on not now", () => expect(tray([decide("not_now", "2027-03-16T01:00:00Z")])).toBe("needs_letter"));
+  it("does not hide a refusal that the person did not see", () => expect(tray([decide("pay_instead", "2027-03-16T01:00:00Z", [])])).toBe("needs_letter"));
+  it("keeps the row on correct claim", () => expect(tray([decide("correct_claim", "2027-03-16T01:00:00Z")])).toBe("needs_letter"));
   it("needs a note to reject", () => {
-    expect(DecisionInputSchema.safeParse({ claimId: "C-0412", itemIds: ["meals"], action: "reject_row", note: " " }).success).toBe(false);
+    expect(DecisionInputSchema.safeParse({ claimId: "C-0412", itemIds: ["meals"], runId: "r", lastDecisionId: null, action: "reject_row", note: " " }).success).toBe(false);
   });
 });
 

@@ -1,5 +1,5 @@
 import { index, jsonb, pgTable, text, timestamp } from "drizzle-orm/pg-core";
-import type { Action, ClaimFile, Draft, RunResult } from "@/contract";
+import type { Action, ClaimFile, Draft, RunResult, SeenItem } from "@/contract";
 
 export const claims = pgTable("claims", {
   id: text().primaryKey(),
@@ -29,6 +29,8 @@ export const decisions = pgTable(
     action: text().$type<Action>().notNull(),
     note: text().notNull(),
     draft: jsonb().$type<Draft>(),
+    /** The items as the person saw them. */
+    seen: jsonb().$type<SeenItem[]>().notNull().default([]),
     createdAt: timestamp({ withTimezone: true, mode: "string" }).notNull(),
   },
   (t) => [index().on(t.claimId, t.createdAt)],

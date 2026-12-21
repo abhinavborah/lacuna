@@ -9,8 +9,9 @@ const items = exampleRun.items.filter((i) => ["meals", "cleaning"].includes(i.id
 const fakeModel = (picks: unknown): ModelClient => ({ mode: "cli", model: "fake", generate: async (_p, schema) => ({ value: schema.parse({ picks }), inputTokens: 1, outputTokens: 1 }) });
 
 describe("review notice", () => {
-  it("names California and shows placeholders", () => {
-    expect(reviewNotice("CA")).toBe("If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: [address] [telephone].");
+  it("gives the California contact, and an empty field for other states", () => {
+    expect(reviewNotice("CA")).toBe("If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.");
+    expect(reviewNotice("OH")).toContain("[address] [telephone]");
   });
   it("uses the name of another state", () => {
     expect(reviewNotice("tx")).toContain("Texas Department of Insurance");

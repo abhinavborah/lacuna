@@ -1,6 +1,7 @@
 import "server-only";
 import path from "node:path";
 import { mkdirSync } from "node:fs";
+import { sql } from "drizzle-orm";
 import type { PgDatabase, PgQueryResultHKT } from "drizzle-orm/pg-core";
 import { seedClaims } from "@/data";
 import { savedRuns } from "@/runs";
@@ -29,9 +30,9 @@ async function connect(): Promise<Db> {
 
 export async function seed(db: Db) {
   if (seedClaims.length)
-    await db.insert(schema.claims).values(seedClaims.map((file) => ({ id: file.id, source: "seed" as const, file }))).onConflictDoNothing();
+    await db.insert(schema.claims).values(seedClaims.map((file) => ({ id: file.id, source: "seed" as const, file }))).onConflictDoUpdate({ target: schema.claims.id, set: { file: sql`excluded.file` } });
   if (savedRuns.length)
-    await db.insert(schema.runs).values(savedRuns.map((result) => ({ id: result.id, claimId: result.claimId, result, finishedAt: result.finishedAt }))).onConflictDoNothing();
+    await db.insert(schema.runs).values(savedRuns.map((result) => ({ id: result.id, claimId: result.claimId, result, finishedAt: result.finishedAt }))).onConflictDoUpdate({ target: schema.runs.id, set: { result: sql`excluded.result` } });
 }
 
 const store = globalThis as unknown as { __noletterDb?: Promise<Db> };

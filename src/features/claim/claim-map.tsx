@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { TRAY_LABEL, formatMoney, type Item } from "@/contract";
+import { useEffect, useRef, useState } from "react";
+import { TRAY_LABEL, approvedHere, formatMoney, type Item } from "@/contract";
 import { formatDate } from "@/contract/labels";
 import { TrayBadge } from "@/components/tray-badge";
 import { cn } from "@/lib/utils";
@@ -66,13 +66,18 @@ function Folded({ label, count, forceOpen, children }: { label: string; count: n
 }
 
 function Row({ item, selected, quiet, onSelect, onOpenEntry }: { item: Item; selected: boolean; quiet?: boolean } & Pick<Props, "onSelect" | "onOpenEntry">) {
+  const row = useRef<HTMLElement>(null);
+  // The map is a short scroll box while an item is open, so the open row must come into view.
+  useEffect(() => {
+    if (selected) row.current?.scrollIntoView({ block: "nearest" });
+  }, [selected]);
   const requests = requestsOf(item);
   const answers = answersOf(item);
   const letters = lettersOf(item);
   const gap = hasLetterGap(item);
   const facts = [item.amountOpen !== null && `${formatMoney(item.amountOpen)} open`, item.days !== null && `${item.days} days`, item.repeatCount > 1 && `asked ${item.repeatCount} times`].filter(Boolean);
   return (
-    <article className={cn("rounded-xl border px-4 py-2.5", quiet ? "bg-background" : "bg-card", selected && "border-primary ring-1 ring-primary")}>
+    <article ref={row} className={cn("rounded-xl border px-4 py-2.5", quiet ? "bg-background" : "bg-card", selected && "border-primary ring-1 ring-primary")}>
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
         <button type="button" aria-pressed={selected} onClick={() => onSelect(item.id)} className="rounded-md text-left font-heading text-base font-semibold outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">
           {item.name}
@@ -82,7 +87,7 @@ function Row({ item, selected, quiet, onSelect, onOpenEntry }: { item: Item; sel
           <span key={f} className="rounded-full border px-2 py-0.5 text-xs text-muted-foreground">{FLAG_LABEL[f]}</span>
         ))}
       </div>
-      <p className="mt-0.5 text-sm text-muted-foreground tabular-nums">{[item.whatHappened, ...facts].join(". ")}</p>
+      <p className="mt-0.5 text-sm text-muted-foreground tabular-nums">{[item.whatHappened, facts.join(", ")].filter(Boolean).join(". ")}</p>
       <div className="mt-2 grid grid-cols-1 gap-3 md:grid-cols-[1fr_2.5rem_1fr_2.5rem_1fr] md:items-center md:gap-0">
         <Cell title="Request" empty="No request found">
           {requests.map((e, n) => (
@@ -96,7 +101,7 @@ function Row({ item, selected, quiet, onSelect, onOpenEntry }: { item: Item; sel
           ))}
         </Cell>
         <Line solid={answers.length > 0 && letters.length > 0} gap={gap} />
-        <Cell title="Letter" empty={gap ? undefined : "None"}>
+        <Cell title="Letter" empty={gap ? undefined : approvedHere(item) ? "Approved here, not sent" : "None"}>
           {letters.map((l) => (
             <Node key={`${l.letterId}-${l.entryId}`} label={`Letter ${l.letterId}`} note={l.namesReason ? undefined : "Letter gives no reason"} entryId={l.entryId} onClick={() => onOpenEntry(item.id, l.entryId, l.quote)} />
           ))}

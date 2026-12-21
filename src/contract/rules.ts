@@ -1,26 +1,53 @@
+import { formatDate, formatMoney } from "./labels";
 import type { Action, ClaimFile, Decision, Draft, Item, Tray } from "./types";
 
 const TRAY_AFTER: Record<Action, Tray | null> = {
   approve_letter: "letter_sent",
   pay_instead: "closed",
-  correct_claim: "closed",
+  // The row stays until the file itself shows that it was corrected.
+  correct_claim: null,
   reject_row: "rejected",
   send_to_counsel: "counsel",
   send_to_fraud: "fraud",
   not_now: null,
 };
 
-/** The run gives the first tray. The latest decision on an item moves it. */
+/** Every "no" in an item: refusals, stops and part payments, by entry. */
+export const answersIn = (item: Item) => item.events.filter((e) => e.kind === "refusal" || e.kind === "stop" || e.kind === "part_payment").map((e) => `${e.entryId} ${e.kind}`);
+
+/** The run gives the first tray. The latest decision on an item moves it, unless the item now holds a "no" that the person did not see. */
 export function applyDecisions(items: Item[], decisions: Decision[]): Item[] {
   const sorted = [...decisions].sort((a, b) => a.createdAt.localeCompare(b.createdAt));
   return items.map((item) => {
     let tray = item.tray;
-    for (const d of sorted) if (d.itemIds.includes(item.id)) tray = TRAY_AFTER[d.action] ?? tray;
+    const now = answersIn(item);
+    for (const d of sorted) {
+      const seen = d.seen.find((s) => s.itemId === item.id);
+      if (seen && now.every((k) => seen.answers.includes(k))) tray = TRAY_AFTER[d.action] ?? tray;
+    }
     return { ...item, tray };
   });
 }
 
-export type GateProblem = { itemId: string | null; code: "no_items" | "no_reason" | "no_provision" | "quote_not_in_policy" | "not_confirmed" | "no_notice"; message: string };
+/** A person approved a letter here. The file itself holds none. */
+export const approvedHere = (item: Item) => item.tray === "letter_sent" && !item.letterLinks.some((l) => l.namesReason);
+
+/** What the letter may say about an item. It follows the file: stopped, paid in part, or refused. */
+export function openingLine(item: Item): string {
+  const stop = item.events.find((e) => e.kind === "stop");
+  if (stop) return `We stopped paying for this item on ${formatDate(stop.date)}: ${item.name}.`;
+  if (item.amountPaid && item.amountAsked !== null && item.amountOpen)
+    return `We paid ${formatMoney(item.amountPaid)} of the ${formatMoney(item.amountAsked)} asked for this item: ${item.name}. We are not paying the other ${formatMoney(item.amountOpen)}.`;
+  if (item.events.some((e) => e.kind === "part_payment")) return `We paid a part of this item: ${item.name}. We are not paying the rest.`;
+  return `We are not paying for this item: ${item.name}.`;
+}
+
+const sentence = (s: string) => {
+  const t = s.trim();
+  return t && t[0].toUpperCase() + t.slice(1) + (/[.!?]$/.test(t) ? "" : ".");
+};
+
+export type GateProblem = { itemId: string | null; code: "no_items" | "no_reason" | "no_provision" | "quote_not_in_policy" | "not_confirmed" | "no_notice" | "notice_not_filled"; message: string };
 
 /** A letter can go out only when this returns no problems. The server runs it again. */
 export function checkDraft(draft: Draft, claim: ClaimFile): GateProblem[] {
@@ -35,6 +62,7 @@ export function checkDraft(draft: Draft, claim: ClaimFile): GateProblem[] {
     if (!s.provisionFits) add("not_confirmed", `${s.itemName}: confirm that the provision fits`);
   }
   if (!draft.reviewNotice.trim()) problems.push({ itemId: null, code: "no_notice", message: "The review notice is missing" });
+  if (/\[[^\]]*\]/.test(draft.reviewNotice)) problems.push({ itemId: null, code: "notice_not_filled", message: "The review notice still has an empty field in brackets" });
   return problems;
 }
 
@@ -42,7 +70,7 @@ export function renderLetter(draft: Draft, claim: ClaimFile): string {
   const parts = draft.sections.map((s) => {
     const p = claim.policy.provisions.find((x) => x.id === s.provisionId);
     const provision = p ? ` ${p.section}, ${p.title} says: "${s.provisionQuote.trim()}".` : "";
-    return `We are not paying for this item: ${s.itemName}. ${s.reason.trim()}${provision}`;
+    return `${s.opening} ${sentence(s.reason)}${provision}`;
   });
   return [...parts, draft.reviewNotice.trim()].filter(Boolean).join("\n\n");
 }

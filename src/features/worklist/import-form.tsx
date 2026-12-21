@@ -61,7 +61,7 @@ export function ImportForm() {
 
   return (
     <form onSubmit={submit} className="grid max-w-3xl gap-6 px-4 pb-10 md:px-8">
-      <p className="rounded-lg border bg-secondary px-4 py-3 text-sm">Do not paste real customer data. Use synthetic or fully removed text only.</p>
+      <p className="rounded-lg border bg-secondary px-4 py-3 text-sm">Use synthetic text only. Do not paste real customer data. Hiding of names and contacts is partial, and everyone who can open this site can read what you add and decide.</p>
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div className="grid gap-1.5 sm:col-span-2">

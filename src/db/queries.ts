@@ -1,7 +1,7 @@
 import "server-only";
 import { randomUUID } from "node:crypto";
 import { desc, eq } from "drizzle-orm";
-import { applyDecisions, type ClaimFile, type Decision, type DecisionInput, type Item, type RunResult } from "@/contract";
+import { applyDecisions, type ClaimFile, type Decision, type DecisionInput, type Item, type RunResult, type SeenItem } from "@/contract";
 import { getDb, seed } from "./client";
 import { claims, decisions, runs } from "./schema";
 
@@ -23,6 +23,7 @@ const toDecision = (r: typeof decisions.$inferSelect): Decision => ({
   action: r.action,
   note: r.note,
   draft: r.draft ?? undefined,
+  seen: r.seen,
   createdAt: new Date(r.createdAt).toISOString(),
 });
 
@@ -68,9 +69,9 @@ export async function addRun(result: RunResult) {
   await db.insert(runs).values({ id: result.id, claimId: result.claimId, result, finishedAt: result.finishedAt });
 }
 
-export async function addDecision(input: DecisionInput): Promise<Decision> {
+export async function addDecision({ claimId, itemIds, action, note, draft }: DecisionInput, seen: SeenItem[]): Promise<Decision> {
   const db = await getDb();
-  const [row] = await db.insert(decisions).values({ ...input, id: randomUUID(), createdAt: new Date().toISOString() }).returning();
+  const [row] = await db.insert(decisions).values({ claimId, itemIds, action, note, draft, seen, id: randomUUID(), createdAt: new Date().toISOString() }).returning();
   return toDecision(row);
 }
 

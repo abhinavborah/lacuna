@@ -90,7 +90,7 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
                 <h2 id="map-title" className="sr-only">
                   Request, answer and letter
                 </h2>
-                <div tabIndex={0} aria-label="Map of items" className="min-w-0 rounded-lg outline-none focus-visible:ring-3 focus-visible:ring-ring/50 xl:max-h-[calc(100vh-17rem)] xl:overflow-y-auto">
+                <div tabIndex={0} aria-label="Map of items" className={cn("min-w-0 rounded-lg outline-none focus-visible:ring-3 focus-visible:ring-ring/50 xl:overflow-y-auto", selected ? "xl:max-h-[40vh]" : "xl:max-h-[calc(100vh-17rem)]")}>
                   <ClaimMap items={items} selectedId={selected?.id ?? null} onSelect={select} onOpenEntry={(id, entryId, quote) => (select(id), openEntry(entryId, quote))} />
                 </div>
               </section>
@@ -104,7 +104,7 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
               </section>
             )
           )}
-          <DecisionPanel claim={file} items={items} decisions={decisions} selectedItemId={selected?.id ?? null} onSelectItem={select} onOpenEntry={(id) => openEntry(id, quoteOf(id))} />
+          {run && <DecisionPanel claim={file} runId={run.id} items={items} decisions={decisions} selectedItemId={selected?.id ?? null} onSelectItem={select} onOpenEntry={(id) => openEntry(id, quoteOf(id))} />}
         </div>
         <div className={cn("min-w-0 xl:sticky xl:top-4 xl:flex xl:h-[calc(100vh-2rem)] xl:flex-col", view === "map" && "hidden xl:flex")}>
           <ClaimFile claim={file} query={query} onQuery={setQuery} marked={selected ? entryIdsOf(selected) : new Set()} focus={focus} />

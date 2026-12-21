@@ -19,14 +19,13 @@ export function buildRows(claims: ClaimRecord[]): RecordRow[] {
   return claims
     .flatMap((c) =>
       c.decisions.map((d) => {
-        const name = (id: string) => c.items.find((i) => i.id === id)?.name ?? id;
         return {
           id: d.id,
           createdAt: d.createdAt,
           claimId: c.file.id,
           claimTitle: c.file.title,
           itemIds: d.itemIds,
-          itemNames: d.itemIds.map(name),
+          itemNames: d.itemIds.map((id) => d.seen.find((s) => s.itemId === id)?.name ?? id),
           action: d.action,
           note: d.note,
           letter: d.draft ? renderLetter(d.draft, c.file) : null,

@@ -4,7 +4,7 @@ import type { Action, Item, Tray } from "./types";
 export const TRAY_LABEL: Record<Tray, string> = {
   needs_letter: "Needs a letter",
   cannot_tell: "Cannot tell",
-  letter_sent: "Letter sent",
+  letter_sent: "Has a letter",
   closed: "Closed without refusal",
   counsel: "With counsel",
   fraud: "With fraud team",

@@ -1,0 +1,1 @@
+ALTER TABLE "decisions" ADD COLUMN "seen" jsonb DEFAULT '[]'::jsonb NOT NULL;

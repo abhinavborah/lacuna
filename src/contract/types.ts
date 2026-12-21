@@ -150,19 +150,21 @@ export const RunRequestSchema = z.object({
 export const DraftSectionSchema = z.object({
   itemId: z.string(),
   itemName: z.string(),
-  reason: z.string(),
+  /** The first sentence for this item, from `openingLine`. The server checks it, so a letter cannot say more than the file shows. */
+  opening: z.string(),
+  reason: z.string().max(2000),
   /** An entry id, or "supervisor" when a person typed it. Null when the reason is empty. */
   reasonSource: z.string().nullable(),
   provisionId: z.string().nullable(),
   /** Must be a word for word part of the provision text. */
-  provisionQuote: z.string(),
+  provisionQuote: z.string().max(4000),
   /** A person ticks this. Code cannot tell if a provision fits. */
   provisionFits: z.boolean(),
 });
 export const DraftSchema = z.object({
   claimId: z.string(),
-  sections: z.array(DraftSectionSchema),
-  reviewNotice: z.string(),
+  sections: z.array(DraftSectionSchema).max(100),
+  reviewNotice: z.string().max(2000),
 });
 
 export const ACTIONS = [
@@ -177,9 +179,12 @@ export const ACTIONS = [
 export const DecisionInputSchema = z
   .object({
     claimId: z.string(),
-    itemIds: z.array(z.string()).min(1),
+    itemIds: z.array(z.string()).min(1).max(100),
+    /** What the person saw. The server refuses the decision when the claim has changed since then. */
+    runId: z.string(),
+    lastDecisionId: z.string().nullable(),
     action: z.enum(ACTIONS),
-    note: z.string().trim(),
+    note: z.string().trim().max(2000),
     draft: DraftSchema.optional(),
   })
   .refine((d) => !NOTE_REQUIRED.has(d.action) || d.note.length > 0, { path: ["note"], message: "Give a reason" })
@@ -201,4 +206,6 @@ export type Draft = z.infer<typeof DraftSchema>;
 export type DraftSection = z.infer<typeof DraftSectionSchema>;
 export type Action = (typeof ACTIONS)[number];
 export type DecisionInput = z.infer<typeof DecisionInputSchema>;
-export type Decision = DecisionInput & { id: string; createdAt: string };
+/** The item as it was when the decision was made. The record must not change when a later run changes the item. */
+export type SeenItem = { itemId: string; name: string; answers: string[] };
+export type Decision = Omit<DecisionInput, "runId" | "lastDecisionId"> & { id: string; createdAt: string; seen: SeenItem[] };
