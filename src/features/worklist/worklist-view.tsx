@@ -1,13 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import rack from "@/assets/letter-rack.webp";
+import fire from "@/assets/turner-fire.webp";
 import { InkShader } from "@/components/ink-shader";
 import { FLAG_LABEL, TRAYS, TRAY_LABEL, formatDate, formatMoney, type Item, type Tray } from "@/contract";
 import type { ClaimRecord } from "@/db/queries";
 import { Search } from "lucide-react";
-import { Envelope } from "@/components/envelope";
 import { SelectBox } from "@/components/select-box";
-import { Tag, TrayBadge } from "@/components/tray-badge";
+import { TrayBadge } from "@/components/tray-badge";
 import { buttonVariants } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
@@ -26,17 +25,16 @@ function href(p: Params, change: Params) {
 export function Summary({ claims }: { claims: ClaimRecord[] }) {
   const s = summarize(claims);
   return (
-    <>
-      <header className="ink-field relative isolate m-2 overflow-hidden rounded-2xl text-white md:m-3">
+      <header className="relative isolate bg-ink m-2 overflow-hidden rounded-2xl text-white md:m-3">
         <InkShader className="absolute inset-0 -z-20" />
         <Image
-          src={rack}
+          src={fire}
           alt=""
           priority
           sizes="(min-width: 768px) 70vw, 100vw"
-          className="absolute top-0 right-0 -z-10 h-44 w-full object-cover object-[35%_40%] mask-b-from-40% md:h-full md:w-[68%] md:object-[50%_42%] md:mask-b-from-100% md:mask-l-from-55% md:mask-r-from-80%"
+          className="absolute top-0 right-0 -z-10 h-44 w-full object-cover object-[40%_35%] mask-b-from-40% md:h-full md:w-[74%] md:object-[50%_38%] md:mask-b-from-100% md:mask-l-from-50%"
         />
-        <div className="flex flex-col justify-end px-5 pt-40 pb-6 md:min-h-76 md:max-w-[27rem] md:px-8 md:py-9">
+        <div className="flex flex-col justify-end px-5 pt-40 pb-6 md:min-h-68 md:max-w-[27rem] md:px-8 md:py-9">
           <h1 className="font-serif text-4xl leading-[1.08] font-medium text-balance md:text-5xl">
             {s.total === 0 ? "There are no claims yet" : s.read === 0 ? "No claim is read yet" : `${s.refusals} ${s.refusals === 1 ? "refusal" : "refusals"} never got a letter`}
           </h1>
@@ -49,75 +47,11 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
           </p>
         </div>
       </header>
-      {s.total > 0 && (
-        <div className="px-4 md:px-8">
-          <Rack claims={claims} />
-        </div>
-      )}
-    </>
-  );
-}
-
-const RACK = 12;
-
-/** One slot per claim, like a mail rack. Most empty envelopes first, claims nobody read last. */
-function Rack({ claims }: { claims: ClaimRecord[] }) {
-  const slots = claims
-    .map((c) => ({ c, gaps: c.items.filter((i) => i.tray === "needs_letter").length, sent: c.items.filter((i) => i.tray === "letter_sent").length }))
-    .sort((a, b) => Number(!a.c.run) - Number(!b.c.run) || b.gaps - a.gaps || a.c.file.id.localeCompare(b.c.file.id))
-    .slice(0, RACK);
-  return (
-    <section aria-label="Claims by letters" className="mt-5">
-      <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-xl border bg-border sm:grid-cols-3 xl:grid-cols-6">
-        {slots.map(({ c, gaps, sent }) => (
-          <li key={c.file.id} className="bg-card">
-            <Link href={`/claims/${c.file.id}`} className="flex h-full min-h-24 flex-col justify-between gap-3 px-3.5 py-3 outline-none hover:bg-muted focus-visible:ring-3 focus-visible:ring-ring/40 focus-visible:ring-inset">
-              <span className="flex min-w-0 flex-col">
-                <span className="line-clamp-2 text-sm leading-snug font-medium text-pretty">{c.file.title}</span>
-                <span className="text-xs text-muted-foreground tabular-nums">
-                  {c.file.id}, {c.file.status}
-                </span>
-              </span>
-              {c.run ? (
-                <span className="flex flex-wrap gap-1" role="img" aria-label={`${gaps} with no letter, ${sent} with a letter`}>
-                  {Array.from({ length: gaps }, (_, i) => <Envelope key={`g${i}`} kind="empty" />)}
-                  {Array.from({ length: sent }, (_, i) => <Envelope key={`s${i}`} kind="full" />)}
-                  {gaps + sent === 0 && <span className="text-xs text-muted-foreground">No refusal found</span>}
-                </span>
-              ) : (
-                <span className="text-xs font-medium text-link">Not read yet</span>
-              )}
-            </Link>
-          </li>
-        ))}
-      </ul>
-      <p className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-muted-foreground">
-        <span className="flex items-center gap-1.5"><Envelope kind="empty" /> Refused, no letter</span>
-        <span className="flex items-center gap-1.5"><Envelope kind="full" /> Refused, has a letter</span>
-        {claims.length > RACK && <Link href="/?view=claims" className="text-link underline underline-offset-2">All {claims.length} claims</Link>}
-      </p>
-    </section>
   );
 }
 
 /** The words in the file that say no. */
 const noOf = (i: Item) => (i.events.find((e) => e.kind === "refusal" || e.kind === "stop") ?? i.events.find((e) => e.kind === "part_payment") ?? i.events.at(-1))?.quote;
-
-/** Request, answer, letter. Shows where the trail breaks. */
-function Trail({ item }: { item: Item }) {
-  const asked = item.events.some((e) => e.kind === "request");
-  const answered = item.events.some((e) => e.kind !== "request");
-  const kind = item.tray === "needs_letter" ? "empty" : item.tray === "letter_sent" ? "full" : "blank";
-  return (
-    <span className="flex items-center" role="img" aria-label={`${asked ? "Asked" : "No request found"}, ${answered ? "answered" : "no answer found"}, ${kind === "empty" ? "no letter" : kind === "full" ? "has a letter" : "no letter needed or not known"}`}>
-      <span className={cn("size-2.5 rounded-full border-[1.5px]", asked ? "border-primary bg-primary" : "border-input")} />
-      <span className={cn("h-px w-4", asked && answered ? "bg-primary" : "bg-input")} />
-      <span className={cn("size-2.5 rounded-full border-[1.5px]", answered ? "border-primary bg-primary" : "border-input")} />
-      <span className={cn("w-4 border-t", kind === "empty" ? "border-dashed border-stamp" : kind === "full" ? "border-primary" : "border-input")} />
-      <Envelope kind={kind} />
-    </span>
-  );
-}
 
 function ViewLinks({ p }: { p: Params }) {
   const claimsView = p.view === "claims";
@@ -140,7 +74,7 @@ export function WorklistView({ claims, p }: { claims: ClaimRecord[]; p: Params }
   return (
     <div className="space-y-5 pb-10">
       <Summary claims={claims} />
-      <ViewLinks p={p} />
+      <div className="pt-1"><ViewLinks p={p} /></div>
       {claimsView ? <ClaimsTable claims={claims} /> : <ItemsTable claims={claims} p={p} />}
     </div>
   );
@@ -163,7 +97,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
       <nav aria-label="Trays" className="mx-4 flex gap-5 overflow-x-auto overflow-y-hidden shadow-[inset_0_-1px_0_var(--border)] md:mx-8">
         {TRAYS.filter((t) => t === "needs_letter" || counts[t] > 0 || t === tray).map((t) => (
           <Link key={t} href={href({ ...base, tab: undefined, page: undefined }, { tab: t === "needs_letter" ? undefined : t })} aria-current={t === tray ? "page" : undefined} className={cn("flex shrink-0 items-center gap-2 border-b-2 pb-2.5 text-sm font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50", t === tray ? "border-primary" : "border-transparent text-muted-foreground hover:text-foreground")}>
-            {TRAY_LABEL[t]} <span className={cn("rounded-md px-1.5 text-xs leading-5 tabular-nums", t === "needs_letter" ? "bg-amber bg-(image:--fill-missing) text-amber-ink" : "bg-sand text-muted-foreground")}>{counts[t]}</span>
+            {TRAY_LABEL[t]} <span className="text-xs tabular-nums text-muted-foreground">{counts[t]}</span>
           </Link>
         ))}
       </nav>
@@ -198,7 +132,6 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
               <TableHeader>
                 <TableRow>
                   <TableHead className="pl-4">Item</TableHead>
-                  <TableHead>Asked, answered, letter</TableHead>
                   <TableHead>What happened</TableHead>
                   <TableHead>Claim</TableHead>
                   <TableHead className="text-right">Open amount</TableHead>
@@ -209,26 +142,21 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
               <TableBody>
                 {rows.map(({ item, claim }) => (
                   <TableRow key={`${claim.id}/${item.id}`}>
-                    <TableCell className="max-w-64 min-w-50 pl-4 whitespace-normal">
+                    <TableCell className="max-w-80 min-w-52 pl-4 whitespace-normal">
                       <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="rounded-sm font-semibold underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/50">
                         {item.name}
                       </Link>
                       {noOf(item) && <p className="mt-0.5 line-clamp-1 font-serif text-[15px] leading-snug text-muted-foreground italic">&ldquo;{noOf(item)}&rdquo;</p>}
                     </TableCell>
-                    <TableCell>
-                      <Trail item={item} />
-                    </TableCell>
                     <TableCell className="min-w-44 whitespace-normal">{item.whatHappened}</TableCell>
                     <TableCell>
-                      <span className="block max-w-36 min-[1400px]:max-w-48 truncate" title={claim.title}>{claim.title}</span>
+                      <span className="block max-w-56 truncate" title={claim.title}>{claim.title}</span>
                       <span className="block text-xs text-muted-foreground tabular-nums">{claim.id}, {claim.status}</span>
                     </TableCell>
                     <TableCell className="text-right tabular-nums">{formatMoney(item.amountOpen)}</TableCell>
                     <TableCell className="text-right tabular-nums">{item.days ?? "Not stated"}</TableCell>
-                    <TableCell className="pr-4">
-                      <span className="flex flex-col items-start gap-1 min-[1400px]:flex-row">
-                        {item.flags.map((f) => <Tag key={f}>{FLAG_LABEL[f]}</Tag>)}
-                      </span>
+                    <TableCell className="pr-4 text-muted-foreground">
+                      {item.flags.map((f) => FLAG_LABEL[f]).join(", ")}
                     </TableCell>
                   </TableRow>
                 ))}

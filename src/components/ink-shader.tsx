@@ -9,12 +9,12 @@ const subscribe = (cb: () => void) => {
   return () => m.removeEventListener("change", cb);
 };
 
-/** Slow light in dark ink, with grain. Without WebGL the ink gradient behind it stays. */
+/** Slow, dim light with grain, behind a painting. Without WebGL the ink colour behind it stays. */
 export function InkShader({ className }: { className?: string }) {
   const still = useSyncExternalStore(subscribe, () => matchMedia(QUERY).matches, () => true);
   return (
     <div aria-hidden className={className}>
-      <GrainGradient className="size-full" colorBack="#0b0d2a" colors={["#262e8c", "#14174c", "#54213a"]} shape="corners" softness={1} intensity={0.25} noise={0.22} speed={still ? 0 : 0.35} maxPixelCount={900000} />
+      <GrainGradient className="size-full" colorBack="#15171c" colors={["#2a2a2c", "#1d1e22", "#3a322b"]} shape="corners" softness={1} intensity={0.25} noise={0.15} speed={still ? 0 : 0.35} maxPixelCount={900000} />
     </div>
   );
 }

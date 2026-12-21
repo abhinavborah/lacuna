@@ -21,16 +21,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <TooltipProvider>
       <SidebarProvider>
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:m-2 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground">Skip to content</a>
-        <svg aria-hidden className="absolute size-0">
-          <linearGradient id="post-blue" x1="0" y1="0" x2="0" y2="1">
-            <stop stopColor="#5c6df6" />
-            <stop offset="1" stopColor="#2432b4" />
-          </linearGradient>
-        </svg>
         <Sidebar variant="inset">
           <SidebarHeader className="h-14 justify-center px-3">
-            <Link href="/" className="flex w-fit items-center gap-2.5 rounded-md text-base font-semibold tracking-tight text-white outline-none focus-visible:ring-2 focus-visible:ring-sidebar-ring">
-              <Mark />
+            <Link href="/" className="w-fit rounded-md px-2 font-serif text-xl font-medium tracking-tight text-foreground outline-none focus-visible:ring-2 focus-visible:ring-sidebar-ring">
               NoLetter
             </Link>
           </SidebarHeader>
@@ -41,7 +34,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   {NAV.map(({ href, label, icon: Icon, also }) => (
                     <SidebarMenuItem key={href}>
                       <SidebarMenuButton isActive={path === href || (also ? path.startsWith(also) : path.startsWith(`${href}/`))} render={<Link href={href} />}>
-                        <Icon />
+                        <Icon strokeWidth={1.6} />
                         <span>{label}</span>
                       </SidebarMenuButton>
                     </SidebarMenuItem>
@@ -54,7 +47,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <SidebarInset id="main" className="min-w-0 overflow-clip">
           <div className="flex h-12 items-center border-b px-3 md:hidden">
             <SidebarTrigger />
-            <span className="ml-2 font-semibold">NoLetter</span>
+            <span className="ml-2 font-serif text-lg font-medium">NoLetter</span>
           </div>
           {children}
         </SidebarInset>
@@ -62,15 +55,5 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <Toaster position="bottom-right" />
       </SidebarProvider>
     </TooltipProvider>
-  );
-}
-
-/** An open envelope with the letter gone. The red edge is where it should be. */
-function Mark() {
-  return (
-    <svg viewBox="0 0 26 20" className="h-5 w-6.5 shrink-0" aria-hidden>
-      <path d="M1.5 5.5V15A3.5 3.5 0 0 0 5 18.5h16a3.5 3.5 0 0 0 3.5-3.5V5.5L13 13 1.5 5.5z" fill="#fff" />
-      <path d="M3.2 3.1 13 9.4l9.8-6.3" fill="none" className="stroke-stamp" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
   );
 }

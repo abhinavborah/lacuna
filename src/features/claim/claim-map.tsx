@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from "react";
 import { TRAY_LABEL, approvedHere, formatMoney, type Item } from "@/contract";
 import { formatDate } from "@/contract/labels";
-import { Envelope } from "@/components/envelope";
 import { Tag, TrayBadge } from "@/components/tray-badge";
 import { cn } from "@/lib/utils";
 import { KIND_LABEL, answersOf, groupItems, hasLetterGap, lettersOf, requestsOf } from "./map-model";
@@ -107,12 +106,10 @@ function Row({ item, selected, quiet, onSelect, onOpenEntry }: { item: Item; sel
             <Node key={`${l.letterId}-${l.entryId}`} label={`Letter ${l.letterId}`} note={l.namesReason ? undefined : "Letter gives no reason"} entryId={l.entryId} onClick={() => onOpenEntry(item.id, l.entryId, l.quote)} />
           ))}
           {gap && (
-            <p className="flex items-center gap-2 rounded-lg border border-dashed border-stamp bg-amber px-2.5 py-1 text-sm font-medium text-amber-ink">
-              <Envelope kind="empty" /> No letter
-            </p>
+            <p className="rounded-lg border border-dashed border-stamp bg-amber px-2.5 py-1 text-sm font-medium text-amber-ink">No letter</p>
           )}
           {approvedHere(item) && (
-            <p className="w-fit origin-center -rotate-4 rounded-md border-2 border-primary px-2 py-0.5 text-sm font-semibold text-primary motion-safe:animate-[stamp_260ms_cubic-bezier(0.16,1,0.3,1)]">Approved, not sent</p>
+            <p className="rounded-lg border bg-mint px-2.5 py-1 text-sm font-medium text-mint-ink">Approved, not sent</p>
           )}
         </Cell>
       </div>

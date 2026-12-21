@@ -134,7 +134,9 @@ export default function Page() {
             <li>Costs use the engine price per token. The plain prompt is one call per claim, so it is cheaper and faster.</li>
             <li>Nothing here says how the tool does on a real insurer file.</li>
           </ul>
-          <p className="text-sm text-muted-foreground">Paintings in this app: Cornelius Norbertus Gijsbrechts, 1668 to 1672, <a href="https://open.smk.dk/artwork/image/KMS3059" className="text-link underline underline-offset-2">KMS3059</a> and <a href="https://open.smk.dk/artwork/image/KMS1989" className="text-link underline underline-offset-2">KMS1989</a>, SMK. Public domain.</p>
+          <p className="max-w-prose text-sm text-muted-foreground">
+            Paintings in this app, all public domain: J. M. W. Turner, <a href="https://clevelandart.org/art/1942.647" className="text-link underline underline-offset-2">The Burning of the Houses of Lords and Commons</a>, 1835. Hans Holbein the Younger, The Merchant Georg Gisze, 1532. Johannes Vermeer, Woman Reading a Letter, about 1663.
+          </p>
         </section>
       </div>
     </>

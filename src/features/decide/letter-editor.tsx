@@ -3,7 +3,6 @@ import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
-import { Envelope } from "@/components/envelope";
 import { SelectBox } from "@/components/select-box";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -212,12 +211,7 @@ function Form({ claim, seen, initial, note, onClose, onOpenEntry }: { claim: Cla
         <h4 className="text-sm font-medium">Preview</h4>
         <div className="rounded-xl bg-muted p-3 sm:p-5">
           <article className="mx-auto paper max-w-prose rounded-md bg-card px-6 py-7 shadow-(--shadow-sheet) sm:px-9">
-            <p className="flex items-center justify-between gap-3 border-b pb-3 text-xs text-muted-foreground tabular-nums">
-              <span>
-                Claim {claim.id}. {claim.title}
-              </span>
-              <Envelope kind={problems.length ? "empty" : "full"} />
-            </p>
+            <p className="border-b pb-3 text-xs text-muted-foreground tabular-nums">Claim {claim.id}. {claim.title}</p>
             <div className="mt-5 font-serif text-base leading-relaxed whitespace-pre-wrap">{renderLetter(draft, claim) || "The letter is empty."}</div>
           </article>
         </div>

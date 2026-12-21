@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import letters from "@/assets/letters.webp";
+import merchant from "@/assets/holbein-merchant.webp";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { formatDate, formatMoney } from "@/contract/labels";
 import type { RunResult } from "@/contract";
@@ -99,11 +99,13 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
             </>
           ) : (
             !running && (
-              <section className="flex flex-col items-start gap-3 rounded-lg border border-dashed bg-card p-6">
-                <Image src={letters} alt="" className="aspect-[16/9] w-full rounded-lg object-cover object-[50%_35%]" />
+              <section className="grid items-center gap-6 rounded-xl border bg-card p-5 sm:grid-cols-[13rem_1fr]">
+                <Image src={merchant} alt="" className="w-52 rounded-lg" />
+                <div className="flex flex-col items-start gap-3">
                 <h2 className="text-lg font-semibold">No result yet</h2>
                 <p className="max-w-prose text-sm text-muted-foreground">Reading the claim finds each request, each answer and each letter, and shows how they join.</p>
                 {buttons}
+                </div>
               </section>
             )
           )}

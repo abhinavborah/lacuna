@@ -58,7 +58,7 @@ export function ClaimFile({ claim, query, onQuery, marked, focus }: { claim: Cla
                   {parts ? (
                     <>
                       {parts[0]}
-                      <mark className="rounded-sm bg-[#cfd6ff] px-0.5 text-foreground">{parts[1]}</mark>
+                      <mark className="rounded-sm bg-[#eadfc6] px-0.5 text-foreground">{parts[1]}</mark>
                       {parts[2]}
                     </>
                   ) : (

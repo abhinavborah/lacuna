@@ -2,7 +2,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import frame from "@/assets/empty-frame.webp";
+import reader from "@/assets/vermeer-reader.webp";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
@@ -83,7 +83,7 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
         <Empty>
           <EmptyHeader>
             <EmptyMedia>
-              <Image src={frame} alt="" className="w-56 rounded-sm shadow-(--shadow-sheet)" />
+              <Image src={reader} alt="" className="w-52 rounded-lg shadow-(--shadow-sheet)" />
             </EmptyMedia>
             <EmptyTitle>No decisions yet</EmptyTitle>
             <EmptyDescription>Each time you approve a letter, pay instead, reject a row or send an item on, it shows up here with the time and your note.</EmptyDescription>
