@@ -199,13 +199,13 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
                     </TableCell>
                     <TableCell className="min-w-44 whitespace-normal">{item.whatHappened}</TableCell>
                     <TableCell>
-                      <span className="block max-w-42 truncate" title={claim.title}>{claim.title}</span>
+                      <span className="block max-w-36 min-[1400px]:max-w-48 truncate" title={claim.title}>{claim.title}</span>
                       <span className="block text-xs text-muted-foreground tabular-nums">{claim.id}, {claim.status}</span>
                     </TableCell>
                     <TableCell className="text-right tabular-nums">{formatMoney(item.amountOpen)}</TableCell>
                     <TableCell className="text-right tabular-nums">{item.days ?? "Not stated"}</TableCell>
                     <TableCell className="pr-4">
-                      <span className="flex gap-1">
+                      <span className="flex flex-col items-start gap-1 min-[1400px]:flex-row">
                         {item.flags.map((f) => <Tag key={f}>{FLAG_LABEL[f]}</Tag>)}
                       </span>
                     </TableCell>
