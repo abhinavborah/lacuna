@@ -38,7 +38,7 @@ it("rejects a draft that fails the check", async () => {
   const res = await send({ claimId: "C-0412", itemIds: ["meals"], action: "approve_letter", note: "", draft });
   expect(res.status).toBe(422);
   expect((await res.json()).error).toContain("confirm that the provision fits");
-  expect(await listDecisions()).toEqual([]);
+  expect(await listDecisions("C-0412")).toEqual([]);
 });
 
 it("rejects items that are not in the run or not in the draft", async () => {

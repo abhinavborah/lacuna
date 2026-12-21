@@ -1,4 +1,5 @@
 import { renderLetter, type Action } from "@/contract";
+import { isExample } from "@/db/examples";
 import type { ClaimRecord } from "@/db/queries";
 
 export type RecordRow = {
@@ -12,6 +13,8 @@ export type RecordRow = {
   note: string;
   /** Full text of an approved letter. */
   letter: string | null;
+  /** A seeded example, not a decision a person made here. */
+  example: boolean;
 };
 
 /** One row per decision, newest first. */
@@ -29,6 +32,7 @@ export function buildRows(claims: ClaimRecord[]): RecordRow[] {
           action: d.action,
           note: d.note,
           letter: d.draft ? renderLetter(d.draft, c.file) : null,
+          example: isExample(d.id),
         };
       }),
     )

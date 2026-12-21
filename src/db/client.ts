@@ -5,6 +5,7 @@ import { sql } from "drizzle-orm";
 import type { PgDatabase, PgQueryResultHKT } from "drizzle-orm/pg-core";
 import { seedClaims } from "@/data";
 import { savedRuns } from "@/runs";
+import { exampleDecisions } from "./examples";
 import * as schema from "./schema";
 
 type Db = PgDatabase<PgQueryResultHKT, typeof schema>;
@@ -33,6 +34,8 @@ export async function seed(db: Db) {
     await db.insert(schema.claims).values(seedClaims.map((file) => ({ id: file.id, source: "seed" as const, file }))).onConflictDoUpdate({ target: schema.claims.id, set: { file: sql`excluded.file` } });
   if (savedRuns.length)
     await db.insert(schema.runs).values(savedRuns.map((result) => ({ id: result.id, claimId: result.claimId, result, finishedAt: result.finishedAt }))).onConflictDoUpdate({ target: schema.runs.id, set: { result: sql`excluded.result` } });
+  // Same rows every time: a restart adds nothing, a reset brings back exactly these.
+  await db.insert(schema.decisions).values(exampleDecisions.map((d) => ({ ...d, draft: d.draft ?? null }))).onConflictDoNothing();
 }
 
 const store = globalThis as unknown as { __noletterDb?: Promise<Db> };
