@@ -36,7 +36,7 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
         <div aria-hidden className="absolute top-0 right-0 -z-10 h-44 w-full overflow-hidden mask-b-from-40% md:h-full md:w-[74%] md:mask-b-from-100% md:mask-l-from-50%">
           <Image src={fire} alt="" priority sizes="(min-width: 768px) 75vw, 100vw" className="drift size-full object-cover object-[40%_35%] md:object-[50%_38%]" />
         </div>
-        <div className="flex flex-col justify-end px-5 pt-40 pb-6 rise md:min-h-64 md:max-w-[27rem] md:px-8 md:py-7">
+        <div className="flex flex-col justify-end px-5 pt-40 pb-6 rise md:min-h-56 md:max-w-[27rem] md:px-8 md:py-7">
           <h1 className="font-serif text-4xl leading-[1.08] font-medium text-balance md:text-[2.75rem]">
             {s.total === 0 ? "There are no claims yet" : s.read === 0 ? "No claim is read yet" : `${s.refusals} ${s.refusals === 1 ? "refusal" : "refusals"} never got a letter`}
           </h1>
@@ -100,6 +100,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
   const page = Math.min(Math.max(1, Number(p.page) || 1), pages);
   const rows = all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   const states = [...new Set(claims.map((c) => c.file.state))].sort();
+  const fresh = Object.keys(p).length === 0; // rows arrive once, not after each sort or page change
   const base: Params = { tab: tray === "needs_letter" ? undefined : tray, q, status, state, sort: p.sort };
 
   return (
@@ -153,7 +154,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
               </TableHeader>
               <TableBody>
                 {rows.map(({ item, claim }, i) => (
-                  <TableRow key={`${claim.id}/${item.id}`} className="rise group/row relative" style={{ "--i": i } as React.CSSProperties}>
+                  <TableRow key={`${claim.id}/${item.id}`} className={cn("group/row relative", fresh && "rise")} style={{ "--i": i } as React.CSSProperties}>
                     <TableCell className="w-[36%] max-w-28 min-w-28 pl-4 md:max-w-80 md:min-w-52 whitespace-normal">
                       <Link href={`/claims/${claim.id}?item=${encodeURIComponent(item.id)}`} className="inline-flex items-center gap-1.5 text-[15px] font-semibold outline-none after:absolute after:inset-0 focus-visible:after:ring-2 focus-visible:after:ring-ring focus-visible:after:ring-inset">
                         {item.name}

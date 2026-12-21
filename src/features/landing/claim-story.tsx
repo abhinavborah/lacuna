@@ -9,7 +9,7 @@ export type Step = { title: string; body: string; quotes: { entry: string; quote
 export type Gap = { item: string; happened: string; days: number };
 
 /** The step where the gap is listed, and the step where a person approves the letter. */
-const LISTED = 3, DECIDED = 4;
+const LISTED = 2, DECIDED = 3;
 
 /** One claim, told by scrolling. The file stays in view and the words that matter light up. */
 export function ClaimStory({ entries, steps, gap }: { entries: StoryEntry[]; steps: Step[]; gap: Gap }) {
@@ -29,7 +29,7 @@ export function ClaimStory({ entries, steps, gap }: { entries: StoryEntry[]; ste
     <div className="grid gap-x-16 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
       <ol ref={list}>
         {steps.map((s, i) => (
-          <li key={s.title} data-step={i} aria-current={i === at ? "step" : undefined} className="flex flex-col justify-center py-10 lg:min-h-[72vh] lg:py-0">
+          <li key={s.title} data-step={i} aria-current={i === at ? "step" : undefined} className="flex flex-col justify-center py-10 lg:min-h-[64vh] lg:py-0">
             <h3 className={cn("max-w-md font-serif text-3xl leading-tight font-medium text-balance transition-colors duration-500 md:text-4xl", i !== at && "lg:text-muted-foreground")}>{s.title}</h3>
             <p className="mt-4 max-w-md text-[17px] leading-relaxed text-pretty text-muted-foreground">{s.body}</p>
             {/* A phone has no room for the file beside the text, so each step carries its own piece. */}
