@@ -144,7 +144,7 @@ export default function Landing() {
                 </div>
               ))}
             </dl>
-            <p className="mt-10 max-w-3xl text-[17px] leading-relaxed text-pretty">In our first test, Lacuna found {noletter.found} of {noletter.n} refusals hidden in {summary.claims.length} synthetic claims. All {noletter.quotes - noletter.badQuotes} quotes match the file word for word. <Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the full test and the plain prompt next to it</Link></p>
+            <p className="mt-10 max-w-3xl text-[17px] leading-relaxed text-pretty">In a test on 12 new synthetic claims, one plain prompt gave more letters ready to approve than our multi-step reader: 345 against 316 of 432. So reading is the easy part. Lacuna&rsquo;s value is the check of every refusal against every letter, the approval and the record. <Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the first test and the plain prompt next to it</Link></p>
           </div>
         </section>
       </main>
