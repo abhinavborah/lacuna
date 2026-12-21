@@ -198,3 +198,9 @@
 .tour-card[data-last="true"] .driver-popover-close-btn, .tour-card .driver-popover-btn-disabled { display: none !important; }
 .tour-pointer { position: fixed; inset: 0 auto auto 0; z-index: 1000000001; pointer-events: none; filter: drop-shadow(0 3px 6px rgb(23 24 28 / 0.35)); transition: transform 800ms cubic-bezier(0.45, 0, 0.15, 1); }
 .tour-pointer svg { display: block; margin: -4px; }
+
+/* One content width for every section of the landing page. Backgrounds stay full width. */
+@utility page-w {
+  margin-inline: auto;
+  max-width: 64rem;
+}

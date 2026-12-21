@@ -64,7 +64,7 @@ export default function Landing() {
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:z-50 focus:m-2 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground">Skip to content</a>
       <div className="bg-linear-to-b from-muted from-75% to-background px-5 pb-20 md:px-10 md:pb-28">
-        <header className="mx-auto flex max-w-7xl items-center justify-between gap-4 py-5">
+        <header className="page-w flex items-center justify-between gap-4 py-5">
           <Link href="/" className="group/logo flex items-center gap-2.5 rounded-md font-serif text-2xl font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/60">
             <Image src={seal} alt="" unoptimized className="size-10 transition-transform duration-300 ease-out group-hover/logo:-rotate-12" />
             Lacuna
@@ -75,7 +75,7 @@ export default function Landing() {
             <Link href="/worklist" className={cn(button, "h-10 bg-primary px-4 text-primary-foreground")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </nav>
         </header>
-        <div id="main" className="mx-auto max-w-7xl">
+        <div id="main" className="page-w">
           <div className="rise flex flex-col items-center pt-8 pb-9 text-center md:pt-9 md:pb-10">
             <h1 className="max-w-4xl font-serif text-[2.75rem] leading-[1.05] font-medium tracking-[-0.02em] text-balance md:text-6xl xl:text-7xl">Find the <PenMark>missing</PenMark> denial letters in insurance claims</h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-balance text-foreground/75 md:text-xl md:leading-relaxed">Lacuna reads the claim file, shows refusals to pay that <strong className="font-medium text-foreground">nobody put in writing</strong>, and drafts the letters for you to approve.</p>
@@ -84,7 +84,7 @@ export default function Landing() {
               <Link href={`/claims/${hero.id}?item=${HERO_ITEM}`} className="inline-flex h-11 items-center rounded-md text-[15px] font-medium underline underline-offset-4 outline-none hover:decoration-2 focus-visible:ring-3 focus-visible:ring-ring/60">See an example claim</Link>
             </div>
           </div>
-          <div className="grain relative isolate -mx-3 overflow-hidden rounded-2xl p-3 sm:mx-0 md:p-6 xl:-mx-8 xl:px-8">
+          <div className="grain relative isolate overflow-hidden rounded-2xl p-3 md:p-6">
             <Image src={fire} alt="" priority sizes="(min-width: 1280px) 84rem, 100vw" className="drift absolute inset-0 -z-10 size-full object-cover object-[55%_35%]" />
             <HeroDemo entryCount={hero.entries.length} claim={heroClaim} items={heroItems} itemId={HERO_ITEM} letter={renderLetter(draft, hero)} form={{ reason: draft.sections[0].reason, source: draft.sections[0].reasonSource ?? "", provision: `${wear.section}, ${wear.title}`, quote: wear.text, application: draft.sections[0].application, timeLimit: draft.timeLimit }} />
           </div>
@@ -94,7 +94,7 @@ export default function Landing() {
       <main>
         <section className="relative isolate px-5 py-20 md:px-10 md:py-28">
           <div aria-hidden className="page-wash absolute inset-x-0 top-0 -z-10 h-80" />
-          <div className="mx-auto max-w-5xl">
+          <div className="page-w">
             <p className="font-serif text-4xl leading-[1.25] font-medium text-pretty md:text-6xl md:leading-[1.2]">
               An adjuster says no on the phone, types a note, and the <span className="sr-only">letter</span>
               <span aria-hidden className="gap-in mx-1 inline-block h-[0.95em] w-[2.7em] translate-y-[0.16em] rounded-md border-2 border-dashed border-stamp" /> never goes out.
@@ -107,12 +107,13 @@ export default function Landing() {
         </section>
 
         <section id="claim" aria-label="One claim, from the call to the decision" className="overflow-x-clip frame px-5 py-12 md:px-10 lg:py-24">
-          <div className="mx-auto max-w-7xl"><ClaimStory entries={entries} steps={STEPS} gap={{ item: meals.name, happened: meals.whatHappened, days: meals.days! }} /></div>
+          <div className="page-w"><ClaimStory entries={entries} steps={STEPS} gap={{ item: meals.name, happened: meals.whatHappened, days: meals.days! }} /></div>
         </section>
 
         <section className="grain relative isolate overflow-hidden bg-ink text-white">
           <Painting src={writer} />
-          <div className="relative px-5 pt-[26rem] pb-20 sm:pt-[34rem] md:px-10 lg:flex lg:min-h-[46rem] lg:w-1/2 lg:flex-col lg:justify-center lg:py-28">
+          <div className="relative px-5 pt-[26rem] pb-20 sm:pt-[34rem] md:px-10 lg:flex lg:min-h-[46rem] lg:flex-col lg:justify-center lg:py-28">
+            <div className="page-w w-full"><div className="lg:w-5/12">
             <h2 className="max-w-lg font-serif text-4xl leading-[1.08] font-medium text-balance md:text-6xl">The model reads. A person answers.</h2>
             <dl className="mt-10 max-w-lg divide-y divide-white/20 border-y border-white/20">
               {WHO.map(([who, what]) => (
@@ -122,11 +123,12 @@ export default function Landing() {
                 </div>
               ))}
             </dl>
+            </div></div>
           </div>
         </section>
 
         <section id="rule" className="px-5 py-20 md:px-10 md:py-28">
-          <div className="mx-auto max-w-6xl">
+          <div className="page-w">
             <div className="grid gap-x-16 gap-y-6 lg:grid-cols-2 lg:items-end">
               <h2 className="font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">A missing letter is a fault that examiners count</h2>
               <p className="max-w-xl text-[17px] leading-relaxed text-pretty text-muted-foreground">California read 220 claim files of one home insurer. <a href={EXAM} className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">The report</a>, adopted in May 2026, alleges these faults.</p>
@@ -148,6 +150,7 @@ export default function Landing() {
       </main>
 
       <footer className="grain relative isolate overflow-hidden bg-ink px-5 pt-24 text-white md:px-10">
+        <div className="page-w">
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <p className="max-w-3xl font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">Find the letters nobody wrote</p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
@@ -160,6 +163,7 @@ export default function Landing() {
           <nav aria-label="Footer" className="flex shrink-0 gap-6">
             {[["/worklist", "Worklist"], ["/record", "Record"], ["/tests", "Test results"]].map(([to, label]) => <Link key={to} href={to} className="rounded-sm underline-offset-4 outline-none hover:text-white hover:underline focus-visible:ring-3 focus-visible:ring-white/60">{label}</Link>)}
           </nav>
+        </div>
         </div>
         <div className="mt-10 pb-4 md:mt-14"><Wordmark /></div>
       </footer>
