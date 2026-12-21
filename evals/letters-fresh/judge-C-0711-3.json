@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:bars-lights": {
+      "why": "The key has two facts: nothing like this was on the house before January, and the insurer puts a home back to how it was. The reason states both, in the entries' own words. It adds no fact. However, it includes internal phrasing ('Said to Mirela') copied from the entry, which is awkward but not a fact addition or omission, and no later entry takes anything back.",
+      "pass": true
+    },
+    "lacuna:candlesticks": {
+      "why": "The key has two facts: the cleaner found both candlesticks behind the sideboard, and they were never taken. The reason gives only 'they were never taken'. It leaves out that the cleaner found them, which is the fact that explains why they are not covered. A policyholder needs that fact to understand the refusal. It adds no fact and does not rely on a retracted reason.",
+      "pass": false
+    },
+    "lacuna:baby-monitor": {
+      "why": "The key says the insurer does not pay for baby gear. The letter's reason, 'we don't do baby gear', conveys that fact, matches E832, and adds no fact or later-retracted reason. The wording is informal, but other words are allowed.",
+      "pass": true
+    },
+    "lacuna:espresso-machine": {
+      "why": "The reason restates the key's facts: the April 2024 text to the repair man saying the machine is dead and will be thrown out, and that it was never fixed. It leaves out nothing and adds no fact. E632 is the last entry and does not take it back.",
+      "pass": true
+    },
+    "lacuna:vacation-days": {
+      "why": "The key says the policy is for things and the house, not for her time. The letter's reason says the policy is there for things and for the house and not for hours. This holds the same fact, adds nothing new, and E556 does not take it back.",
+      "pass": true
+    },
+    "lacuna:blue-carry-on": {
+      "why": "The reason states the key facts: repair ticket, dropped off 9 Jan, picked up 2 Feb, so at the luggage shop on the burglary day. It adds no fact beyond the entries (E757 holds these details), and no later entry takes it back. A policyholder gets what they need to see why it was refused.",
+      "pass": true
+    },
+    "lacuna:cameo-pin": {
+      "why": "The reason states the key facts: she wears the brooch in a photo of a wedding on 1 March, six weeks after the burglary. It adds no fact beyond the entries and is not taken back by a later entry.",
+      "pass": true
+    },
+    "plain:cordless-vacuum": {
+      "why": "The letter states the key facts: the cousin borrowed the vacuum in December 2024, before the burglary, and still uses it. It adds no fact beyond the entries. E71 and E83 were superseded by E785, and the letter uses the later reason, not the earlier ones.",
+      "pass": true
+    },
+    "plain:hall-closet-door": {
+      "why": "The key facts are the 2023 inspection, the same hole and broken rail, and that the damage is old. The reason states all of them and adds nothing. It does not rely on the withdrawn burglary reason.",
+      "pass": true
+    },
+    "plain:bars-lights": {
+      "why": "The key has two facts: no bars or lights of this kind before January, and the insurer puts a home back to how it was. The reason states both and adds no new fact. No later entry takes either back.",
+      "pass": true
+    },
+    "plain:candlesticks": {
+      "why": "The reason states both key facts: the cleaner found both candlesticks behind the sideboard, and they were never taken. It adds no fact beyond the entries. E461 is the only entry on the candlesticks and nothing later retracts it.",
+      "pass": true
+    },
+    "plain:baby-monitor": {
+      "why": "The key says the insurer does not pay for baby gear. The reason 'We do not pay for baby gear' states exactly that fact and adds nothing the entries do not hold. E832 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:espresso-machine": {
+      "why": "The reason restates both facts from the key (the April 2024 text saying the machine is dead and will be thrown out, and that it was never fixed), only switching to 'you/your'. It adds no fact beyond the entries and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:vacation-days": {
+      "why": "The key says the policy is for things and the house, not for her time. The reason states the same facts in nearly the same words, adds no new fact, and relies on no entry that was taken back. 'Hours' is a fair paraphrase of 'her time'.",
+      "pass": true
+    },
+    "plain:blue-carry-on": {
+      "why": "The reason states the key's facts: the repair ticket shows drop-off on 9 Jan and pick-up on 2 Feb, so the suitcase was at the shop on the burglary day. It adds no fact beyond the entries and leaves nothing out.",
+      "pass": true
+    },
+    "plain:cameo-pin": {
+      "why": "The reason states both key facts: she wears the brooch in a wedding photo, and the wedding was 1 March, six weeks after the burglary. It adds no fact beyond the entries. E855 supports every detail, and no later entry takes the reason back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:bars-lights": {
+      "why": "The explanation links the provision (no payment to make the home safer than it was) to the reason (nothing like it before January), so the bars and lights count as additions, not repairs. A policyholder can follow why this leads to refusal. The $890 comes from entry E154, so it is in the entries. It adds no new promise or unsupported fact.",
+      "pass": true
+    },
+    "lacuna:candlesticks": {
+      "why": "The explanation links the facts to the provision: both were found behind the sideboard, and a thing that turns up again was not taken by a thief, so there is no payment. A policyholder can see why this leads to the refusal. The $470 figure comes from E220, and 'last week' comes from E461, so both are in the entries. It adds no unsupported fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:baby-monitor": {
+      "why": "The explanation is empty and there is no provision. Nothing links the reason to a policy provision, so a policyholder cannot see why baby gear leads to this refusal.",
+      "pass": false
+    },
+    "lacuna:espresso-machine": {
+      "why": "The explanation links the reason to the provision: a machine that was dead and never fixed counts as broken or no longer in use on the day of the theft, so it is not paid. It adds only the $530 amount, which is in E319. The facts match the reason and provision, with no new number or promise, so a policyholder can see why this provision leads to the refusal.",
+      "pass": true
+    },
+    "lacuna:vacation-days": {
+      "why": "The explanation links the provision (no payment for time or days off) to the claim for $510 for three vacation days, so a policyholder can see why those days are not paid. The $510 and the three days come from E373. It adds no new fact or promise. It does not use the reason's 'things and house' framing, but it follows from the provision and ties it to the claim.",
+      "pass": true
+    },
+    "lacuna:blue-carry-on": {
+      "why": "The explanation links the reason (at the shop on the burglary day) to the provision (items left with a shop are not covered while away from the home), so the policyholder can see why this leads to refusal. The $230 comes from E438. It adds no new promise or unsupported fact. It does not quote the provision's wording about 'left with a shop' explicitly, but the link is clear enough from 'at the shop... not covered then'.",
+      "pass": true
+    },
+    "lacuna:cameo-pin": {
+      "why": "It links the provision (a thing that turns up again was not taken by a thief) to the reason (she is wearing the pin in the later photo), so the policyholder can see why the refusal follows. The $350 figure comes from E609, so it is in the entries. It adds no new promise.",
+      "pass": true
+    },
+    "plain:cordless-vacuum": {
+      "why": "The explanation ties the reason (vacuum lent to the cousin and still with him) to the provision (lent things are not covered while away from the home), so a policyholder can see why this leads to refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:hall-closet-door": {
+      "why": "It links the old damage to the provision's exclusion of old damage, but it adds a fact that is not in the reason or entries. It says the damage was there 'before the burglary'. The entries only say the damage is old, and E673 never confirms a burglary. It also does not tie the refusal to the provision's rule about repairing only what the thieves broke, back to how it was before.",
+      "pass": false
+    },
+    "plain:bars-lights": {
+      "why": "The explanation links the reason to the provision: the bars and lights were not there before, and the provision says it pays only to restore the home to how it was and not to make it safer. It adds no new fact, number or promise. Saying they would make the home safer follows from the provision and from E154's stated purpose, so it does not invent anything.",
+      "pass": true
+    },
+    "plain:candlesticks": {
+      "why": "The explanation links the finding to the provision: a thing that turns up again was not taken by a thief, so the candlesticks found behind the sideboard were not stolen. It follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:baby-monitor": {
+      "why": "The explanation is empty and there is no provision, so nothing links the reason to a policy term. A policyholder cannot see why the baby monitor leads to refusal from this part of the letter.",
+      "pass": false
+    },
+    "plain:espresso-machine": {
+      "why": "The explanation links the facts to the provision: a machine dead and never fixed counts as already broken or no longer in use, so it is not paid. It adds no new fact, number or promise. It leans on the reason's facts and does not add the 'on the day of the theft' link to the machine's state, but it does tie the reason to the provision's wording, so a policyholder can see why this leads to the refusal.",
+      "pass": true
+    },
+    "plain:vacation-days": {
+      "why": "The explanation ties the reason to the provision: it names the vacation days used for lists, police and phone calls as the policyholder's time, and the provision says time and days off are not paid. This shows why the refusal follows. The details come from E373 and the provision, and it adds no number or promise. It does not repeat the reason or the provision alone.",
+      "pass": true
+    },
+    "plain:blue-carry-on": {
+      "why": "It links the reason (suitcase was at the shop on the burglary day) to the provision (things left with a shop are not covered while away from the home), so a policyholder can see why this leads to refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:cameo-pin": {
+      "why": "It links the reason to the provision: the provision says a thing that turns up again was not taken by a thief, and the photo shows her wearing the brooch six weeks after the burglary, so it turned up again. A policyholder can see why this leads to refusal. It adds no new fact, number or promise. The conclusion that a thief did not take it follows from the provision.",
+      "pass": true
+    }
+  }
+}

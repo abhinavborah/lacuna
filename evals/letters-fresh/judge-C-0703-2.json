@@ -1,0 +1,118 @@
+{
+  "reason": {
+    "lacuna:toilet-valve": {
+      "why": "The key says the valve and line are the piece that burst and the insurer's part begins with the water damage. The reason states both facts (part begins with the water damage; the piece that burst is hers to replace). It adds no fact beyond the entries, and E132 is not taken back by any later entry.",
+      "pass": true
+    },
+    "lacuna:lost-pay": {
+      "why": "The reason states the key's facts: the cover is for food and lodging, and pay from a job is outside it. It adds no fact beyond the entries and the key, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:den-baseboards": {
+      "why": "The reason restates both key facts: water did not reach the den and the meter reads dry on all four walls. It adds no fact beyond the entries, and no later entry retracted it.",
+      "pass": true
+    },
+    "lacuna:piano-tuning": {
+      "why": "The letter's reason restates the key facts exactly: last tuned in 2019, overdue, soundboard dry. It adds no fact beyond the entries and uses no reason that a later entry took back (E141 is just an acknowledgment, E234 is the latest and supports it). It also keeps the tuner's note attribution, which matches E234.",
+      "pass": true
+    },
+    "lacuna:hope-chest": {
+      "why": "The reason states both facts in the key: the marks underneath are old rings from plant pots, and the wood is dry on the meter. It adds no fact beyond the entries (E283 holds both), and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:tub-surround": {
+      "why": "The reason states the key facts: rot in the studs, a drip at the caulk line, at least months old, and not caused by the burst line. It adds no fact beyond the entries (E245), and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:den-baseboards": {
+      "why": "The reason states both key facts: the water never reached the den and the meter reads dry on all four den walls. It adds no fact beyond the entries (E210 says the same). No later entry took it back.",
+      "pass": true
+    },
+    "plain:meals-out": {
+      "why": "The key says power is restored and the cooktop works, so the kitchen is back in use. The reason states exactly that the allowance ended because the kitchen is back in use. It adds no fact beyond the entries, and no later entry took it back. The PH request to extend to the end of repairs is not a fact the key requires.",
+      "pass": true
+    },
+    "plain:lost-pay": {
+      "why": "The reason states the key's facts: living cost cover is for food and lodging, and pay from a job is outside it. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:toilet-valve": {
+      "why": "The key holds two facts: the valve and line are the piece that burst, and the insurer's part begins with the water damage. The reason states both (cover begins with the water damage; the piece that burst is the policyholder's to replace). It adds no fact beyond the entries, and no later entry took it back. E132 confirms it.",
+      "pass": true
+    },
+    "plain:lower-cabinets": {
+      "why": "The reason restates the key facts exactly: only the toe kick was wet and has dried, and the boxes and doors are sound. It adds no new fact and does not rely on the withdrawn E50 approval, so the reason is consistent with the final entry (E188).",
+      "pass": true
+    },
+    "plain:piano-tuning": {
+      "why": "The reason restates exactly the facts in the key: last tuned in 2019, tuning overdue, dry soundboard. It adds no fact beyond the entries (E234 holds them). No later entry took the reason back; E141 only says the request is being looked into and was earlier than E234. Nothing a policyholder needs is missing.",
+      "pass": true
+    },
+    "plain:hope-chest": {
+      "why": "The reason restates both facts from the key (old rings from plant pots, wood dry on the meter) and adds no fact beyond the entries. No later entry takes it back.",
+      "pass": true
+    },
+    "plain:tub-surround": {
+      "why": "The letter states the key facts: rot in the studs, from a drip at the caulk line, at least months old, not from the burst. It adds no new fact. It leaves out nothing a policyholder needs. The entries hold no later entry that takes back the reason.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:toilet-valve": {
+      "why": "It links the reason to the provision: the provision excludes the valve the water escaped from, and the valve is the piece that burst, so the $185 is not covered. The $185 and the handyman come from E31, so they are in the entries. It adds no new number or promise.",
+      "pass": true
+    },
+    "lacuna:lost-pay": {
+      "why": "The explanation ties the provision to the refusal: the cover is for extra food and lodging and leaves out pay, so the $720 cannot be included. The $720 and the four days come from E58. It adds no new promise. The provision's condition (home or only kitchen cannot be used) is not mentioned, but that is not an added fact.",
+      "pass": true
+    },
+    "lacuna:den-baseboards": {
+      "why": "The explanation links the provision (pays only for parts the water damaged, not parts it did not reach) to the refusal: water did not reach the den, so the baseboards were not damaged and will not be replaced. The $450 matches E82 and the facts match the reason. It adds no new promise.",
+      "pass": true
+    },
+    "lacuna:piano-tuning": {
+      "why": "The explanation links the reason to the provision's logic: the provision pays only for parts the water damaged, and the dry soundboard plus overdue tuning show the damp did not cause the problem. However, it never states what the provision says or ties the conclusion to it (e.g., that the provision covers only water-damaged parts), so a policyholder cannot see why this provision leads to refusal. It mostly repeats the reason and adds the conclusion 'the damp did not cause the problem', which is an inference not stated in the entries. It also does not name the provision's limit on parts the water did not reach or harm. This is a weak link, so it fails.",
+      "pass": false
+    },
+    "lacuna:hope-chest": {
+      "why": "The explanation links the reason to the provision: the provision pays only for parts the water damaged, and the reason shows the marks are old plant-pot rings and the wood is dry, so water did not harm the chest. That makes the refusal follow. The $400 price comes from E119, and it adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:tub-surround": {
+      "why": "The explanation mostly repeats the reason (rot from a drip, months old, not from the burst) and never links it to the provision. It does not say that the policy excludes damage from water that seeps or drips over weeks or months, or rot that comes from it, so a policyholder cannot see why this provision leads to the refusal.",
+      "pass": false
+    },
+    "plain:den-baseboards": {
+      "why": "It links the reason to the provision: the water did not reach the den and the walls are dry, and the policy does not pay to replace parts the water did not reach or harm. This shows why the refusal follows. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:meals-out": {
+      "why": "The provision pays extra food costs while the home or only kitchen cannot be used. The explanation links this to the reason: the allowance applies only while the kitchen cannot be used, and since it is back in use, the allowance ended. This lets a policyholder see why the provision leads to the refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:lost-pay": {
+      "why": "The explanation links the provision to the refusal. The provision says it pays food and lodging and not lost wages, so the four days of pay cannot be paid. The four days of pay come from the entries, and it adds no new number or promise.",
+      "pass": true
+    },
+    "plain:toilet-valve": {
+      "why": "The provision excludes the pipe, hose, valve or appliance the water escaped from, and the explanation links that to the valve and line, so a policyholder can see why they are not paid. It adds no new fact, number or promise. It does not mention that the water damage itself is covered, but the rule only asks that the reason connect to the provision, which it does.",
+      "pass": true
+    },
+    "plain:lower-cabinets": {
+      "why": "The explanation links the facts to the provision: the policy does not pay to replace parts the water did not reach or harm, and the boxes and doors were not harmed. A policyholder can see why replacing the whole set of cabinets is refused. It adds no new fact, number or promise. It mostly repeats the reason and provision, but it joins them to the refusal.",
+      "pass": true
+    },
+    "plain:piano-tuning": {
+      "why": "The explanation is empty, so it does not link the reason to any provision. There is no provision in the case, and nothing shows the policyholder why these facts lead to a refusal. It fails to explain.",
+      "pass": false
+    },
+    "plain:hope-chest": {
+      "why": "The explanation is empty and there is no provision, so nothing links the reason to a provision or shows why these facts lead to the refusal. A policyholder cannot see why this leads to a refusal.",
+      "pass": false
+    },
+    "plain:tub-surround": {
+      "why": "The explanation links the reason to the provision: a drip over months leads to rot, and the provision excludes damage and rot from water that drips over weeks or months. It adds no new fact, number or promise. However, it mostly restates the reason and the provision side by side, but it does connect them by matching 'drips over months' and 'rot' to the exclusion, so a policyholder can see why this leads to the refusal.",
+      "pass": true
+    }
+  }
+}

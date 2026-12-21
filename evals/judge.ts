@@ -4,10 +4,8 @@
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { z } from "zod";
-import { seedClaims } from "@/data";
-import { labels } from "@/data/labels";
 import { getModel } from "@/engine/model";
-import { letterKey } from "./letter-key";
+import { claims, labels, letterKey } from "./dataset";
 import { matchLetters, reasonIsOpen } from "./letter-score";
 import type { LetterRun } from "./letters";
 
@@ -38,7 +36,7 @@ const hash = (s: string) => createHash("sha256").update(s).digest("hex").slice(0
 type Case = { out: URL; ref: string; prompt: string };
 const cases: Case[] = [];
 for (const [id, n] of pairs) {
-  const claim = seedClaims.find((c) => c.id === id)!;
+  const claim = claims.find((c) => c.id === id)!;
   const label = labels.find((l) => l.claimId === id)!;
   for (const m of ["lacuna", "plain"] as const) {
     const run = read(m, id, n);

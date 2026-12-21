@@ -1,0 +1,186 @@
+{
+  "claimId": "C-0704",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Tablet",
+      "entryIds": [
+        "E24",
+        "E33",
+        "E183"
+      ],
+      "quote": "Told him we are not paying the $430 after all.",
+      "quoteEntryId": "E183",
+      "amount": 430,
+      "reason": "The tablet is a device that belongs to the policyholder's employer.",
+      "provisionId": "T5",
+      "provisionQuote": "tools or devices that belong to an employer, are not covered",
+      "application": "You told us the tablet is a device of your employer. The policy does not cover devices that belong to an employer, so we cannot pay for it."
+    },
+    {
+      "name": "Gift cards",
+      "entryIds": [
+        "E42",
+        "E89"
+      ],
+      "quote": "stored value is right there in it",
+      "quoteEntryId": "E89",
+      "amount": 200,
+      "reason": "The policy does not cover gift cards, which are stored value.",
+      "provisionId": "T2",
+      "provisionQuote": "gift cards and other stored value are not covered",
+      "application": "Your claim is for gift cards. The policy says that gift cards and other stored value are not covered, so we cannot pay for them."
+    },
+    {
+      "name": "Laptop",
+      "entryIds": [
+        "E48",
+        "E145"
+      ],
+      "quote": "ours only looks after what the family owns",
+      "quoteEntryId": "E145",
+      "amount": 1100,
+      "reason": "The laptop belongs to a person who rents the spare room, not to the policyholder or a relative in the household.",
+      "provisionId": "T3",
+      "provisionQuote": "We do not cover the property of a roommate, tenant or guest.",
+      "application": "The laptop belongs to the person who rents your spare room. The policy does not cover the property of a tenant, so we cannot pay for it."
+    },
+    {
+      "name": "Hiking backpack",
+      "entryIds": [
+        "E54",
+        "E58",
+        "E262"
+      ],
+      "quote": "my ok from December no longer stands and it won't be paid",
+      "quoteEntryId": "E262",
+      "amount": 150,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Drone",
+      "entryIds": [
+        "E67",
+        "E79",
+        "E114"
+      ],
+      "quote": "Still not paying: no receipt, no picture of it, and he can't name the maker or model.",
+      "quoteEntryId": "E114",
+      "amount": 780,
+      "reason": "The policyholder gave no receipt, no picture of the drone, and could not name its maker or model, so ownership was not shown.",
+      "provisionId": "T6",
+      "provisionQuote": "You must show us that you owned each stolen item at the time of the theft.",
+      "application": "We have no receipt, picture or maker and model for the drone. The policy requires you to show that you owned the item, so we cannot pay for it."
+    },
+    {
+      "name": "Golf bag and clubs",
+      "entryIds": [
+        "E67",
+        "E157"
+      ],
+      "quote": "Golf bag and clubs, refused. PH told today.",
+      "quoteEntryId": "E157",
+      "amount": 390,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Steel watch",
+      "entryIds": [
+        "E92",
+        "E123",
+        "E201"
+      ],
+      "quote": "Jewelry and watches share one limit of $1,500 and the ring took all of it.",
+      "quoteEntryId": "E201",
+      "amount": 900,
+      "reason": "Jewelry and watches share one limit of $1,500 for the loss, and the payment for the wedding ring used all of it.",
+      "provisionId": "T1",
+      "provisionQuote": "we pay up to $1,500 in total for each loss, whatever the number of pieces",
+      "application": "The policy pays up to $1,500 in total for jewelry and watches for each loss. The wedding ring payment used that whole limit, so nothing is left for the watch."
+    },
+    {
+      "name": "Road bike",
+      "entryIds": [
+        "E96",
+        "E123",
+        "E251"
+      ],
+      "quote": "His own messages show he sold it on 9 Nov, five days before the break-in, buyer picked it up the same day.",
+      "quoteEntryId": "E251",
+      "amount": 1250,
+      "reason": "The policyholder's own messages show the bike was sold on 9 November, five days before the break-in, so he did not own it at the time of the theft.",
+      "provisionId": "T6",
+      "provisionQuote": "You must show us that you owned each stolen item at the time of the theft.",
+      "application": "Your messages show the bike was sold and picked up before the break-in. You therefore did not own it at the time of the theft, so we cannot pay for it."
+    },
+    {
+      "name": "Spyglass",
+      "entryIds": [
+        "E111",
+        "E216"
+      ],
+      "quote": "The brass telescope from the mantel was never stolen.",
+      "quoteEntryId": "E216",
+      "amount": 310,
+      "reason": "The item was never stolen; the policyholder's sister has had it since the summer.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Your sister has had the spyglass since the summer, so it was not taken in the theft and there is no stolen item for us to pay."
+    },
+    {
+      "name": "Game console set",
+      "entryIds": [
+        "E151",
+        "E173"
+      ],
+      "quote": "Payment issued: game console set, $410.",
+      "quoteEntryId": "E173",
+      "amount": 640,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Two suits",
+      "entryIds": [
+        "E195",
+        "E210",
+        "E276"
+      ],
+      "quote": "Payment issued: two suits, $700.",
+      "quoteEntryId": "E210",
+      "amount": 980,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Studio headphones",
+      "entryIds": [
+        "E139",
+        "E240"
+      ],
+      "quote": "They belong to the sound studio he works for, he only takes them home.",
+      "quoteEntryId": "E240",
+      "amount": 260,
+      "reason": "The headphones belong to the sound studio the policyholder works for.",
+      "provisionId": "T5",
+      "provisionQuote": "tools or devices that belong to an employer, are not covered",
+      "application": "You told us the headphones belong to the studio you work for. The policy does not cover tools or devices that belong to an employer, so we cannot pay for them."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit about this decision. The last date to sue is [date].",
+  "inputTokens": 18520,
+  "outputTokens": 3853,
+  "durationMs": 25792
+}

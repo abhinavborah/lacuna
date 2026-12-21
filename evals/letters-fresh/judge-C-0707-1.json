@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:water-heater": {
+      "why": "The key fact is that the tank of the water heater failed. The reason states this (the tank is what gave out) and adds that it is the one thing in this loss she buys herself, which is supported by E190. No fact is added and no later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:studio-rent": {
+      "why": "The key facts are the last tenant leaving in July, no one signing after, and no rent coming in on the day of the loss. The letter's reason states all of them and adds no fact. The $1,600 appears only in E129, not in the reason, so the reason itself is clean.",
+      "pass": true
+    },
+    "lacuna:hall-mirror": {
+      "why": "The key fact is that the crack is from the move in 2022. The reason states this (the son said so, and the policyholder remembered it too). It adds no fact beyond the entries. Attributing the statement to the son and the policyholder's recollection is in E288. It names the cause and date, so a policyholder can understand the refusal.",
+      "pass": true
+    },
+    "lacuna:guest-bed": {
+      "why": "The reason states the key facts: 8 inch risers, half an inch of water in that room, frame and mattress dry with no mark. It adds no fact beyond the entries. E248 (still reviewing) is not a reason that was taken back, and E425 supports the reason.",
+      "pass": true
+    },
+    "lacuna:loveseat": {
+      "why": "The reason states both key facts: the store's slip shows delivery on 25 August, four days after the leak, and the leak could not have damaged it. It adds no new facts and omits none. Nothing in the entries retracts it. The 'green loveseat' vs 'small green sofa' difference is just wording.",
+      "pass": true
+    },
+    "lacuna:floor-robot": {
+      "why": "The key says the vacuum works and cleaned the whole room with no trouble while the adjuster watched. The reason states exactly that, adds no fact, and no later entry retracts it. It leaves out nothing a policyholder needs.",
+      "pass": true
+    },
+    "plain:water-heater": {
+      "why": "The key is that the tank of the water heater is the thing that failed. The reason states this fact (the tank is the appliance that failed) and adds no fact the entries don't hold. E190 confirms the tank gave out and no later entry takes it back. The reason is consistent with the key and entries.",
+      "pass": true
+    },
+    "plain:cork-floor": {
+      "why": "The key has two facts: the water under the cork came from the garden sprinkler line along that wall, and heater water never crossed the hall. The letter states the sprinkler source and says it was not the heater, which covers the heater fact. It adds no fact beyond the entries, and it does not rely on the withdrawn heater-based approval.",
+      "pass": true
+    },
+    "plain:studio-rent": {
+      "why": "The reason restates both facts from the key (last tenant left in July, nobody signed after, so no rent was coming in on the day of the loss). It adds no new fact and does not rely on a retracted reason.",
+      "pass": true
+    },
+    "plain:hall-mirror": {
+      "why": "The key fact is that the crack is from the 2022 move. The reason states exactly that and adds that it is not from this loss, which follows directly from the key and the entries (E288: no money for the mirror). No fact is added and nothing is left out or taken back.",
+      "pass": true
+    },
+    "plain:guest-bed": {
+      "why": "The reason states both key facts: 8 inch risers, half an inch of water, and that the frame and mattress are dry with no mark. It adds no fact beyond the entries. E248 (still reviewing) is not a reason that was taken back, and E425 settles it.",
+      "pass": true
+    },
+    "plain:loveseat": {
+      "why": "The reason states both key facts: the store's slip shows delivery on 25 August, four days after the leak, and the leak could not have damaged the sofa. It adds no facts beyond the entries. Calling it a 'sofa' matches E517's wording and is not a new fact.",
+      "pass": true
+    },
+    "plain:floor-robot": {
+      "why": "The key says the vacuum works and cleaned the whole room with no trouble while the adjuster watched. The reason states that it cleaned the whole room without trouble when switched on and still works. It covers the key facts, uses no retracted reason, and adds no new fact.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:water-heater": {
+      "why": "It links the provision (failed appliance itself is excluded) to the reason (the tank failed, so the heater is the failed appliance), so a policyholder can see why the heater is not paid. The $1,380 figure is from E37 and the 'rest of the water damage stays with us' is from E190, so nothing is invented.",
+      "pass": true
+    },
+    "lacuna:studio-rent": {
+      "why": "It links the provision (lost rent is paid only if the part was rented out on the day of the loss) to the facts (no tenant, no rent coming in that day), so a policyholder can see why the refusal follows. The $1,600 for two months comes from E129, an entry, so it is not an unsupported addition. No new number or promise is added.",
+      "pass": true
+    },
+    "lacuna:hall-mirror": {
+      "why": "It links the provision (water suddenly escaping damages property) to the refusal: the crack predates and is unrelated to the loss, so it is not water damage from a sudden escape. It follows from the provision and the reason. The $140 figure is in E154, so it is not invented. It adds no new promise. A policyholder can see why the mirror is not covered.",
+      "pass": true
+    },
+    "lacuna:guest-bed": {
+      "why": "It links the provision (pays for property damaged by escaped water) to the facts: the bed is raised above the half inch of water and is dry with no mark, so the water did not damage it and the provision does not apply. The $830 is in E203. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:loveseat": {
+      "why": "It links the provision (pays for property damaged by escaped water) to the refusal: the item arrived after the leak, so the water could not have damaged it. This lets a policyholder see why the provision leads to refusal. The $745 comes from E337 in the entries, so it is not an unsupported fact. No new promise is added.",
+      "pass": true
+    },
+    "lacuna:floor-robot": {
+      "why": "The explanation links the reason to the provision: the provision covers property the water damaged, and the vacuum ran fine, so it is not damaged and no replacement is paid. This follows from the provision. The $299 figure comes from E381. However, it says 'when you switched it on', but E497 says the adjuster (PH) switched it on, so this adds a wrong fact about who switched it on and contradicts the entries.",
+      "pass": false
+    },
+    "plain:water-heater": {
+      "why": "The explanation links the reason to the provision: the tank is the appliance that failed, and the provision excludes the appliance that failed. This shows why this provision leads to this refusal. It adds no new fact, number or promise beyond the reason, provision and entries. It mostly restates both, but the link between the tank being the failed appliance and the exclusion is made explicit and follows from the provision.",
+      "pass": true
+    },
+    "plain:cork-floor": {
+      "why": "The explanation links the sprinkler source to the exclusion for damage by garden watering, so a policyholder can see why this provision leads to the refusal. It adds no new fact, number or promise beyond the reason, the provision and the entries.",
+      "pass": true
+    },
+    "plain:studio-rent": {
+      "why": "The explanation links the provision (lost rent is paid only if part of the home was rented on the day of the loss) to the reason (the studio was not rented that day), so a policyholder can see why the refusal follows. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:hall-mirror": {
+      "why": "The provision is none and the explanation is empty. Nothing links the reason to a provision, so a policyholder cannot see why this reason leads to the refusal through any provision.",
+      "pass": false
+    },
+    "plain:guest-bed": {
+      "why": "The explanation says the policy covers property damaged when water escapes and the bed was dry. This follows from the provision, which requires damage, and it adds no new fact. But it does not link the reason to the refusal clearly: it leaves out why the risers and the shallow water mean the bed was not damaged, and it mostly repeats the provision and the reason. It does connect damage to the dry bed, though, so a policyholder can see why no damage means no payment under this provision.",
+      "pass": true
+    },
+    "plain:loveseat": {
+      "why": "The explanation links the provision (covers property damaged when water escapes) to the refusal (the sofa arrived after the leak so the leak could not have damaged it). It follows from the provision and adds no new facts, numbers or promises. A policyholder can see why this provision does not lead to payment.",
+      "pass": true
+    },
+    "plain:floor-robot": {
+      "why": "The provision covers property damaged when water escapes. The explanation says the policy covers property damaged by the escaped water and that the vacuum still works, but it never links the two: it does not say that because the vacuum is not damaged, the provision does not apply, so there is nothing to repair or replace. It mostly restates the provision and the reason side by side without showing why this provision leads to this refusal.",
+      "pass": false
+    }
+  }
+}

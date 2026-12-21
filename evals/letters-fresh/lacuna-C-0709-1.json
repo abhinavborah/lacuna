@@ -1,0 +1,154 @@
+{
+  "claimId": "C-0709",
+  "method": "lacuna",
+  "run": 1,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Security deposit",
+      "entryIds": [
+        "E102",
+        "E170"
+      ],
+      "quote": "we have nothing to make good",
+      "quoteEntryId": "E170",
+      "amount": 1900,
+      "reason": "He gets that money back from the landlord the day he leaves, so he isn't losing anything there and we have nothing to make good.",
+      "provisionId": "7(d)",
+      "provisionQuote": "We do not pay deposits that you get back",
+      "application": "We are not paying the $1,900 security deposit for the temporary flat. The landlord returns that money to you when you leave, so you lose nothing and we have nothing to make good. No payment follows for this item."
+    },
+    {
+      "name": "Moving costs",
+      "entryIds": [
+        "E153",
+        "E233",
+        "E840"
+      ],
+      "quote": "The movers' bill is still open by $265. Did you forget it?",
+      "quoteEntryId": "E840",
+      "amount": 1125,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Couch",
+      "entryIds": [
+        "E216",
+        "E757"
+      ],
+      "quote": "Not paying it.",
+      "quoteEntryId": "E757",
+      "amount": 1150,
+      "reason": "He bought it and will take it home with him, so that is his own furniture.",
+      "provisionId": "7(d)",
+      "provisionQuote": "furniture that you keep",
+      "application": "We are not paying for the $1,150 couch you bought for the temporary flat. You will take it home with you, so it is furniture that you keep. No payment follows for this item."
+    },
+    {
+      "name": "Wine bottles",
+      "entryIds": [
+        "E216",
+        "E442"
+      ],
+      "quote": "Said we will not pay for the twelve bottles.",
+      "quoteEntryId": "E442",
+      "amount": 310,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dough mixer",
+      "entryIds": [
+        "E335",
+        "E498"
+      ],
+      "quote": "Explained that the bakery side of his life needs a policy of its own",
+      "quoteEntryId": "E498",
+      "amount": 2200,
+      "reason": "PH bakes with it for two cafes and bills them each week. Explained that the bakery side of his life needs a policy of its own, and that this mixer belongs over there.",
+      "provisionId": "7(c)",
+      "provisionQuote": "We do not pay for equipment that is used to earn money",
+      "application": "We are not paying for your dough mixer. You use it to bake for two cafes and bill them each week, so it is equipment used to earn money. This item belongs under a policy of its own for your bakery, and we will not pay it here."
+    },
+    {
+      "name": "Dining table",
+      "entryIds": [
+        "E352",
+        "E628"
+      ],
+      "quote": "Told PH we won't buy a new one.",
+      "quoteEntryId": "E628",
+      "amount": 1480,
+      "reason": "They sanded and oiled it as part of the cleaning job, top is even, no mark left.",
+      "provisionId": "7(a)",
+      "provisionQuote": "We repair or replace your property that was harmed by the fire",
+      "application": "We are not paying for a new dining table. The table was sanded and oiled as part of the cleaning job, so the top is even and no mark is left. The harm has been repaired, so no replacement follows."
+    },
+    {
+      "name": "Harbor print",
+      "entryIds": [
+        "E386",
+        "E785",
+        "E868"
+      ],
+      "quote": "gave PH a no on the phone",
+      "quoteEntryId": "E785",
+      "amount": 220,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Balcony glass door",
+      "entryIds": [
+        "E459",
+        "E730"
+      ],
+      "quote": "So it isn't ours, declined",
+      "quoteEntryId": "E730",
+      "amount": 1600,
+      "reason": "Bylaws page 9: balcony doors are for the association to keep up, frame and glass. So it isn't ours",
+      "provisionId": "7(b)",
+      "provisionQuote": "We do not pay for any part of the building that the owners association has the duty to maintain.",
+      "application": "We are not paying for the balcony glass door. Under the bylaws, balcony doors, frame and glass, are for the owners association to keep up, so the door is a part of the building we leave out. The repair of the door is a matter for the association."
+    },
+    {
+      "name": "Temporary rent",
+      "entryIds": [
+        "E532",
+        "E588"
+      ],
+      "quote": "Payment issued: temporary flat, September, $2,750.",
+      "quoteEntryId": "E588",
+      "amount": 3400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Butcher block",
+      "entryIds": [
+        "E549",
+        "E813"
+      ],
+      "quote": "I am not going to pay for a new one.",
+      "quoteEntryId": "E813",
+      "amount": 275,
+      "reason": "The black rings are from hot pans, they are already in the pictures of your 2023 sale listing for it.",
+      "provisionId": "7(a)",
+      "provisionQuote": "harmed by the fire, by its smoke, or by the water used to put it out",
+      "application": "We are not paying for a new butcher block. The black rings come from hot pans and are already in the pictures of your 2023 sale listing, so they were not caused by the fire, its smoke or the water used to put it out. No payment follows for this item."
+    }
+  ],
+  "inputTokens": 211927,
+  "outputTokens": 10472,
+  "durationMs": 63170
+}

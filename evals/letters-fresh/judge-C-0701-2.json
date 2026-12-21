@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:storage-unit": {
+      "why": "The key states two facts: the house is fit to live in, and the family moved back on 24 February, so the boxes can go home. The letter's reason gives the move-back on the 24th and the boxes going home, but leaves out that the house is fit to live in (E176). That fact matters because the provision ends payment when the home is fit to live in again, so a policyholder needs it. No fact is added and no later entry takes anything back.",
+      "pass": false
+    },
+    "lacuna:cattery": {
+      "why": "The reason gives the key facts: the cat goes to the cattery every January for the ski trip, the stay was booked in November before the smoke, so the household planned the cost anyway. It adds no fact beyond the entries and does not rely on a retracted reason.",
+      "pass": true
+    },
+    "lacuna:violin-bow-case": {
+      "why": "The reason restates the key fact exactly: the shop cleaned both items for free and found no residue. It leaves out nothing the policyholder needs and adds no new fact. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:restaurant-bills": {
+      "why": "The reason matches the key exactly: full kitchen, so eating out was a choice and not a need. It adds no fact and relies on no entry that was taken back. E114 only said the request was under review, and E201 gives the refusal.",
+      "pass": true
+    },
+    "lacuna:humidifier": {
+      "why": "The reason restates the key's facts exactly: the white dust is minerals from tap water and has nothing to do with smoke. It adds no new fact, and no later entry reverses it (E206 confirms it).",
+      "pass": true
+    },
+    "lacuna:wardrobe": {
+      "why": "The reason restates the key's fact that no smell is left after the ozone treatment. It adds no new fact and does not rely on E161, which E237 superseded. Omitting that the adjuster checked in person is minor, since the key's core explanatory fact is the absence of smell after treatment.",
+      "pass": true
+    },
+    "plain:cattery": {
+      "why": "The reason states both key facts: the stay was booked in November before the smoke, and the household had planned it anyway. It adds no fact beyond the entries. It omits the January ski trip habit, but the planned-anyway point carries the substance, so a policyholder has what they need to understand the refusal.",
+      "pass": true
+    },
+    "plain:violin-bow-case": {
+      "why": "The key fact is that the violin shop cleaned the bow and case for free and found no residue on either. The letter states the cleaning and the no-residue finding. It omits 'for free', but that is not needed to explain the refusal. It adds no new fact and no later entry retracts it.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The reason restates both facts from the key (years of household dust, no soot in any duct) and adds nothing new. The go-ahead for duct cleaning was taken back in E145, but the reason does not rely on it. It is consistent with the entries.",
+      "pass": true
+    },
+    "plain:restaurant-bills": {
+      "why": "The reason matches the key exactly: full kitchen, eating out was a choice not a need. It adds no fact and relies on E201, which no later entry retracted (E268 is only a follow-up asking for a letter).",
+      "pass": true
+    },
+    "plain:humidifier": {
+      "why": "The letter states the key's facts: the white dust is minerals from tap water and has nothing to do with smoke. It adds no fact and leaves nothing out. No later entry takes the reason back.",
+      "pass": true
+    },
+    "plain:wardrobe": {
+      "why": "The key says the adjuster checked in person and that no smell is left after the ozone treatment. The reason states the no-smell-after-ozone fact and adds nothing new. The in-person check is not stated, but it is a source of the finding and not a fact a policyholder needs to understand the refusal. The earlier entry E161 (smell remains) was taken back by E237, and the reason does not use it.",
+      "pass": true
+    },
+    "plain:storage-unit": {
+      "why": "The key states three facts: the house is fit to live in, the family moved back on 24 February, and the boxes can go home. The reason gives the move-back date and that the boxes can go home, but leaves out that the house is fit to live in. That fact is what links the move-back to the end of the payments, so a policyholder needs it. No fact is added and no entry was taken back, but the key fact is missing.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:storage-unit": {
+      "why": "The explanation mostly repeats the reason (family back since the 24th, boxes can go home) and adds the earlier fact that we paid $165 a month, which is in E20 and E23. It never links this to the provision: it does not say that payments end when the home is fit to live in again, or that the storage cost is no longer an increase caused by the smoke. The end date 'end of February' is in E181, so it is not invented. Still, a policyholder cannot see why this provision leads to this refusal, because the provision is not used.",
+      "pass": false
+    },
+    "lacuna:cattery": {
+      "why": "It links the provision's exclusion of costs the household would have had anyway to the reason: a stay booked in November before the smoke for the January ski trip is such a cost. The $490 and 14 nights come from E61, and the explanation adds no promise or fact beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:violin-bow-case": {
+      "why": "The explanation links the provision (replace only when cleaning cannot restore) to the reason (cleaned, no residue), so the policyholder can see that cleaning restored the items and replacement is not owed. The $640 figure and the daughter come from E74, so they are in the entries. It adds no new promise or unsupported fact. The conclusion that cleaning restored them follows from the finding of no residue.",
+      "pass": true
+    },
+    "lacuna:restaurant-bills": {
+      "why": "The explanation restates the provision's 'necessary increase' test and then repeats the reason, so a policyholder can see that a choice rather than a need falls outside what is paid. It adds no new fact. The $1,130 figure comes from E102 and E268. However, it does not mention the provision's condition that the home be unfit to live in because of smoke, and the link to the refusal is mostly the reason repeated against the word 'necessary'. Even so, it follows from the provision and ties the 'necessary' requirement to the refusal, so a policyholder can see why this leads to this result.",
+      "pass": true
+    },
+    "lacuna:humidifier": {
+      "why": "The explanation links the provision (pay to clean smoke-soiled property) to the reason (dust is minerals, not smoke), so a policyholder can see why this item is not covered. The $85 comes from E140 and the twins' room from the entries, so nothing is invented. It does not mention the replacement-only-when-cleaning-fails part of the provision, but that is not needed to show why the refusal follows.",
+      "pass": true
+    },
+    "lacuna:wardrobe": {
+      "why": "It links the provision (replace only when cleaning cannot restore) to the reason (no smell after ozone treatment), so cleaning restored it and replacement is not owed. This lets a policyholder see why the provision leads to the refusal. The $900 figure comes from E161 in the entries, and the upstairs landing location from E237, so no unsupported fact, number or promise is added.",
+      "pass": true
+    },
+    "plain:cattery": {
+      "why": "It links the reason to the provision's exclusion of costs the household would have had without the loss, so the reader can see why a pre-booked stay is not covered. It adds no new fact, number or promise. It is close to a restatement, but it does connect the planned stay to the 'would have had without the loss' wording.",
+      "pass": true
+    },
+    "plain:violin-bow-case": {
+      "why": "It links the reason to the provision: the policy pays to clean smoke-soiled items and replaces only when cleaning cannot restore them. Cleaning left no residue, so replacement is not owed. The statement 'Cleaning restored them' follows from the no-residue finding and the provision. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The explanation repeats the reason and then restates the provision, but it does not link them. It never says that the dust found in the ducts is the kind that builds up over time, so a policyholder cannot see why this provision leads to refusing the duct cleaning. The provision also covers upkeep, and the explanation does not connect cleaning to upkeep. It adds no new facts, but it only repeats the reason and the provision side by side without showing how one leads to the other.",
+      "pass": false
+    },
+    "plain:restaurant-bills": {
+      "why": "It restates the reason and then states that the policy pays only the necessary increase in living costs, which is in the provision. But it does not link the full kitchen to the provision: it never says that the household would have had food costs anyway, or that a choice to eat out is not a necessary increase. It mostly repeats the reason and the provision side by side without showing why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:humidifier": {
+      "why": "The explanation repeats the reason (minerals, not smoke) and then says the policy covers property that smoke has soiled. That is a loose paraphrase of the provision. It does not link the reason to the provision's actual mechanism, which is that cleaning or replacement applies to smoke-soiled items. A policyholder is not shown why this dust means the humidifier is not covered for cleaning or replacement. The link is only implied, and the explanation leaves out the cleaning-before-replacement point.",
+      "pass": false
+    },
+    "plain:wardrobe": {
+      "why": "The provision says the policy pays to clean smoke-soiled property and pays to replace only when cleaning cannot restore it. The explanation links this to the reason: the smell is gone after treatment, so cleaning restored the wardrobe, so replacement is not paid. It adds no new fact, number or promise, and it follows from the provision.",
+      "pass": true
+    },
+    "plain:storage-unit": {
+      "why": "The explanation says the family moved back and the policy ends payments when the home is fit to live in again. It never says the home was found fit to live in, so the link from the provision to the refusal is incomplete: it states the move-back and the rule but not that the condition in the rule is met. It mostly repeats the reason and the provision side by side. It adds no new fact, number or promise, but it does not let a policyholder see why this provision ends the storage payments.",
+      "pass": false
+    }
+  }
+}

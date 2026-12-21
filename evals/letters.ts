@@ -4,13 +4,12 @@
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { z } from "zod";
 import type { ClaimFile } from "@/contract";
-import { seedClaims } from "@/data";
-import { labels } from "@/data/labels";
 import { draftLetter, reviewNotice } from "@/engine/draft";
 import { createMasker } from "@/engine/mask";
 import { getModel, type ModelClient } from "@/engine/model";
 import { runClaim } from "@/engine/pipeline";
 import { plainPrompt, PlainSchema } from "./baseline";
+import { claims, labels } from "./dataset";
 
 /** The results folder, for example ROUND=letters-2. */
 const ROUND = process.env.ROUND ?? "letters-1";
@@ -111,12 +110,12 @@ if (process.argv[1]?.endsWith("letters.ts")) {
   if (!(run >= 1)) throw new Error("Give a run number");
   const only = process.argv.slice(3);
   mkdirSync(new URL(`./${ROUND}`, import.meta.url), { recursive: true });
-  const jobs = labels.filter((l) => l.split === "heldout" && (!only.length || only.includes(l.claimId))).flatMap((l) => (["lacuna", "plain"] as const).map((method) => ({ id: l.claimId, method })));
+  const jobs = labels.filter((l) => !only.length || only.includes(l.claimId)).flatMap((l) => (["lacuna", "plain"] as const).map((method) => ({ id: l.claimId, method })));
   const work = async () => {
     for (let j = jobs.shift(); j; j = jobs.shift()) {
       const file = new URL(`./${ROUND}/${j.method}-${j.id}-${run}.json`, import.meta.url);
       if (existsSync(file)) continue;
-      const claim = seedClaims.find((c) => c.id === j!.id)!;
+      const claim = claims.find((c) => c.id === j!.id)!;
       const { client, t } = counted(model);
       const t0 = Date.now();
       try {

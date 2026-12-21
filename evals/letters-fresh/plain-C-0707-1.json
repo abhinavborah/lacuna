@@ -1,0 +1,172 @@
+{
+  "claimId": "C-0707",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Water heater",
+      "entryIds": [
+        "E37",
+        "E190"
+      ],
+      "quote": "it is the one thing in this loss she buys herself",
+      "quoteEntryId": "E190",
+      "amount": 1380,
+      "reason": "The water heater tank is the appliance that failed, so it is not covered.",
+      "provisionId": "Q2",
+      "provisionQuote": "The appliance that failed, and its parts, are not included in this cover.",
+      "application": "The tank is the appliance that gave out, and the policy says the appliance that failed is not included in this cover."
+    },
+    {
+      "name": "Study cork floor",
+      "entryIds": [
+        "E65",
+        "E73",
+        "E457"
+      ],
+      "quote": "Pulled the approval of 12 Sept and rang PH, floor shop is on hold.",
+      "quoteEntryId": "E457",
+      "amount": 2700,
+      "reason": "The water under the cork floor came from the garden sprinkler line along that wall, not from the heater.",
+      "provisionId": "Q3",
+      "provisionQuote": "garden watering",
+      "application": "The water under the floor came from the garden sprinkler line, and the policy leaves out damage by garden watering."
+    },
+    {
+      "name": "Electrician invoice",
+      "entryIds": [
+        "E89",
+        "E142",
+        "E576"
+      ],
+      "quote": "Payment issued: electrician, $610.",
+      "quoteEntryId": "E142",
+      "amount": 930,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Garden studio rent",
+      "entryIds": [
+        "E129",
+        "E369"
+      ],
+      "quote": "there is none to make up for",
+      "quoteEntryId": "E369",
+      "amount": 1600,
+      "reason": "The last tenant left in July and nobody had signed after that, so on the day of the loss no rent was coming in.",
+      "provisionId": "Q6",
+      "provisionQuote": "If a part of the home was rented out on the day of the loss and cannot be used, we pay the rent that you lose.",
+      "application": "The policy pays lost rent only when a part of the home was rented out on the day of the loss, and the studio was not rented on that day."
+    },
+    {
+      "name": "Hall mirror",
+      "entryIds": [
+        "E154",
+        "E288"
+      ],
+      "quote": "So no money for the mirror, told her.",
+      "quoteEntryId": "E288",
+      "amount": 140,
+      "reason": "The crack in the mirror dates from the move in 2022, not from this loss.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Yoga mats and weights",
+      "entryIds": [
+        "E154",
+        "E556"
+      ],
+      "quote": "Yoga mats and weights: refused.",
+      "quoteEntryId": "E556",
+      "amount": 115,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Closet shelving",
+      "entryIds": [
+        "E236",
+        "E313"
+      ],
+      "quote": "Payment issued: closet shelving, $355.",
+      "quoteEntryId": "E313",
+      "amount": 480,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Guest bed",
+      "entryIds": [
+        "E203",
+        "E248",
+        "E425"
+      ],
+      "quote": "Not paying, PH was told in the room.",
+      "quoteEntryId": "E425",
+      "amount": 830,
+      "reason": "The bed stands on 8 inch risers, and the frame and mattress are dry with no mark. The water in that room was half an inch deep.",
+      "provisionId": "Q1",
+      "provisionQuote": "property in the home that is damaged when water suddenly escapes",
+      "application": "The policy covers property that is damaged when water escapes, and the bed was found dry with no mark."
+    },
+    {
+      "name": "Bookcase",
+      "entryIds": [
+        "E211",
+        "E248",
+        "E353",
+        "E397",
+        "E596"
+      ],
+      "quote": "Bookcase: told PH no",
+      "quoteEntryId": "E353",
+      "amount": 560,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Green loveseat",
+      "entryIds": [
+        "E337",
+        "E517"
+      ],
+      "quote": "I am not able to pay for it.",
+      "quoteEntryId": "E517",
+      "amount": 745,
+      "reason": "The store's slip says the sofa was delivered on 25 August, four days after the leak, so the leak could not have damaged it.",
+      "provisionId": "Q1",
+      "provisionQuote": "property in the home that is damaged when water suddenly escapes",
+      "application": "The policy covers property damaged when water escapes, and a sofa delivered after the leak could not have been damaged by it."
+    },
+    {
+      "name": "Robot vacuum",
+      "entryIds": [
+        "E381",
+        "E497"
+      ],
+      "quote": "I said I can't replace a thing that works.",
+      "quoteEntryId": "E497",
+      "amount": 299,
+      "reason": "The robot vacuum cleaned the whole room without trouble when it was switched on, so it still works.",
+      "provisionId": "Q1",
+      "provisionQuote": "property in the home that is damaged when water suddenly escapes",
+      "application": "The policy covers property that is damaged by the escaped water, and the vacuum still works."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit over this claim. The policy text does not give the date, so the deadline is [date].",
+  "inputTokens": 34590,
+  "outputTokens": 3811,
+  "durationMs": 26002
+}
