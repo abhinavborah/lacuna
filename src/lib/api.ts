@@ -2,6 +2,13 @@
 
 const KEY = "noletter-access-code";
 
+/** `data` is the JSON body of the failed answer, or null. */
+export class ApiError extends Error {
+  constructor(message: string, readonly data: unknown) {
+    super(message);
+  }
+}
+
 /** fetch for this app's own routes. Adds the access code and asks for it once when the server wants it. */
 export async function api(path: string, body?: unknown): Promise<Response> {
   const send = () =>
@@ -19,7 +26,10 @@ export async function api(path: string, body?: unknown): Promise<Response> {
       if (res.status === 401) sessionStorage.removeItem(KEY);
     }
   }
-  if (!res.ok) throw new Error((await res.json().catch(() => null))?.error ?? `The request failed (${res.status})`);
+  if (!res.ok) {
+    const data = await res.json().catch(() => null);
+    throw new ApiError(data?.error ?? `The request failed (${res.status})`, data);
+  }
   return res;
 }
 

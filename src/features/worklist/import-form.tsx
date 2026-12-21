@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { api } from "@/lib/api";
+import { api, ApiError } from "@/lib/api";
 import { SAMPLE, checkLines } from "./entries";
 
 const MAX_BYTES = 2_000_000;
@@ -53,7 +53,8 @@ export function ImportForm() {
       const { claimId } = (await res.json()) as { claimId: string };
       router.push(`/claims/${claimId}`);
     } catch (err) {
-      setError((err as Error).message);
+      const lines = err instanceof ApiError ? (err.data as { lines?: { line: number; message: string }[] } | null)?.lines : null;
+      setError([(err as Error).message, ...(lines ?? []).map((l) => `Line ${l.line}: ${l.message}`)].join("\n"));
       setBusy(false);
     }
   }
@@ -135,7 +136,7 @@ export function ImportForm() {
         )}
       </div>
 
-      {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
+      {error && <p role="alert" className="whitespace-pre-line text-sm text-destructive">{error}</p>}
       <div>
         <Button type="submit" size="lg" disabled={busy}>{busy ? "Adding the claim" : "Add the claim"}</Button>
       </div>
