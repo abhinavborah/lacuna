@@ -1,0 +1,54 @@
+{
+  "claimId": "C-0563",
+  "method": "lacuna",
+  "run": 1,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Air purifiers",
+      "entryIds": [
+        "E12",
+        "E14"
+      ],
+      "quote": "We do not pay for them.",
+      "quoteEntryId": "E14",
+      "amount": 890,
+      "reason": "new purifiers are an improvement and not a replacement",
+      "provisionId": "equip",
+      "provisionQuote": "We do not pay for new devices or equipment that improve the home.",
+      "application": "You asked us to pay $890 for 3 new air purifiers. Our policy leaves out new devices or equipment that improve the home, and these new purifiers are an improvement and not a replacement, so we will not pay for them."
+    },
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E21",
+        "E27"
+      ],
+      "quote": "we will not pay for a second duct cleaning",
+      "quoteEntryId": "E27",
+      "amount": 690,
+      "reason": "Duct system was cleaned in the whole house cleaning invoice.",
+      "provisionId": "kind",
+      "provisionQuote": "We pay to clean an item when cleaning restores it.",
+      "application": "You asked us to pay $690 to clean the duct system. We pay for cleaning that restores an item, but your duct system was already cleaned in the whole house cleaning invoice, so we will not pay for a second duct cleaning."
+    },
+    {
+      "name": "Laundry",
+      "entryIds": [
+        "E30",
+        "E32"
+      ],
+      "quote": "We do not pay for laundromat bills.",
+      "quoteEntryId": "E32",
+      "amount": 240,
+      "reason": "Washing clothes is normal cost.",
+      "provisionId": "ale",
+      "provisionQuote": "we pay the necessary increase in living costs while the home is cleaned.",
+      "application": "You asked us to pay $240 for 20 loads of clothes and bedding at the laundromat. We pay the necessary increase in living costs while the home is cleaned, and washing clothes is a normal cost and not an increase, so we will not pay the laundromat bills."
+    }
+  ],
+  "inputTokens": 21725,
+  "outputTokens": 3625,
+  "durationMs": 22880
+}

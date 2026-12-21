@@ -1,0 +1,110 @@
+{
+  "claimId": "C-0517",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Patio set",
+      "entryIds": [
+        "E10",
+        "E12"
+      ],
+      "quote": "Nothing to pay there, told PH on the call.",
+      "quoteEntryId": "E12",
+      "amount": 2250,
+      "reason": "The garden furniture sat about 20 feet from the kitchen with its cover on, and the fire never reached that side of the house.",
+      "provisionId": "undamaged",
+      "provisionQuote": "We do not pay to replace or clean property that the fire, smoke or heat did not damage.",
+      "application": "The patio set was about 20 feet from the kitchen with its cover on, and the fire never reached that side of the house. The policy does not pay to replace property that the fire, smoke or heat did not damage."
+    },
+    {
+      "name": "House dry cleaning",
+      "entryIds": [
+        "E22",
+        "E25"
+      ],
+      "quote": "Dry cleaning of the whole house is not something we do.",
+      "quoteEntryId": "E25",
+      "amount": 780,
+      "reason": "Dry cleaning of the whole house is not something we do. The contents vendor handles what is damaged.",
+      "provisionId": "undamaged",
+      "provisionQuote": "We do not pay to replace or clean property that the fire, smoke or heat did not damage.",
+      "application": "We do not clean the whole house, and the contents vendor handles the items that are damaged. The policy does not pay to clean property that the fire, smoke or heat did not damage."
+    },
+    {
+      "name": "Range hood upgrade",
+      "entryIds": [
+        "E32",
+        "E35"
+      ],
+      "quote": "Told PH we pay the 30 inch price only, not the 36 inch island mount.",
+      "quoteEntryId": "E35",
+      "amount": 2900,
+      "reason": "The old hood was a 30 inch wall mount, builder grade, and we pay for the same kind.",
+      "provisionId": "kind",
+      "provisionQuote": "We do not pay the extra cost of a better grade or a larger size.",
+      "application": "Your old hood was a 30 inch wall mount of builder grade, so we pay the 30 inch price. The policy does not pay the extra cost of a better grade or a larger size."
+    },
+    {
+      "name": "Window blinds",
+      "entryIds": [
+        "E58",
+        "E61"
+      ],
+      "quote": "We will not pay for new blinds.",
+      "quoteEntryId": "E61",
+      "amount": 860,
+      "reason": "The blinds look wiped clean in the vendor photos.",
+      "provisionId": "undamaged",
+      "provisionQuote": "We do not pay to replace or clean property that the fire, smoke or heat did not damage.",
+      "application": "The vendor photos show the blinds wiped clean. The policy does not pay to replace property that the fire, smoke or heat did not damage."
+    },
+    {
+      "name": "Freezer food",
+      "entryIds": [
+        "E65",
+        "E68"
+      ],
+      "quote": "I told PH no on the food.",
+      "quoteEntryId": "E68",
+      "amount": 540,
+      "reason": "The garage freezer was off because the breaker tripped, and the fire did not reach the garage.",
+      "provisionId": "undamaged",
+      "provisionQuote": "We do not pay to replace or clean property that the fire, smoke or heat did not damage.",
+      "application": "The freezer was off because a breaker tripped, and the fire did not reach the garage. The policy does not pay to replace property that the fire, smoke or heat did not damage."
+    },
+    {
+      "name": "Wool hall runner",
+      "entryIds": [
+        "E78",
+        "E81"
+      ],
+      "quote": "Told PH we will not pay for a new one.",
+      "quoteEntryId": "E81",
+      "amount": 430,
+      "reason": "The runner is old and flat, a basic one. The contents vendor says it cleans out. We pay for cleaning only if smoke damaged it, and this one is not.",
+      "provisionId": "undamaged",
+      "provisionQuote": "We do not pay to replace or clean property that the fire, smoke or heat did not damage.",
+      "application": "The contents vendor says the runner cleans out, and we found it was not smoke damaged. The policy does not pay to replace or clean property that the fire, smoke or heat did not damage."
+    },
+    {
+      "name": "County fire bill",
+      "entryIds": [
+        "E105",
+        "E108"
+      ],
+      "quote": "No cover for the county fire bill.",
+      "quoteEntryId": "E108",
+      "amount": 450,
+      "reason": "It is a charge from the county, not a loss to the home.",
+      "provisionId": "fire",
+      "provisionQuote": "We cover direct physical loss to the dwelling caused by fire",
+      "application": "The county bill is a charge from the county and not a loss to the home. The policy covers direct physical loss to the dwelling caused by fire."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to sue us over this claim. The last day to start a lawsuit is [date].",
+  "inputTokens": 11545,
+  "outputTokens": 2819,
+  "durationMs": 18285
+}

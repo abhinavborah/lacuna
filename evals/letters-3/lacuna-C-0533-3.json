@@ -1,0 +1,127 @@
+{
+  "claimId": "C-0533",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Illinois Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "North siding",
+      "entryIds": [
+        "E17",
+        "E39",
+        "E74",
+        "E94",
+        "E95"
+      ],
+      "quote": "Told PH the whole wall will not be replaced.",
+      "quoteEntryId": "E94",
+      "amount": 7900,
+      "reason": "inspector found 2 cracked panels, the rest are dented but sound.",
+      "provisionId": "hail",
+      "provisionQuote": "We pay to repair or replace the part that the hail damaged.",
+      "application": "We paid for the 2 cracked panels on your north wall siding because the hail damaged them. The other panels are dented but sound, so we will not replace the whole north wall."
+    },
+    {
+      "name": "Shed roof",
+      "entryIds": [
+        "E20",
+        "E23"
+      ],
+      "quote": "Nothing to pay.",
+      "quoteEntryId": "E23",
+      "amount": 640,
+      "reason": "Shed roof quote is $640. The other structures part of the policy starts to pay above $1,000.",
+      "provisionId": "other",
+      "provisionQuote": "we pay only the part of the loss that is more than $1,000",
+      "application": "Your garden shed is a structure set apart from the dwelling, and the repair quote for its roof is $640. That is below the $1,000 the loss must exceed, so we have nothing to pay for the shed roof."
+    },
+    {
+      "name": "SUV dents",
+      "entryIds": [
+        "E31",
+        "E33"
+      ],
+      "quote": "Told PH vehicles are not on this policy.",
+      "quoteEntryId": "E33",
+      "amount": 2300,
+      "reason": "vehicles are not on this policy.",
+      "provisionId": "notcov",
+      "provisionQuote": "We do not cover motor vehicles",
+      "application": "The dents on your family SUV are damage to a motor vehicle, which this policy does not cover. We cannot pay the $2,300 body shop quote, and the SUV goes to your auto insurer."
+    },
+    {
+      "name": "Trampoline",
+      "entryIds": [
+        "E56",
+        "E59"
+      ],
+      "quote": "we do not cover the trampoline",
+      "quoteEntryId": "E59",
+      "amount": 620,
+      "reason": "",
+      "provisionId": "notcov",
+      "provisionQuote": "trampolines or outdoor play equipment",
+      "application": ""
+    },
+    {
+      "name": "Deck boards",
+      "entryIds": [
+        "E62",
+        "E81"
+      ],
+      "quote": "we do not pay for the deck",
+      "quoteEntryId": "E81",
+      "amount": 4800,
+      "reason": "Deck boards are old and weathered. The hail did not cause the pitting.",
+      "provisionId": "wear",
+      "provisionQuote": "wear, tear, weathering, age",
+      "application": "Your deck boards are old and weathered, and the hail did not cause the pitting. The policy leaves out weathering and age, so we will not pay the $4,800 to replace them."
+    },
+    {
+      "name": "Porch swing",
+      "entryIds": [
+        "E68",
+        "E70"
+      ],
+      "quote": "a new porch swing is not something we do",
+      "quoteEntryId": "E70",
+      "amount": 310,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hall ceiling paint",
+      "entryIds": [
+        "E88",
+        "E91"
+      ],
+      "quote": "We are not paying for the paint.",
+      "quoteEntryId": "E91",
+      "amount": null,
+      "reason": "Photos from 2025 show the same stain. It came from an old roof leak.",
+      "provisionId": "wear",
+      "provisionQuote": "damage that was there before the loss",
+      "application": "The brown stain on your hall ceiling shows in photos from 2025 and came from an old roof leak, so it was there before the storm. The policy leaves out damage that was there before the loss, so we will not pay for the paint."
+    },
+    {
+      "name": "AC unit",
+      "entryIds": [
+        "E112",
+        "E116"
+      ],
+      "quote": "Told PH we are not paying for it.",
+      "quoteEntryId": "E116",
+      "amount": 380,
+      "reason": "AC unit photos show bent fins, no hail marks on the case.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "inputTokens": 41422,
+  "outputTokens": 6965,
+  "durationMs": 37281
+}

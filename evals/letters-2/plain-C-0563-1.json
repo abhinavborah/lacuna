@@ -1,0 +1,54 @@
+{
+  "claimId": "C-0563",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Air purifiers",
+      "entryIds": [
+        "E12",
+        "E14"
+      ],
+      "quote": "We do not pay for them.",
+      "quoteEntryId": "E14",
+      "amount": 890,
+      "reason": "The new purifiers are an improvement and not a replacement.",
+      "provisionId": "equip",
+      "provisionQuote": "We do not pay for new devices or equipment that improve the home.",
+      "application": "The three new air purifiers are an improvement to the home and not a replacement of something smoke damaged. The policy says we do not pay for new devices or equipment that improve the home."
+    },
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E21",
+        "E27"
+      ],
+      "quote": "Told PH we will not pay for a second duct cleaning.",
+      "quoteEntryId": "E27",
+      "amount": 690,
+      "reason": "The duct system was already cleaned in the whole house cleaning invoice, so a second duct cleaning is not paid.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Laundry costs",
+      "entryIds": [
+        "E30",
+        "E32"
+      ],
+      "quote": "We do not pay for laundromat bills.",
+      "quoteEntryId": "E32",
+      "amount": 240,
+      "reason": "Washing clothes is a normal cost.",
+      "provisionId": "ale",
+      "provisionQuote": "we pay the necessary increase in living costs",
+      "application": "Washing clothes and bedding is a normal living cost. The policy pays only the necessary increase in living costs while the home is cleaned."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us about this claim. The time limit ends on [date].",
+  "inputTokens": 7261,
+  "outputTokens": 1420,
+  "durationMs": 10690
+}

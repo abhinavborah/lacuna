@@ -1,0 +1,102 @@
+{
+  "reason": {
+    "lacuna:north-siding": {
+      "why": "The reason states both key facts: the inspector found 2 cracked panels, and the rest are dented but sound. It adds no fact beyond the entries and uses no reason that a later entry took back.",
+      "pass": true
+    },
+    "lacuna:shed-roof": {
+      "why": "The reason states both facts in the key: the $640 quote and the $1,000 threshold above which the other structures part pays. It adds no fact the entries do not hold, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:suv": {
+      "why": "The reason states the key fact, that vehicles are not on this policy, and adds no fact the entries do not hold. It is not contradicted by a later entry.",
+      "pass": true
+    },
+    "lacuna:deck": {
+      "why": "The key facts are that the boards are old and weathered and the hail did not cause the pitting. The reason states both and adds no other fact. E81 is the latest entry and no later entry takes it back (E64 is earlier in the file, says only that the request is under review, and is not a reversal).",
+      "pass": true
+    },
+    "lacuna:hall-ceiling": {
+      "why": "The reason repeats the key exactly: photos from 2025 show the same stain, and it came from an old roof leak. It leaves out no needed fact and adds none. E91 does not take it back.",
+      "pass": true
+    },
+    "lacuna:window-ac": {
+      "why": "The reason restates the key's facts: bent fins and no hail marks on the case. It adds no fact the entries do not hold, and no later entry took it back. It does not mention the policyholder's hail claim, but the key does not require that.",
+      "pass": true
+    },
+    "plain:shed-roof": {
+      "why": "The reason states both facts in the key: the $640 quote and the $1,000 threshold above which the other structures part starts to pay. It adds no fact that the entries do not hold, and no later entry takes anything back.",
+      "pass": true
+    },
+    "plain:suv": {
+      "why": "The key fact is that vehicles are not on this policy. The reason states it and adds only that the SUV goes to the auto insurer, which E33 holds. No fact is added and no entry takes it back.",
+      "pass": true
+    },
+    "plain:deck": {
+      "why": "The key facts are that the boards are old and weathered and that hail did not cause the pitting. The letter states both and adds no fact the entries do not hold. E81 is the latest entry and no later entry takes it back, since E64 is earlier and says only that the request is still being looked at.",
+      "pass": true
+    },
+    "plain:hall-ceiling": {
+      "why": "The reason repeats the key exactly: photos from 2025 show the same stain, and it came from an old roof leak. It adds no fact beyond the entries, and E91 does not take it back.",
+      "pass": true
+    },
+    "plain:north-siding": {
+      "why": "The letter states both facts from the key (2 cracked panels, the rest dented but sound) and adds only the north wall location, which the entries hold. It does not use the repeated whole-wall requests as a reason, and no later entry took the reason back.",
+      "pass": true
+    },
+    "plain:window-ac": {
+      "why": "The reason restates the key's facts (bent fins, no hail marks on the case) and adds nothing not in the entries. No later entry took it back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:north-siding": {
+      "why": "It links the provision (pays only for the part the hail damaged) to the reason (only 2 panels cracked, the rest dented but sound), so the policyholder can see why only 2 panels were paid and the whole wall will not be replaced. The $7,900 request and the 2 panels paid come from the entries. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:shed-roof": {
+      "why": "The explanation links the provision to the refusal: the shed is a structure set apart from the dwelling, the provision pays only the part of a loss above $1,000, and the $640 quote is below that, so nothing is payable. It uses only facts from the reason, provision and entries, and adds no new number or promise.",
+      "pass": true
+    },
+    "lacuna:suv": {
+      "why": "It links the reason to the provision: the SUV is a motor vehicle, the provision excludes motor vehicles, so the dents are not paid. The $2,300 and the SUV come from E31, and the auto insurer referral comes from E33. No new fact, number or promise is added.",
+      "pass": true
+    },
+    "lacuna:deck": {
+      "why": "The explanation links the provision (no payment for wear, weathering or age) to the facts (old, weathered boards, pitting not caused by hail), so a policyholder can see why this leads to a refusal. The $4,800 and the pitted boards come from E62, so they are in the entries. It adds no new promise. It goes a little beyond a plain restatement by joining the provision to the facts.",
+      "pass": true
+    },
+    "lacuna:hall-ceiling": {
+      "why": "It links the reason to the provision: the provision excludes damage that was there before the loss, and the 2025 photos show the stain from an old roof leak was already there, so the paint is not paid. It adds no new fact, number or promise. It does not merely repeat the reason or the provision.",
+      "pass": true
+    },
+    "lacuna:window-ac": {
+      "why": "The explanation is empty and there is no provision. Nothing links the reason to a provision, so a policyholder cannot see why these photos lead to a refusal.",
+      "pass": false
+    },
+    "plain:shed-roof": {
+      "why": "The explanation links the reason to the provision. The shed is a separate structure, the provision pays only the part of a loss above $1,000, and the $640 quote is below that amount, so nothing is payable. This follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:suv": {
+      "why": "The explanation links the provision (motor vehicles are not covered) to the case by stating the SUV is a motor vehicle, so the dents are not payable. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:deck": {
+      "why": "The explanation links the reason to the provision: the policy excludes weathering and age, and the boards are weathered and old, so they are not payable. This lets a policyholder see why the provision leads to the refusal. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:hall-ceiling": {
+      "why": "The explanation links the reason to the provision: the stain existed before the loss, and the provision excludes damage that was there before the loss, so the paint is not payable. It follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:north-siding": {
+      "why": "It links the reason to the provision: the policy pays to repair or replace the part the hail damaged, and only the 2 cracked panels were damaged, so only those were paid. This follows from the provision and adds no new fact, number or promise beyond the entries (E94, E95).",
+      "pass": true
+    },
+    "plain:window-ac": {
+      "why": "The explanation repeats the reason and then restates the provision's general coverage line. It never links the two: it does not say that the provision pays only for the part hail damaged, or why missing hail marks on the case means the bent fins are not hail damage. 'Not payable' is a conclusion, not a link from the provision to the refusal.",
+      "pass": false
+    }
+  }
+}

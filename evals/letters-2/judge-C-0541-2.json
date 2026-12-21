@@ -1,0 +1,94 @@
+{
+  "reason": {
+    "lacuna:hotel": {
+      "why": "The reason restates exactly the two facts in the key (home locked and fit to live in again; a stay out of fear is not covered). It adds no fact beyond the entries, and no later entry took either back.",
+      "pass": true
+    },
+    "lacuna:laptop-above-limit": {
+      "why": "The reason states both key facts: the laptop is used for work and business property has a $500 limit. The details (works from home for a firm, $500 limit) all appear in E13. It adds no fact the entries do not hold and does not rely on any withdrawn reason.",
+      "pass": true
+    },
+    "lacuna:cash-above-limit": {
+      "why": "The key fact is that the policy pays $200 for cash. The reason states this. The added sentence that $600 of the $800 is over the limit is arithmetic from E16 ($800) and E17 ($200), and E17 itself says it, so it adds no fact the entries do not hold. No later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:side-window": {
+      "why": "The reason states the key's facts: the pane was cracked before the break-in, and it is wear and not part of the theft. It adds no fact beyond the entries. E21 does not take back anything from E20.",
+      "pass": true
+    },
+    "lacuna:new-safe": {
+      "why": "The reason matches the key exactly: a new safe is an upgrade and not a replacement of anything stolen. It adds no fact beyond the entries and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:hotel": {
+      "why": "The reason restates both facts from the key: the home is locked and fit to live in again, and a stay out of fear is not covered. It adds no fact beyond the entries, and no later entry takes anything back (PH accepted in E9).",
+      "pass": true
+    },
+    "plain:laptop-above-limit": {
+      "why": "The reason states both key facts: the laptop is used for work and business property has a $500 limit. The $500 payment follows from E13 and E14. It adds no fact the entries do not hold, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "plain:cash-above-limit": {
+      "why": "The key fact is that the policy pays $200 for cash. The reason states this. The $800 and $600 figures come from E16 and E17, so no fact is added. E18 does not take the reason back.",
+      "pass": true
+    },
+    "plain:side-window": {
+      "why": "The key fact is that the pane was cracked before the break-in and is wear, not part of the theft. The reason states both facts and adds nothing beyond the entries. E21 holds no later entry that takes it back.",
+      "pass": true
+    },
+    "plain:night-patrol": {
+      "why": "The key says a patrol is not something the insurer does. The reason says a night security patrol is not something the insurer provides. It states the same fact, adds no new fact, and does not use a reason that a later entry took back.",
+      "pass": true
+    },
+    "plain:new-safe": {
+      "why": "The reason matches the key exactly: the safe is an upgrade and not a replacement of anything stolen. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:hotel": {
+      "why": "The explanation ties the provision (extra living costs only when a covered loss makes the home unfit; stays only for fear are excluded) to the reason (home is fit, request is based on fear), so the policyholder can see why the hotel is refused. It adds no new fact, number or promise; the one-week hotel request and fear come from E8.",
+      "pass": true
+    },
+    "lacuna:laptop-above-limit": {
+      "why": "It links the reason to the provision: the provision limits property used for business to $500, and because the policyholder uses the laptop for work from home, it falls under that limit, so $500 is paid. This shows why the provision leads to the refusal of the full $1,900. The figures ($1,900, $500) and the work-from-home facts come from the entries, reason and provision. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:cash-above-limit": {
+      "why": "The explanation links the provision (limit of $200 for money, bank notes and coins) to the refusal: the $800 claimed exceeds the limit, so $600 is over and $200 is paid. This lets a policyholder see why the provision leads to a partial refusal. All figures come from the reason, the provision and the entries, and it adds no new promise beyond paying $200, which E17 states.",
+      "pass": true
+    },
+    "lacuna:side-window": {
+      "why": "The explanation links the reason to the provision: the coverage pays for damage burglars cause, and a pane already cracked before the break-in is wear, not burglar damage, so it is not covered. The $390 figure comes from E20, so it is not an added fact. It does more than repeat the reason or the provision, and it adds no promise.",
+      "pass": true
+    },
+    "lacuna:new-safe": {
+      "why": "It links the reason to the provision: the coverage pays to replace stolen personal property, and a new safe is an upgrade, not a replacement, so it falls outside. The $740 and the 'other one was too small' detail come from E42. It adds no promise or fact beyond the entries, reason or provision.",
+      "pass": true
+    },
+    "plain:hotel": {
+      "why": "The explanation links the reason to the provision: the Loss of Use provision excludes a stay that is only for fear, so the hotel stay is not covered. It adds no new fact, number or promise. However, it mostly repeats the reason and the exclusion line and does not tie in the provision's main condition, that the home must be made unfit to live in by a covered loss, so a policyholder sees the exclusion but not the full logic of why this provision leads to the refusal. Still, the link from fear-only stay to the exclusion is clear and follows from the provision, so it passes.",
+      "pass": true
+    },
+    "plain:laptop-above-limit": {
+      "why": "The explanation links the reason to the provision: the laptop is used for work, so it falls under the provision's limit for property used for business, and that $500 limit is the amount paid. It goes beyond repeating the reason or the provision. It adds no new fact, number or promise. The $500 figure is in the provision, and the explanation leaves out the 'on the residence premises' wording rather than adding anything.",
+      "pass": true
+    },
+    "plain:cash-above-limit": {
+      "why": "The explanation links the $200 money limit in the provision to the $800 claim, so a policyholder can see why only $200 was paid. It adds no new fact, number or promise. The $800 and $200 come from the entries and provision. However, it mostly restates the limit and the amount over it, but it does connect the provision to the outcome.",
+      "pass": true
+    },
+    "plain:side-window": {
+      "why": "The explanation links the provision (pays for damage caused by burglars) to the reason (pane was cracked before the break-in, so it is wear, not burglar damage). This shows why the provision leads to the refusal. It does not add any fact, number or promise outside the reason, provision or entries.",
+      "pass": true
+    },
+    "plain:night-patrol": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a provision, so a policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:new-safe": {
+      "why": "It links the provision (coverage for stolen personal property at the residence) to the reason (the safe is an upgrade, not a replacement of stolen property), so a policyholder can see why the safe falls outside coverage. It adds no new fact, number or promise.",
+      "pass": true
+    }
+  }
+}

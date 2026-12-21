@@ -1,0 +1,54 @@
+{
+  "claimId": "C-0563",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Air purifiers",
+      "entryIds": [
+        "E12",
+        "E14"
+      ],
+      "quote": "new purifiers are an improvement and not a replacement. We do not pay for them.",
+      "quoteEntryId": "E14",
+      "amount": 890,
+      "reason": "The new air purifiers are an improvement and not a replacement.",
+      "provisionId": "equip",
+      "provisionQuote": "We do not pay for new devices or equipment that improve the home.",
+      "application": "The policy does not pay for new devices or equipment that improve the home. We found that the 3 new air purifiers are an improvement and not a replacement."
+    },
+    {
+      "name": "Second duct cleaning",
+      "entryIds": [
+        "E21",
+        "E27"
+      ],
+      "quote": "Told PH we will not pay for a second duct cleaning.",
+      "quoteEntryId": "E27",
+      "amount": 690,
+      "reason": "The duct system was already cleaned as part of the whole house cleaning invoice.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The duct system was cleaned in the whole house cleaning that we paid, so we will not pay for a second duct cleaning."
+    },
+    {
+      "name": "Laundromat bills",
+      "entryIds": [
+        "E30",
+        "E32"
+      ],
+      "quote": "We do not pay for laundromat bills.",
+      "quoteEntryId": "E32",
+      "amount": 240,
+      "reason": "Washing clothes is a normal cost.",
+      "provisionId": "ale",
+      "provisionQuote": "we pay the necessary increase in living costs while the home is cleaned",
+      "application": "The Loss of Use provision pays the necessary increase in living costs while the home is cleaned. We found that washing clothes is a normal cost, so the laundromat bills are not an increase in living costs."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to sue us over this decision. The last date to file a suit is [date].",
+  "inputTokens": 7296,
+  "outputTokens": 1587,
+  "durationMs": 11609
+}

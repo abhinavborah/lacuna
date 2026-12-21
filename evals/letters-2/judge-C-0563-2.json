@@ -1,0 +1,54 @@
+{
+  "reason": {
+    "lacuna:air-purifiers": {
+      "why": "The key says the refusal rests on the new purifiers being an improvement and not a replacement. The letter's reason states exactly that and adds no fact beyond the entries.",
+      "pass": true
+    },
+    "lacuna:duct-cleaning": {
+      "why": "The reason matches the key: the duct system was already cleaned in the whole house cleaning invoice. It adds no fact beyond the entries (E27 holds it) and uses no reason that was taken back.",
+      "pass": true
+    },
+    "lacuna:laundry": {
+      "why": "The key fact is that washing clothes is normal cost. The reason states exactly this, leaves out nothing a policyholder needs, relies on no retracted entry, and adds no fact beyond the entries.",
+      "pass": true
+    },
+    "plain:air-purifiers": {
+      "why": "The reason matches the key exactly: new purifiers are an improvement, not a replacement. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The reason states the key fact, that the duct system was already cleaned in the whole house cleaning invoice. It adds no fact the entries do not hold, and E27 supports it. It does not rely on a reason that a later entry took back.",
+      "pass": true
+    },
+    "plain:laundry": {
+      "why": "The key fact is that washing clothes is a normal cost. The letter's reason states this same fact and adds nothing the entries do not hold. No later entry takes it back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:air-purifiers": {
+      "why": "The explanation links the provision (no payment for new devices that improve the home) to the reason (the purifiers are an improvement, not a replacement), so a policyholder can see why this leads to refusal. The $890, 3 purifiers and 'so this does not happen again' all come from E12, and it adds no new promise. It does not mention the provision's allowance for replacing smoke-damaged filters and parts, but it is not required to.",
+      "pass": true
+    },
+    "lacuna:duct-cleaning": {
+      "why": "The explanation links the provision (pay to clean when cleaning restores the item) to the reason (duct system already cleaned in the invoice), and it repeats the $690 from E21 and the refusal of a second cleaning from E27. However, it does not show why the provision leads to this refusal: the provision is about cleaning versus replacing, and the explanation just says 'but' the duct was already cleaned, without connecting that to what the provision covers (for example, that the provision pays for cleaning that is needed to restore an item, and the prior cleaning already did that). The link is weak and mostly restates the reason and provision side by side.",
+      "pass": false
+    },
+    "lacuna:laundry": {
+      "why": "The explanation is empty and there is no provision, so nothing links the reason to a provision. A policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:air-purifiers": {
+      "why": "It links the reason to the provision: the three purifiers are new equipment that improves the home rather than replacing smoke-damaged items, and the policy does not pay for such equipment. This follows from the provision. 'Three' comes from E12, so it is not a new fact, and no new number or promise is added.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a provision, so a policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:laundry": {
+      "why": "It links the reason to the provision: the provision pays only the necessary increase in living costs while the home is cleaned, and the explanation says washing clothes is a normal living cost, not an increase. This shows why the provision leads to the refusal. It adds no new fact, number or promise. 'And bedding' is covered by E30, which asks for clothes and bedding.",
+      "pass": true
+    }
+  }
+}

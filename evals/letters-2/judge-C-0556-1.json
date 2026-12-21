@@ -1,0 +1,78 @@
+{
+  "reason": {
+    "lacuna:carport": {
+      "why": "The reason matches the key: it states the rust line at the base of the posts, the old patches, and that the dents are minor. It adds no fact beyond the entries, and E18 does not take back anything from E16 that affects it.",
+      "pass": true
+    },
+    "lacuna:attic-fan": {
+      "why": "The reason restates the key's facts: rusted through at the base, and wear and not hail. It adds no new facts and does not use a reason that was taken back.",
+      "pass": true
+    },
+    "lacuna:path-lights": {
+      "why": "The key says small yard lights are not something the insurer does on a roof claim. The letter's reason states that same fact and adds nothing the entries do not hold. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:gutter-guards": {
+      "why": "The key says the dents are cosmetic only and the guards are still in place. The reason states both facts and adds nothing beyond the entries (E55). No later entry takes it back.",
+      "pass": true
+    },
+    "plain:carport": {
+      "why": "The reason matches the key exactly: rust line at the base of the posts, old patches, and minor dents. It adds no fact beyond the entries, and E18 is the later entry that sets the refusal basis, with nothing taking it back.",
+      "pass": true
+    },
+    "plain:attic-fan": {
+      "why": "The reason states both facts in the key (rusted through at the base; wear and not hail) and adds no fact beyond the entries. E22 supports it.",
+      "pass": true
+    },
+    "plain:path-lights": {
+      "why": "The key says small yard lights are not something the insurer does on a roof claim. The letter's reason states the same fact in other words, leaves nothing out, and adds no fact. No later entry takes it back.",
+      "pass": true
+    },
+    "plain:garden-pieces": {
+      "why": "The reason states the key fact (stone garden pieces are not covered for hail) and adds nothing beyond the entries. E42 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:gutter-guards": {
+      "why": "The key says the dents are cosmetic only and the guards are still in place. The letter's reason states both facts and adds nothing beyond the entries (E55). No later entry takes it back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:carport": {
+      "why": "The explanation links the reason to the provision: the provision excludes rust and damage that was there before the loss, and the rust line and old patches show that earlier damage. This lets a policyholder see why the refusal follows. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:attic-fan": {
+      "why": "The explanation mostly repeats the reason and the provision. It does say that rust is wear and so is excluded, which links the two, but 'rust is wear and not hail damage' is just the reason again. It also adds nothing that shows why this provision leads to this refusal beyond restating that wear and rust are not paid. It does not add any new fact, number or promise, but the link is thin. On balance, it connects the fan's rust to the provision's wear and rust wording, so a policyholder can see why the claim is refused.",
+      "pass": true
+    },
+    "lacuna:path-lights": {
+      "why": "The explanation is empty and the provision is none, so nothing links the reason to a provision or shows a policyholder why this leads to the refusal.",
+      "pass": false
+    },
+    "lacuna:gutter-guards": {
+      "why": "It links the reason to the provision: the provision covers direct physical loss caused by hail, and the explanation says cosmetic dents with guards still in place are not that kind of loss. A policyholder can see why this leads to refusal. The $620 and the dented back guards come from E53, so they are in the entries. No new fact or promise is added.",
+      "pass": true
+    },
+    "plain:carport": {
+      "why": "The explanation ties the rust and pre-existing damage to the Wear and Tear provision, which excludes rust and damage before the loss, so a policyholder can see why the finding leads to the refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:attic-fan": {
+      "why": "The explanation repeats the reason and restates part of the provision (wear, tear, rust). It does not link the two by saying why rust at the base counts as wear that the provision excludes, or why it is not hail damage. A policyholder cannot see how the provision leads to this refusal beyond the repeated words.",
+      "pass": false
+    },
+    "plain:path-lights": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a provision, so a policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:garden-pieces": {
+      "why": "The explanation is empty and the provision is none, so nothing links the reason to a provision. A policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:gutter-guards": {
+      "why": "The explanation is empty and the provision is none, so nothing links the reason to a provision. A policyholder cannot see why cosmetic dents lead to this refusal.",
+      "pass": false
+    }
+  }
+}

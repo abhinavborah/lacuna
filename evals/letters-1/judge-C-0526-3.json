@@ -1,86 +1,86 @@
 {
   "reason": {
-    "plain:bedroom-carpet": {
-      "pass": true,
-      "why": "Reason states the key fact and adds nothing."
-    },
-    "lacuna:bedroom-carpet": {
-      "pass": true,
-      "why": "Same fact as the key; capitalization and punctuation differ only."
-    },
-    "plain:maple-trees": {
-      "pass": true,
-      "why": "States the key limit; the $500 per maple and $1,400 figures are in E81."
-    },
-    "lacuna:maple-trees": {
-      "pass": true,
-      "why": "States the key fact and adds nothing."
+    "lacuna:shed": {
+      "why": "The key fact is that the shed holds tools for a landscaping side job, making it a business structure. The letter states only the conclusion, 'a business structure is not in the policy', and leaves out the landscaping side-job fact that tells the policyholder why the shed counts as a business structure. It adds no fact that the entries lack, but it omits a needed fact from the key.",
+      "pass": false
     },
     "lacuna:restaurant-meals": {
-      "pass": true,
-      "why": "States the key fact; nothing added."
+      "why": "The key fact is that groceries and normal meals are normal cost. The reason states exactly this and adds no other fact. No later entry takes it back.",
+      "pass": true
     },
-    "plain:restaurant-meals": {
-      "pass": true,
-      "why": "Key fact stated; the added point that restaurant bills are not paid is in E54."
-    },
-    "plain:satellite-dish": {
-      "pass": true,
-      "why": "States the key fact and adds nothing."
+    "lacuna:bedroom-carpet": {
+      "why": "The key fact is that the carpet dried and tests clean. The reason states exactly this and adds no fact not in the entries. E65 says the carpet stays, and the reason is consistent with that. No later entry takes it back.",
+      "pass": true
     },
     "lacuna:satellite-dish": {
-      "pass": true,
-      "why": "Same fact as the key; only formatting differs."
+      "why": "The key fact is that the dish belongs to the TV provider. The letter's reason states exactly this, and E72 confirms it with no later entry taking it back. No fact is added.",
+      "pass": true
+    },
+    "lacuna:maple-trees": {
+      "why": "The reason repeats the key fact: plants have a $500 limit for any one item. It adds no fact beyond the entries and no later entry took it back. The key is the only fact needed to explain the refusal of the full $1,400 per maple.",
+      "pass": true
     },
     "plain:shed": {
-      "pass": true,
-      "why": "States the side job and business structure; the policy exclusion is in E56."
+      "why": "The reason states the key fact (shed holds tools for a landscaping side job, so it is a business structure) and matches the entries. The added clause that a business structure is not in the policy comes from E56, so no fact is invented and nothing is left out.",
+      "pass": true
     },
-    "lacuna:shed": {
-      "pass": false,
-      "why": "Leaves out the landscaping side job that explains why the shed is a business structure; the policyholder needs it."
+    "plain:restaurant-meals": {
+      "why": "The key fact is that groceries and normal meals are normal cost. The letter states it. The added clause that restaurant bills are not paid on this claim comes from E54, which the entries hold, so no fact is invented. No later entry takes anything back.",
+      "pass": true
+    },
+    "plain:bedroom-carpet": {
+      "why": "The key fact is that the carpet dried and tests clean. The reason states exactly that and adds no other fact. E65's 'PH will think about it' is not a fact the reason needs, and nothing was taken back by a later entry.",
+      "pass": true
+    },
+    "plain:satellite-dish": {
+      "why": "The key fact is that the dish belongs to the TV provider. The reason states exactly this and adds no other fact. Entry E72 is the later entry and confirms it; it does not take it back.",
+      "pass": true
+    },
+    "plain:maple-trees": {
+      "why": "The reason states the key fact (the $500 limit for any one item) and ties it to the $500 paid per maple versus the $1,400 requested, all of which are in E77 and E81. E83 confirms the payment and nothing was taken back. No fact is added.",
+      "pass": true
     }
   },
   "explains": {
-    "plain:bedroom-carpet": {
-      "pass": false,
-      "why": "Cites the dwelling-loss coverage and the dry carpet, but never links them: it does not say why a dried carpet means no direct physical loss remains. The provision also names windstorm, and the explanation does not mention it. It reads as two restated facts joined by 'so'."
-    },
-    "lacuna:bedroom-carpet": {
-      "pass": true,
-      "why": "Links the provision to the reason: coverage is for direct physical loss, and the file shows no such loss remaining in the carpet because it dried and tests clean. A policyholder can see why this provision leads to the refusal. The added 'Our file shows' is supported by the entries."
-    },
-    "plain:maple-trees": {
-      "pass": true,
-      "why": "Connects the $500 per-item limit in the provision to paying $500 for each maple instead of $1,400. The figures come from the entries and the provision. The reasoning is clear and follows from the provision."
-    },
-    "lacuna:maple-trees": {
-      "pass": false,
-      "why": "Restates the $500 limit twice and adds that the maples are plants. Nothing shows how the limit leads to the $500 payment per maple. The 'maple trees are plants' statement is also not in the entries, though the provision covers trees and plants together."
+    "lacuna:shed": {
+      "why": "The explanation links the provision to the refusal: the policy does not cover a structure used for business, and the file shows the shed is a business structure. It stays within the provision and the entries and adds no new fact, number or promise. However, it mostly repeats the reason and the provision and never says what makes the shed a business structure (the tools for the side job), so the link from the policyholder's shed to the exclusion is thin. It still connects the provision's wording to the refusal.",
+      "pass": true
     },
     "lacuna:restaurant-meals": {
-      "pass": false,
-      "why": "States that groceries and normal meals are normal cost and that the policy pays extra cost above normal costs. It never connects the two to the restaurant bills or the refusal, so the reader is left to infer why this provision leads to this refusal."
+      "why": "The explanation restates the reason and then restates the provision's 'extra cost above normal costs' language. It never links the two by saying that restaurant bills are the refusal item, or that the policy pays only the extra above normal food costs, so the policyholder cannot see why restaurant bills are refused. It does not add new facts, but it only repeats the reason and the provision side by side without connecting them to the item.",
+      "pass": false
     },
-    "plain:restaurant-meals": {
-      "pass": true,
-      "why": "Links the provision to the refusal: the policy pays only extra cost above normal costs, meals are normal costs, so restaurant bills are not paid. This follows from the provision and adds nothing unsupported."
-    },
-    "plain:satellite-dish": {
-      "pass": true,
-      "why": "No provision applies. The explanation restates the reason, adds a referral to the provider that the entries support, and invents nothing. With no provision, there is nothing to link, and the refusal is clear."
+    "lacuna:bedroom-carpet": {
+      "why": "It links the reason to the provision: the policy covers direct physical loss to the dwelling, and a carpet that dried and tests clean has no such loss remaining. A policyholder can see why this provision leads to refusal. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
     },
     "lacuna:satellite-dish": {
-      "pass": false,
-      "why": "The explanation is empty, so it links nothing for the policyholder. Nothing explains why the dish is not paid."
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a provision, so a policyholder cannot see why ownership by the TV provider leads to the refusal.",
+      "pass": false
+    },
+    "lacuna:maple-trees": {
+      "why": "The explanation says the maples are plants with a $500 per item limit, then restates the limit from the provision. It mostly repeats the reason and the provision. It never links the limit to the $1,400 claim per tree, nor says that each maple is paid at $500. It also says the policy covers 'trees' at that limit, where the provision names trees, shrubs and plants. It does not show why this provision leads to this refusal.",
+      "pass": false
     },
     "plain:shed": {
-      "pass": true,
-      "why": "Ties the facts to the provision: the shed holds tools for the side job, and the policy excludes a structure used for business, so the shed is not paid. The reason follows from the provision and adds nothing outside the entries and provision."
+      "why": "The explanation links the reason to the provision: the shed is used for the side job, and the provision excludes a structure used for business, so the refusal follows. It adds no new fact, number or promise.",
+      "pass": true
     },
-    "lacuna:shed": {
-      "pass": false,
-      "why": "Says the shed is a business structure and quotes the exclusion, but does not say why it is a business structure: the tools for the landscaping side job are left out. The link between the facts and the provision is missing, so it only repeats the reason and the provision."
+    "plain:restaurant-meals": {
+      "why": "The explanation links the reason to the provision: the policy pays only the extra cost above normal costs, meals are a normal cost, so the restaurant bills are not paid. This follows from the provision and adds no new fact, number or promise. One gap: it does not say that restaurant bills are treated as normal cost, but the reasoning still lets a policyholder see the link.",
+      "pass": true
+    },
+    "plain:bedroom-carpet": {
+      "why": "The provision is windstorm cover for direct physical loss to the dwelling. The explanation says the policy covers direct physical loss and then that the carpet dried and tests clean, so no payment follows. That links the reason to the provision: with the carpet dried and clean there is no remaining direct physical loss to pay for. However, it names the dwelling cover without mentioning windstorm, and it does not add any new fact, number or promise. It does not just repeat the reason or provision, and it follows from the provision.",
+      "pass": true
+    },
+    "plain:satellite-dish": {
+      "why": "There is no provision, so the explanation has nothing to link the reason to. It only repeats the reason ('the dish belongs to the TV provider, so we do not pay for it') and adds the suggestion to call the provider. It does not show how any policy provision leads to the refusal. The call suggestion does come from E72, so it is not an invented promise, but the link rule is not met.",
+      "pass": false
+    },
+    "plain:maple-trees": {
+      "why": "The explanation links the provision's $500 per-item limit to the payment of $500 per maple instead of $1,400, so a policyholder can see why the limit leads to the reduced payment. It stays within the provision and entries and adds no new fact, number or promise. It paraphrases the provision as covering 'trees', which is within the 'trees, shrubs and plants' heading and does not change the meaning. It is close to a restatement of the reason, but it does connect the provision's limit to the outcome.",
+      "pass": true
     }
   }
 }

@@ -1,54 +1,54 @@
 {
   "reason": {
-    "plain:air-purifiers": {
-      "pass": true,
-      "why": "Reason states the key fact exactly and adds nothing."
-    },
     "lacuna:air-purifiers": {
-      "pass": true,
-      "why": "Lowercase and no period, but it states the key fact and adds nothing."
-    },
-    "plain:duct-cleaning": {
-      "pass": true,
-      "why": "States the duct system was already cleaned in the whole house cleaning invoice; no added facts."
+      "why": "The reason matches the key exactly: new purifiers are an improvement and not a replacement. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
     },
     "lacuna:duct-cleaning": {
-      "pass": true,
-      "why": "Matches the key fact; no added facts."
-    },
-    "plain:laundry": {
-      "pass": true,
-      "why": "States that washing clothes is a normal cost; no added facts."
+      "why": "The reason matches the key: the duct system was already cleaned in the whole house cleaning invoice. E27 supports it and no later entry takes it back. It adds no unsupported fact.",
+      "pass": true
     },
     "lacuna:laundry": {
-      "pass": true,
-      "why": "Matches the key exactly; no added facts."
+      "why": "The key fact is that washing clothes is normal cost. The reason states exactly that and adds no fact beyond the entries. E32 does not take it back.",
+      "pass": true
+    },
+    "plain:air-purifiers": {
+      "why": "The reason matches the key exactly: new purifiers are an improvement, not a replacement. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The reason states the key fact, that the duct system was already cleaned in the whole house cleaning invoice. It adds no fact the entries do not hold, and E27 supports it. It does not rely on a reason that a later entry took back.",
+      "pass": true
+    },
+    "plain:laundry": {
+      "why": "The key fact is that washing clothes is a normal cost. The letter's reason states this same fact and adds nothing the entries do not hold. No later entry takes it back.",
+      "pass": true
     }
   },
   "explains": {
-    "plain:air-purifiers": {
-      "pass": true,
-      "why": "Links the reason to the provision: the purifiers are new equipment that improves the home, not replacement of smoke-damaged parts, so the provision excludes them. No added facts."
-    },
     "lacuna:air-purifiers": {
-      "pass": false,
-      "why": "Only repeats the reason and then quotes the provision side by side. It does not connect them or explain why these purifiers fall under the provision."
-    },
-    "plain:duct-cleaning": {
-      "pass": false,
-      "why": "No provision and an empty explanation, so nothing links the reason to a provision."
+      "why": "It restates the reason and then restates the provision side by side, but it does not link them. It never says why the new purifiers count as equipment that improves the home, so a policyholder cannot see how this provision leads to this refusal. It only repeats the reason and the provision.",
+      "pass": false
     },
     "lacuna:duct-cleaning": {
-      "pass": false,
-      "why": "No provision and an empty explanation, so nothing links the reason to a provision."
-    },
-    "plain:laundry": {
-      "pass": true,
-      "why": "Explains that washing clothes is a normal living cost and not an increase, and the Loss of Use provision pays only the necessary increase. Follows from the provision with no added facts. 'Bedding' appears in the entries."
+      "why": "The explanation is empty and the provision is none, so nothing links the reason to a provision. A policyholder cannot see why this reason leads to the refusal.",
+      "pass": false
     },
     "lacuna:laundry": {
-      "pass": true,
-      "why": "Links the reason to the provision: the section pays only the necessary increase in living costs, so a normal cost is not covered. Follows from the provision with no added facts."
+      "why": "It links the reason to the provision: the section pays only the necessary increase in living costs, so a normal cost is not covered. This follows from the provision text. The phrase 'The file says' restates the reason, which is fine. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:air-purifiers": {
+      "why": "It links the reason to the provision: the three purifiers are new equipment that improves the home rather than replacing smoke-damaged items, and the policy does not pay for such equipment. This follows from the provision. 'Three' comes from E12, so it is not a new fact, and no new number or promise is added.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a provision, so a policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:laundry": {
+      "why": "It links the reason to the provision: the provision pays only the necessary increase in living costs while the home is cleaned, and the explanation says washing clothes is a normal living cost, not an increase. This shows why the provision leads to the refusal. It adds no new fact, number or promise. 'And bedding' is covered by E30, which asks for clothes and bedding.",
+      "pass": true
     }
   }
 }
