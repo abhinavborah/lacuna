@@ -2,6 +2,7 @@ import Image from "next/image";
 import seal from "@/assets/seal.webp";
 import { approvedHere, formatDate, type ClaimEvent, type ClaimFile, type Item } from "@/contract";
 import { cn } from "@/lib/utils";
+import { TraceQuote } from "./trace-quote";
 
 const DID: Record<ClaimEvent["kind"], string> = { request: "Asked", refusal: "Refused", stop: "Stopped", part_payment: "Part paid", payment: "Paid", approval: "Approved", withdrawal: "Withdrawn", pending: "No answer yet" };
 const NO = new Set<ClaimEvent["kind"]>(["refusal", "stop", "part_payment"]);
@@ -64,16 +65,27 @@ function Step({ label, when, dot, line, dashed, tone, children }: { label: strin
 function Quote({ claim, quote, strong, entryId, onOpen }: { claim: ClaimFile; quote: string; strong?: boolean; entryId: string; onOpen: (id: string) => void }) {
   const text = claim.entries.find((e) => e.id === entryId)?.text ?? quote;
   const at = text.indexOf(quote);
+  const more = "mt-1 block font-sans text-xs text-muted-foreground underline underline-offset-4 transition-opacity group-hover/q:opacity-100 group-focus-visible/q:opacity-100 [@media(hover:hover)]:opacity-0";
+  // The marked words are their own control (a trace card), so they cannot sit inside the open-the-file button.
+  if (strong && at >= 0)
+    return (
+      <div className="group/q max-w-prose">
+        <p className="font-serif text-lg leading-snug">
+          {text.slice(0, at)}
+          <mark className="box-decoration-clone rounded-sm ink-in px-0.5 text-foreground">
+            <TraceQuote claim={claim} entryId={entryId} quote={quote} onOpen={onOpen} />
+          </mark>
+          {text.slice(at + quote.length)}
+        </p>
+        <button type="button" onClick={() => onOpen(entryId)} className={cn(more, "rounded-sm text-left outline-none focus-visible:opacity-100 focus-visible:ring-3 focus-visible:ring-ring/50")}>
+          Show in the claim file<span className="sr-only">, entry {entryId}</span>
+        </button>
+      </div>
+    );
   return (
     <button type="button" onClick={() => onOpen(entryId)} className="group/q max-w-prose rounded-md text-left font-serif text-lg leading-snug outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
-      {strong && at >= 0 ? (
-        <>
-          {text.slice(0, at)}
-          <mark className="box-decoration-clone rounded-sm ink-in px-0.5 text-foreground">{quote}</mark>
-          {text.slice(at + quote.length)}
-        </>
-      ) : text}
-      <span className="mt-1 block font-sans text-xs text-muted-foreground underline underline-offset-4 transition-opacity group-hover/q:opacity-100 group-focus-visible/q:opacity-100 [@media(hover:hover)]:opacity-0">Show in the claim file<span className="sr-only">, entry {entryId}</span></span>
+      {text}
+      <span className={more}>Show in the claim file<span className="sr-only">, entry {entryId}</span></span>
     </button>
   );
 }
