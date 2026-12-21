@@ -19,14 +19,14 @@ export function ClaimFile({ claim, query, onQuery, marked, focus }: { claim: Cla
   useEffect(() => {
     if (!focus) return;
     const el = document.getElementById(entryDomId(focus.entryId));
-    el?.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    el?.scrollIntoView({ block: "center", behavior: "instant" });
     el?.focus({ preventScroll: true });
   }, [focus]);
 
   return (
-    <section aria-labelledby="file-title" className="flex min-h-0 flex-col overflow-hidden rounded-xl border bg-card">
+    <section aria-labelledby="file-title" className="flex min-h-0 flex-1 flex-col overflow-hidden">
       <div className="flex flex-col gap-2 border-b p-4">
-        <div className="flex items-baseline justify-between gap-2">
+        <div className="flex items-baseline justify-between gap-2 pr-9">
           <h2 id="file-title" className="text-base font-semibold">Claim file</h2>
           <p className="text-sm text-muted-foreground tabular-nums" aria-live="polite">
             {shown.length === sorted.length ? `${sorted.length} entries` : `${shown.length} of ${sorted.length} entries`}
@@ -37,7 +37,7 @@ export function ClaimFile({ claim, query, onQuery, marked, focus }: { claim: Cla
       {shown.length === 0 ? (
         <p className="p-4 text-sm text-muted-foreground">No entry matches this search.</p>
       ) : (
-        <ol className="min-h-0 flex-1 divide-y overflow-y-auto">
+        <ol data-lenis-prevent className="min-h-0 flex-1 divide-y overflow-y-auto">
           {shown.map((e) => {
             const parts = focus?.entryId === e.id ? splitQuote(e.text, focus.quote) : null;
             return (
@@ -47,18 +47,15 @@ export function ClaimFile({ claim, query, onQuery, marked, focus }: { claim: Cla
                 tabIndex={-1}
                 className={cn("scroll-mt-4 px-4 py-3 text-sm outline-none [contain-intrinsic-size:auto_96px] [content-visibility:auto] focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring", marked.has(e.id) && "bg-accent")}
               >
-                <p className="flex flex-wrap items-baseline gap-x-2 text-xs text-muted-foreground tabular-nums">
-                  <span className="font-medium text-foreground">{e.id}</span>
-                  <span>{formatDate(e.date)}</span>
-                  <span>{e.kind}</span>
-                  <span>{e.author}</span>
-                  {e.amount !== undefined && <span className="ml-auto font-medium text-foreground">{formatMoney(e.amount)}</span>}
+                <p className="flex items-baseline gap-x-2 text-xs text-muted-foreground tabular-nums">
+                  <span>{formatDate(e.date)}, {e.kind === e.author ? e.kind : `${e.kind}, ${e.author}`}</span>
+                  <span className="ml-auto">{e.amount !== undefined ? formatMoney(e.amount) : e.id}</span>
                 </p>
-                <p className="mt-1 font-serif text-base leading-snug whitespace-pre-wrap break-words">
+                <p className={cn("mt-1 whitespace-pre-wrap break-words", e.author === "system" && !marked.has(e.id) ? "text-sm text-muted-foreground" : "font-serif text-base leading-snug")}>
                   {parts ? (
                     <>
                       {parts[0]}
-                      <mark className="rounded-sm bg-[#eadfc6] px-0.5 text-foreground">{parts[1]}</mark>
+                      <mark key={parts[1]} className="ink-in rounded-sm box-decoration-clone px-0.5 text-foreground">{parts[1]}</mark>
                       {parts[2]}
                     </>
                   ) : (
