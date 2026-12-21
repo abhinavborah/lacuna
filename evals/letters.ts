@@ -3,11 +3,12 @@
 // Writes one JSON file per claim, method and run in evals/letters. A finished file is never run again.
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { z } from "zod";
-import type { ClaimFile } from "@/contract";
+import type { ClaimFile, Item } from "@/contract";
 import { draftLetter, reviewNotice } from "@/engine/draft";
 import { createMasker } from "@/engine/mask";
 import { getModel, type ModelClient } from "@/engine/model";
 import { runClaim } from "@/engine/pipeline";
+import type { Group } from "@/engine/sort";
 import { plainPrompt, PlainSchema } from "./baseline";
 import { claims, labels } from "./dataset";
 
@@ -25,7 +26,19 @@ export type LetterItem = {
   provisionQuote: string;
   application: string;
 };
-export type LetterRun = { claimId: string; method: "lacuna" | "plain"; run: number; items: LetterItem[]; reviewNotice: string; timeLimit: string; inputTokens: number; outputTokens: number; durationMs: number };
+export type LetterRun = {
+  claimId: string;
+  method: "lacuna" | "plain";
+  run: number;
+  items: LetterItem[];
+  reviewNotice: string;
+  timeLimit: string;
+  inputTokens: number;
+  outputTokens: number;
+  durationMs: number;
+  /** Lacuna only, and missing in older files: the joined items with each event's reason (sortItems input), and every item with its tray. */
+  engine?: { groups: Group[]; items: Item[] };
+};
 
 const PlainLetters = z.object({
   items: z.array(
@@ -80,7 +93,8 @@ function counted(model: ModelClient) {
 }
 
 async function lacuna(claim: ClaimFile, model: ModelClient) {
-  const out = await runClaim(claim, { model });
+  let groups: Group[] = [];
+  const out = await runClaim(claim, { model, onGroups: (g) => (groups = g) });
   const items = out.items.filter((i) => i.tray === "needs_letter");
   const draft = await draftLetter(claim, items, { model });
   return {
@@ -91,6 +105,7 @@ async function lacuna(claim: ClaimFile, model: ModelClient) {
       const no = i.events.filter((e) => e.kind === "refusal" || e.kind === "stop" || e.kind === "part_payment").at(-1) ?? i.events.at(-1);
       return { name: i.name, entryIds: [...new Set(i.events.map((e) => e.entryId))], quote: no?.quote ?? "", quoteEntryId: no?.entryId ?? "", amount: i.amountAsked, reason: s.reason, provisionId: s.provisionId, provisionQuote: s.provisionQuote, application: s.application };
     }),
+    engine: { groups, items: out.items },
   };
 }
 

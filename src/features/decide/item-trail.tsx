@@ -3,7 +3,7 @@ import seal from "@/assets/seal.webp";
 import { approvedHere, formatDate, type ClaimEvent, type ClaimFile, type Item } from "@/contract";
 import { cn } from "@/lib/utils";
 
-const DID: Record<ClaimEvent["kind"], string> = { request: "Asked", refusal: "Refused", stop: "Stopped", part_payment: "Part paid", payment: "Paid", withdrawal: "Withdrawn", pending: "No answer yet" };
+const DID: Record<ClaimEvent["kind"], string> = { request: "Asked", refusal: "Refused", stop: "Stopped", part_payment: "Part paid", payment: "Paid", approval: "Approved", withdrawal: "Withdrawn", pending: "No answer yet" };
 const NO = new Set<ClaimEvent["kind"]>(["refusal", "stop", "part_payment"]);
 const LINK = "rounded-sm underline underline-offset-4 outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50";
 
