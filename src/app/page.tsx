@@ -59,7 +59,6 @@ export default function Landing() {
   const heroEntries = new Set([tile, heroItems.find((i) => i.tray === "needs_letter")!].flatMap((i) => i.events.map((e) => e.entryId)));
   const heroClaim = { ...hero, entries: hero.entries.filter((e) => e.kind === "letter" || heroEntries.has(e.id)) };
   const entries = exampleClaim.entries.filter((e) => SHOWN.includes(e.id)).map((e) => ({ id: e.id, when: day.format(new Date(e.date)), kind: e.kind, text: e.text }));
-  const { noletter } = summary.methods;
   const f = landingFacts(runs, seedClaims.length, summary.claims.length);
 
   return (
@@ -144,7 +143,7 @@ export default function Landing() {
                 <p className="text-[17px] leading-relaxed text-pretty text-muted-foreground">California read 220 claim files of one home insurer. The report, adopted in May 2026, alleges these faults.</p>
                 <a href={EXAM} className="group/doc flex shrink-0 items-start gap-3 rounded-lg border bg-card px-4 py-3 shadow-sm outline-none transition-shadow duration-200 hover:shadow-md focus-visible:ring-3 focus-visible:ring-ring/50 sm:w-64 xl:w-60">
                   <FileText aria-hidden className="mt-0.5 size-5 shrink-0 text-muted-foreground" />
-                  <span className="text-sm leading-snug"><span className="block font-medium text-foreground">State Farm General Insurance Company report</span><span className="block text-muted-foreground">Adopted May 2026</span><span className="mt-1 inline-block text-link underline underline-offset-4">Read the report (PDF)</span></span>
+                  <span className="text-sm leading-snug"><span className="block font-medium text-foreground">Market conduct report on State Farm General</span><span className="block text-muted-foreground">Adopted May 2026</span><span className="mt-1 inline-block text-link underline underline-offset-4">Read the report (PDF)</span></span>
                 </a>
               </div>
             </div>
@@ -173,7 +172,7 @@ export default function Landing() {
             <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </div>
         </div>
-        <p className="mt-20 text-sm text-white/75 tabular-nums">Model {f.model}. First test: {f.testClaims} claims. Last run {f.lastRun}.</p>
+        <p className="mt-20 text-sm text-white/75 tabular-nums">Synthetic claims. Read by {f.model}. Last run {f.lastRun}.</p>
         <div className="mt-4 flex flex-col justify-between gap-x-12 gap-y-4 border-t border-white/20 pt-6 text-sm leading-relaxed text-white/75 md:flex-row">
           <p>Prototype. All claims are synthetic. Not legal advice.</p>
           <nav aria-label="Footer" className="flex shrink-0 gap-6">
