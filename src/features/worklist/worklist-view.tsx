@@ -1,4 +1,6 @@
+import Image from "next/image";
 import Link from "next/link";
+import mailbox from "@/assets/mailbox.webp";
 import { FLAG_LABEL, TRAYS, TRAY_LABEL, formatDate, formatMoney, type Tray } from "@/contract";
 import type { ClaimRecord } from "@/db/queries";
 import { TrayBadge } from "@/components/tray-badge";
@@ -22,7 +24,9 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
   if (s.total === 0) return <p className="px-4 md:px-8">There are no claims yet. Add a claim to start.</p>;
   if (s.read === 0) return <p className="px-4 md:px-8">No claim is read yet. Open a claim and run it.</p>;
   return (
-    <div className="space-y-1.5 px-4 md:px-8">
+    <div className="flex items-center gap-5 px-4 md:px-8">
+      <Image src={mailbox} alt="" unoptimized className="hidden size-20 shrink-0 sm:block" />
+      <div className="space-y-1.5">
       <p className="max-w-3xl font-heading text-xl leading-snug text-balance">
         {s.refusals === 0 ? (
           <>No refusal is missing a letter in the {s.read} {s.read === 1 ? "claim" : "claims"} read.</>
@@ -41,6 +45,7 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
           <span className="tabular-nums">{s.unread}</span> of <span className="tabular-nums">{s.total}</span> claims {s.unread === 1 ? "is" : "are"} not read yet. They are not counted as clean.
         </p>
       )}
+      </div>
     </div>
   );
 }

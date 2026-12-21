@@ -69,7 +69,7 @@ export function checkDraft(draft: Draft, claim: ClaimFile): GateProblem[] {
 export function renderLetter(draft: Draft, claim: ClaimFile): string {
   const parts = draft.sections.map((s) => {
     const p = claim.policy.provisions.find((x) => x.id === s.provisionId);
-    const provision = p ? ` ${p.section}, ${p.title} says: "${s.provisionQuote.trim()}".` : "";
+    const provision = p ? ` ${p.section}, ${p.title} says: "${s.provisionQuote.trim().replace(/\.$/, "")}."` : "";
     return `${s.opening} ${sentence(s.reason)}${provision}`;
   });
   return [...parts, draft.reviewNotice.trim()].filter(Boolean).join("\n\n");

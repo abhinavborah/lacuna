@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
+import folder from "@/assets/file-folder.webp";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { formatDate, formatMoney } from "@/contract/labels";
 import type { RunResult } from "@/contract";
@@ -98,6 +100,7 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
           ) : (
             !running && (
               <section className="flex flex-col items-start gap-3 rounded-xl border border-dashed bg-card p-6">
+                <Image src={folder} alt="" unoptimized className="size-20" />
                 <h2 className="font-heading text-lg font-semibold">No result yet</h2>
                 <p className="max-w-prose text-sm text-muted-foreground">Reading the claim finds each request, each answer and each letter, and shows how they join.</p>
                 {buttons}

@@ -44,7 +44,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </SidebarGroupContent>
             </SidebarGroup>
           </SidebarContent>
-          <SidebarFooter className="px-4 pb-4 text-xs leading-relaxed text-muted-foreground">Prototype. All claims are synthetic. No letter is sent.</SidebarFooter>
+          <SidebarFooter className="px-4 pb-4 text-xs leading-relaxed text-muted-foreground"><p>Prototype. All claims are synthetic. No letter is sent. 3D icons by <a href="https://www.thiings.co" className="underline underline-offset-2">Thiings</a>.</p></SidebarFooter>
         </Sidebar>
         <SidebarInset id="main" className="min-w-0">
           <div className="flex h-12 items-center border-b px-3 md:hidden">

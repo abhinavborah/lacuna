@@ -1,11 +1,13 @@
 "use client";
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
+import stamp from "@/assets/rubber-stamp.webp";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle } from "@/components/ui/alert-dialog";
 import { Button, buttonVariants } from "@/components/ui/button";
-import { Empty, EmptyDescription, EmptyHeader, EmptyTitle } from "@/components/ui/empty";
+import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
 import { Label } from "@/components/ui/label";
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
@@ -81,6 +83,9 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
       {rows.length === 0 ? (
         <Empty>
           <EmptyHeader>
+            <EmptyMedia>
+              <Image src={stamp} alt="" unoptimized className="size-24" />
+            </EmptyMedia>
             <EmptyTitle>No decisions yet</EmptyTitle>
             <EmptyDescription>Each time you approve a letter, pay instead, reject a row or send an item on, it shows up here with the time and your note.</EmptyDescription>
           </EmptyHeader>
