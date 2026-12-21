@@ -63,7 +63,7 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
 }
 
 /** The words in the file that say no. */
-export const noOf = (i: Item) => (i.events.find((e) => e.kind === "refusal" || e.kind === "stop") ?? i.events.find((e) => e.kind === "part_payment") ?? i.events.at(-1))?.quote;
+export const noOf = (i: Item) => (i.events.findLast((e) => e.kind === "refusal" || e.kind === "stop") ?? i.events.findLast((e) => e.kind === "part_payment") ?? i.events.at(-1))?.quote;
 
 function ViewLinks({ p }: { p: Params }) {
   const claimsView = p.view === "claims";

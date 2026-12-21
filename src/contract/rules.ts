@@ -34,7 +34,9 @@ export const approvedHere = (item: Item) => item.tray === "letter_sent" && !item
 
 /** What the letter may say about an item. It follows the file: stopped, paid in part, or refused. */
 export function openingLine(item: Item): string {
-  const stop = item.events.find((e) => e.kind === "stop");
+  // The latest refusal or stop decides. An earlier stop that a later refusal replaced does not open the letter.
+  const lastNo = item.events.findLast((e) => e.kind === "refusal" || e.kind === "stop");
+  const stop = lastNo?.kind === "stop" ? lastNo : undefined;
   if (stop) return `We stopped paying for this item on ${formatDate(stop.date)}: ${item.name}.`;
   if (item.amountPaid && item.amountAsked !== null && item.amountOpen)
     return `We paid ${formatMoney(item.amountPaid)} of the ${formatMoney(item.amountAsked)} asked for this item: ${item.name}. We are not paying the other ${formatMoney(item.amountOpen)}.`;

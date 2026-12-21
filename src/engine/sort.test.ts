@@ -59,12 +59,12 @@ describe("tray rules", () => {
     expect(one([E("request", "E1"), E("pending", "E9")])).toMatchObject({ tray: "cannot_tell", whatHappened: "No answer after 5 Feb", flags: [] });
   });
   it("a refusal after a payment in full opens the item again and flags it", () => {
-    expect(one([E("request", "E1"), E("payment", "E3"), E("refusal", "E11")])).toMatchObject({ tray: "needs_letter", flags: ["turned", "may_be_late", "ask_counsel"], whatHappened: "Refused by phone, 10 Feb, after it was paid" });
+    expect(one([E("request", "E1"), E("payment", "E3"), E("refusal", "E11")])).toMatchObject({ tray: "needs_letter", flags: ["turned"], days: 19, whatHappened: "Refused by phone, 10 Feb, after it was paid" });
   });
   it("a refusal after an approval opens the item again, and the approval is not a payment", () => {
     expect(one([E("request", "E1"), E("approval", "E10"), E("refusal", "E11")])).toMatchObject({
       tray: "needs_letter",
-      flags: ["turned", "may_be_late", "ask_counsel"],
+      flags: ["turned"],
       amountAsked: 1000,
       amountPaid: null,
       amountOpen: 1000,
@@ -133,6 +133,20 @@ describe("flags, days and counts", () => {
   });
   it("keeps the reason when one of two events in the latest entry gives it", () => {
     expect(one([E("refusal", "E11"), E("refusal", "E11", "The fence was rotten before the storm.")]).reason).toEqual({ text: "The fence was rotten before the storm.", entryId: "E11" });
+  });
+  it("keeps the order of two reasons in one entry", () => {
+    expect(one([E("request", "E1"), E("refusal", "E11", "A."), E("refusal", "E11", "Also B.")]).reason?.text).toBe("A. Also B.");
+  });
+  it("drops the reason of a stop that a later approval took back", () => {
+    const i = one([E("request", "E1"), E("stop", "E2", "House is fit to live in."), E("approval", "E10"), E("refusal", "E11", "The fence was rotten before the storm.")]);
+    expect(i.tray).toBe("needs_letter");
+    expect(i.reason?.text).toBe("The fence was rotten before the storm.");
+  });
+  it("counts the days of a turned item from the refusal after the yes", () => {
+    const i = one([E("request", "E1"), E("approval", "E10"), E("refusal", "E11")]);
+    expect(i.days).toBe(19);
+    expect(i.flags).toContain("turned");
+    expect(i.flags).not.toContain("may_be_late");
   });
   it("gives unique ids and orders stops first, then older items", () => {
     const g = (name: string, events: VerifiedEvent[]): Group => ({ name, events, links: [] });

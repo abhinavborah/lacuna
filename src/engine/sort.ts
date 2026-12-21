@@ -26,16 +26,20 @@ export function statedAmount(text: string): number | undefined {
 export function reasonSpans(sorted: VerifiedEvent[]): { text: string; entryId: string }[] {
   const tail: VerifiedEvent[] = [];
   let yes = false;
+  let approved = false;
   for (let i = sorted.length - 1; i >= 0; i--) {
     const k = sorted[i].kind;
-    // A payment or approval takes back a refusal or part payment before it. Not a stop: a payment after a stop is often the last one for the time before it.
-    if (k === "payment" || k === "approval") yes = true;
-    else if (k === "stop" || (!yes && (k === "refusal" || k === "part_payment"))) tail.push(sorted[i]);
+    // A payment or approval takes back a refusal or part payment before it. A payment does not take back a stop: it is often the last one for the time before it. An approval does.
+    if (k === "payment" || k === "approval") {
+      yes = true;
+      if (k === "approval") approved = true;
+    } else if ((k === "stop" && !approved) || (!yes && (k === "refusal" || k === "part_payment"))) tail.push(sorted[i]);
   }
   const out: { text: string; entryId: string }[] = [];
   // One entry can hold two "no" events of the item. It gives a reason when one of them does.
   for (const id of new Set(tail.map((e) => e.entryId))) {
-    const texts = [...new Set(tail.filter((e) => e.entryId === id && e.reason).map((e) => e.reason!))];
+    // tail runs from the end, so reverse to keep the order of the entry.
+    const texts = [...new Set(tail.filter((e) => e.entryId === id && e.reason).map((e) => e.reason!))].reverse();
     if (!texts.length) break;
     out.unshift(...texts.map((text) => ({ text, entryId: id })));
   }
@@ -142,7 +146,8 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
       what = `No answer after ${from(last)}`;
     }
 
-    const first = of("request")[0] ?? stop ?? of("part_payment")[0] ?? refusal ?? events[0];
+    // For a turned item the clock starts at the refusal after the yes, not at the first request.
+    const first = turned ? events[lastNo] : (of("request")[0] ?? stop ?? of("part_payment")[0] ?? refusal ?? events[0]);
     const age = first && tray !== "closed" ? days(first.date, claim.runDate) : null;
     if (tray === "needs_letter") {
       if (turned) flags.push("turned");
