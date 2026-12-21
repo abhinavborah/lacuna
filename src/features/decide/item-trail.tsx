@@ -69,7 +69,7 @@ function Quote({ claim, quote, strong, entryId, onOpen }: { claim: ClaimFile; qu
       {strong && at >= 0 ? (
         <>
           {text.slice(0, at)}
-          <mark className="box-decoration-clone rounded-sm bg-[#f3dccb] px-0.5 text-foreground">{quote}</mark>
+          <mark className="box-decoration-clone rounded-sm ink-in px-0.5 text-foreground">{quote}</mark>
           {text.slice(at + quote.length)}
         </>
       ) : text}
