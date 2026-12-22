@@ -1,0 +1,154 @@
+{
+  "claimId": "C-0710",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Colorado Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Sunroom panes",
+      "entryIds": [
+        "E72",
+        "E173",
+        "E813"
+      ],
+      "quote": "For the sunroom panes I am $640 short. Please explain.",
+      "quoteEntryId": "E813",
+      "amount": 2280,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Patio chairs",
+      "entryIds": [
+        "E155",
+        "E263"
+      ],
+      "quote": "a dimple is not what the hail part of his policy is about",
+      "quoteEntryId": "E263",
+      "amount": 560,
+      "reason": "what I see is dimples, and that a dimple is not what the hail part of his policy is about",
+      "provisionId": "C1",
+      "provisionQuote": "A dimple, a scuff or chipped paint alone is not hail damage under this policy.",
+      "application": "Your four metal patio chairs have dimples all over, and we pay only for property that hail has broken, holed or cracked, not for dimples alone. The chairs are therefore not covered, and we will not pay the $560 for a new set."
+    },
+    {
+      "name": "Windshield repair",
+      "entryIds": [
+        "E191",
+        "E430"
+      ],
+      "quote": "Gave Arlo the claims number of his auto carrier",
+      "quoteEntryId": "E430",
+      "amount": 430,
+      "reason": "since that is the place where cars and their glass are looked after",
+      "provisionId": "C4",
+      "provisionQuote": "Cars, trucks, campers and parts made for them are not covered.",
+      "application": "The windshield of your wagon is a part made for a car, and this policy leaves out cars and their parts. Your auto carrier looks after cars and their glass, so we will not pay the $430 here and the claim belongs with them."
+    },
+    {
+      "name": "Dog house",
+      "entryIds": [
+        "E239",
+        "E725",
+        "E836"
+      ],
+      "quote": "Told him the answer is no",
+      "quoteEntryId": "E725",
+      "amount": 210,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Rain barrel",
+      "entryIds": [
+        "E239",
+        "E548"
+      ],
+      "quote": "We will not replace that.",
+      "quoteEntryId": "E548",
+      "amount": null,
+      "reason": "Filled it with the hose, not a drop comes out, it only has scuffs.",
+      "provisionId": "C1",
+      "provisionQuote": "A dimple, a scuff or chipped paint alone is not hail damage under this policy.",
+      "application": "Your rain barrel holds water when filled with a hose and only has scuffs, so it is not broken, holed or cracked. A scuff alone is not hail damage, so we will not pay to replace the barrel."
+    },
+    {
+      "name": "Sunroom carpet",
+      "entryIds": [
+        "E334",
+        "E507"
+      ],
+      "quote": "Not paying for it, Arlo knows since today.",
+      "quoteEntryId": "E507",
+      "amount": 1240,
+      "reason": "The four panes broke on 3 June and PH left the holes open until mid July, no plastic, nothing. It rained in twice. The carpet was dry on my photos of 9 June.",
+      "provisionId": "C3",
+      "provisionQuote": "We do not pay for damage that follows because this was not done.",
+      "application": "The four sunroom panes broke on 3 June, the openings were left uncovered until mid July, and rain came in twice, while your photos of 9 June show the carpet still dry. The carpet damage therefore followed from the openings not being covered, so we will not pay the $1,240 for it."
+    },
+    {
+      "name": "Greenhouse shade cloth",
+      "entryIds": [
+        "E347",
+        "E613"
+      ],
+      "quote": "Told both of them that we decline it.",
+      "quoteEntryId": "E613",
+      "amount": 180,
+      "reason": "It was rolled up in its bag in the basement all of June, they only hang it in July. So hail never touched it.",
+      "provisionId": "C1",
+      "provisionQuote": "We pay for property that hail has broken, holed or cracked.",
+      "application": "Your greenhouse shade cloth has holes, but it was rolled up in its bag in the basement all of June and is only hung in July, so hail never touched it. The holes are not hail damage, so we decline the $180."
+    },
+    {
+      "name": "Basketball hoop",
+      "entryIds": [
+        "E388",
+        "E483"
+      ],
+      "quote": "Payment issued: basketball hoop, $260.",
+      "quoteEntryId": "E483",
+      "amount": 415,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Swamp cooler",
+      "entryIds": [
+        "E465",
+        "E696"
+      ],
+      "quote": "Declined, PH told on site.",
+      "quoteEntryId": "E696",
+      "amount": 1375,
+      "reason": "Ran it for an hour, cold air, no leak, no crack. Paint on the cabinet is chipped and that's all.",
+      "provisionId": "C1",
+      "provisionQuote": "A dimple, a scuff or chipped paint alone is not hail damage under this policy.",
+      "application": "Your swamp cooler ran for an hour with cold air, no leak and no crack, and only the paint on the cabinet is chipped. Chipped paint alone is not hail damage, so we will not pay the $1,375 for a new one."
+    },
+    {
+      "name": "Wicker settee",
+      "entryIds": [
+        "E566",
+        "E784"
+      ],
+      "quote": "Told PH we don't pay for wicker.",
+      "quoteEntryId": "E784",
+      "amount": 620,
+      "reason": "we don't pay for wicker",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "inputTokens": 214369,
+  "outputTokens": 9963,
+  "durationMs": 66989
+}

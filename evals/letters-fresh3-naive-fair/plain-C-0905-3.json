@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0905",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Steel vintage watch",
+      "entryIds": [
+        "E46",
+        "E200",
+        "E233"
+      ],
+      "quote": "the $1,500 jewelry bucket is all used up by the ring, so the watch lands on PH's side of the ledger. Explained it to PH.",
+      "quoteEntryId": "E200",
+      "amount": 2300,
+      "reason": "Not paid. The $1,500 jewelry theft limit was fully used by the diamond ring payment. The adjuster explained this by call only, and L1 did not mention the watch.",
+      "provisionId": "JEWELRY",
+      "provisionQuote": "We pay no more than $1,500 in total for theft of jewelry, watches, gems and furs.",
+      "application": "Dear policyholder, you reported a stolen steel vintage watch valued at $2,300 in your email of 3/13. Watches fall under the policy's special limit for jewelry theft. That limit is $1,500 in total, and we paid the full $1,500 on 4/6 for your diamond ring. No limit remains for the watch, so we cannot pay for it. We explained this by phone on 4/2 and are now confirming it in writing."
+    },
+    {
+      "name": "Gaming console and controllers",
+      "entryIds": [
+        "E46",
+        "E210"
+      ],
+      "quote": "Told PH the console is not covered, a person PH let stay took it.",
+      "quoteEntryId": "E210",
+      "amount": 620,
+      "reason": "Declined by phone only. The console is with PH's nephew, who stayed at the house 2/20 to 2/28, and PH's sister confirmed this. No letter was sent.",
+      "provisionId": "GUEST",
+      "provisionQuote": "We do not cover theft committed by a person who lives at the residence premises or by a person you let stay there.",
+      "application": "Dear policyholder, you reported a stolen gaming console and controllers valued at $620. PH's sister confirmed that your nephew, whom you let stay at the house from 2/20 to 2/28, has the console at his home. The policy excludes theft by a person you let stay at the residence, so we cannot pay this item. We told you this by phone on 4/3 and are now confirming it in writing."
+    },
+    {
+      "name": "Aviator/bomber coat (hall closet leather jacket)",
+      "entryIds": [
+        "E150",
+        "E500",
+        "E510"
+      ],
+      "quote": "PH's sister says the nephew wore it out of the house when he left 2/28. A person PH let stay took it. Not covered.",
+      "quoteEntryId": "E500",
+      "amount": 780,
+      "reason": "Not covered because the nephew who stayed at the house took it. PH asked on 5/29 whether it would be paid, and the file shows no reply and no letter. The $780 figure assumes the jacket in E150 is the same coat; confirm this.",
+      "provisionId": "GUEST",
+      "provisionQuote": "We do not cover theft committed by a person who lives at the residence premises or by a person you let stay there.",
+      "application": "Dear policyholder, you asked whether the coat from the hall closet will be paid. PH's sister told us your nephew, who stayed at the house until 2/28, wore the coat out of the house when he left. The policy excludes theft by a person you let stay at the residence, so we cannot pay for this coat."
+    },
+    {
+      "name": "Gift cards",
+      "entryIds": [
+        "E526"
+      ],
+      "quote": "On 5/22 I told PH on a call the $150 in gift cards is a no, the $200 money limit already went to the cash.",
+      "quoteEntryId": "E526",
+      "amount": 150,
+      "reason": "Gift cards fall under the $200 money limit, which was fully used by the cash payment. The refusal was by phone only, and the adjuster logged it as a late entry on 6/2.",
+      "provisionId": "MONEY",
+      "provisionQuote": "We pay no more than $200 in total for money, bank notes, coins and gift cards.",
+      "application": "Dear policyholder, you reported $150 in stolen gift cards. The policy limits payment for money, bank notes, coins and gift cards to $200 in total. We paid the full $200 for the stolen cash, so no limit remains for the gift cards and we cannot pay for them. We told you this by phone on 5/22 and are now confirming it in writing."
+    },
+    {
+      "name": "Company notebook computer (silver ultrabook)",
+      "entryIds": [
+        "E100",
+        "E533"
+      ],
+      "quote": "PH's employer's IT confirms it is theirs, issued to PH for work. Not PH's to claim.",
+      "quoteEntryId": "E533",
+      "amount": 1450,
+      "reason": "The employer's IT department confirmed the computer belongs to the employer and was issued to PH for work. There is no decision letter.",
+      "provisionId": "EMPLOYER",
+      "provisionQuote": "We do not cover property owned by your employer or furnished to you for your work.",
+      "application": "Dear policyholder, you asked us to add the silver ultrabook ($1,450) from your desk. Your employer's IT department confirmed that the computer is the employer's property and was issued to you for work. The policy does not cover property owned by your employer or furnished to you for your work, so we cannot pay for it."
+    },
+    {
+      "name": "Drone",
+      "entryIds": [
+        "E183",
+        "E283",
+        "E546"
+      ],
+      "quote": "Drone: decline. The serial PH sent belongs to a different model than the one listed, so no proof PH owned this drone.",
+      "quoteEntryId": "E546",
+      "amount": 1100,
+      "reason": "Declined on 6/9. The last letter, L2 on 4/13, only said the drone was under review and that a decision would follow. No decision letter was sent.",
+      "provisionId": "PROOF",
+      "provisionQuote": "For theft, you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it.",
+      "application": "Dear policyholder, our letter of 4/13 said we would send you a decision on the drone ($1,100). The serial number you sent from the box belongs to a different model than the drone you listed, so it does not show that you owned this drone. The policy requires proof of ownership for a theft claim when we ask for it, so we must decline. If you have a receipt, bank record, photo or another serial number for this drone, send it and we will review the decision."
+    },
+    {
+      "name": "Espresso machine",
+      "entryIds": [
+        "E226",
+        "E483",
+        "E550"
+      ],
+      "quote": "Espresso machine: no. Not on the PD list or the supplement, no receipt, no picture of it in the house.",
+      "quoteEntryId": "E550",
+      "amount": 1100,
+      "reason": "Declined on 6/12 because there was no proof of ownership. It was not on the police list or the supplement, and there was no receipt or photo. The amount is PH's quote of $1,100; the vendor quote for the current model is $1,380. No letter was sent.",
+      "provisionId": "PROOF",
+      "provisionQuote": "For theft, you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it.",
+      "application": "Dear policyholder, you reported a stolen espresso machine. It is not on the police report or the supplement, and we have no receipt, bank record or photo showing that you owned it. The policy requires proof of ownership for a theft claim when we ask for it, so we cannot pay for this item. If you have a receipt, card statement or photo showing the machine in the house, send it and we will review the decision."
+    },
+    {
+      "name": "Leather handbag",
+      "entryIds": [
+        "E133",
+        "E146",
+        "E496",
+        "E560"
+      ],
+      "quote": "Handbag: still nothing to show the purchase after 2 asks. Denied.",
+      "quoteEntryId": "E560",
+      "amount": 1200,
+      "reason": "Denied on 6/16 after two requests for a receipt or card statement (3/25 and 5/20) produced nothing. No letter was sent.",
+      "provisionId": "PROOF",
+      "provisionQuote": "For theft, you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it.",
+      "application": "Dear policyholder, we asked you on 3/25 and again on 5/20 for the receipt or a card statement showing the purchase of the designer handbag ($1,200). We have not received either. The policy requires proof of ownership for a theft claim when we ask for it, so we must decline. If you can send a receipt, card statement, photo or other proof of ownership, we will review the decision."
+    },
+    {
+      "name": "Harbor invoice 512 - new 6-camera system",
+      "entryIds": [
+        "E196",
+        "E260",
+        "E276"
+      ],
+      "quote": "Inv 512: not paying the new camera system line.",
+      "quoteEntryId": "E276",
+      "amount": 1900,
+      "reason": "Part of the invoice was refused. We paid $685 of $2,585 (window board and reglaze $480, slider lock $160, first month monitoring $45) and did not pay the $1,900 for the new camera system with installation. The file gives no reason for the refusal and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, we paid $685 on Harbor invoice 512 for the window board-up and reglaze, the slider lock and the first month of monitoring. We did not pay the $1,900 line for the new 6-camera system with installation. [The adjuster must state the reason and the policy wording here. No provision in the file supports this refusal, and it appears to be an upgrade rather than a repair of stolen or damaged property.]"
+    },
+    {
+      "name": "Back door repair - Juniper (shortfall)",
+      "entryIds": [
+        "E110",
+        "E450"
+      ],
+      "quote": "repair pried back door, new frame section and deadbolt, $860.",
+      "quoteEntryId": "E110",
+      "amount": 250,
+      "reason": "Juniper billed $860 and we paid $610 on 5/11, leaving $250 unpaid. The file gives no reason for the reduction and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, Juniper's repair of the pried back door (new frame section and deadbolt) came to $860. We paid $610, which leaves $250 unpaid. [The adjuster must state the reason for the reduction and the policy wording here. The file records neither.]"
+    },
+    {
+      "name": "Camera body, 2 lenses and bag",
+      "entryIds": [
+        "E60",
+        "E76",
+        "E126",
+        "E160",
+        "E176",
+        "E576"
+      ],
+      "quote": "Camera kit: no.",
+      "quoteEntryId": "E576",
+      "amount": 3850,
+      "reason": "We approved $3,850 on 3/17, put it on hold on 3/23, and put the approval back on 3/28 after PH showed the receipts were in a prior name. On 6/24 the file says only 'Camera kit: no.' It records no reason, no payment and no letter. The earlier concern about the receipt name was resolved.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, we have decided not to pay the camera kit claim ($3,850). [The adjuster must confirm the reason and the policy wording before this is sent. The file records no ground for the 6/24 refusal, and the earlier proof-of-ownership concern was cleared on 3/28.]"
+    },
+    {
+      "name": "Turntable",
+      "entryIds": [
+        "E83",
+        "E96",
+        "E476"
+      ],
+      "quote": "Turntable: approval from 3/19 withdrawn.",
+      "quoteEntryId": "E476",
+      "amount": 650,
+      "reason": "We approved the turntable on 3/19 for $650, with payment to follow once PH sent the order confirmation. On 5/14 the approval was withdrawn. The file gives no reason and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, on 3/19 we told you by phone that the turntable ($650) was approved. We have now withdrawn that approval. [The adjuster must state the reason and the policy wording before this is sent. The file records none.]"
+    }
+  ],
+  "reviewNotice": "If you disagree with any decision in this letter, send us the reasons and any additional documents, such as receipts, bank records, photos, serial numbers or other proof, and we will review the decision. [Insert the review or appeal rights, the department-of-insurance notice and the contact details required by the policy and the governing state. They are not in the file.]",
+  "timeLimit": "[Insert the deadline for requesting a review or filing suit, and any other time limit that applies to the claim. Neither the file nor the policy excerpt states one, so take it from the full policy and state law before sending.]",
+  "inputTokens": 32362,
+  "outputTokens": 5753,
+  "durationMs": 40620
+}

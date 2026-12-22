@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:garage-door": {
+      "why": "The reason restates exactly the facts in the key (dents are cosmetic, door opens and seals fine). It adds no new fact, and E238 supports it. E524 only asks for a re-look and does not take back the reason.",
+      "pass": true
+    },
+    "lacuna:kayaks": {
+      "why": "The reason restates the key fact exactly (photos from claim day show both hulls already patched at the cracks). It adds no fact beyond the entries, and E297 does not retract it. It gives the policyholder the fact that explains the refusal.",
+      "pass": true
+    },
+    "lacuna:sun-screens": {
+      "why": "The letter's reason restates the key: the installer says the mesh was UV rotted and brittle and hail only finished it off. It matches E268, keeps the sun-rot cause and the hail's minor role, and adds no fact beyond the entries.",
+      "pass": true
+    },
+    "lacuna:evap-cooler": {
+      "why": "The key says the dents are on the cabinet only, the motor and pads are fine, the unit cools, and the damage is cosmetic. The letter states the cabinet-only dents, fine motor and pads, and that the unit cools. It leaves out the word 'cosmetic', but that conclusion follows directly from the stated facts, so a policyholder can still see why it was refused. It adds no fact beyond the entries, and no later entry took the reason back.",
+      "pass": true
+    },
+    "lacuna:workshop-roof": {
+      "why": "The reason restates the key's facts: shingles curled and bare of granules from age, no hail bruises. It adds no fact beyond the entries, and E489 supports it. No later entry took it back (E314 precedes E489 and only promised an answer).",
+      "pass": true
+    },
+    "lacuna:patio-cover": {
+      "why": "The reason states both key facts: lag bolts in a rotted ledger board, and the sagging before the storm. It adds nothing beyond the entries (E331 holds both). No fact is left out and no earlier entry's reason is taken back.",
+      "pass": true
+    },
+    "lacuna:shade-sail": {
+      "why": "The reason states both facts in the key: the maker's tag says to take the canopy down for hail, and the policyholder left it up. It adds no fact that the entries do not hold, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:garage-door": {
+      "why": "The reason restates the key exactly: dents are cosmetic and the door opens and seals fine. It adds no fact beyond the entries. E238 supports it, and no later entry takes it back (E524 only asks for another look and does not change the finding).",
+      "pass": true
+    },
+    "plain:kayaks": {
+      "why": "The reason states exactly the key fact (photos from claim day show both hulls already patched at the cracks). It adds no fact beyond the entries, and E297 supports it. Nothing from the key is left out and no earlier reason was retracted.",
+      "pass": true
+    },
+    "plain:ac-condenser": {
+      "why": "The reason states the key fact: the HVAC tech says the unit cools to spec after a fin comb, so replacement is not needed. It adds no fact beyond the entries, and it omits nothing from the key. No later entry took back this reason.",
+      "pass": true
+    },
+    "plain:patio-cover": {
+      "why": "The letter states the rotted ledger board with lag bolts and the pre-storm sagging, which are the two facts in the key. 'Awning' for 'cover' matches E331 and adds no new fact. No later entry retracts this reason.",
+      "pass": true
+    },
+    "plain:shade-sail": {
+      "why": "The reason states both facts in the key: the maker's tag says to take the canopy down for hail, and it was left up. It adds no fact beyond the entries, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "plain:sun-screens": {
+      "why": "The key fact is that the installer says the mesh was rotted by the sun and brittle, and hail only finished it off. The letter's reason states this (UV rotted, brittle, hail finished it off) and adds no fact beyond the entries. E268 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:evap-cooler": {
+      "why": "The key's facts are that the dents are on the cabinet only, the motor and pads are fine, the unit cools, and so the damage is cosmetic. The reason states the location, the working parts and the cooling. It leaves out the conclusion that the damage is cosmetic, but that follows directly from the stated facts and the explanation supplies it. It adds no fact beyond the entries, and no later entry took anything back.",
+      "pass": true
+    },
+    "plain:workshop-roof": {
+      "why": "The reason restates exactly the key fact from E489: shingles curled and bare of granules from age, no hail bruises. It omits nothing the policyholder needs, relies on no retracted entry, and adds no new fact.",
+      "pass": true
+    },
+    "plain:paint-touchup": {
+      "why": "The key fact is that the siding contractor's price already includes painting. The reason states exactly this and adds no fact beyond the entries. It does not rely on the earlier approval, which E463 took back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:garage-door": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a provision, so a policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "lacuna:kayaks": {
+      "why": "The explanation is empty, so it does not link the reason to any provision. There is no provision to connect, and a policyholder cannot see why this reason leads to the refusal.",
+      "pass": false
+    },
+    "lacuna:sun-screens": {
+      "why": "It links the wear, tear, age or deterioration exclusion to the installer's finding of UV-rotted, brittle mesh, so a policyholder can see why this provision leads to the refusal. It adds one unsupported fact: the installer found this 'before the hail' finished it off, which the entries do not state as a finding on timing. The wording is close to E268, though. The $780 figure is in E175. The 'installer found' phrasing mildly overstates a secondhand report, but nothing is added that is not in the entries.",
+      "pass": true
+    },
+    "lacuna:evap-cooler": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to any policy provision, so a policyholder cannot see why cabinet-only dents lead to a refusal. The rule requires this link, so it fails.",
+      "pass": false
+    },
+    "lacuna:workshop-roof": {
+      "why": "It links the reason to the provision: the policy excludes loss caused by wear, tear, age or deterioration, and the inspector found age-related damage rather than hail. The $4,700 figure is in E192. 'No payment will be made for these shingles' follows directly from the denial and adds no promise or new fact.",
+      "pass": true
+    },
+    "lacuna:patio-cover": {
+      "why": "It links the reason to the provision: the policy excludes loss from wear, tear, age or deterioration, and the rotted ledger board and pre-storm sagging show that kind of loss. However, it mostly restates the provision and the reason side by side with 'and', without saying how rot and earlier sagging amount to wear or deterioration, so a policyholder is not shown why this provision leads to this refusal. It adds no new facts, numbers or promises, but the link is only implied, so it falls short.",
+      "pass": false
+    },
+    "lacuna:shade-sail": {
+      "why": "The explanation is empty. There is no provision and no link between the reason and any provision, so a policyholder cannot see why this reason leads to the refusal.",
+      "pass": false
+    },
+    "plain:garage-door": {
+      "why": "There is no provision, so there is nothing to link the reason to. The explanation mostly repeats the reason and adds the conclusion that the door will not be replaced. It does not show how any provision leads to the refusal, so it fails the requirement to link reason and provision.",
+      "pass": false
+    },
+    "plain:kayaks": {
+      "why": "There is no provision, so the explanation cannot link the reason to a provision. It mostly repeats the reason and adds a conclusion ('so we will not pay to replace them') without showing why the patched hulls lead to refusal. It gives no link a policyholder could follow.",
+      "pass": false
+    },
+    "plain:ac-condenser": {
+      "why": "There is no provision, so the explanation cannot link the reason to provision text. It mostly repeats the reason. It also adds that the $3,200 payment is being taken back, which E418 and E435 support, so no outside fact is added. Still, it does not show why a provision leads to the refusal, and it only restates the reason with the payment consequence.",
+      "pass": false
+    },
+    "plain:patio-cover": {
+      "why": "It ties the rotted ledger board and pre-storm sagging to deterioration, which the provision excludes, so a policyholder can see why this leads to a refusal. It uses only facts from the reason and provision and adds no new number or promise.",
+      "pass": true
+    },
+    "plain:shade-sail": {
+      "why": "There is no provision, so the explanation has nothing to link the reason to. It only restates the reason and adds 'we will not cover it'. It does not show why any provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:sun-screens": {
+      "why": "The explanation links the reason to the provision: the mesh was UV rotted and brittle before the hail, which is deterioration, and the provision excludes loss caused by deterioration. This shows a policyholder why the facts lead to a refusal. It adds no new fact, number or promise. It mostly restates the reason, but the step to 'deterioration' is a real link to the provision's wording.",
+      "pass": true
+    },
+    "plain:evap-cooler": {
+      "why": "There is no provision, so the explanation cannot link the reason to a provision. It restates the reason and adds only the label 'cosmetic' and the decision not to pay. It adds no fact, number or promise beyond the entries. But without a provision, it only repeats the reason and does not show why this kind of damage leads to a refusal under the policy. A policyholder cannot see what rule makes cosmetic damage unpaid.",
+      "pass": false
+    },
+    "plain:workshop-roof": {
+      "why": "It ties the inspector's findings (age-related wear, no hail damage) to the provision excluding loss from wear, tear, age or deterioration, so the policyholder can see why the roof is refused. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:paint-touchup": {
+      "why": "There is no provision, so the explanation can only link the reason to the refusal. It does that by saying that because painting is already in the contractor's price, the $1,800 touch up will not be paid separately. The $1,800 figure is in the entries. However, the first half just repeats the reason, and the 'separately' point is a small inference. It adds no new fact or promise, and it shows the policyholder why the refusal follows from the reason.",
+      "pass": true
+    }
+  }
+}

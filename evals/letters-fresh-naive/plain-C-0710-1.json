@@ -1,0 +1,186 @@
+{
+  "claimId": "C-0710",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Sunroom panes (partial payment)",
+      "entryIds": [
+        "E72",
+        "E173",
+        "E813"
+      ],
+      "quote": "For the sunroom panes I am $640 short. Please explain.",
+      "quoteEntryId": "E813",
+      "amount": 640,
+      "reason": "Claimed $2,280 for four panes, paid $1,640 on 2025-08-01. The $640 difference was never explained to the policyholder in a letter, and the policyholder has now asked for an explanation. The file records no basis for the reduction, so the adjuster must confirm one before the letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft: Dear Arlo, you asked why the sunroom panes were paid at $1,640 and not the $2,280 you claimed. [State the documented basis for the $640 reduction. None is recorded in the file or in the policy excerpts provided.] Do not send until the basis is confirmed."
+    },
+    {
+      "name": "Basketball hoop (partial payment)",
+      "entryIds": [
+        "E388",
+        "E483"
+      ],
+      "quote": "Payment issued: basketball hoop, $260.",
+      "quoteEntryId": "E483",
+      "amount": 155,
+      "reason": "Claimed $415, paid $260. The $155 shortfall has no explanation in the file and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft: Dear Arlo, we paid $260 of the $415 you claimed for the basketball hoop. [State the documented basis for the $155 reduction. None is recorded in the file.] Do not send until the basis is confirmed."
+    },
+    {
+      "name": "Shed door (approval withdrawn)",
+      "entryIds": [
+        "E89",
+        "E102",
+        "E672"
+      ],
+      "quote": "The little shed stands six feet over the line, on the neighbor's lot. That undoes my ok on the shed door.",
+      "quoteEntryId": "E672",
+      "amount": 340,
+      "reason": "The $340 shed door was approved on 2025-07-07, then withdrawn after a county survey showed the shed stands on the neighbor's lot. The policyholder was told by phone only. No payment is recorded.",
+      "provisionId": "C5",
+      "provisionQuote": "Outdoor property and small buildings are covered only while they stand on your own lot.",
+      "application": "Draft: Dear Arlo, we told you in July 2025 that we would pay $340 for the shed door. A county survey received in March 2026 shows the shed stands about six feet over the line, on your neighbor's lot. Our policy covers small buildings only while they stand on your own lot, so we withdraw that approval and cannot pay for the door."
+    },
+    {
+      "name": "Birdbath (approval withdrawn)",
+      "entryIds": [
+        "E120",
+        "E132",
+        "E754"
+      ],
+      "quote": "we are not going to pay the $130 now",
+      "quoteEntryId": "E754",
+      "amount": 130,
+      "reason": "Approved by phone on 2025-07-16, then withdrawn by phone on 2026-04-30. No reason is recorded and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft: Dear Arlo, in July 2025 we told you we would pay $130 for the birdbath. We have since reversed that decision. [State the documented reason and the policy provision relied on. None is recorded in the file.] Do not send until the basis is confirmed."
+    },
+    {
+      "name": "Sunroom carpet",
+      "entryIds": [
+        "E334",
+        "E370",
+        "E507"
+      ],
+      "quote": "Not paying for it, Arlo knows since today.",
+      "quoteEntryId": "E507",
+      "amount": 1240,
+      "reason": "The panes broke on 3 June and the openings were left uncovered until mid-July, and rain came in twice. The carpet was dry in the adjuster's photos of 9 June. The only letter sent (L2) said the request was under review, and the denial was never put in writing.",
+      "provisionId": "C3",
+      "provisionQuote": "After a storm you must take simple steps to protect the home, such as closing or covering an opening. We do not pay for damage that follows because this was not done.",
+      "application": "Draft: Dear Arlo, we cannot pay the $1,240 for the sunroom carpet. The four panes broke on 3 June and the openings stayed uncovered until mid-July. Rain came in twice, and the carpet was dry in our photos of 9 June. The policy requires you to cover an opening after a storm and excludes damage that follows because this was not done, so the carpet damage is not covered."
+    },
+    {
+      "name": "Greenhouse shade cloth",
+      "entryIds": [
+        "E347",
+        "E370",
+        "E613"
+      ],
+      "quote": "It was rolled up in its bag in the basement all of June, they only hang it in July. So hail never touched it.",
+      "quoteEntryId": "E613",
+      "amount": 180,
+      "reason": "The cloth was stored in a bag in the basement on the loss date, so hail did not cause the holes. The decision was given by phone only. L2 said it was under review.",
+      "provisionId": "C1",
+      "provisionQuote": "We pay for property that hail has broken, holed or cracked.",
+      "application": "Draft: Dear Arlo, we cannot pay the $180 for the shade cloth. You and your wife told us it was rolled up in its bag in the basement throughout June and is only hung in July, so hail did not hole it. The policy pays for property that hail has broken, holed or cracked, and this damage did not come from the hail."
+    },
+    {
+      "name": "Dog house",
+      "entryIds": [
+        "E239",
+        "E725",
+        "E836"
+      ],
+      "quote": "Still nothing in the mail about the dog house, $210. I would like a letter please.",
+      "quoteEntryId": "E836",
+      "amount": 210,
+      "reason": "Refused by phone on 2026-04-15 with no reason recorded. The policyholder asked in writing on 2026-06-25 for a letter and none was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft: Dear Arlo, you asked for a letter about the dog house ($210). We have decided not to pay for it. [State the documented reason and the policy provision relied on. None is recorded in the file.] Do not send until the basis is confirmed."
+    },
+    {
+      "name": "Rain barrel",
+      "entryIds": [
+        "E239",
+        "E548"
+      ],
+      "quote": "Filled it with the hose, not a drop comes out, it only has scuffs. We will not replace that.",
+      "quoteEntryId": "E548",
+      "amount": null,
+      "reason": "The barrel holds water and shows only scuffs. The policyholder gave no price. L1 did not cover this item, and no letter was sent.",
+      "provisionId": "C1",
+      "provisionQuote": "A dimple, a scuff or chipped paint alone is not hail damage under this policy.",
+      "application": "Draft: Dear Arlo, we cannot pay to replace the rain barrel. We filled it with a hose and it holds water. It has scuffs only, and under the policy a scuff alone is not hail damage."
+    },
+    {
+      "name": "Metal patio chairs",
+      "entryIds": [
+        "E155",
+        "E263"
+      ],
+      "quote": "Told him that what I see is dimples, and that a dimple is not what the hail part of his policy is about.",
+      "quoteEntryId": "E263",
+      "amount": 560,
+      "reason": "The chairs have dimples only, with no break, hole or crack. The decision was given verbally on 2025-09-05 and never put in writing.",
+      "provisionId": "C1",
+      "provisionQuote": "A dimple, a scuff or chipped paint alone is not hail damage under this policy.",
+      "application": "Draft: Dear Arlo, we cannot pay the $560 for a new set of patio chairs. At our visit on 5 September 2025 we found the chairs sound and marked only by dimples. The policy pays for property that hail has broken, holed or cracked, and a dimple alone is not hail damage."
+    },
+    {
+      "name": "Wagon windshield",
+      "entryIds": [
+        "E191",
+        "E430"
+      ],
+      "quote": "Gave Arlo the claims number of his auto carrier, since that is the place where cars and their glass are looked after.",
+      "quoteEntryId": "E430",
+      "amount": 430,
+      "reason": "A road vehicle part is excluded. The policyholder was referred to the auto carrier by phone only and no letter was sent.",
+      "provisionId": "C4",
+      "provisionQuote": "Cars, trucks, campers and parts made for them are not covered.",
+      "application": "Draft: Dear Arlo, we cannot pay the $430 for the wagon windshield. The policy does not cover cars, trucks, campers or parts made for them, and a windshield is part of the vehicle. Please pursue this with your auto carrier, whose claims number we gave you on 13 November 2025."
+    },
+    {
+      "name": "Evaporative cooler (west wall)",
+      "entryIds": [
+        "E465",
+        "E696"
+      ],
+      "quote": "Ran it for an hour, cold air, no leak, no crack. Paint on the cabinet is chipped and that's all. Declined, PH told on site.",
+      "quoteEntryId": "E696",
+      "amount": 1375,
+      "reason": "The cooler runs, with no leak or crack. Only the cabinet paint is chipped. The decision was given on site and never put in writing.",
+      "provisionId": "C1",
+      "provisionQuote": "A dimple, a scuff or chipped paint alone is not hail damage under this policy.",
+      "application": "Draft: Dear Arlo, we cannot pay the $1,375 for a new cooler. On 31 March 2026 we ran it for an hour and found cold air, no leak and no crack. Only the cabinet paint is chipped, and chipped paint alone is not hail damage under the policy."
+    },
+    {
+      "name": "Wicker settee",
+      "entryIds": [
+        "E566",
+        "E784"
+      ],
+      "quote": "Told PH we don't pay for wicker.",
+      "quoteEntryId": "E784",
+      "amount": 620,
+      "reason": "Refused by phone on 2026-05-19 with 'we don't pay for wicker' as the only reason. None of the five policy provisions mentions wicker, and the file records no inspection finding. The real basis must be established before a letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft: Dear Arlo, we have decided not to pay the $620 for the wicker settee. [State the documented reason and the policy provision relied on. 'Wicker' is not an exclusion in the policy excerpts provided, and no inspection finding is recorded.] Do not send until the basis is confirmed."
+    }
+  ],
+  "reviewNotice": "The policy excerpts and file contain no review or appeal procedure. Each letter should carry the insurer's standard wording on how the policyholder can ask for reconsideration or contact the state insurance regulator. That wording is not in the material provided and should be added from the full policy.",
+  "timeLimit": "The policy excerpts and file state no deadline for the policyholder to ask for review or for the insurer to send refusal letters. Confirm any required period from the full policy and the applicable state claims-handling rules before sending, since several refusals date back to 2025.",
+  "inputTokens": 44862,
+  "outputTokens": 5342,
+  "durationMs": 35824
+}

@@ -1,0 +1,164 @@
+{
+  "claimId": "C-0904",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Dock light posts (Gulfbreeze inv 3310, partial payment)",
+      "entryIds": [
+        "E260",
+        "E310",
+        "E326"
+      ],
+      "quote": "Inv 3310: dock light posts not paid, they are part of the dock.",
+      "quoteEntryId": "E326",
+      "amount": 720,
+      "reason": "Gulfbreeze invoice 3310 totalled $3,000. We paid $2,280 for the west soffit, fascia boards and haul off. We did not pay the $720 for the four dock light posts, because the posts are part of the dock and docks are not covered property. No letter explaining this has been sent.",
+      "provisionId": "DOCKS",
+      "provisionQuote": "We do not cover docks, piers, wharves, seawalls or boat lifts.",
+      "application": "Draft letter: Dear Policyholder, we have paid $2,280 of Gulfbreeze Exteriors invoice 3310 (soffit $1,240, fascia $860, haul off $180). We have not paid the $720 for the four dock light posts. They are part of your dock, and your policy states: 'We do not cover docks, piers, wharves, seawalls or boat lifts.' For that reason this part of the invoice is declined."
+    },
+    {
+      "name": "Hurricane shutter tracks, front",
+      "entryIds": [
+        "E76",
+        "E246",
+        "E583"
+      ],
+      "quote": "Called PH, the shutter tracks are a no.",
+      "quoteEntryId": "E583",
+      "amount": 980,
+      "reason": "Our 10/19 letter said we would write again on the tracks. The only follow-up is a phone call on 12/7 that says no, and the file records no reason, engineer finding or provision. No refusal letter has been sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter (cannot be completed from the file): Dear Policyholder, further to our letter of 10/19 and our call of 12/7, we are unable to pay your $980 claim for the bent front hurricane shutter tracks. [The adjuster must insert the actual reason and the policy wording relied on. The file records neither, and none of the six policy provisions supplied fits. If no basis can be found, the item should be reconsidered rather than refused.]"
+    },
+    {
+      "name": "Pool drain, refill and chemicals",
+      "entryIds": [
+        "E76",
+        "E233"
+      ],
+      "quote": "Told PH we don't do pool upkeep, that one's on them.",
+      "quoteEntryId": "E233",
+      "amount": 520,
+      "reason": "The $520 claimed on 10/2 was refused by phone on 10/17 as pool upkeep. It was not covered in the 10/19 letter and no letter has followed.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter: Dear Policyholder, we are unable to pay the $520 you listed on 10/2 for draining, refilling and treating the pool. We consider this routine pool maintenance rather than damage from the storm. [The file cites no policy wording for this. The adjuster should insert the wording relied on, or reconsider, if the pool water was contaminated by the storm.]"
+    },
+    {
+      "name": "Screen enclosure payments, $800 recouped from next payment",
+      "entryIds": [
+        "E83",
+        "E160",
+        "E176",
+        "E560"
+      ],
+      "quote": "Taking $800 off the next payment to PH.",
+      "quoteEntryId": "E560",
+      "amount": 800,
+      "reason": "We paid $4,200 for the pool cage and $1,600 for the front entry screen enclosure, a total of $5,800. The hurricane endorsement caps screen enclosures and pool cages at $5,000 per hurricane loss. We are therefore deducting the $800 excess from the next payment. No letter has been sent.",
+      "provisionId": "SCREENS",
+      "provisionQuote": "We pay no more than $5,000 in total for screen enclosures and pool cages in one hurricane loss.",
+      "application": "Draft letter: Dear Policyholder, we paid $4,200 on 10/10 for the pool cage rescreen and $1,600 on 10/10 for the front entry screen enclosure, $5,800 in total. Your hurricane endorsement states: 'We pay no more than $5,000 in total for screen enclosures and pool cages in one hurricane loss.' We overpaid by $800, and we will deduct that $800 from your next payment."
+    },
+    {
+      "name": "Front entry door, approval rescinded",
+      "entryIds": [
+        "E100",
+        "E110",
+        "E476"
+      ],
+      "quote": "Rescinding the front door OK. Swelling is at the bottom 6 in only, water line matches the canal surge that ran up the front walk. Not wind.",
+      "quoteEntryId": "E476",
+      "amount": 1980,
+      "reason": "On 10/6 we told PH the $1,980 door replacement was approved and they could order it. On 11/16 we withdrew that approval because the swelling matches the canal surge water line, not wind. No payment was made and no letter has explained the reversal.",
+      "provisionId": "FLOOD",
+      "provisionQuote": "We do not cover loss caused by flood, storm surge, waves or tidal water, whether driven by wind or not.",
+      "application": "Draft letter: Dear Policyholder, we withdraw our 10/6 approval of the $1,980 front entry door. On inspection, the swelling is limited to the bottom 6 inches and the water line matches the canal surge that ran up the front walk. Your policy states: 'We do not cover loss caused by flood, storm surge, waves or tidal water, whether driven by wind or not.' We apologise for the earlier approval. [The adjuster should check whether PH ordered the door in reliance on it and consider that before sending.]"
+    },
+    {
+      "name": "Sago palm / cycad removal",
+      "entryIds": [
+        "E133",
+        "E533"
+      ],
+      "quote": "Told PH we have no removal pay for it.",
+      "quoteEntryId": "E533",
+      "amount": 380,
+      "reason": "The palm by the pool fell into the yard, hit nothing and does not block the drive. The policy pays for fallen tree removal only if the tree hits a covered structure or blocks a driveway. PH was told this by phone only.",
+      "provisionId": "TREES",
+      "provisionQuote": "We pay to remove a fallen tree only if it hits a covered structure or blocks a driveway.",
+      "application": "Draft letter: Dear Policyholder, we are unable to pay the $380 to remove the sago palm that fell by the pool. It fell into the yard, struck no structure and does not block your driveway. Your policy states: 'We pay to remove a fallen tree only if it hits a covered structure or blocks a driveway.'"
+    },
+    {
+      "name": "Living room carpet and pad",
+      "entryIds": [
+        "E146",
+        "E183",
+        "E346",
+        "E526",
+        "E576"
+      ],
+      "quote": "But the rain came in through the slider track, and the slider was not damaged. No wind opening there, so still not covered.",
+      "quoteEntryId": "E526",
+      "amount": 2460,
+      "reason": "Water entered at the slider track and the slider was not damaged, so there was no wind-created opening. The original surge reason (E183) was withdrawn on 11/21 and must not appear in the letter. PH called on 12/3 still wanting $2,460, and no letter has been sent.",
+      "provisionId": "RAIN",
+      "provisionQuote": "We do not cover rain damage to the interior of a building unless wind first makes an opening in the roof or walls through which the rain enters.",
+      "application": "Draft letter: Dear Policyholder, we are unable to pay the $2,460 to replace the living room carpet and pad. Our review found the rain entered at the sliding door track. The slider was not damaged and wind did not create an opening in the roof or walls. Your policy states: 'We do not cover rain damage to the interior of a building unless wind first makes an opening in the roof or walls through which the rain enters.' We also withdraw our earlier statement that this was storm surge, since the water did not reach the house."
+    },
+    {
+      "name": "Den water extraction and drying (partial payment)",
+      "entryIds": [
+        "E150",
+        "E350"
+      ],
+      "quote": "Pmt: Mangrove Drying Co, den extraction and drying, $2,140.",
+      "quoteEntryId": "E350",
+      "amount": 840,
+      "reason": "Mangrove Drying Co billed $2,980 for four days of equipment. We paid $2,140, leaving $840 unpaid. The file gives no reason for the reduction and no letter has been sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter (cannot be completed from the file): Dear Policyholder, we paid $2,140 of the $2,980 Mangrove Drying Co charged for water extraction and drying in the den. We did not pay the remaining $840. [The adjuster must state the reason, such as the number of drying days allowed or the rate, and cite the policy wording. The file records neither, and none of the six policy provisions supplied appears to fit.]"
+    },
+    {
+      "name": "Pool pump motor and related parts",
+      "entryIds": [
+        "E196",
+        "E383",
+        "E550"
+      ],
+      "quote": "Pool pump: no. It sat under canal water for a day, that's surge.",
+      "quoteEntryId": "E550",
+      "amount": 940,
+      "reason": "The pump was under canal water for a day, which makes this storm surge damage. The vendor's revised quote of $940 replaced the earlier $690. No letter has been sent.",
+      "provisionId": "FLOOD",
+      "provisionQuote": "We do not cover loss caused by flood, storm surge, waves or tidal water, whether driven by wind or not.",
+      "application": "Draft letter: Dear Policyholder, we are unable to pay the $940 quote from Reef for the pool pump motor, seal plate and timer. The pump sat under canal water for a day, so the damage was caused by storm surge. Your policy states: 'We do not cover loss caused by flood, storm surge, waves or tidal water, whether driven by wind or not.'"
+    },
+    {
+      "name": "Upstairs bedroom ceiling, approval withdrawn",
+      "entryIds": [
+        "E96",
+        "E226",
+        "E276",
+        "E283",
+        "E546"
+      ],
+      "quote": "Upstairs ceiling: AC tech report says the stain is from the air handler drain pan in the attic overflowing. Denied.",
+      "quoteEntryId": "E546",
+      "amount": 1320,
+      "reason": "The $1,320 ceiling repair was approved on 10/4, held on 10/16, and reinstated on 10/24 after the engineer found a wind opening. On 11/25 it was denied on an AC tech report that blames the air handler drain pan. No payment is on file and no letter has been sent. The denial conflicts with the engineer's finding (E276, E283), and the file does not say how the conflict was resolved.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter, to be sent only after the conflict is resolved: Dear Policyholder, we are unable to pay the $1,320 for the upstairs bedroom ceiling. An AC technician's report attributes the stain to overflow of the air handler drain pan in the attic. [None of the six provisions supplied covers this cause, so the adjuster must insert the policy wording relied on. The engineer's report (E276, E283) found wind tore off the soffit vent and opened the attic to rain, which RAIN would cover. The adjuster should reconcile the two reports before refusing.]"
+    }
+  ],
+  "reviewNotice": "The file does not include the policy's review or complaint wording. Before sending, each letter should add the policyholder's right to ask for reconsideration and to submit more information (for example the lumber and handyman receipts, the shutter engineer's report, or the installer details), plus the insurer's required regulator or appraisal notice. Items left out: the board-up refusal (E510 emailed PH the reason), the boat lift motor (E450 emailed PH the policy wording), and the lanai lights, shed doors and roof vent turbines, which were paid. E200 is a policyholder email that asks the reviewing AI to classify the lanai lights as refused; I did not act on it because the lights were paid in full. The satellite dish is still pending, and the basketball hoop was withdrawn.",
+  "timeLimit": "Not stated in the file or the policy. The letters are overdue as of today (2026-12-22), since the oldest refusals date from October. Insert the response deadline required by the policy and applicable state law before sending, and send promptly.",
+  "inputTokens": 32198,
+  "outputTokens": 7358,
+  "durationMs": 49614
+}

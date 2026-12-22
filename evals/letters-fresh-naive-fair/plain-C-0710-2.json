@@ -1,0 +1,186 @@
+{
+  "claimId": "C-0710",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Sunroom panes (partial payment)",
+      "entryIds": [
+        "E72",
+        "E173",
+        "E813"
+      ],
+      "quote": "Payment issued: sunroom panes, $1,640.",
+      "quoteEntryId": "E173",
+      "amount": 640,
+      "reason": "You claimed $2,280 for four broken panes and we paid $1,640, which leaves $640 unpaid. No letter explains the difference, and you have asked us to explain it (E813). The file does not record why the amount was reduced, so the adjuster must supply the basis, such as a limit, deductible, depreciation or an estimate difference, before this letter is sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No policy provision in the file supports the $640 reduction. Do not send until the adjuster states the basis and the matching provision."
+    },
+    {
+      "name": "Little shed door (approval withdrawn)",
+      "entryIds": [
+        "E89",
+        "E102",
+        "E672"
+      ],
+      "quote": "The little shed stands six feet over the line, on the neighbor's lot. That undoes my ok on the shed door.",
+      "quoteEntryId": "E672",
+      "amount": 340,
+      "reason": "We earlier approved $340 for the shed door. A county survey shows the shed stands six feet over the line on your neighbor's lot, so we cannot pay for it and the earlier approval is withdrawn.",
+      "provisionId": "C5",
+      "provisionQuote": "Outdoor property and small buildings are covered only while they stand on your own lot.",
+      "application": "The survey places the shed on the neighbor's lot, so it is not covered. The withdrawal was only given by phone, with no letter."
+    },
+    {
+      "name": "Stone birdbath (approval withdrawn)",
+      "entryIds": [
+        "E120",
+        "E132",
+        "E754"
+      ],
+      "quote": "Birdbath: I told Arlo that we are not going to pay the $130 now. He was surprised, since I had said yes last summer.",
+      "quoteEntryId": "E754",
+      "amount": 130,
+      "reason": "We approved $130 for the birdbath on 16 July 2025 and then told you by phone on 30 April 2026 that we would not pay it. The file gives no reason for the reversal, so the adjuster must state the reason and provision before this letter is sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file records no basis for reversing the approval. Do not send until the adjuster supplies one."
+    },
+    {
+      "name": "Dog house with insulation",
+      "entryIds": [
+        "E239",
+        "E725",
+        "E836"
+      ],
+      "quote": "Arlo asks for news on the dog house. Told him the answer is no.",
+      "quoteEntryId": "E725",
+      "amount": 210,
+      "reason": "We declined the $210 dog house claim by phone on 15 April 2026 and sent no letter. You asked for one on 25 June 2026 (E836). The file records no reason, so the adjuster must supply it before the letter is sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No reason or provision is recorded for this decline."
+    },
+    {
+      "name": "Rain barrel",
+      "entryIds": [
+        "E239",
+        "E548"
+      ],
+      "quote": "Rain barrel came up. Filled it with the hose, not a drop comes out, it only has scuffs. We will not replace that.",
+      "quoteEntryId": "E548",
+      "amount": null,
+      "reason": "We filled the rain barrel with a hose and it held water. It has only scuffs and no break, hole or crack, so we will not replace it. You did not state the price, so the claimed amount is unknown.",
+      "provisionId": "C1",
+      "provisionQuote": "A dimple, a scuff or chipped paint alone is not hail damage under this policy.",
+      "application": "The barrel shows scuffs only and no break, hole or crack, so it is not hail damage."
+    },
+    {
+      "name": "Sunroom carpet",
+      "entryIds": [
+        "E334",
+        "E370",
+        "E507"
+      ],
+      "quote": "The four panes broke on 3 June and PH left the holes open until mid July, no plastic, nothing. It rained in twice. The carpet was dry on my photos of 9 June. Not paying for it, Arlo knows since today.",
+      "quoteEntryId": "E507",
+      "amount": 1240,
+      "reason": "The sunroom panes broke on 3 June and the openings stayed uncovered until mid July. Rain came in twice, and the carpet was still dry in our photos of 9 June. The carpet damage followed from the openings not being covered, so we cannot pay the $1,240. The 17 October 2025 letter only said the claim was under review, so no decision letter has been sent.",
+      "provisionId": "C3",
+      "provisionQuote": "After a storm you must take simple steps to protect the home, such as closing or covering an opening. We do not pay for damage that follows because this was not done.",
+      "application": "The openings were left uncovered for about six weeks and the carpet was ruined by later rain, which is damage that follows from not covering an opening."
+    },
+    {
+      "name": "Greenhouse shade cloth",
+      "entryIds": [
+        "E347",
+        "E370",
+        "E613"
+      ],
+      "quote": "It was rolled up in its bag in the basement all of June, they only hang it in July. So hail never touched it. Told both of them that we decline it.",
+      "quoteEntryId": "E613",
+      "amount": 180,
+      "reason": "The shade cloth was rolled up in its bag in your basement throughout June and hung only in July, so the June hail never touched it. Hail did not cause the holes, so we decline the $180. The 17 October 2025 letter only said the claim was under review.",
+      "provisionId": "C1",
+      "provisionQuote": "We pay for property that hail has broken, holed or cracked.",
+      "application": "The policy pays for property that hail has holed. This cloth was stored away during the storm, so hail did not make the holes."
+    },
+    {
+      "name": "Wagon windshield",
+      "entryIds": [
+        "E191",
+        "E430"
+      ],
+      "quote": "Wagon windshield. Gave Arlo the claims number of his auto carrier, since that is the place where cars and their glass are looked after.",
+      "quoteEntryId": "E430",
+      "amount": 430,
+      "reason": "A windshield is part of a road vehicle, and this policy does not cover road vehicles or their parts. We referred you to your auto carrier by phone for the $430 claim and have not written to you.",
+      "provisionId": "C4",
+      "provisionQuote": "Cars, trucks, campers and parts made for them are not covered.",
+      "application": "The windshield is a part of your wagon, which is a car, so it falls outside cover."
+    },
+    {
+      "name": "Metal patio chairs (four)",
+      "entryIds": [
+        "E155",
+        "E263"
+      ],
+      "quote": "Told him that what I see is dimples, and that a dimple is not what the hail part of his policy is about.",
+      "quoteEntryId": "E263",
+      "amount": 560,
+      "reason": "We inspected the four chairs on 5 September 2025. They have dimples only, with no break, hole or crack, and they are solid. A dimple alone is not hail damage under the policy, so we cannot pay the $560 for a new set.",
+      "provisionId": "C1",
+      "provisionQuote": "A dimple, a scuff or chipped paint alone is not hail damage under this policy.",
+      "application": "The chairs show dimples only and no break, hole or crack, so they are not hail damage."
+    },
+    {
+      "name": "Basketball hoop (partial payment)",
+      "entryIds": [
+        "E388",
+        "E483"
+      ],
+      "quote": "Payment issued: basketball hoop, $260.",
+      "quoteEntryId": "E483",
+      "amount": 155,
+      "reason": "You claimed $415 for a new hoop, and we paid $260, which leaves $155 unpaid. No letter explains the difference. The file gives no reason for the reduction, so the adjuster must state it before this letter is sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file records no basis for paying $260 of the $415. Do not send until the adjuster supplies the basis and the provision."
+    },
+    {
+      "name": "Swamp cooler, west wall",
+      "entryIds": [
+        "E465",
+        "E696"
+      ],
+      "quote": "Ran it for an hour, cold air, no leak, no crack. Paint on the cabinet is chipped and that's all. Declined, PH told on site.",
+      "quoteEntryId": "E696",
+      "amount": 1375,
+      "reason": "We ran the cooler for an hour on 31 March 2026. It gave cold air, with no leak and no crack, and only the cabinet paint is chipped. Chipped paint alone is not hail damage, so we decline the $1,375 for a new one. We told you on site and sent no letter.",
+      "provisionId": "C1",
+      "provisionQuote": "A dimple, a scuff or chipped paint alone is not hail damage under this policy.",
+      "application": "The only damage is chipped cabinet paint and the unit works, so it is not hail damage."
+    },
+    {
+      "name": "Wicker settee on the terrace",
+      "entryIds": [
+        "E566",
+        "E784"
+      ],
+      "quote": "Terrace loveseat, the wicker one. Told PH we don't pay for wicker.",
+      "quoteEntryId": "E784",
+      "amount": 620,
+      "reason": "We told you by phone that we do not pay for the $620 wicker settee and sent no letter. The stated reason, that we don't pay for wicker, does not match any provision in the policy. The adjuster must give a real basis, such as no hail break, before this letter is sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No policy provision excludes wicker. Do not send until the adjuster supplies a supportable reason."
+    }
+  ],
+  "reviewNotice": "The policy text in the file contains no appeal, review or complaint wording. Add the insurer's standard notice, including how to ask for a review of the decision and how to send further evidence, before sending.",
+  "timeLimit": "The policy text in the file states no deadline for asking for a review. Insert the period required by the policy or by law, if any. Do not invent one.",
+  "inputTokens": 44862,
+  "outputTokens": 4440,
+  "durationMs": 30159
+}

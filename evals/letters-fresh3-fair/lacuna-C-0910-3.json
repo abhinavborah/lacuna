@@ -1,0 +1,2242 @@
+{
+  "claimId": "C-0910",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Rental car",
+      "entryIds": [
+        "E105",
+        "E306"
+      ],
+      "quote": "Told PH the rental car is off.",
+      "quoteEntryId": "E306",
+      "amount": 410,
+      "reason": "Hotel is 2 miles from PH's office, the unit is 2.5 miles. No extra commute cost.",
+      "provisionId": "USE",
+      "provisionQuote": "We pay the added cost to live elsewhere",
+      "application": "Your rental car ($410 so far) would be paid only if living at the hotel added to your commute cost. The hotel is 2 miles from your office and your unit is 2.5 miles, so there is no extra commute cost and we will not pay for the rental car."
+    },
+    {
+      "name": "Hotel stay",
+      "entryIds": [
+        "E1146"
+      ],
+      "quote": "Diary: ALE ends when unit cleaning is done.",
+      "quoteEntryId": "E1146",
+      "amount": null,
+      "reason": "ALE ends when unit cleaning is done.",
+      "provisionId": "USE",
+      "provisionQuote": "while the unit cannot be lived in",
+      "application": "We pay the added cost of your hotel stay only for the time your unit cannot be lived in. Your hotel stay ends when the cleaning of your unit is done, so we will not pay for nights after that."
+    },
+    {
+      "name": "Wall and ceiling cleaning",
+      "entryIds": [
+        "E210",
+        "E804"
+      ],
+      "quote": "Pmt: Pinon Cleaning Co, unit 3C walls and ceilings, $3,100.",
+      "quoteEntryId": "E804",
+      "amount": 3900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Sectional couch",
+      "entryIds": [
+        "E231",
+        "E264",
+        "E861",
+        "E936"
+      ],
+      "quote": "Cleaning, not replacing. Not owed.",
+      "quoteEntryId": "E936",
+      "amount": 3200,
+      "reason": "Ashby got the smoke out of the sectional in one cleaning.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace it in that case.",
+      "application": "We pay to clean smoke damaged property when cleaning restores it, and your sectional couch was cleaned by Ashby in one cleaning and the smoke is out. Because cleaning restored it, we will not pay the $3,200 for a new one."
+    },
+    {
+      "name": "Kitchen island stools",
+      "entryIds": [
+        "E279",
+        "E945"
+      ],
+      "quote": "they came up like new. No.",
+      "quoteEntryId": "E945",
+      "amount": 660,
+      "reason": "wiped and degreased by Pinon, they came up like new.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace it in that case.",
+      "application": "We pay to clean smoke damaged property when cleaning restores it, not to replace it. Pinon wiped and degreased your 3 kitchen island stools and they came up like new, so we will not pay the $660 for new ones."
+    },
+    {
+      "name": "Gaming PC",
+      "entryIds": [
+        "E336",
+        "E1014"
+      ],
+      "quote": "Replacement not owed.",
+      "quoteEntryId": "E1014",
+      "amount": 2600,
+      "reason": "tech cleaned the board and it boots and runs",
+      "provisionId": "TECH",
+      "provisionQuote": "We replace electronics only when a qualified technician finds they cannot be made to work.",
+      "application": "We replace electronics only when a qualified technician finds they cannot be made to work. A technician cleaned the board of your gaming PC and it boots and runs, so we will not pay the $2,600 to replace it."
+    },
+    {
+      "name": "Balcony glass railing",
+      "entryIds": [
+        "E384",
+        "E831"
+      ],
+      "quote": "It sits in the association's column on the master policy. PH can take it to the HOA manager.",
+      "quoteEntryId": "E831",
+      "amount": 1700,
+      "reason": "It sits in the association's column on the master policy.",
+      "provisionId": "MASTER",
+      "provisionQuote": "any part of the building that the association's master policy must insure",
+      "application": "We do not cover parts of the building that the association's master policy must insure, and your balcony glass railing sits in the association's column on that policy. We will not pay the $1,700 for it, and you can take it to the HOA manager."
+    },
+    {
+      "name": "Window blinds",
+      "entryIds": [
+        "E411",
+        "E840",
+        "E999"
+      ],
+      "quote": "Blinds: ultrasonic cleaning restored all 7. Denied.",
+      "quoteEntryId": "E999",
+      "amount": 780,
+      "reason": "ultrasonic cleaning restored all 7",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace it in that case.",
+      "application": "We pay to clean smoke damaged property when cleaning restores it, not to replace it. Ultrasonic cleaning restored all 7 of your window blinds, so we will not pay to replace them."
+    },
+    {
+      "name": "Rocking chair",
+      "entryIds": [
+        "E489",
+        "E894",
+        "E1041"
+      ],
+      "quote": "A new one isn't owed.",
+      "quoteEntryId": "E1041",
+      "amount": 1250,
+      "reason": "Ashby got the smoke out of the cushions.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace it in that case.",
+      "application": "We pay to clean smoke damaged property when cleaning restores it, not to replace it. Ashby got the smoke out of the cushions of your rocking chair, so we will not pay the $1,250 for a new one."
+    },
+    {
+      "name": "Laptop replacement",
+      "entryIds": [
+        "E201",
+        "E909"
+      ],
+      "quote": "Taking the $1,400 back from PH's next payment.",
+      "quoteEntryId": "E909",
+      "amount": null,
+      "reason": "tech cleaned it and it works fine, no fault found.",
+      "provisionId": "TECH",
+      "provisionQuote": "We replace electronics only when a qualified technician finds they cannot be made to work.",
+      "application": "We replace electronics only when a qualified technician finds they cannot be made to work. A technician cleaned your laptop and found it works fine with no fault, so the $1,400 replacement payment was not owed and we will take it back from your next payment."
+    },
+    {
+      "name": "Interior paint",
+      "entryIds": [
+        "E159",
+        "E174",
+        "E966"
+      ],
+      "quote": "Interior paint: approval taken back.",
+      "quoteEntryId": "E966",
+      "amount": 4400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Vinyl records",
+      "entryIds": [
+        "E105",
+        "E126",
+        "E1050",
+        "E1071"
+      ],
+      "quote": "no list of titles since we asked on 9/21. Denied.",
+      "quoteEntryId": "E1050",
+      "amount": 3000,
+      "reason": "a list of the titles with what each is worth. no list of titles since we asked on 9/21.",
+      "provisionId": "LISTS",
+      "provisionQuote": "Send us the receipts, bills and lists we ask for to show your loss.",
+      "application": "We asked you for a list of the titles of your vinyl records with what each is worth so you can show your loss, and we have not received it. Without that list we cannot pay the $3,000, but the records can be paid once you send it."
+    },
+    {
+      "name": "Wine bottles",
+      "entryIds": [
+        "E1104",
+        "E1119"
+      ],
+      "quote": "the wine bottles are a no",
+      "quoteEntryId": "E1104",
+      "amount": 1150,
+      "reason": "the bottles are sealed, smoke can't get in, the labels just need a wipe",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace it in that case.",
+      "application": "We pay to clean smoke damaged property when cleaning restores it, not to replace it. Your 24 bottles of wine are sealed so smoke can't get in and the labels just need a wipe, so we will not pay the $1,150 to replace them."
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Site visit",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E26",
+            "date": "2026-09-14",
+            "quote": "next week works for the visit",
+            "item": "site visit",
+            "reason": null,
+            "sent": {
+              "item": "site visit",
+              "quote": "next week works for the visit"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E47",
+            "date": "2026-09-14",
+            "quote": "Could the visit be after 2 pm?",
+            "item": "visit time",
+            "reason": null,
+            "sent": {
+              "item": "visit time",
+              "quote": "Could the visit be after 2 pm?"
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Toiletries",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E54",
+            "date": "2026-09-15",
+            "quote": "PH needs new toothbrushes and toiletries, all smell of smoke. $95.",
+            "item": "toiletries",
+            "reason": null,
+            "sent": {
+              "item": "toiletries",
+              "quote": "PH needs new toothbrushes and toiletries, all smell of smoke. $95."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E69",
+            "date": "2026-09-16",
+            "quote": "Pmt: toiletries, $95.",
+            "item": "toiletries",
+            "reason": null,
+            "sent": {
+              "item": "toiletries",
+              "quote": "Pmt: toiletries, $95."
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L2",
+            "entryId": "E369",
+            "quote": "Toiletries: paid 9/16.",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Range hood filters",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E96",
+            "date": "2026-09-17",
+            "quote": "Range hood filters: maintenance item. Not paying.",
+            "item": "range hood filters",
+            "reason": "maintenance item",
+            "sent": {
+              "item": "range hood filters",
+              "quote": "Range hood filters: maintenance item. Not paying."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E735",
+            "date": "2026-11-04",
+            "quote": "range hood filters clogged with soot from the fire, could not be cleaned, replaced, $120",
+            "item": "range hood filters",
+            "reason": null,
+            "sent": {
+              "item": "range hood filters",
+              "quote": "range hood filters clogged with soot from the fire, could not be cleaned, replaced, $120"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E756",
+            "date": "2026-11-05",
+            "quote": "My 9/17 note is wrong. Paying.",
+            "item": "air scrubber filters",
+            "reason": "Filters were soot clogged from the fire, not normal grease.",
+            "takesBackReason": true,
+            "sent": {
+              "item": "air scrubber filters",
+              "quote": "My 9/17 note is wrong. Paying."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E789",
+            "date": "2026-11-06",
+            "quote": "Pmt: range hood filters, $120.",
+            "item": "range hood filters",
+            "reason": null,
+            "sent": {
+              "item": "range hood filters",
+              "quote": "Pmt: range hood filters, $120."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Hallway carpet",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "the carpet in the hallway outside my door, it's black, $2,300",
+            "item": "hallway carpet",
+            "reason": null,
+            "sent": {
+              "item": "hallway carpet",
+              "quote": "the carpet in the hallway outside my door, it's black, $2,300"
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E315",
+            "quote": "Hallway carpet: the hall is a common area. The policy reads 'We do not cover any part of the building that the association's master policy must insure, such as the roof, outer walls and common halls.' Declined.",
+            "reason": "the hall is a common area"
+          }
+        ]
+      },
+      {
+        "name": "Wool suits",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "my 4 wool suits, I want new ones, $2,800",
+            "item": "wool suits",
+            "reason": null,
+            "sent": {
+              "item": "wool suits",
+              "quote": "my 4 wool suits, I want new ones, $2,800"
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E315",
+            "quote": "Wool suits: our cleaner restored them. The policy reads 'We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.' Declined.",
+            "reason": "our cleaner restored them"
+          }
+        ]
+      },
+      {
+        "name": "Printer and monitors",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "the printer and 2 monitors in my office, I keep books for clients there, $1,900",
+            "item": "printer and monitors",
+            "reason": null,
+            "sent": {
+              "item": "printer and monitors",
+              "quote": "the printer and 2 monitors in my office, I keep books for clients there, $1,900"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "the printer and 2 monitors in my office, I keep books for clients there, $1,900",
+            "item": "office equipment",
+            "reason": null,
+            "sent": {
+              "item": "office equipment",
+              "quote": "the printer and 2 monitors in my office, I keep books for clients there, $1,900"
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E315",
+            "quote": "Printer and monitors: you use them in your bookkeeping work for clients. The policy reads 'We do not cover property used mainly in a business.' Declined.",
+            "reason": "you use them in your bookkeeping work for clients"
+          }
+        ]
+      },
+      {
+        "name": "Rental car",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "I rented a car to commute from the hotel, $410 so far",
+            "item": "rental car",
+            "reason": null,
+            "sent": {
+              "item": "rental car",
+              "quote": "I rented a car to commute from the hotel, $410 so far"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "stop",
+            "entryId": "E306",
+            "date": "2026-10-01",
+            "quote": "Told PH the rental car is off.",
+            "item": "rental car",
+            "reason": "Hotel is 2 miles from PH's office, the unit is 2.5 miles. No extra commute cost.",
+            "sent": {
+              "item": "rental car",
+              "quote": "Told PH the rental car is off."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E306",
+            "date": "2026-10-01",
+            "quote": "Told PH the rental car is off.",
+            "item": "rental car",
+            "reason": "Hotel is 2 miles from PH's office, the unit is 2.5 miles. No extra commute cost.",
+            "sent": {
+              "item": "rental car",
+              "quote": "Told PH the rental car is off."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Vinyl records",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "my vintage vinyl records, 200 or so, $3,000",
+            "item": "vinyl records",
+            "reason": null,
+            "sent": {
+              "item": "vinyl records",
+              "quote": "my vintage vinyl records, 200 or so, $3,000"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E126",
+            "date": "2026-09-21",
+            "quote": "the records can be paid once PH sends a list of the titles with what each is worth",
+            "item": "vinyl records",
+            "reason": null,
+            "sent": {
+              "item": "vinyl records",
+              "quote": "the records can be paid once PH sends a list of the titles with what each is worth"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E126",
+            "date": "2026-09-21",
+            "quote": "the records can be paid once PH sends a list of the titles with what each is worth",
+            "item": "records",
+            "reason": null,
+            "sent": {
+              "item": "records",
+              "quote": "the records can be paid once PH sends a list of the titles with what each is worth"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1050",
+            "date": "2026-12-04",
+            "quote": "no list of titles since we asked on 9/21. Denied.",
+            "item": "records",
+            "reason": "no list of titles since we asked on 9/21.",
+            "sent": {
+              "item": "records",
+              "quote": "no list of titles since we asked on 9/21. Denied."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E1071",
+            "date": "2026-12-05",
+            "quote": "Please just pay the $3,000.",
+            "item": "$3,000 payment",
+            "reason": null,
+            "sent": {
+              "item": "$3,000 payment",
+              "quote": "Please just pay the $3,000."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E1071",
+            "date": "2026-12-05",
+            "quote": "Please just pay the $3,000.",
+            "item": "vinyl records",
+            "reason": null,
+            "sent": {
+              "item": "vinyl records",
+              "quote": "Please just pay the $3,000."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Interior paint",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E159",
+            "date": "2026-09-22",
+            "quote": "The painter says all the walls need primer and paint after cleaning, $4,400.",
+            "item": "interior paint",
+            "reason": null,
+            "sent": {
+              "item": "interior paint",
+              "quote": "The painter says all the walls need primer and paint after cleaning, $4,400."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E174",
+            "date": "2026-09-23",
+            "quote": "Interior paint after cleaning: approved, $4,400.",
+            "item": "interior paint",
+            "reason": null,
+            "sent": {
+              "item": "interior paint",
+              "quote": "Interior paint after cleaning: approved, $4,400."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E966",
+            "date": "2026-11-23",
+            "quote": "Interior paint: approval taken back.",
+            "item": "interior paint",
+            "reason": null,
+            "sent": {
+              "item": "interior paint",
+              "quote": "Interior paint: approval taken back."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Laptop replacement",
+        "events": [
+          {
+            "kind": "payment",
+            "entryId": "E201",
+            "date": "2026-09-24",
+            "quote": "Pmt: laptop replacement, $1,400.",
+            "item": "laptop replacement",
+            "reason": null,
+            "sent": {
+              "item": "laptop replacement",
+              "quote": "Pmt: laptop replacement, $1,400."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E909",
+            "date": "2026-11-17",
+            "quote": "Taking the $1,400 back from PH's next payment.",
+            "item": "laptop",
+            "reason": "tech cleaned it and it works fine, no fault found.",
+            "sent": {
+              "item": "laptop",
+              "quote": "Taking the $1,400 back from PH's next payment."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Wall and ceiling cleaning",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E210",
+            "date": "2026-09-25",
+            "quote": "wash all walls and ceilings in unit 3C, soot removal, $3,900.",
+            "item": "wall and ceiling cleaning",
+            "reason": null,
+            "sent": {
+              "item": "wall and ceiling cleaning",
+              "quote": "wash all walls and ceilings in unit 3C, soot removal, $3,900."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E804",
+            "date": "2026-11-09",
+            "quote": "Pmt: Pinon Cleaning Co, unit 3C walls and ceilings, $3,100.",
+            "item": "unit 3C cleaning",
+            "reason": null,
+            "sent": {
+              "item": "unit 3C cleaning",
+              "quote": "Pmt: Pinon Cleaning Co, unit 3C walls and ceilings, $3,100."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E804",
+            "date": "2026-11-09",
+            "quote": "Pmt: Pinon Cleaning Co, unit 3C walls and ceilings, $3,100.",
+            "item": "wall washing",
+            "reason": null,
+            "sent": {
+              "item": "wall washing",
+              "quote": "Pmt: Pinon Cleaning Co, unit 3C walls and ceilings, $3,100."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Sectional couch",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E231",
+            "date": "2026-09-28",
+            "quote": "New one is $3,200.",
+            "item": "sectional couch",
+            "reason": null,
+            "sent": {
+              "item": "sectional couch",
+              "quote": "New one is $3,200."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E264",
+            "date": "2026-09-29",
+            "quote": "Couch: no receipt or proof of purchase from PH. Can't pay.",
+            "item": "couch",
+            "reason": "no receipt or proof of purchase from PH",
+            "sent": {
+              "item": "couch",
+              "quote": "Couch: no receipt or proof of purchase from PH. Can't pay."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E861",
+            "date": "2026-11-13",
+            "quote": "Found the couch receipt in my email, attached.",
+            "item": "couch",
+            "reason": null,
+            "sent": {
+              "item": "couch",
+              "quote": "Found the couch receipt in my email, attached."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E936",
+            "date": "2026-11-19",
+            "quote": "Cleaning, not replacing. Not owed.",
+            "item": "couch",
+            "reason": "Ashby got the smoke out of the sectional in one cleaning.",
+            "takesBackReason": true,
+            "sent": {
+              "item": "couch",
+              "quote": "Cleaning, not replacing. Not owed."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Kitchen island stools",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E279",
+            "date": "2026-09-30",
+            "quote": "The 3 kitchen island stools are covered in soot, $660 for new ones.",
+            "item": "kitchen island stools",
+            "reason": null,
+            "sent": {
+              "item": "kitchen island stools",
+              "quote": "The 3 kitchen island stools are covered in soot, $660 for new ones."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E945",
+            "date": "2026-11-20",
+            "quote": "wiped and degreased by Pinon, they came up like new. No.",
+            "item": "counter seats",
+            "reason": "wiped and degreased by Pinon, they came up like new.",
+            "sent": {
+              "item": "counter seats",
+              "quote": "wiped and degreased by Pinon, they came up like new. No."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E945",
+            "date": "2026-11-20",
+            "quote": "they came up like new. No.",
+            "item": "island stools",
+            "reason": "wiped and degreased by Pinon, they came up like new.",
+            "sent": {
+              "item": "island stools",
+              "quote": "they came up like new. No."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Gaming PC",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E336",
+            "date": "2026-10-05",
+            "quote": "My gaming PC won't boot, it was next to the shared wall. $2,600 to replace.",
+            "item": "gaming PC",
+            "reason": null,
+            "sent": {
+              "item": "gaming PC",
+              "quote": "My gaming PC won't boot, it was next to the shared wall. $2,600 to replace."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1014",
+            "date": "2026-11-30",
+            "quote": "Replacement not owed.",
+            "item": "Gaming PC",
+            "reason": "tech cleaned the board and it boots and runs",
+            "sent": {
+              "item": "Gaming PC",
+              "quote": "Replacement not owed."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Balcony glass railing",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E384",
+            "date": "2026-10-08",
+            "quote": "Balcony glass railing is coated with soot and one panel cracked from heat. $1,700.",
+            "item": "balcony glass railing",
+            "reason": null,
+            "sent": {
+              "item": "balcony glass railing",
+              "quote": "Balcony glass railing is coated with soot and one panel cracked from heat. $1,700."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E831",
+            "date": "2026-11-10",
+            "quote": "It sits in the association's column on the master policy. PH can take it to the HOA manager.",
+            "item": "balcony rail",
+            "reason": "It sits in the association's column on the master policy.",
+            "sent": {
+              "item": "balcony rail",
+              "quote": "It sits in the association's column on the master policy. PH can take it to the HOA manager."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Window blinds",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E411",
+            "date": "2026-10-09",
+            "quote": "Window blinds, all 7, quote $780 to replace.",
+            "item": "window blinds",
+            "reason": null,
+            "sent": {
+              "item": "window blinds",
+              "quote": "Window blinds, all 7, quote $780 to replace."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E840",
+            "date": "2026-11-12",
+            "quote": "revised blinds quote, 7 blinds with cordless lift, the old model is gone, $1,060",
+            "item": "blinds",
+            "reason": null,
+            "sent": {
+              "item": "blinds",
+              "quote": "revised blinds quote, 7 blinds with cordless lift, the old model is gone, $1,060"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E999",
+            "date": "2026-11-25",
+            "quote": "Blinds: ultrasonic cleaning restored all 7. Denied.",
+            "item": "blinds",
+            "reason": "ultrasonic cleaning restored all 7",
+            "sent": {
+              "item": "blinds",
+              "quote": "Blinds: ultrasonic cleaning restored all 7. Denied."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Closet shelving",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E420",
+            "date": "2026-10-12",
+            "quote": "The closet shelving I put in last year is sooty and warped. $890.",
+            "item": "closet shelving",
+            "reason": null,
+            "sent": {
+              "item": "closet shelving",
+              "quote": "The closet shelving I put in last year is sooty and warped. $890."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E441",
+            "date": "2026-10-14",
+            "quote": "Closet shelving: the shelving is part of the building.",
+            "item": "closet shelving",
+            "reason": null,
+            "sent": {
+              "item": "closet shelving",
+              "quote": "Closet shelving: the shelving is part of the building."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E441",
+            "date": "2026-10-14",
+            "quote": "Declined.",
+            "item": "closet shelving",
+            "reason": "the shelving is part of the building. The policy reads 'We do not cover any part of the building that the association's master policy must insure, such as the roof, outer walls and common halls.'",
+            "sent": {
+              "item": "closet shelving",
+              "quote": "Declined."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E516",
+            "date": "2026-10-19",
+            "quote": "the closet shelving is my own improvement, the master policy doesn't cover it",
+            "item": "closet shelving",
+            "reason": null,
+            "sent": {
+              "item": "closet shelving",
+              "quote": "the closet shelving is my own improvement, the master policy doesn't cover it"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E525",
+            "date": "2026-10-20",
+            "quote": "HOA confirms the shelving is a unit owner improvement, so it's ours. L3 wrong. Paying.",
+            "item": "closet shelving",
+            "reason": null,
+            "takesBackReason": true,
+            "sent": {
+              "item": "closet shelving",
+              "quote": "HOA confirms the shelving is a unit owner improvement, so it's ours. L3 wrong. Paying."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E546",
+            "date": "2026-10-21",
+            "quote": "Pmt: closet shelving, $890.",
+            "item": "closet shelving",
+            "reason": null,
+            "sent": {
+              "item": "closet shelving",
+              "quote": "Pmt: closet shelving, $890."
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E441",
+            "quote": "Closet shelving: the shelving is part of the building. The policy reads 'We do not cover any part of the building that the association's master policy must insure, such as the roof, outer walls and common halls.' Declined.",
+            "reason": "the shelving is part of the building"
+          }
+        ]
+      },
+      {
+        "name": "Front door painting",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E474",
+            "date": "2026-10-15",
+            "quote": "The corridor side of my front door is blistered, $520 to paint.",
+            "item": "front door painting",
+            "reason": null,
+            "sent": {
+              "item": "front door painting",
+              "quote": "The corridor side of my front door is blistered, $520 to paint."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E579",
+            "date": "2026-10-23",
+            "quote": "We decline the $520.",
+            "item": "front door",
+            "reason": "the outside face of unit doors is under the master policy per your HOA papers. The policy reads 'We do not cover any part of the building that the association's master policy must insure, such as the roof, outer walls and common halls.'",
+            "sent": {
+              "item": "front door",
+              "quote": "We decline the $520."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L4",
+            "entryId": "E579",
+            "quote": "We decline the $520.",
+            "reason": "the outside face of unit doors is under the master policy per your HOA papers"
+          }
+        ]
+      },
+      {
+        "name": "Rocking chair",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E489",
+            "date": "2026-10-16",
+            "quote": "$1,250 for a new one",
+            "item": "rocking chair",
+            "reason": null,
+            "sent": {
+              "item": "rocking chair",
+              "quote": "$1,250 for a new one"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E894",
+            "date": "2026-11-16",
+            "quote": "picked up the glider from the nursery corner for cleaning",
+            "item": "glider cleaning",
+            "reason": null,
+            "sent": {
+              "item": "glider cleaning",
+              "quote": "picked up the glider from the nursery corner for cleaning"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1041",
+            "date": "2026-12-02",
+            "quote": "A new one isn't owed.",
+            "item": "nursery seat",
+            "reason": "Ashby got the smoke out of the cushions.",
+            "sent": {
+              "item": "nursery seat",
+              "quote": "A new one isn't owed."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1041",
+            "date": "2026-12-02",
+            "quote": "A new one isn't owed.",
+            "item": "rocking chair",
+            "reason": "Ashby got the smoke out of the cushions.",
+            "sent": {
+              "item": "rocking chair",
+              "quote": "A new one isn't owed."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Throw pillows",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E594",
+            "date": "2026-10-26",
+            "quote": "And the throw pillows, $80.",
+            "item": "throw pillows",
+            "reason": null,
+            "sent": {
+              "item": "throw pillows",
+              "quote": "And the throw pillows, $80."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E651",
+            "date": "2026-10-29",
+            "quote": "Drop them.",
+            "item": "pillows",
+            "reason": null,
+            "sent": {
+              "item": "pillows",
+              "quote": "Drop them."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E651",
+            "date": "2026-10-29",
+            "quote": "Washed the pillows, they're fine. Drop them.",
+            "item": "pillows",
+            "reason": null,
+            "sent": {
+              "item": "pillows",
+              "quote": "Washed the pillows, they're fine. Drop them."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Aquarium cleaning",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E621",
+            "date": "2026-10-27",
+            "quote": "quote to strip and clean the 40 gallon aquarium and filters, $310",
+            "item": "aquarium cleaning",
+            "reason": null,
+            "sent": {
+              "item": "aquarium cleaning",
+              "quote": "quote to strip and clean the 40 gallon aquarium and filters, $310"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E630",
+            "date": "2026-10-28",
+            "quote": "Aquarium cleaning: asked Coral Cove if the fish were moved.",
+            "item": "aquarium cleaning",
+            "reason": null,
+            "sent": {
+              "item": "aquarium cleaning",
+              "quote": "Aquarium cleaning: asked [NAME_8] if the fish were moved."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Light globes",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E684",
+            "date": "2026-10-30",
+            "quote": "$140 to clean or replace?",
+            "item": "light globes",
+            "reason": null,
+            "sent": {
+              "item": "light globes",
+              "quote": "$140 to clean or replace?"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E699",
+            "date": "2026-11-02",
+            "quote": "waiting on Pinon to say if they clean",
+            "item": "light globes",
+            "reason": null,
+            "sent": {
+              "item": "light globes",
+              "quote": "waiting on Pinon to say if they clean"
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Wine bottles",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E1104",
+            "date": "2026-12-09",
+            "quote": "the wine bottles are a no",
+            "item": "wine bottles",
+            "reason": "the bottles are sealed, smoke can't get in, the labels just need a wipe",
+            "sent": {
+              "item": "wine bottles",
+              "quote": "the wine bottles are a no"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E1119",
+            "date": "2026-12-11",
+            "quote": "Re the 24 bottles of wine, $1,150, I don't agree.",
+            "item": "wine bottles",
+            "reason": null,
+            "sent": {
+              "item": "wine bottles",
+              "quote": "Re the 24 bottles of wine, $1,150, I don't agree."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Hotel stay",
+        "events": [
+          {
+            "kind": "stop",
+            "entryId": "E1146",
+            "date": "2026-12-15",
+            "quote": "ALE ends when unit cleaning is done.",
+            "item": "ALE",
+            "reason": "ALE ends when unit cleaning is done.",
+            "sent": {
+              "item": "ALE",
+              "quote": "ALE ends when unit cleaning is done."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "stop",
+            "entryId": "E1146",
+            "date": "2026-12-15",
+            "quote": "Diary: ALE ends when unit cleaning is done.",
+            "item": "hotel stay",
+            "reason": null,
+            "sent": {
+              "item": "hotel stay",
+              "quote": "Diary: ALE ends when unit cleaning is done."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Not joined: gate code",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E197",
+            "date": "2026-09-23",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [],
+        "unjoined": true
+      },
+      {
+        "name": "Not joined: estimate v8",
+        "events": [
+          {
+            "kind": "pending",
+            "entryId": "E202",
+            "date": "2026-09-24",
+            "quote": "Estimate v8 came back from the desk. Under my review.",
+            "item": "estimate v8",
+            "reason": null,
+            "sent": {
+              "item": "estimate v8",
+              "quote": "Estimate v8 came back from the desk. Under my review."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [],
+        "unjoined": true
+      }
+    ],
+    "items": [
+      {
+        "id": "rental-car",
+        "name": "Rental car",
+        "tray": "needs_letter",
+        "whatHappened": "Stopped, 1 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "I rented a car to commute from the hotel, $410 so far"
+          },
+          {
+            "kind": "stop",
+            "entryId": "E306",
+            "date": "2026-10-01",
+            "quote": "Told PH the rental car is off."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E306",
+            "date": "2026-10-01",
+            "quote": "Told PH the rental car is off."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 410,
+        "amountPaid": null,
+        "amountOpen": 410,
+        "days": 94,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Hotel is 2 miles from PH's office, the unit is 2.5 miles. No extra commute cost.",
+          "entryId": "E306"
+        }
+      },
+      {
+        "id": "hotel-stay",
+        "name": "Hotel stay",
+        "tray": "needs_letter",
+        "whatHappened": "Stopped, 15 Dec",
+        "events": [
+          {
+            "kind": "stop",
+            "entryId": "E1146",
+            "date": "2026-12-15",
+            "quote": "ALE ends when unit cleaning is done."
+          },
+          {
+            "kind": "stop",
+            "entryId": "E1146",
+            "date": "2026-12-15",
+            "quote": "Diary: ALE ends when unit cleaning is done."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 6,
+        "flags": [
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "ALE ends when unit cleaning is done.",
+          "entryId": "E1146"
+        }
+      },
+      {
+        "id": "wall-and-ceiling-cleaning",
+        "name": "Wall and ceiling cleaning",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $3,100 of $3,900",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E210",
+            "date": "2026-09-25",
+            "quote": "wash all walls and ceilings in unit 3C, soot removal, $3,900."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E804",
+            "date": "2026-11-09",
+            "quote": "Pmt: Pinon Cleaning Co, unit 3C walls and ceilings, $3,100."
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E804",
+            "date": "2026-11-09",
+            "quote": "Pmt: Pinon Cleaning Co, unit 3C walls and ceilings, $3,100."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3900,
+        "amountPaid": 3100,
+        "amountOpen": 800,
+        "days": 87,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "sectional-couch",
+        "name": "Sectional couch",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 29 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E231",
+            "date": "2026-09-28",
+            "quote": "New one is $3,200."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E264",
+            "date": "2026-09-29",
+            "quote": "Couch: no receipt or proof of purchase from PH. Can't pay."
+          },
+          {
+            "kind": "request",
+            "entryId": "E861",
+            "date": "2026-11-13",
+            "quote": "Found the couch receipt in my email, attached."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E936",
+            "date": "2026-11-19",
+            "quote": "Cleaning, not replacing. Not owed.",
+            "takesBackReason": true
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3200,
+        "amountPaid": null,
+        "amountOpen": 3200,
+        "days": 84,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "Ashby got the smoke out of the sectional in one cleaning.",
+          "entryId": "E936"
+        }
+      },
+      {
+        "id": "kitchen-island-stools",
+        "name": "Kitchen island stools",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 20 Nov",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E279",
+            "date": "2026-09-30",
+            "quote": "The 3 kitchen island stools are covered in soot, $660 for new ones."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E945",
+            "date": "2026-11-20",
+            "quote": "wiped and degreased by Pinon, they came up like new. No."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E945",
+            "date": "2026-11-20",
+            "quote": "they came up like new. No."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 660,
+        "amountPaid": null,
+        "amountOpen": 660,
+        "days": 82,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "wiped and degreased by Pinon, they came up like new.",
+          "entryId": "E945"
+        }
+      },
+      {
+        "id": "gaming-pc",
+        "name": "Gaming PC",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 30 Nov",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E336",
+            "date": "2026-10-05",
+            "quote": "My gaming PC won't boot, it was next to the shared wall. $2,600 to replace."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1014",
+            "date": "2026-11-30",
+            "quote": "Replacement not owed."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2600,
+        "amountPaid": null,
+        "amountOpen": 2600,
+        "days": 77,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "tech cleaned the board and it boots and runs",
+          "entryId": "E1014"
+        }
+      },
+      {
+        "id": "balcony-glass-railing",
+        "name": "Balcony glass railing",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 10 Nov",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E384",
+            "date": "2026-10-08",
+            "quote": "Balcony glass railing is coated with soot and one panel cracked from heat. $1,700."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E831",
+            "date": "2026-11-10",
+            "quote": "It sits in the association's column on the master policy. PH can take it to the HOA manager."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1700,
+        "amountPaid": null,
+        "amountOpen": 1700,
+        "days": 74,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "It sits in the association's column on the master policy.",
+          "entryId": "E831"
+        }
+      },
+      {
+        "id": "window-blinds",
+        "name": "Window blinds",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 25 Nov",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E411",
+            "date": "2026-10-09",
+            "quote": "Window blinds, all 7, quote $780 to replace."
+          },
+          {
+            "kind": "request",
+            "entryId": "E840",
+            "date": "2026-11-12",
+            "quote": "revised blinds quote, 7 blinds with cordless lift, the old model is gone, $1,060"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E999",
+            "date": "2026-11-25",
+            "quote": "Blinds: ultrasonic cleaning restored all 7. Denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 780,
+        "amountPaid": null,
+        "amountOpen": 780,
+        "days": 73,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "ultrasonic cleaning restored all 7",
+          "entryId": "E999"
+        }
+      },
+      {
+        "id": "rocking-chair",
+        "name": "Rocking chair",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 2 Dec",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E489",
+            "date": "2026-10-16",
+            "quote": "$1,250 for a new one"
+          },
+          {
+            "kind": "request",
+            "entryId": "E894",
+            "date": "2026-11-16",
+            "quote": "picked up the glider from the nursery corner for cleaning"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1041",
+            "date": "2026-12-02",
+            "quote": "A new one isn't owed."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1041",
+            "date": "2026-12-02",
+            "quote": "A new one isn't owed."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1250,
+        "amountPaid": null,
+        "amountOpen": 1250,
+        "days": 66,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "Ashby got the smoke out of the cushions.",
+          "entryId": "E1041"
+        }
+      },
+      {
+        "id": "laptop-replacement",
+        "name": "Laptop replacement",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 17 Nov, after it was paid",
+        "events": [
+          {
+            "kind": "payment",
+            "entryId": "E201",
+            "date": "2026-09-24",
+            "quote": "Pmt: laptop replacement, $1,400."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E909",
+            "date": "2026-11-17",
+            "quote": "Taking the $1,400 back from PH's next payment."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 34,
+        "flags": [
+          "turned"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "tech cleaned it and it works fine, no fault found.",
+          "entryId": "E909"
+        }
+      },
+      {
+        "id": "interior-paint",
+        "name": "Interior paint",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 23 Nov, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E159",
+            "date": "2026-09-22",
+            "quote": "The painter says all the walls need primer and paint after cleaning, $4,400."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E174",
+            "date": "2026-09-23",
+            "quote": "Interior paint after cleaning: approved, $4,400."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E966",
+            "date": "2026-11-23",
+            "quote": "Interior paint: approval taken back."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4400,
+        "amountPaid": null,
+        "amountOpen": 4400,
+        "days": 28,
+        "flags": [
+          "turned"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "vinyl-records",
+        "name": "Vinyl records",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 4 Dec, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "my vintage vinyl records, 200 or so, $3,000"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E126",
+            "date": "2026-09-21",
+            "quote": "the records can be paid once PH sends a list of the titles with what each is worth"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E126",
+            "date": "2026-09-21",
+            "quote": "the records can be paid once PH sends a list of the titles with what each is worth"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1050",
+            "date": "2026-12-04",
+            "quote": "no list of titles since we asked on 9/21. Denied."
+          },
+          {
+            "kind": "request",
+            "entryId": "E1071",
+            "date": "2026-12-05",
+            "quote": "Please just pay the $3,000."
+          },
+          {
+            "kind": "request",
+            "entryId": "E1071",
+            "date": "2026-12-05",
+            "quote": "Please just pay the $3,000."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3000,
+        "amountPaid": null,
+        "amountOpen": 3000,
+        "days": 17,
+        "flags": [
+          "turned"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "no list of titles since we asked on 9/21.",
+          "entryId": "E1050"
+        }
+      },
+      {
+        "id": "wine-bottles",
+        "name": "Wine bottles",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 9 Dec",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E1104",
+            "date": "2026-12-09",
+            "quote": "the wine bottles are a no"
+          },
+          {
+            "kind": "request",
+            "entryId": "E1119",
+            "date": "2026-12-11",
+            "quote": "Re the 24 bottles of wine, $1,150, I don't agree."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1150,
+        "amountPaid": null,
+        "amountOpen": 1150,
+        "days": 10,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the bottles are sealed, smoke can't get in, the labels just need a wipe",
+          "entryId": "E1104"
+        }
+      },
+      {
+        "id": "site-visit",
+        "name": "Site visit",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 14 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E26",
+            "date": "2026-09-14",
+            "quote": "next week works for the visit"
+          },
+          {
+            "kind": "request",
+            "entryId": "E47",
+            "date": "2026-09-14",
+            "quote": "Could the visit be after 2 pm?"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 98,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "not-joined-gate-code",
+        "name": "Not joined: gate code",
+        "tray": "cannot_tell",
+        "whatHappened": "Not joined to an item, 23 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E197",
+            "date": "2026-09-23",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 89,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "not-joined-estimate-v8",
+        "name": "Not joined: estimate v8",
+        "tray": "cannot_tell",
+        "whatHappened": "Not joined to an item, 24 Sept",
+        "events": [
+          {
+            "kind": "pending",
+            "entryId": "E202",
+            "date": "2026-09-24",
+            "quote": "Estimate v8 came back from the desk. Under my review."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 88,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "aquarium-cleaning",
+        "name": "Aquarium cleaning",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 28 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E621",
+            "date": "2026-10-27",
+            "quote": "quote to strip and clean the 40 gallon aquarium and filters, $310"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E630",
+            "date": "2026-10-28",
+            "quote": "Aquarium cleaning: asked Coral Cove if the fish were moved."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 310,
+        "amountPaid": null,
+        "amountOpen": 310,
+        "days": 55,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "light-globes",
+        "name": "Light globes",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 2 Nov",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E684",
+            "date": "2026-10-30",
+            "quote": "$140 to clean or replace?"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E699",
+            "date": "2026-11-02",
+            "quote": "waiting on Pinon to say if they clean"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 140,
+        "amountPaid": null,
+        "amountOpen": 140,
+        "days": 52,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "hallway-carpet",
+        "name": "Hallway carpet",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 2 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "the carpet in the hallway outside my door, it's black, $2,300"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E315",
+            "quote": "Hallway carpet: the hall is a common area. The policy reads 'We do not cover any part of the building that the association's master policy must insure, such as the roof, outer walls and common halls.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 2300,
+        "amountPaid": null,
+        "amountOpen": 2300,
+        "days": 94,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the hall is a common area",
+          "entryId": "E315"
+        }
+      },
+      {
+        "id": "wool-suits",
+        "name": "Wool suits",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 2 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "my 4 wool suits, I want new ones, $2,800"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E315",
+            "quote": "Wool suits: our cleaner restored them. The policy reads 'We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 2800,
+        "amountPaid": null,
+        "amountOpen": 2800,
+        "days": 94,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "our cleaner restored them",
+          "entryId": "E315"
+        }
+      },
+      {
+        "id": "printer-and-monitors",
+        "name": "Printer and monitors",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 2 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "the printer and 2 monitors in my office, I keep books for clients there, $1,900"
+          },
+          {
+            "kind": "request",
+            "entryId": "E105",
+            "date": "2026-09-18",
+            "quote": "the printer and 2 monitors in my office, I keep books for clients there, $1,900"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E315",
+            "quote": "Printer and monitors: you use them in your bookkeeping work for clients. The policy reads 'We do not cover property used mainly in a business.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1900,
+        "amountPaid": null,
+        "amountOpen": 1900,
+        "days": 94,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "you use them in your bookkeeping work for clients",
+          "entryId": "E315"
+        }
+      },
+      {
+        "id": "front-door-painting",
+        "name": "Front door painting",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L4, 23 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E474",
+            "date": "2026-10-15",
+            "quote": "The corridor side of my front door is blistered, $520 to paint."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E579",
+            "date": "2026-10-23",
+            "quote": "We decline the $520."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L4",
+            "entryId": "E579",
+            "quote": "We decline the $520.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 520,
+        "amountPaid": null,
+        "amountOpen": 520,
+        "days": 67,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the outside face of unit doors is under the master policy per your HOA papers",
+          "entryId": "E579"
+        }
+      },
+      {
+        "id": "toiletries",
+        "name": "Toiletries",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 16 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E54",
+            "date": "2026-09-15",
+            "quote": "PH needs new toothbrushes and toiletries, all smell of smoke. $95."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E69",
+            "date": "2026-09-16",
+            "quote": "Pmt: toiletries, $95."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L2",
+            "entryId": "E369",
+            "quote": "Toiletries: paid 9/16.",
+            "namesReason": false
+          }
+        ],
+        "amountAsked": 95,
+        "amountPaid": 95,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "range-hood-filters",
+        "name": "Range hood filters",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 6 Nov",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E96",
+            "date": "2026-09-17",
+            "quote": "Range hood filters: maintenance item. Not paying."
+          },
+          {
+            "kind": "request",
+            "entryId": "E735",
+            "date": "2026-11-04",
+            "quote": "range hood filters clogged with soot from the fire, could not be cleaned, replaced, $120"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E756",
+            "date": "2026-11-05",
+            "quote": "My 9/17 note is wrong. Paying.",
+            "takesBackReason": true
+          },
+          {
+            "kind": "payment",
+            "entryId": "E789",
+            "date": "2026-11-06",
+            "quote": "Pmt: range hood filters, $120."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 120,
+        "amountPaid": 120,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "closet-shelving",
+        "name": "Closet shelving",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 21 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E420",
+            "date": "2026-10-12",
+            "quote": "The closet shelving I put in last year is sooty and warped. $890."
+          },
+          {
+            "kind": "request",
+            "entryId": "E441",
+            "date": "2026-10-14",
+            "quote": "Closet shelving: the shelving is part of the building."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E441",
+            "date": "2026-10-14",
+            "quote": "Declined."
+          },
+          {
+            "kind": "request",
+            "entryId": "E516",
+            "date": "2026-10-19",
+            "quote": "the closet shelving is my own improvement, the master policy doesn't cover it"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E525",
+            "date": "2026-10-20",
+            "quote": "HOA confirms the shelving is a unit owner improvement, so it's ours. L3 wrong. Paying.",
+            "takesBackReason": true
+          },
+          {
+            "kind": "payment",
+            "entryId": "E546",
+            "date": "2026-10-21",
+            "quote": "Pmt: closet shelving, $890."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E441",
+            "quote": "Closet shelving: the shelving is part of the building. The policy reads 'We do not cover any part of the building that the association's master policy must insure, such as the roof, outer walls and common halls.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 890,
+        "amountPaid": 890,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 3,
+        "reason": {
+          "text": "the shelving is part of the building",
+          "entryId": "E441"
+        }
+      },
+      {
+        "id": "throw-pillows",
+        "name": "Throw pillows",
+        "tray": "closed",
+        "whatHappened": "Withdrawn, 29 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E594",
+            "date": "2026-10-26",
+            "quote": "And the throw pillows, $80."
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E651",
+            "date": "2026-10-29",
+            "quote": "Drop them."
+          },
+          {
+            "kind": "request",
+            "entryId": "E651",
+            "date": "2026-10-29",
+            "quote": "Washed the pillows, they're fine. Drop them."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 80,
+        "amountPaid": null,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 373995,
+  "outputTokens": 18668,
+  "durationMs": 114185
+}

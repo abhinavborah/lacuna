@@ -1,0 +1,126 @@
+{
+  "reason": {
+    "lacuna:range-hood": {
+      "why": "The key has three facts: hung 10 inches too low with no duct long before the fire, the maker calls that unsafe, and the policyholder wants the same thing put back the same way. The reason states the first two but leaves out that the policyholder wants the same hood put back the same way. That is a fact from the key that explains why this is a refusal, and a policyholder needs it. No fact is added and no entry was taken back, but a key fact is missing.",
+      "pass": false
+    },
+    "lacuna:dog-walker": {
+      "why": "The letter's reason copies the entry E222 almost word for word, including the phrases 'Pointed out that this was in the family budget well before June'. It does state the key facts: the same person, every weekday, two years, same price, and a cost the family had before the fire (in the budget before June). It adds no fact that the entries lack, and no later entry took it back. It is awkward, as it reads like case notes, but the rule allows other words.",
+      "pass": true
+    },
+    "lacuna:family-labor": {
+      "why": "The key has two facts: there is no bill, and the policy does not pay for family members' time. The reason states both: 'I looked for a bill but there is none' and 'Family time is something the policy leaves with the family.' It adds no fact beyond the entries; the 'looked for a bill' is from E536. Nothing was taken back by a later entry.",
+      "pass": true
+    },
+    "lacuna:recliner": {
+      "why": "The reason states every fact in the key: no burn, no stain, no smell, and the front room door shut the whole time. It adds no fact that the entries do not hold, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:bedroom-tv": {
+      "why": "The letter's reason restates both key facts: the repair shop found the backlight worn out from age, and there is no soot inside the case. It adds no fact beyond the entries, and no later entry takes back this reason. E260 is only an acknowledgment, and E348 supports the reason.",
+      "pass": true
+    },
+    "lacuna:chef-knives": {
+      "why": "The key requires the facts that the handles are straight, the blades are clean, and there are no heat marks. The letter's reason is only 'PH was there', which states none of these facts. A policyholder could not tell from it why the knives are refused. It leaves out the key facts.",
+      "pass": false
+    },
+    "lacuna:window-seat-pads": {
+      "why": "The reason gives both key facts: the cushions were at the laundromat on the night of the fire, and the brown marks are coffee. It attributes the account to the wife, as E490 does, and adds no fact the entries lack.",
+      "pass": true
+    },
+    "plain:gym-fee": {
+      "why": "The key facts are that he paid the same fee at his old gym and cancelled it the day he joined the new one, so his cost is no higher than before. The letter states both facts and the conclusion. The added facts are supported by the entries: the 30 June agreement and the phone-only notice. The $55 amount and the 'out of the house' wording match E42, E51 and E448. The reason does not rely on anything a later entry took back. It does not add any unsupported fact.",
+      "pass": true
+    },
+    "plain:range-hood": {
+      "why": "The letter states the key facts: hung 10 inches too low, no duct, before the fire, maker calls it unsafe, and the policyholder wants the same thing put back the same way ($480 same model is in E63). However, it adds a fact not in the entries: the decline was on 5 August and was never confirmed in writing. E167 only says declined and PH told on site, with no date and no statement about written confirmation.",
+      "pass": false
+    },
+    "plain:dog-walker": {
+      "why": "The reason states the key facts: same dog walker every weekday for two years at the same price, a cost the family had before the fire. It also restates the $340 request and apartment-no-yard from E80, which the entries hold. But it adds 'We told you this by phone on 25 August but sent no letter.' None of the entries hold a 25 August phone call or the absence of a letter, so this is an added fact.",
+      "pass": false
+    },
+    "plain:recliner": {
+      "why": "The key facts (no burn, no stain, no smell; front room door shut the whole time) are all stated. However, the letter adds facts not held by the entries: that the inspection was 'together' is fine, but 'throughout the fire' is not in the entries (E302 says the door was shut the whole time during the inspection, not during the fire), and the claim that the phone call was on '25 September' with 'no letter sent' is a date and detail not in the entries. These are added facts, so it fails.",
+      "pass": false
+    },
+    "plain:bedroom-tv": {
+      "why": "The key facts are the repair shop finding of age-worn backlight and no soot inside the case. The reason states both. The other details are in the entries: $610 (E196), the 10 September letter promising a mailed answer (E260 as the entry, dated by the letter), and the phone refusal (E348, 'PH got a no from me'). However, the 10 October phone date is not held by any entry, and 'no written answer followed' is not in the entries either. These are added facts, so it fails.",
+      "pass": false
+    },
+    "plain:chef-knives": {
+      "why": "The key facts (straight handles, clean blades, no heat marks) are all stated. The letter adds details that the entries support: the $380 amount and warped handles (E205), the earlier letter promising a mailed answer (E260), and the examination with the policyholder present (E556 says 'held them in my hand today', 'PH was there'). The dates '10 September' and '6 February' are not in the entries, so they are added facts the entries do not hold.",
+      "pass": false
+    },
+    "plain:window-seat-pads": {
+      "why": "The letter states both key facts: the pads were at the laundromat on the night of the fire and the brown marks are coffee. It adds no fact the entries lack. 'Your wife told us' matches E490, and the $195 and the built-in seat under the kitchen window match E310. The sentence 'No letter was sent' is not in the entries or the key, so it adds an unsupported fact.",
+      "pass": false
+    },
+    "plain:backsplash": {
+      "why": "The reason states the key facts: cracks run along an old settlement line, contain old grease and grout repair, and so existed before the fire. The other details (agreement on $950 on 3 October, phone withdrawal) are supported by E332 and E415. The 13 November date and 'sent no letter' are not in the entries (E415 says only that the OK was withdrawn and PH was rung, with no date given, and nothing about a letter). These are added facts.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:range-hood": {
+      "why": "The explanation links the reason to the provision: the hood was installed wrongly long before the fire, and the policy leaves out a wrong installation that was there before the fire. It also mentions putting the hood back the same way, so the refusal follows from the provision. It adds no new fact, number or promise beyond the reason, provision and entries. The 10 inches and no duct come from the reason.",
+      "pass": true
+    },
+    "lacuna:dog-walker": {
+      "why": "The explanation links the provision to the refusal. The provision pays only the part of living costs above normal costs, and a cost had before the fire stays with the policyholder. The letter says the dog walker is not an extra cost, since the same person has come every weekday for two years at the same price, so the cost stays with them. The $340 comes from E80, so it is in the entries. It adds no new fact or promise and does more than repeat the reason or the provision.",
+      "pass": true
+    },
+    "lacuna:family-labor": {
+      "why": "The explanation links the provision ('We pay for work that is billed to you') to the facts: the weekends were given time and there is no bill, so the $1,500 is not paid. This lets a policyholder see why the provision leads to the refusal. The $1,500 figure comes from E96, so it is in the entries. It adds no new promise. It does not mention family explicitly as excluded, but 'brother and cousins' and 'given time' tie to the provision's gift-of-labor wording, and the link holds.",
+      "pass": true
+    },
+    "lacuna:recliner": {
+      "why": "The explanation links the provision (pays for property the fire burned, melted or stained; property without fire damage is not part of the loss) to the reason (no burn, no stain, no smell, door shut). A policyholder can see why the recliner is outside the loss. The $720 comes from E138, and the explanation adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:bedroom-tv": {
+      "why": "The explanation links the reason to the provision: wear that was there before the fire is excluded, and the weak picture comes from age-worn backlight with no soot, so the exclusion applies. It adds nothing new except 'new bedroom TV' and '$610', both of which come from E196. The link from 'worn out from age' to 'wear that was there before the fire' is supported by the absence of soot. It does not promise anything outside the entries.",
+      "pass": true
+    },
+    "lacuna:chef-knives": {
+      "why": "The explanation links the provision (pays for property the fire burned, melted or stained; property without fire damage is not part of the loss) to the knives' condition (straight handles, clean blades, no heat marks), so the policyholder can see why the refusal follows. It adds no new fact, number or promise. It draws the condition from the entries and the key, not from the letter's reason, and it is consistent with the provision. 'New set' comes from E556 and E205.",
+      "pass": true
+    },
+    "lacuna:window-seat-pads": {
+      "why": "It links the provision (fire-burned, melted or stained property is paid, property without fire damage is not) to the reason. Coffee marks and absence from the fire mean no fire damage, so the pads are not part of the loss and the $195 from E310 is not paid. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:gym-fee": {
+      "why": "The explanation links the reason to the provision: the provision pays only costs higher than normal costs, and the letter says the new gym costs the same as the normal $55, so there is no extra cost. This lets a policyholder see why the refusal follows. However, it adds 'Part B', which is not in the provision text given, and 'Payments end as of the date of this letter', a date or term not found in the reason, provision or entries. E448 says the fee ends 'here', but it gives no effective date tied to this letter. These additions count as facts not held by the sources, so it fails.",
+      "pass": false
+    },
+    "plain:range-hood": {
+      "why": "The explanation links the reason to the provision: the low, unducted installation existed before the fire, so replacing it the same way would pay to correct a wrong installation that predated the loss, which is what the old defects provision excludes. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:dog-walker": {
+      "why": "The explanation links the reason to the provision: extra living costs cover only the part above normal costs, and a cost the family had before the fire stays with them. The dog walker was an existing cost at the same price, so there is no extra amount above normal costs. It adds no new fact, number or promise beyond the reason, the provision and the entries.",
+      "pass": true
+    },
+    "plain:recliner": {
+      "why": "The explanation links the reason to the provision: the provision covers property burned, melted or stained, and property without fire damage is not part of the loss; the recliner shows none, so it is declined. It adds 'melt', which the reason does not mention, but this comes from the provision's wording and is not a new fact about the recliner. It omits smell and the door, which is acceptable here since it follows from the provision. It adds no new number or promise. It passes.",
+      "pass": true
+    },
+    "plain:bedroom-tv": {
+      "why": "The explanation links the provision (pays for property burned, melted or stained by fire; property without fire damage is not part of the loss) to the finding (age wear, no soot), so a policyholder can see why the TV is excluded. It adds 'or other fire damage', which broadens the finding slightly beyond the reason's 'no soot inside the case', but it is a mild restatement of 'no fire damage' and does not add a number or promise. It follows from the provision and the reason, so it passes.",
+      "pass": true
+    },
+    "plain:chef-knives": {
+      "why": "The explanation links the provision to the reason: the provision covers property the fire burned, melted or stained, and the reason shows no heat marks and clean blades, so the knives have no fire damage and fall outside the loss. It adds no new fact, number or promise. It follows from the provision and the reason.",
+      "pass": true
+    },
+    "plain:window-seat-pads": {
+      "why": "The explanation links the provision (fire-stained property is covered, property without fire damage is not) to the reason (coffee marks, not fire), so a policyholder can see why the refusal follows. It leaves out the laundromat point, but it adds no new fact, number or promise, and the link from provision to refusal holds.",
+      "pass": true
+    },
+    "plain:backsplash": {
+      "why": "The explanation links the provision (no payment to correct a defect existing before the fire) to the reason (cracking pre-dated the fire), so a policyholder can see why this leads to refusal. However, it adds a request to confirm whether any part was paid and a statement that the file shows no payment; neither is in the reason, provision or entries. This is an added fact not supported by the case.",
+      "pass": false
+    }
+  }
+}

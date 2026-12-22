@@ -1,0 +1,176 @@
+{
+  "claimId": "C-0806",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Steel garage door",
+      "entryIds": [
+        "E71",
+        "E238",
+        "E524"
+      ],
+      "quote": "Garage door dents are cosmetic. It opens and seals fine. That's where we land on the door.",
+      "quoteEntryId": "E238",
+      "amount": 2150,
+      "reason": "Refused as cosmetic damage: the door still opens and seals. No letter was sent, and the policyholder asked again on 2025-10-06 (E524) with no reply on file.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Do not send this letter as written. Exclusion 12 (cosmetic) covers only metal roofing, metal siding, gutters and downspouts, and a garage door is not on that list. The file cites no other provision that supports the refusal. Review the decision before any letter goes out. If the refusal stands, the letter must state the facts (dents only, door opens and seals) and cite a provision that fits, and it must answer the 2025-10-06 request to re-inspect."
+    },
+    {
+      "name": "AC condenser: payment stopped and recovery of $3,200",
+      "entryIds": [
+        "E86",
+        "E100",
+        "E116",
+        "E418",
+        "E435"
+      ],
+      "quote": "Stopping the AC condenser. HVAC tech says the unit cools to spec after a fin comb, no need to replace. Asking PH for the $3,200 back.",
+      "quoteEntryId": "E418",
+      "amount": 3200,
+      "reason": "The claim was approved on 2025-06-21 and paid on 2025-06-23. On 2025-08-08 the insurer reversed the approval and demanded the money back. The only notice to the policyholder was a voicemail (E435), which gave no reason.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No provision in the policy supports reversing the payment. The reason on file is a technician's finding that a fin comb restores the unit to spec. The letter should say exactly that, name the technician, and enclose the finding. It should state the repayment demand and the amount, and say whether the cost of the fin comb repair will be paid. Review the decision first, because the insurer approved this item and paid it."
+    },
+    {
+      "name": "Metal patio cover / aluminum awning at the back door",
+      "entryIds": [
+        "E123",
+        "E331"
+      ],
+      "quote": "Aluminum awning at the back entry: lag bolts are in a rotted ledger board. It sagged before the storm. No.",
+      "quoteEntryId": "E331",
+      "amount": 2900,
+      "reason": "Refused because the awning sagged before the storm, as shown by lag bolts in a rotted ledger board. No letter was sent. This assumes the awning in E331 is the patio cover claimed in E123.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear, tear, age or deterioration.",
+      "application": "The lag bolts sit in a rotted ledger board, and the awning was already sagging before the hail. The sagging is therefore loss from deterioration, and the policy does not pay for it. The letter should also say how the dents were handled, since the claim covers both dents and sagging, and should state the $2,900 claimed."
+    },
+    {
+      "name": "Shade sail / fabric canopy over the sandbox",
+      "entryIds": [
+        "E130",
+        "E343"
+      ],
+      "quote": "Fabric canopy over the play yard sandbox: maker's tag says take it down for hail. PH left it up. Not covering.",
+      "quoteEntryId": "E343",
+      "amount": 430,
+      "reason": "Refused because the maker's tag says to take the canopy down for hail and the policyholder left it up. No letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No policy provision supports this refusal. The policy as provided has no exclusion for failing to follow a maker's care instructions. Hail damage to personal property is covered under Coverage C. A letter cannot cite a provision that is not in the policy. Review the decision, or find the policy wording that applies. If it stands, the letter must state the tag instruction and cite that wording."
+    },
+    {
+      "name": "Sun screens on the west windows",
+      "entryIds": [
+        "E175",
+        "E268"
+      ],
+      "quote": "Talked to PH about the sun screens. Installer says the mesh was UV rotted and brittle, hail just finished it off. Not paying.",
+      "quoteEntryId": "E268",
+      "amount": 780,
+      "reason": "Refused by phone on 2025-07-11 because the mesh was already UV-rotted and brittle before the hail. No written letter was sent.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear, tear, age or deterioration.",
+      "application": "The installer says the mesh was already UV-rotted and brittle, and that the hail only finished it off. The letter should name the installer and state that the loss came from deterioration, so the policy does not pay the $780 claimed. Note that the file says hail finished off the screens, so check whether any part of the loss should be paid."
+    },
+    {
+      "name": "Exterior evaporative cooler",
+      "entryIds": [
+        "E175",
+        "E283"
+      ],
+      "quote": "Evap cooler $1,350: dents on the cabinet only. Motor and pads fine, unit cools. Cosmetic, out.",
+      "quoteEntryId": "E283",
+      "amount": 1350,
+      "reason": "Refused as cosmetic damage: the dents are on the cabinet only and the unit still cools. No letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Do not send this letter as written. Exclusion 12 (cosmetic) covers only metal roofing, metal siding, gutters and downspouts, and an evaporative cooler is not on that list. The file cites no other provision that supports the refusal. Review the decision. If the refusal stands, the letter must state the facts (cabinet dents only, motor and pads fine, unit cools) and cite a provision that fits."
+    },
+    {
+      "name": "Workshop roof shingles",
+      "entryIds": [
+        "E192",
+        "E314",
+        "E489"
+      ],
+      "quote": "Told PH the workshop roof is denied. Inspector found the shingles curled and bare of granules from age, no hail bruises.",
+      "quoteEntryId": "E489",
+      "amount": 4700,
+      "reason": "Denied by phone on 2025-09-03 because the shingles are curled and bare of granules from age, with no hail bruises. The only letter on file (L2, E314) says an answer will follow and gives no decision.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear, tear, age or deterioration.",
+      "application": "The workshop is an other structure under Coverage B, which pays for direct physical loss caused by hail. The inspector found the damage came from age, not hail: the shingles are curled and bare of granules, and there are no hail bruises. That is deterioration, so the policy does not pay the $4,700 claimed. The letter should name the inspector and enclose the inspection report."
+    },
+    {
+      "name": "Rain barrels",
+      "entryIds": [
+        "E203",
+        "E314",
+        "E494"
+      ],
+      "quote": "Rain barrels declined.",
+      "quoteEntryId": "E494",
+      "amount": 360,
+      "reason": "The note says the claim was declined, but gives no reason. The only letter on file (L2, E314) says an answer will follow and gives no decision.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file gives no reason for the refusal and no provision, so no letter can be written yet. The reason must be found and recorded first. The letter must state that reason and cite the provision that supports it. Cracked rain barrels would be personal property under Coverage C."
+    },
+    {
+      "name": "Exterior paint touch up after siding work",
+      "entryIds": [
+        "E160",
+        "E165",
+        "E452",
+        "E463",
+        "E480"
+      ],
+      "quote": "Paint touch up: the siding contractor's price already includes painting. Not paying the $1,800 after all.",
+      "quoteEntryId": "E463",
+      "amount": 1800,
+      "reason": "The insurer told the policyholder on 2025-06-28 that it would pay, and the policyholder had the work done and sent the invoice (E452). On 2025-08-25 the insurer reversed itself because the siding contractor's price already includes painting, and told the policyholder only by phone (E480).",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No policy provision is cited. The stated reason is that the siding contractor's price already includes painting. The letter should state that reason, point to the line in the contractor's price that includes painting, and acknowledge that the insurer first said it would pay. Review whether the policyholder acted on that earlier statement before the refusal is sent."
+    },
+    {
+      "name": "Main roof replacement: short payment",
+      "entryIds": [
+        "E146",
+        "E360",
+        "E508"
+      ],
+      "quote": "Payment to Highplain Roofing: main roof, $18,900.",
+      "quoteEntryId": "E360",
+      "amount": 2500,
+      "reason": "Highplain Roofing invoiced $21,400 and the insurer paid $18,900, leaving $2,500 unpaid. The policyholder says Highplain is still owed $2,500 (E508). Nothing on file explains the difference, and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not say why $2,500 was not paid. It could be a deductible, depreciation or a disputed line item, and the file does not say which. The reason must be found and recorded before a letter is written. The letter must show how $21,400 became $18,900, with each deduction and the provision for it."
+    },
+    {
+      "name": "Carport panels: short payment",
+      "entryIds": [
+        "E246",
+        "E447"
+      ],
+      "quote": "Payment to Highplain Roofing: carport panels, $2,100.",
+      "quoteEntryId": "E447",
+      "amount": 540,
+      "reason": "Highplain Roofing invoiced $2,640 and the insurer paid $2,100, leaving $540 unpaid. Nothing on file explains the difference, and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not say why $540 was not paid. The reason must be found and recorded before a letter is written. The letter must show how $2,640 became $2,100, with each deduction and the provision for it."
+    }
+  ],
+  "reviewNotice": "The policy text provided has no section on the policyholder's right to ask for a review, an appraisal or a complaint to the state insurance department, so none can be quoted. Each letter needs the right-to-review wording from the full policy and the state's claim-denial notice rules, and must say how to ask for a review and whom to write to.",
+  "timeLimit": "The policy text provided states no deadline for the policyholder to ask for review or to sue, and the file shows no state notice period for the insurer. Take both periods from the full policy and the state rules before sending. Several refusals date from June to October 2025, so check now whether any notice period has already run.",
+  "inputTokens": 31750,
+  "outputTokens": 5507,
+  "durationMs": 38624
+}

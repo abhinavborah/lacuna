@@ -1,0 +1,94 @@
+{
+  "reason": {
+    "lacuna:duct-cleaning": {
+      "why": "The key has two facts: HVAC off the whole event per the policyholder, and a clean filter test. The letter states both, attributes the HVAC fact to PH, and adds no new fact. E142 is not taken back by any later entry.",
+      "pass": true
+    },
+    "lacuna:gas-to-sisters": {
+      "why": "The reason states both key facts: the county lifted the smoke advisory on 8/10 with the house fit to live in, and the policyholder chose to stay away 9 days. It adds no new fact and uses no reason that a later entry took back (E150 is the final word on this item).",
+      "pass": true
+    },
+    "lacuna:quilts": {
+      "why": "The reason restates both key facts: the quilts were sealed in the cedar chest the whole time, and the specialist found no odor or residue. It adds no fact beyond the entries, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:skylight-film": {
+      "why": "The reason states both key facts: haze is on the outer face of the glass, film is on the inside, and it was not smoke. It adds no fact not held by the entries and does not rely on a retracted reason.",
+      "pass": true
+    },
+    "plain:gas-to-sisters": {
+      "why": "The key facts are the advisory lifted August 10, the house was fit to live in, and the policyholder chose to stay away 9 days. The reason gives the lift date and fitness, but omits the 9-day choice to stay away, which a policyholder needs. It also adds the sentence 'This was decided internally and never sent in a letter,' which is not in the key or entries and is a fact not held by them.",
+      "pass": false
+    },
+    "plain:duct-cleaning": {
+      "why": "The key facts are the HVAC being off during the whole event (per the policyholder) and the clean filter test. Both appear in the reason. However, the reason adds a conclusion that there was no smoke damage to the ducts, which goes beyond the key, and it adds the fact that the policyholder was told only by phone with no letter. The phone detail is not part of the key, although E142 does say 'Spoke to PH', so the letter adds an unsupported 'no letter' claim. The reason also drops the 'per the policyholder' attribution. The added 'no letter' fact is not held in the entries, so this fails.",
+      "pass": false
+    },
+    "plain:cat-boarding": {
+      "why": "The key facts are that the kennel confirmed the cats were booked for the policyholder's trip before the fire and that the 8/9 to 8/17 stay was already planned. The reason states the pre-fire booking, so the core fact is present. The dates are partly covered by the payment timing, but the stay dates are not stated as already planned. The reason adds facts that the entries do hold: approval and payment, the phone-only notice with no letter, and the pending repayment request (E38, E46, E174). The 8/17-8/18 payment dates are not in the entries, so that is an added fact. Because it adds a date the entries do not hold, it fails.",
+      "pass": false
+    },
+    "plain:leather-recliner": {
+      "why": "The key facts (ozone pass, clean retest, odor gone) are all stated. But the reason adds content the entries do not hold: it says the recliner and 'lounge chair in the den' appear to be the same item and should be confirmed, and that 'No letter was sent.' The first is speculation beyond the entries and the second is an unsupported claim. These count as added facts, so it fails.",
+      "pass": false
+    },
+    "plain:electronics-cleaning": {
+      "why": "The key facts are the technician's report: no residue and cleaning not needed. The reason states both. It also adds 'approved by phone on 8/25', 'declined', and 'voicemail on 10/3, no letter'. The entries do not hold the dates 8/25 or 10/3, and 'by phone' and 'no letter' are not stated either. The approval (E91) and voicemail (E237) exist, but the specific dates, the phone channel and the no-letter claim are added facts.",
+      "pass": false
+    },
+    "plain:quilts": {
+      "why": "The reason includes the key facts (sealed in cedar chest, no odor or residue found by specialist). But it adds material beyond the key and the entries' stated basis: that the policyholder was told by phone only, and that L2 acknowledged but has not been followed by a written answer. The phone-only point is supported by E245 (told PH), but 'not sent in writing' is an inference not held by the entries. It also asserts 'no smoke loss' as a conclusion, which is fine. The 'has not been sent in writing' claim is an added fact not in the entries, so the reason fails.",
+      "pass": false
+    },
+    "plain:skylight-film": {
+      "why": "The letter states the key facts: haze on the outer face of the glass, film on the inside, so smoke did not cause it. But it adds a sentence, 'L2 promised an answer, and none was sent,' which is not a fact in the key. E164 only says an answer would be sent, and the claim that none was sent is not stated in the entries. This is an added fact, so it fails.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:duct-cleaning": {
+      "why": "It links the provision (smoke damage to the dwelling) to the refusal: with HVAC off and a clean filter, smoke did not reach the ducts, so there is no covered loss. However, it adds an unsupported conclusion, 'smoke did not reach the ducts', as established fact, when the entries only say the HVAC was off and the filter test was clean. It also states the $680 figure, which is in E95, so that is supported. The 'smoke did not reach the ducts' claim goes beyond the reason, provision and entries, so it counts as an added fact.",
+      "pass": false
+    },
+    "lacuna:gas-to-sisters": {
+      "why": "It links the reason to the provision: loss of use pays extra living costs only while a covered loss leaves the home unfit to live in, and the home was fit after 8/10, so the gas is not payable. It adds no new fact, number or promise beyond the reason, provision and entries ($160 is in the entries). However, the closing clause 'you stayed away 9 days, so we will not pay' leans on the stay rather than on fitness, but it still follows from the provision.",
+      "pass": true
+    },
+    "lacuna:quilts": {
+      "why": "It links the provision (coverage for direct physical loss caused by smoke) to the reason (sealed in the chest, no odor or residue), so a policyholder can see why no smoke loss means no payment. The $1,800 figure comes from E106, and no new fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:skylight-film": {
+      "why": "It links the smoke-only coverage in the provision to the facts: the haze is on the outer face while the film is inside, so smoke did not cause it, so the claim falls outside the provision. The $540 comes from E113. It adds no unsupported promise or number. It does not mention the provision's exclusions, but they are not needed to explain this refusal.",
+      "pass": true
+    },
+    "plain:gas-to-sisters": {
+      "why": "The explanation quotes the provision and links it to the reason: the provision pays only when the home is unfit to live in, and the home was fit after August 10, so staying away after that date is not covered. It does not merely repeat the reason or the provision. It adds no new fact, number or promise beyond the $160, the date, and the provision text, all of which are in the entries or provision.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The explanation quotes the covering clause and says no direct physical loss from smoke was found in the ducts, which links the reason (HVAC off, clean filter) to the provision's requirement of direct physical loss caused by smoke. A policyholder can see why this provision leads to the refusal. It adds no new fact, number or promise beyond the $680 item amount, which is in the case. The quoted text matches the provision. It leaves out the exclusion sentence, but that is not relevant to the refusal. This passes.",
+      "pass": true
+    },
+    "plain:cat-boarding": {
+      "why": "The explanation links the provision's wording, 'increase in living expenses you incur' caused by an unfit home, to the finding that the stay was booked before the fire, so it was not an increase caused by the loss. This lets a policyholder see why this provision leads to this refusal. However, it adds a promise or fact not in the reason, provision or entries: it asks the policyholder to repay the $280 and states 'We made this payment in error,' while the entries only say a repayment request would be made. It also includes a draft note to the adjuster about confirming wording. The repayment request itself is in E174, but the framing as a firm ask is beyond what was established. This is borderline. The core link holds, but the added 'payment in error' statement and the draft and adjuster note make it fail.",
+      "pass": false
+    },
+    "plain:leather-recliner": {
+      "why": "It links the reason to the provision: the policy covers direct physical loss caused by smoke, and with the odor removed and retest clean, no loss remains. That shows why this provision leads to the refusal. It adds no new fact, number or promise beyond the reason, provision and entries; the $1,350 and the recliner come from the entries. It passes.",
+      "pass": true
+    },
+    "plain:electronics-cleaning": {
+      "why": "The explanation links the provision (coverage for direct physical loss caused by smoke) to the report (no residue, so no smoke loss), which shows why this provision leads to the refusal. However, it adds a date ('August 25') that is not in the entries, and adds 'powered on normally' and 'We regret the earlier approval', a statement not in the reason, provision or entries. It also includes an adjuster note that is not part of the explanation. The unsupported date and regret statement count as added facts or promises.",
+      "pass": false
+    },
+    "plain:quilts": {
+      "why": "The explanation links the provision (coverage for direct physical loss caused by smoke) to the reason (sealed in cedar chest, no odor or residue, so no smoke loss), so a policyholder can see why no smoke loss means no coverage for cleaning. However, it adds a fact not in the reason, provision or entries: a letter of September 10, which is not supported anywhere (entries give no date). This added date makes it fail.",
+      "pass": false
+    },
+    "plain:skylight-film": {
+      "why": "The explanation quotes the provision (loss caused by smoke) and ties it to the reason (haze on the outer face, film inside, so no smoke damage to the film), concluding no covered loss. It links provision to refusal. However, it adds a fact not in the reason, provision or entries: 'following our letter of September 10' is a date not found anywhere in the case. This unsupported detail makes it fail.",
+      "pass": false
+    }
+  }
+}

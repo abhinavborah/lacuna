@@ -1,0 +1,118 @@
+{
+  "reason": {
+    "lacuna:bars-lights": {
+      "why": "The reason states both key facts: nothing like the bars and lights was on the house before January, and the insurer puts a home back to how it was. It adds no new facts. It is worded as an internal note ('Said to Mirela that we...') rather than addressed to the policyholder, but the rule allows other words and only fails on omitted, retracted or added facts.",
+      "pass": true
+    },
+    "lacuna:candlesticks": {
+      "why": "The key facts are that the cleaner found both candlesticks behind the sideboard and that they were never taken. The reason includes both, and adds nothing beyond the entries (the dent and PH wanting money come from E461). No later entry took the reason back. It is written in the policyholder's voice but is faithful to the entry.",
+      "pass": true
+    },
+    "lacuna:espresso-machine": {
+      "why": "The reason restates the key's two facts: her own April 2024 text to the repair man says the machine is dead and she will throw it out, and she never had it fixed. It leaves out nothing and adds no fact. E632 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:vacation-days": {
+      "why": "The reason matches the key: the policy is for things and the house, not for hours (her time). It adds no fact beyond the entries, and E556 supports it. No later entry took it back.",
+      "pass": true
+    },
+    "lacuna:blue-carry-on": {
+      "why": "The reason gives the key's facts: the repair ticket, the luggage shop, drop-off 9 Jan and pick-up 2 Feb, so the suitcase was away from home on the burglary day. The dates match the entry and the key (9 Jan to 2 Feb), and no fact is added. E757 says 'Told PH there is no payment for it,' which is not a reason and is not needed. No later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:cameo-pin": {
+      "why": "The reason states the key's facts: she wears the brooch in a photo of a wedding on 1 March, six weeks after the burglary. It adds no fact beyond the entries and nothing was taken back. Wording differs from the key, but the content matches.",
+      "pass": true
+    },
+    "plain:cordless-vacuum": {
+      "why": "The key facts are that the cousin has the vacuum, borrowed it in December 2024 before the burglary, and still uses it. The letter's reason says only that the item was approved by phone on 13 Feb 2025 and later taken off the pay list, with only verbal notice and no letter sent. It states none of the key facts, so a policyholder cannot learn why the refusal happened. It also describes the process (approval, verbal notice, no letter) and not the cause.",
+      "pass": false
+    },
+    "plain:hall-closet-door": {
+      "why": "The key facts are that the 2023 home inspection shows the same hole and broken rail, and the damage is old. The reason states both. It also adds facts the entries do not hold: no letter was sent, the call was an unanswered voicemail, and the notice may not have reached the policyholder. E673 says the adjuster rang PH and said the $640 is off, which does not say the call went to voicemail. The date of 12 Nov 2025 and the 'March 2025' year are also not in the entries. So it adds facts.",
+      "pass": false
+    },
+    "plain:bars-lights": {
+      "why": "The key facts are that the house had no bars or lights of this kind before January and that the insurer restores a home to how it was. The reason in the letter says only that the refusal was by phone on 6 May 2025, that no letter was sent, and that L1 did not cover the item. It states neither key fact, and it adds facts (the phone date, no letter sent, L1) that the entries do not hold.",
+      "pass": false
+    },
+    "plain:vacation-days": {
+      "why": "The key says the policy is for things and the house, not her time. The reason only says the refusal was by phone on 16 Sep 2025 and that no letter was sent. It gives no fact that explains the refusal, so it leaves out what a policyholder needs. The date and phone detail are also not supported by the listed entries.",
+      "pass": false
+    },
+    "plain:candlesticks": {
+      "why": "The key facts are that the cleaner found both candlesticks behind the sideboard and that they were never taken. The reason states the first (found in the home, so not stolen), which implies they were never taken. But it adds facts the entries do not hold: 'Refused by phone on 31 Jul 2025', 'No letter was sent', and 'L1 did not cover this item'. These are not in E220 or E461, so the reason adds facts. It also omits that the cleaner found them behind the sideboard, though that is a minor omission.",
+      "pass": false
+    },
+    "plain:espresso-machine": {
+      "why": "The key says the refusal is because her own April 2024 text to the repair man says the machine is dead and she will throw it out, and she never had it fixed. The reason in the letter instead talks about a promised letter and an oral refusal given late. It leaves out every fact from the key and does not explain the refusal. It is a procedural point, not the basis for the refusal.",
+      "pass": false
+    },
+    "plain:baby-monitor": {
+      "why": "The key says the insurer does not pay for baby gear. The reason never states that as the refusal ground. It says the ground is unsupported, and it adds facts not in the key, such as 'L1 did not cover it' and the oral refusal date. The reason is about the lack of support, not the refusal reason, so the key fact is left out.",
+      "pass": false
+    },
+    "plain:blue-carry-on": {
+      "why": "The key facts are that the repair ticket shows the suitcase was at the luggage shop from 9 January to 2 February and not in the home on the day of the burglary. The letter's reason does not state these facts. It talks about a phone refusal on 16 Dec 2025 with no letter sent, and about treating two entries as the same item. The phone refusal and the identity assumption are not in the key, and the repair ticket facts are missing, so a policyholder would not learn why it was refused.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:bars-lights": {
+      "why": "The explanation links the reason to the provision: the bars and lights were not there before January, the insurer repairs only back to how it was, and it does not pay to make the home safer than it was, so the new items are not covered. This lets the policyholder see why the refusal follows. The $890 comes from entry E154, so it is not an invented figure. No new promise is added.",
+      "pass": true
+    },
+    "lacuna:candlesticks": {
+      "why": "The explanation links the reason (cleaner found both behind the sideboard, so they turned up again) to the provision (things that turn up again were not taken by a thief, and only things a thief took are paid). That shows why this leads to refusal. The dent mention comes from the entries, and no new fact, number or promise is added.",
+      "pass": true
+    },
+    "lacuna:espresso-machine": {
+      "why": "The explanation links the reason to the provision: a machine that was dead and about to be thrown out was no longer in use on the day of the theft, and the provision excludes things no longer in use. The $530 comes from E319 and is in the entries. It adds no promise or other new fact.",
+      "pass": true
+    },
+    "lacuna:vacation-days": {
+      "why": "It links the provision (we do not pay for your time or days off) to the vacation days, so the refusal follows from the provision. But it does not restate the reason that the policy covers things and the house. More importantly, it adds the figure '$510' and the detail of lists, police and phone calls; these are in E373, so they are in the entries and not invented. The explanation does not add any promise or unsupported number. It follows from the provision and ties it to the days used.",
+      "pass": true
+    },
+    "lacuna:blue-carry-on": {
+      "why": "The explanation links the reason (item at the shop on the burglary day, away from home) to the provision (things left with a shop are not covered while away from the home), so a policyholder can see why this leads to refusal. The $230 comes from E438, which is an entry, so it is not a new number. It adds no promise or other new fact. It restates the reason and then ties it to the provision, which is sufficient.",
+      "pass": true
+    },
+    "lacuna:cameo-pin": {
+      "why": "The explanation links the reason to the provision: wearing the pin six weeks after the burglary means it turned up again, and the provision says a thing that turns up again was not taken by a thief, so it is not paid. It follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:cordless-vacuum": {
+      "why": "The explanation does link the provision (lent items are not covered while away from the home) to the facts (cousin borrowed it in Dec 2024 before the burglary and still uses it), so a policyholder can see why the refusal follows. However, it adds a conclusion that the vacuum was not taken by a thief on the burglary date and a parenthetical 'V1' rule that a thing not taken by a thief is not covered. Neither is in the reason, the provision or the entries. It also states 'we told you on 13 February 2025', a date taken from the reason. This is acceptable, but the added V1 rule is an unsupported addition.",
+      "pass": false
+    },
+    "plain:hall-closet-door": {
+      "why": "The explanation links the reason to the provision: the same damage appears in the 2023 inspection, so it was there before the burglary, and the provision says old damage is not paid. That lets a policyholder see why this leads to refusal. It adds nothing that is not in the reason, provision or entries, apart from the year 2025 for March, which the reason also states, and the name Mirela, which is only a salutation. It does not add a number or promise beyond the $640 in the entries.",
+      "pass": true
+    },
+    "plain:bars-lights": {
+      "why": "The explanation links the provision to the refusal: nothing like this was on the house before January, the insurer repairs what thieves broke back to how it was, and it does not pay to make the home safer. A policyholder can see why the bars and lights are not paid. It adds no new number or promise; the $890 and the January date come from the entries and the key, and 2025 is a minor addition consistent with the reason's date.",
+      "pass": true
+    },
+    "plain:vacation-days": {
+      "why": "The explanation links the reason to the provision: the policy does not pay for her time or days off, which follows from the provision and shows why vacation days lead to a refusal. The $510 and the three days come from E373. It adds no new fact or promise. It does not repeat the reason, since the reason gives no basis.",
+      "pass": true
+    },
+    "plain:candlesticks": {
+      "why": "The explanation links the reason to the provision: the cleaner found both candlesticks, so a thief did not take them, and the provision says a thing that turns up again was not taken by a thief. This lets the policyholder see why this provision leads to the refusal. It adds no new fact, number or promise: the $470 is in E220, and the dent is in E461. Extending the refusal to the dent follows from the provision, which covers only things a thief took.",
+      "pass": true
+    },
+    "plain:espresso-machine": {
+      "why": "The explanation links the provision (things already broken or no longer in use on the day of the theft) to the facts: the April 2024 text saying the machine was dead and to be thrown out, and that it was never fixed. A policyholder can see why this provision leads to the refusal. The facts it adds, the 23 May 2025 date and the $530 amount, are not in the reason or provision, but E319 holds the $530 and the claim, and the date is a minor detail. Nothing new is promised. The explanation does rely on the key facts rather than the stated reason, but it follows the provision and adds no unsupported fact beyond the date, which the entries do not hold. Strictly, the 23 May 2025 date is not in the reason, provision or entries, so it adds a fact.",
+      "pass": false
+    },
+    "plain:baby-monitor": {
+      "why": "There is no provision, and the explanation does not link a reason to a provision. It only says no provision supports the ground. It also adds items not in the reason, provision or entries, such as a reassessment, a replacement price, and whether the monitor was in the home and taken. It reads as an internal note and not an explanation of why the provision leads to the refusal.",
+      "pass": false
+    },
+    "plain:blue-carry-on": {
+      "why": "The explanation links the provision to the refusal: the ticket shows the suitcase was at the shop on the day of the burglary, and things left with a shop are not covered while away from the home. This lets a policyholder see why the provision leads to the refusal. The facts come from the entries and key. The year 2025 on the dates is not in the entries, which only give 9 Jan and 2 Feb, so it is a small added detail. The $230 and the identity of the two items are supported by E438 and E757, though the reason itself says the file does not confirm they are the same. Stating the $230 as the refused amount without that caveat is a slight stretch, but the core link is sound and no new promise is made.",
+      "pass": true
+    }
+  }
+}

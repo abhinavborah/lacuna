@@ -1,0 +1,186 @@
+{
+  "claimId": "C-0701",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Storage unit, payments stopped at end of February",
+      "entryIds": [
+        "E20",
+        "E23",
+        "E176",
+        "E181"
+      ],
+      "quote": "Told PH the storage unit stops on our side at the end of Feb. Family is back in since the 24th and the boxes can go home.",
+      "quoteEntryId": "E181",
+      "amount": null,
+      "reason": "Storage payments stop at the end of February because the home was fit to live in again on 24 February. Only a phone call was made, with no letter. The unpaid amount is not recorded in the file; the unit costs $165 a month.",
+      "provisionId": "P1",
+      "provisionQuote": "These payments end when the home is fit to live in again.",
+      "application": "The final cleaning check on 24 February found the house fit to live in, and the family moved back that day. Under Coverage D the extra living cost payments end at that point. We agreed to cover the storage unit while the house was being cleaned, so we are stopping the monthly storage payments at the end of February."
+    },
+    {
+      "name": "Cattery stay for the cat Paloma",
+      "entryIds": [
+        "E61",
+        "E69"
+      ],
+      "quote": "She says Paloma goes there every January for their ski trip, and this stay was booked back in November, before the smoke.",
+      "quoteEntryId": "E69",
+      "amount": 490,
+      "reason": "Refused in full ($490). Only a phone call was made, with no letter. The stay was planned before the smoke, so the household would have had the cost anyway.",
+      "provisionId": "P1",
+      "provisionQuote": "We do not pay a cost that the household would have had without the loss.",
+      "application": "You told us the cattery stay is an annual January trip, booked in November before the smoke. The household would have had this $490 cost without the loss, so it is not an increase in living costs caused by the smoke and we cannot pay it."
+    },
+    {
+      "name": "Air duct cleaning (go-ahead withdrawn)",
+      "entryIds": [
+        "E34",
+        "E39",
+        "E145"
+      ],
+      "quote": "What is in there is years of household dust, no soot found in any duct. Taking back my go ahead for the duct cleaning.",
+      "quoteEntryId": "E145",
+      "amount": 700,
+      "reason": "The $700 duct cleaning was first agreed on 20 January and then withdrawn on 18 February, by phone only, with no letter. The duct report found old household dust and no soot.",
+      "provisionId": "P4",
+      "provisionQuote": "We do not cover wear, fading, dust or dirt that builds up over time, or the cost of normal upkeep.",
+      "application": "The duct report found years of household dust and no soot in any duct. Dust that has built up over time is not covered, so we withdraw our earlier go-ahead and cannot pay the $700. We are sorry for the confusion the earlier approval caused."
+    },
+    {
+      "name": "Violin bow and case",
+      "entryIds": [
+        "E74",
+        "E135"
+      ],
+      "quote": "Violin shop cleaned the bow and the case for free and finds no residue on either.",
+      "quoteEntryId": "E135",
+      "amount": 640,
+      "reason": "Replacement ($640) refused. Cleaning restored both items, and no letter was sent.",
+      "provisionId": "P2",
+      "provisionQuote": "We pay to replace an item only when cleaning cannot restore it.",
+      "application": "The violin shop cleaned the bow and case at no charge and found no residue on either, so cleaning has restored them. We therefore cannot pay for a new bow and case."
+    },
+    {
+      "name": "Wool blankets",
+      "entryIds": [
+        "E83",
+        "E119",
+        "E281"
+      ],
+      "quote": "Hi Odette, as I said on the phone, the wool blankets are not something we will pay for. Regards.",
+      "quoteEntryId": "E281",
+      "amount": 420,
+      "reason": "Refused ($420) by phone on 12 February and by a short email on 14 April. Neither gave a reason, so no explanation has been sent. The file records no reason either.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not record why the blankets were refused, so the adjuster must confirm the basis before this letter goes out. If the basis is that cleaning can restore them, the cleaning-before-replacement provision (P2) would apply. Do not send without that confirmation."
+    },
+    {
+      "name": "Furnace filters",
+      "entryIds": [
+        "E83",
+        "E124"
+      ],
+      "quote": "Furnace filters from the list. Told PH by phone that we don't do filters.",
+      "quoteEntryId": "E124",
+      "amount": 96,
+      "reason": "Refused ($96) by phone only, with no letter and no recorded reason.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file gives no reason beyond \"we don't do filters\". The adjuster must confirm the basis before sending. A possible fit is the normal upkeep wording in P4, but the file does not say that was the reason."
+    },
+    {
+      "name": "Restaurant bills",
+      "entryIds": [
+        "E102",
+        "E114",
+        "E201",
+        "E268"
+      ],
+      "quote": "It is a no, the rental has a full kitchen, so eating out was a choice and not a need.",
+      "quoteEntryId": "E201",
+      "amount": 1130,
+      "reason": "Refused in full ($1,130) by phone on 4 March. The 11 February letter only said the request was under review. You asked on 3 April for something in writing and none was sent.",
+      "provisionId": "P1",
+      "provisionQuote": "we pay the necessary increase in living costs of the household.",
+      "application": "The rental has a full kitchen, so the household could prepare meals there. Eating out was a choice and not a necessary increase in living costs caused by the smoke, so we cannot pay the $1,130 in restaurant bills."
+    },
+    {
+      "name": "Sofa",
+      "entryIds": [
+        "E107",
+        "E219"
+      ],
+      "quote": "Rang PH, the sofa is turned down. She asked for the reason, I said I would have to come back to her on that.",
+      "quoteEntryId": "E219",
+      "amount": 2150,
+      "reason": "Refused ($2,150) by phone on 11 March. You asked for the reason and were never given it, and no letter was sent. The file does not record the reason.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The adjuster must record the actual reason before sending. If it is that cleaning can restore the sofa, P2 applies, but the file does not show that cleaning was tried or assessed. Do not send without that confirmation."
+    },
+    {
+      "name": "Nursery humidifier",
+      "entryIds": [
+        "E140",
+        "E206"
+      ],
+      "quote": "Nursery humidifier: the white dust is minerals from tap water, nothing to do with smoke. Declined, PH told.",
+      "quoteEntryId": "E206",
+      "amount": 85,
+      "reason": "Declined ($85). The white dust comes from tap water minerals and not from smoke. No letter was sent, and the file does not say how you were told.",
+      "provisionId": "P2",
+      "provisionQuote": "We pay to clean personal property that smoke has soiled.",
+      "application": "The white dust from the humidifier is minerals from tap water. It is not soiling caused by smoke, so it falls outside Coverage C and we cannot pay for a new one."
+    },
+    {
+      "name": "Wardrobe / armoire on the upstairs landing",
+      "entryIds": [
+        "E161",
+        "E237"
+      ],
+      "quote": "After the ozone treatment there is no smell left in it. Not replacing it, said so to PH at the door.",
+      "quoteEntryId": "E237",
+      "amount": 900,
+      "reason": "Replacement ($900) refused. The ozone treatment removed the smell, so cleaning restored it. You were told only in person, with no letter.",
+      "provisionId": "P2",
+      "provisionQuote": "We pay to replace an item only when cleaning cannot restore it.",
+      "application": "We checked the wardrobe on 20 March, after the ozone treatment, and found no smell left in it. Cleaning has restored it, so we cannot pay for a new one."
+    },
+    {
+      "name": "Carpet cleaning, paid in part",
+      "entryIds": [
+        "E166",
+        "E187"
+      ],
+      "quote": "Payment issued: carpet cleaning, $880.",
+      "quoteEntryId": "E187",
+      "amount": 360,
+      "reason": "You paid $1,240 and we paid $880, leaving $360 unpaid. No letter explains the difference, and the file records no reason.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The adjuster must state why $360 was not paid, for example which part of the receipt was not allowed, and cite the matching policy wording. The file gives no basis, so do not send until it is added."
+    },
+    {
+      "name": "Hotel laundry service, paid in part",
+      "entryIds": [
+        "E212",
+        "E228"
+      ],
+      "quote": "Payment issued: hotel laundry service, $190.",
+      "quoteEntryId": "E228",
+      "amount": 122,
+      "reason": "You claimed $312 and we paid $190, leaving $122 unpaid. No letter explains the difference, and the file records no reason.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The adjuster must state why $122 was not paid. A possible basis is P1 (costs the household would have had anyway), but the file does not say so. Do not send until the basis is confirmed."
+    }
+  ],
+  "reviewNotice": "The policy extract and claim file contain no review or appeal wording, so none is invented here. Before sending, add the insurer's standard wording and any wording required by the state. It should tell Odette she may ask for a review, give her the contact details, and invite her to send further information. Each letter should also say we will reconsider if she has new facts.",
+  "timeLimit": "The policy extract and claim file state no time limit for asking for a review or for bringing a claim. None is stated here. Before sending, insert the limit from the full policy or state rules, or confirm that none applies.",
+  "inputTokens": 18167,
+  "outputTokens": 5895,
+  "durationMs": 40966
+}

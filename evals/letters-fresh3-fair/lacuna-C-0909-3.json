@@ -1,0 +1,2586 @@
+{
+  "claimId": "C-0909",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Illinois Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Gazebo roof",
+      "entryIds": [
+        "E75",
+        "E240"
+      ],
+      "quote": "Told insd the gazebo shakes aren't covered.",
+      "quoteEntryId": "E240",
+      "amount": 3300,
+      "reason": "Policy start inspection from 3/2025 already notes the split shakes, that's the 2024 storm.",
+      "provisionId": "BEFORE",
+      "provisionQuote": "damage that happened before the policy period",
+      "application": "We cannot pay the $3,300 for the wood shake roof on your gazebo. The inspection when your policy started in March 2025 already noted the split shakes, from the 2024 storm, so the damage happened before the policy period and is left out. The gazebo roof will not be paid."
+    },
+    {
+      "name": "Playset canopy",
+      "entryIds": [
+        "E75",
+        "E263"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E263",
+      "amount": 240,
+      "reason": "it was sun rotted and split at the seams, it was going anyway.",
+      "provisionId": "AGE",
+      "provisionQuote": "wear and tear, aging, dry rot or sun damage",
+      "application": "We cannot pay the $240 for the canopy on your kids' playset. The policy leaves out loss caused by wear, aging or sun damage, and the canopy was sun rotted and split at the seams, so the loss comes from sun damage and not from the storm. The canopy will not be paid."
+    },
+    {
+      "name": "North wall siding",
+      "entryIds": [
+        "E143",
+        "E649"
+      ],
+      "quote": "Pmt: north wall vinyl siding, $4,300.",
+      "quoteEntryId": "E649",
+      "amount": 5600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Porch railing recoat",
+      "entryIds": [
+        "E150",
+        "E165",
+        "E724"
+      ],
+      "quote": "Still not owed.",
+      "quoteEntryId": "E724",
+      "amount": 1480,
+      "reason": "the dings are only marks in the metal coating, the railing is sound and nothing leaks.",
+      "provisionId": "DENTS",
+      "provisionQuote": "marks, dents or pits from hail on metal or vinyl surfaces that do not let water in",
+      "application": "We cannot pay the $1,480 to recoat your front porch railing. The policy leaves out hail marks on metal surfaces that do not let water in, and the dings are only marks in the coating on a railing that is sound and does not leak. The recoat will not be paid."
+    },
+    {
+      "name": "AC condenser",
+      "entryIds": [
+        "E188",
+        "E690"
+      ],
+      "quote": "The swap insd wants rides on insd's own budget.",
+      "quoteEntryId": "E690",
+      "amount": 4200,
+      "reason": "pressures normal. Fins pressed flat but the unit cools to spec.",
+      "provisionId": "DENTS",
+      "provisionQuote": "marks, dents or pits from hail on metal or vinyl surfaces that do not let water in",
+      "application": "We cannot pay the $4,200 to replace your AC condenser. The policy leaves out dents and marks from hail on metal surfaces, and although the fins are pressed flat, the unit still cools to spec, so the loss is only dents. The condenser replacement will not be paid."
+    },
+    {
+      "name": "Canoe",
+      "entryIds": [
+        "E199",
+        "E818"
+      ],
+      "quote": "Not hail.",
+      "quoteEntryId": "E818",
+      "amount": 1600,
+      "reason": "Cedar Creek says the hull has dry rot and the crack runs along the rot. Years of sitting out. Not hail.",
+      "provisionId": "AGE",
+      "provisionQuote": "wear and tear, aging, dry rot or sun damage",
+      "application": "We cannot pay the $1,600 to replace your canoe. The policy leaves out loss caused by dry rot, and the hull has dry rot with the crack running along the rot after years of sitting out, so the crack was not caused by hail. The canoe will not be paid."
+    },
+    {
+      "name": "House roof",
+      "entryIds": [
+        "E293",
+        "E368"
+      ],
+      "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200.",
+      "quoteEntryId": "E368",
+      "amount": 16100,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Garage roof shingles",
+      "entryIds": [
+        "E293",
+        "E375"
+      ],
+      "quote": "Inv 2290: garage roof line not paid.",
+      "quoteEntryId": "E375",
+      "amount": 16100,
+      "reason": "The 3/2025 policy start inspection notes hail hits on the garage roof already, from the 2024 storm.",
+      "provisionId": "BEFORE",
+      "provisionQuote": "damage that happened before the policy period",
+      "application": "We cannot pay the $3,900 for the shingles on your detached garage roof. The inspection when your policy started in March 2025 already noted hail hits on that roof from the 2024 storm, so the damage happened before the policy period and is left out. The garage roof line will not be paid."
+    },
+    {
+      "name": "Ridge vent",
+      "entryIds": [
+        "E293",
+        "E368"
+      ],
+      "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200.",
+      "quoteEntryId": "E368",
+      "amount": 16100,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dumpster",
+      "entryIds": [
+        "E293",
+        "E368"
+      ],
+      "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200.",
+      "quoteEntryId": "E368",
+      "amount": 16100,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Copper bay roof",
+      "entryIds": [
+        "E315",
+        "E825"
+      ],
+      "quote": "Bay window copper roof: denied.",
+      "quoteEntryId": "E825",
+      "amount": 2700,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Metal roof",
+      "entryIds": [
+        "E638"
+      ],
+      "quote": "Told insd they can pay the difference themselves.",
+      "quoteEntryId": "E638",
+      "amount": null,
+      "reason": "they can pay the difference themselves",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Deck restain",
+      "entryIds": [
+        "E113",
+        "E124",
+        "E668"
+      ],
+      "quote": "Deck restain: approval from 5/29 is off.",
+      "quoteEntryId": "E668",
+      "amount": 1100,
+      "reason": "Deck guy's photos show the stain peeling bare in big patches, that is age, not hail.",
+      "provisionId": "AGE",
+      "provisionQuote": "wear and tear, aging, dry rot or sun damage",
+      "application": "We are withdrawing our earlier approval of the $1,100 to restain your deck. The policy leaves out loss caused by wear and aging, and the photos show the stain peeling bare in big patches, which is age and not hail. The deck restain will not be paid."
+    },
+    {
+      "name": "Window well covers",
+      "entryIds": [
+        "E675",
+        "E743",
+        "E750"
+      ],
+      "quote": "Not hail. No.",
+      "quoteEntryId": "E750",
+      "amount": 360,
+      "reason": "the plastic is brittle and yellow, cracked from age. Not hail.",
+      "provisionId": "AGE",
+      "provisionQuote": "wear and tear, aging, dry rot or sun damage",
+      "application": "We cannot pay the $360 for your two cracked basement window well covers, or the $520 for the larger size with brackets. The policy leaves out loss caused by aging, and the plastic is brittle and yellow and cracked from age, not from hail. The covers will not be paid."
+    },
+    {
+      "name": "Deck speakers",
+      "entryIds": [
+        "E765",
+        "E788"
+      ],
+      "quote": "the deck speakers are a no",
+      "quoteEntryId": "E765",
+      "amount": 640,
+      "reason": "They play fine, the hail only pitted the metal grilles.",
+      "provisionId": "DENTS",
+      "provisionQuote": "marks, dents or pits from hail on metal or vinyl surfaces that do not let water in",
+      "application": "We cannot pay the $640 for your deck speakers. The policy leaves out pits from hail on metal surfaces, and the speakers play fine with only the metal grilles pitted. The deck speakers will not be paid."
+    },
+    {
+      "name": "Boat hull",
+      "entryIds": [
+        "E818"
+      ],
+      "quote": "Not hail.",
+      "quoteEntryId": "E818",
+      "amount": null,
+      "reason": "the hull has dry rot and the crack runs along the rot. Years of sitting out. Not hail.",
+      "provisionId": "AGE",
+      "provisionQuote": "wear and tear, aging, dry rot or sun damage",
+      "application": "We cannot pay for the crack in your boat hull. The policy leaves out loss caused by dry rot, and the hull has dry rot with the crack running along the rot after years of sitting out, so the crack was not caused by hail. The boat hull will not be paid."
+    },
+    {
+      "name": "Trim paint",
+      "entryIds": [
+        "E90",
+        "E218",
+        "E349",
+        "E840"
+      ],
+      "quote": "Trim paint: denied after all.",
+      "quoteEntryId": "E840",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Patio table top",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E38",
+            "date": "2026-05-22",
+            "quote": "the glass top on the patio table shattered. $280 for a new top.",
+            "item": "patio table top",
+            "reason": null,
+            "sent": {
+              "item": "patio table top",
+              "quote": "the glass top on the patio table shattered. $280 for a new top."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E49",
+            "date": "2026-05-23",
+            "quote": "Pmt: patio table glass top, $280.",
+            "item": "patio table top",
+            "reason": null,
+            "sent": {
+              "item": "patio table top",
+              "quote": "Pmt: patio table glass top, $280."
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L2",
+            "entryId": "E300",
+            "quote": "Patio table top: paid 5/23.",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Downspout elbows",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E68",
+            "date": "2026-05-25",
+            "quote": "Not paying them.",
+            "item": "downspout elbows",
+            "reason": "just crushed a bit, they drain.",
+            "sent": {
+              "item": "downspout elbows",
+              "quote": "Not paying them."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E525",
+            "date": "2026-07-14",
+            "quote": "6 downspout elbows crushed, water backs up at 2 of them. Replace, $210.",
+            "item": "downspout elbows",
+            "reason": null,
+            "sent": {
+              "item": "downspout elbows",
+              "quote": "6 downspout elbows crushed, water backs up at 2 of them. Replace, $210."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E540",
+            "date": "2026-07-15",
+            "quote": "Paying.",
+            "item": "elbows",
+            "reason": null,
+            "sent": {
+              "item": "elbows",
+              "quote": "Paying."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E540",
+            "date": "2026-07-15",
+            "quote": "Elbows do back up per Clearwater.",
+            "item": "elbows",
+            "reason": null,
+            "sent": {
+              "item": "elbows",
+              "quote": "Elbows do back up per Clearwater."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E563",
+            "date": "2026-07-16",
+            "quote": "Pmt: downspout elbows, $210.",
+            "item": "downspout elbows",
+            "reason": null,
+            "sent": {
+              "item": "downspout elbows",
+              "quote": "Pmt: downspout elbows, $210."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Car sunroof glass",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the sunroof glass on my car cracked, $1,350",
+            "item": "car sunroof glass",
+            "reason": null,
+            "sent": {
+              "item": "car sunroof glass",
+              "quote": "the sunroof glass on my car cracked, $1,350"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Car sunroof glass",
+            "item": "car sunroof glass",
+            "reason": null,
+            "sent": {
+              "item": "car sunroof glass",
+              "quote": "Car sunroof glass"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Declined. 2) Hostas",
+            "item": "car sunroof glass",
+            "reason": "the policy reads 'We do not cover motor vehicles or their parts, including glass.'",
+            "sent": {
+              "item": "car sunroof glass",
+              "quote": "Declined. 2) Hostas"
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E274",
+            "quote": "Car sunroof glass: the policy reads 'We do not cover motor vehicles or their parts, including glass.' Declined.",
+            "reason": "the policy reads 'We do not cover motor vehicles or their parts, including glass.'"
+          }
+        ]
+      },
+      {
+        "name": "Hostas and beds",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the hostas and perennial beds are shredded, $900",
+            "item": "hostas and beds",
+            "reason": null,
+            "sent": {
+              "item": "hostas and beds",
+              "quote": "the hostas and perennial beds are shredded, $900"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the hostas and perennial beds are shredded, $900",
+            "item": "plants",
+            "reason": null,
+            "sent": {
+              "item": "plants",
+              "quote": "the hostas and perennial beds are shredded, $900"
+            },
+            "route": "reader"
+          },
+          {
+            "kind": "request",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Hostas and perennial beds",
+            "item": "hostas and perennial beds",
+            "reason": null,
+            "sent": {
+              "item": "hostas and perennial beds",
+              "quote": "Hostas and perennial beds"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Declined. 3) Aluminum",
+            "item": "hostas and perennial beds",
+            "reason": "the policy reads 'We do not cover lawns, trees, shrubs or plants for loss caused by hail or wind.'",
+            "sent": {
+              "item": "hostas and perennial beds",
+              "quote": "Declined. 3) Aluminum"
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E274",
+            "quote": "Hostas and perennial beds: the policy reads 'We do not cover lawns, trees, shrubs or plants for loss caused by hail or wind.' Declined.",
+            "reason": "the policy reads 'We do not cover lawns, trees, shrubs or plants for loss caused by hail or wind.'"
+          }
+        ]
+      },
+      {
+        "name": "Window aluminum wraps",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the aluminum wraps around the windows are dented all over, $2,100",
+            "item": "window aluminum wraps",
+            "reason": null,
+            "sent": {
+              "item": "window aluminum wraps",
+              "quote": "the aluminum wraps around the windows are dented all over, $2,100"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Aluminum window wraps",
+            "item": "aluminum window wraps",
+            "reason": null,
+            "sent": {
+              "item": "aluminum window wraps",
+              "quote": "Aluminum window wraps"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Declined.",
+            "item": "aluminum window wraps",
+            "reason": "the dents do not let water in. The policy reads 'We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.'",
+            "sent": {
+              "item": "aluminum window wraps",
+              "quote": "Declined."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E274",
+            "quote": "Aluminum window wraps: the dents do not let water in. The policy reads 'We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.' Declined.",
+            "reason": "the dents do not let water in. The policy reads 'We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.'"
+          }
+        ]
+      },
+      {
+        "name": "Gazebo roof",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the wood shake roof on the gazebo, lots of splits, $3,300",
+            "item": "gazebo roof",
+            "reason": null,
+            "sent": {
+              "item": "gazebo roof",
+              "quote": "the wood shake roof on the gazebo, lots of splits, $3,300"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E240",
+            "date": "2026-06-10",
+            "quote": "Told insd the gazebo shakes aren't covered.",
+            "item": "gazebo shakes",
+            "reason": "Policy start inspection from 3/2025 already notes the split shakes, that's the 2024 storm.",
+            "sent": {
+              "item": "gazebo shakes",
+              "quote": "Told insd the gazebo shakes aren't covered."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Playset canopy",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the kids' playset canopy is torn, $240",
+            "item": "playset canopy",
+            "reason": null,
+            "sent": {
+              "item": "playset canopy",
+              "quote": "the kids' playset canopy is torn, $240"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E263",
+            "date": "2026-06-11",
+            "quote": "Not paying.",
+            "item": "swing set sunshade",
+            "reason": "it was sun rotted and split at the seams, it was going anyway.",
+            "sent": {
+              "item": "swing set sunshade",
+              "quote": "Not paying."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E263",
+            "date": "2026-06-11",
+            "quote": "Not paying.",
+            "item": "playset canopy",
+            "reason": "it was sun rotted and split at the seams, it was going anyway.",
+            "sent": {
+              "item": "playset canopy",
+              "quote": "Not paying."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Trim paint",
+        "events": [
+          {
+            "kind": "approval",
+            "entryId": "E90",
+            "date": "2026-05-27",
+            "quote": "Fiber cement trim paint, front and east: approved, chips through the paint to the board. $1,950.",
+            "item": "trim paint",
+            "reason": null,
+            "sent": {
+              "item": "trim paint",
+              "quote": "Fiber cement trim paint, front and east: approved, chips through the paint to the board. $1,950."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E218",
+            "date": "2026-06-08",
+            "quote": "Trim paint: hold.",
+            "item": "trim paint",
+            "reason": null,
+            "sent": {
+              "item": "trim paint",
+              "quote": "Trim paint: hold."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E349",
+            "date": "2026-06-22",
+            "quote": "Approved again.",
+            "item": "trim chips",
+            "reason": null,
+            "sent": {
+              "item": "trim chips",
+              "quote": "Approved again."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E840",
+            "date": "2026-09-16",
+            "quote": "Trim paint: denied after all.",
+            "item": "trim paint",
+            "reason": null,
+            "sent": {
+              "item": "trim paint",
+              "quote": "Trim paint: denied after all."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Deck restain",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E113",
+            "date": "2026-05-28",
+            "quote": "the deck guy wants to strip and restain, $1,100",
+            "item": "deck restain",
+            "reason": null,
+            "sent": {
+              "item": "deck restain",
+              "quote": "the deck guy wants to strip and restain, $1,100"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E124",
+            "date": "2026-05-29",
+            "quote": "Deck restain: approved, $1,100.",
+            "item": "deck restain",
+            "reason": null,
+            "sent": {
+              "item": "deck restain",
+              "quote": "Deck restain: approved, $1,100."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E668",
+            "date": "2026-07-30",
+            "quote": "Deck restain: approval from 5/29 is off.",
+            "item": "deck restain",
+            "reason": "Deck guy's photos show the stain peeling bare in big patches, that is age, not hail.",
+            "sent": {
+              "item": "deck restain",
+              "quote": "Deck restain: approval from 5/29 is off."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "North wall siding",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E143",
+            "date": "2026-06-01",
+            "quote": "north wall vinyl siding, cracked and holed panels, replace the wall, $5,600.",
+            "item": "north wall siding",
+            "reason": null,
+            "sent": {
+              "item": "north wall siding",
+              "quote": "north wall vinyl siding, cracked and holed panels, replace the wall, $5,600."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E649",
+            "date": "2026-07-28",
+            "quote": "Pmt: north wall vinyl siding, $4,300.",
+            "item": "north wall siding",
+            "reason": null,
+            "sent": {
+              "item": "north wall siding",
+              "quote": "Pmt: north wall vinyl siding, $4,300."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E649",
+            "date": "2026-07-28",
+            "quote": "Pmt: north wall vinyl siding, $4,300.",
+            "item": "north wall siding",
+            "reason": null,
+            "sent": {
+              "item": "north wall siding",
+              "quote": "Pmt: north wall vinyl siding, $4,300."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Porch railing recoat",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-06-02",
+            "quote": "The front porch railing has dings everywhere in the powder coat. Recoat is $1,480.",
+            "item": "porch railing recoat",
+            "reason": null,
+            "sent": {
+              "item": "porch railing recoat",
+              "quote": "The front porch railing has dings everywhere in the powder coat. Recoat is $1,480."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E165",
+            "date": "2026-06-03",
+            "quote": "Porch railing: dings are from the 2024 storm, before the policy. Not covered.",
+            "item": "porch railing",
+            "reason": "dings are from the 2024 storm, before the policy",
+            "sent": {
+              "item": "porch railing",
+              "quote": "Porch railing: dings are from the 2024 storm, before the policy. Not covered."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E724",
+            "date": "2026-08-10",
+            "quote": "Still not owed.",
+            "item": "porch railing",
+            "reason": "the dings are only marks in the metal coating, the railing is sound and nothing leaks.",
+            "takesBackReason": true,
+            "sent": {
+              "item": "porch railing",
+              "quote": "Still not owed."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Second slope",
+        "events": [
+          {
+            "kind": "approval",
+            "entryId": "E153",
+            "date": "2026-06-02",
+            "quote": "Told them to go ahead.",
+            "item": "second slope work",
+            "reason": null,
+            "sent": {
+              "item": "second slope work",
+              "quote": "Told them to go ahead."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E329",
+            "date": "2026-06-18",
+            "quote": "wants next week for the second slope",
+            "item": "second slope",
+            "reason": null,
+            "sent": {
+              "item": "second slope",
+              "quote": "wants next week for the second slope"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E329",
+            "date": "2026-06-18",
+            "quote": "Told them to go ahead.",
+            "item": "second slope",
+            "reason": null,
+            "sent": {
+              "item": "second slope",
+              "quote": "Told them to go ahead."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E367",
+            "date": "2026-06-23",
+            "quote": "Prairie Roof Inspection wants in about 10 days for the second slope.",
+            "item": "second slope visit",
+            "reason": null,
+            "sent": {
+              "item": "second slope visit",
+              "quote": "Prairie [NAME_3] wants in about 10 days for the second slope."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E367",
+            "date": "2026-06-23",
+            "quote": "Told them to go ahead.",
+            "item": "second slope visit",
+            "reason": null,
+            "sent": {
+              "item": "second slope visit",
+              "quote": "Told them to go ahead."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E379",
+            "date": "2026-06-24",
+            "quote": "Clearwater Gutters wants next week for the second slope.",
+            "item": "second slope visit",
+            "reason": null,
+            "sent": {
+              "item": "second slope visit",
+              "quote": "[NAME_2] wants next week for the second slope."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E379",
+            "date": "2026-06-24",
+            "quote": "Told them to go ahead.",
+            "item": "second slope visit",
+            "reason": null,
+            "sent": {
+              "item": "second slope visit",
+              "quote": "Told them to go ahead."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E380",
+            "date": "2026-06-24",
+            "quote": "Stonebridge Exteriors wants in 3 days for the second slope.",
+            "item": "second slope visit",
+            "reason": null,
+            "sent": {
+              "item": "second slope visit",
+              "quote": "[NAME_1] wants in 3 days for the second slope."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E380",
+            "date": "2026-06-24",
+            "quote": "Told them to go ahead.",
+            "item": "second slope visit",
+            "reason": null,
+            "sent": {
+              "item": "second slope visit",
+              "quote": "Told them to go ahead."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "AC condenser",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E188",
+            "date": "2026-06-04",
+            "quote": "HVAC company says swap the condenser, $4,200.",
+            "item": "AC condenser",
+            "reason": null,
+            "sent": {
+              "item": "AC condenser",
+              "quote": "HVAC company says swap the condenser, $4,200."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E690",
+            "date": "2026-08-05",
+            "quote": "The swap insd wants rides on insd's own budget.",
+            "item": "condenser replacement",
+            "reason": "Fins pressed flat but the unit cools to spec. That keeps it in the dent only lane of the form.",
+            "sent": {
+              "item": "condenser replacement",
+              "quote": "The swap insd wants rides on insd's own budget."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Canoe",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E199",
+            "date": "2026-06-05",
+            "quote": "Replacement is $1,600.",
+            "item": "canoe",
+            "reason": null,
+            "sent": {
+              "item": "canoe",
+              "quote": "Replacement is $1,600."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E818",
+            "date": "2026-09-02",
+            "quote": "Not hail.",
+            "item": "canoe",
+            "reason": "Cedar Creek says the hull has dry rot and the crack runs along the rot. Years of sitting out.",
+            "sent": {
+              "item": "canoe",
+              "quote": "Not hail."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Gate code",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E256",
+            "date": "2026-06-10",
+            "quote": "we need the gate code for next week",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for next week"
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "House roof",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-06-15",
+            "quote": "House roof tear off and reshingle $11,400",
+            "item": "house roof",
+            "reason": null,
+            "sent": {
+              "item": "house roof",
+              "quote": "House roof tear off and reshingle $11,400"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E368",
+            "date": "2026-06-24",
+            "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200.",
+            "item": "Cornbelt roofing invoice",
+            "reason": null,
+            "sent": {
+              "item": "Cornbelt roofing invoice",
+              "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E368",
+            "date": "2026-06-24",
+            "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200.",
+            "item": "house roof",
+            "reason": null,
+            "sent": {
+              "item": "house roof",
+              "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Garage roof shingles",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-06-15",
+            "quote": "Detached garage roof shingles $3,900",
+            "item": "garage roof shingles",
+            "reason": null,
+            "sent": {
+              "item": "garage roof shingles",
+              "quote": "Detached garage roof shingles $3,900"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E375",
+            "date": "2026-06-24",
+            "quote": "Inv 2290: garage roof line not paid.",
+            "item": "garage roof line",
+            "reason": "The 3/2025 policy start inspection notes hail hits on the garage roof already, from the 2024 storm.",
+            "sent": {
+              "item": "garage roof line",
+              "quote": "Inv 2290: garage roof line not paid."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Ridge vent",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-06-15",
+            "quote": "Ridge vent $420",
+            "item": "ridge vent",
+            "reason": null,
+            "sent": {
+              "item": "ridge vent",
+              "quote": "Ridge vent $420"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E368",
+            "date": "2026-06-24",
+            "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200.",
+            "item": "ridge vent",
+            "reason": null,
+            "sent": {
+              "item": "ridge vent",
+              "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Dumpster",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-06-15",
+            "quote": "Dumpster $380",
+            "item": "dumpster",
+            "reason": null,
+            "sent": {
+              "item": "dumpster",
+              "quote": "Dumpster $380"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E368",
+            "date": "2026-06-24",
+            "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200.",
+            "item": "dumpster",
+            "reason": null,
+            "sent": {
+              "item": "dumpster",
+              "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Copper bay roof",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E315",
+            "date": "2026-06-18",
+            "quote": "The copper roof over the bay window is $2,700 to redo, quote attached.",
+            "item": "copper bay roof",
+            "reason": null,
+            "sent": {
+              "item": "copper bay roof",
+              "quote": "The copper roof over the bay window is $2,700 to redo, quote attached."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E825",
+            "date": "2026-09-09",
+            "quote": "Bay window copper roof: denied.",
+            "item": "bay window roof",
+            "reason": null,
+            "sent": {
+              "item": "bay window roof",
+              "quote": "Bay window copper roof: denied."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Attic fan cover",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E390",
+            "date": "2026-06-26",
+            "quote": "The attic fan cover on the roof has a hole in it, $340.",
+            "item": "attic fan cover",
+            "reason": null,
+            "sent": {
+              "item": "attic fan cover",
+              "quote": "The attic fan cover on the roof has a hole in it, $340."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E450",
+            "date": "2026-07-06",
+            "quote": "Paying the fan cover.",
+            "item": "fan cover",
+            "reason": "Attic side pic shows a hole and a stain.",
+            "takesBackReason": true,
+            "sent": {
+              "item": "fan cover",
+              "quote": "Paying the fan cover."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E450",
+            "date": "2026-07-06",
+            "quote": "Paying the fan cover.",
+            "item": "attic fan cover",
+            "reason": null,
+            "takesBackReason": true,
+            "sent": {
+              "item": "attic fan cover",
+              "quote": "Paying the fan cover."
+            },
+            "route": "reader"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E465",
+            "date": "2026-07-07",
+            "quote": "Pmt: attic fan cover, $340.",
+            "item": "attic fan cover",
+            "reason": null,
+            "sent": {
+              "item": "attic fan cover",
+              "quote": "Pmt: attic fan cover, $340."
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E413",
+            "quote": "We decline the $340.",
+            "reason": "the marks are dents with no hole, and no water came in. The policy reads 'We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.'"
+          }
+        ]
+      },
+      {
+        "name": "Pickup bed cover",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E424",
+            "date": "2026-07-01",
+            "quote": "The cover on my pickup bed is cracked in 3 spots, $1,050.",
+            "item": "pickup bed cover",
+            "reason": null,
+            "sent": {
+              "item": "pickup bed cover",
+              "quote": "The cover on my pickup bed is cracked in 3 spots, $1,050."
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L4",
+            "entryId": "E488",
+            "quote": "We decline the $1,050.",
+            "reason": "the policy reads 'We do not cover motor vehicles or their parts, including glass.'"
+          }
+        ]
+      },
+      {
+        "name": "Hammock fabric",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E499",
+            "date": "2026-07-10",
+            "quote": "Hammock fabric got holes, $150.",
+            "item": "hammock fabric",
+            "reason": null,
+            "sent": {
+              "item": "hammock fabric",
+              "quote": "Hammock fabric got holes, $150."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E518",
+            "date": "2026-07-13",
+            "quote": "Pmt: hammock, $150.",
+            "item": "hammock",
+            "reason": null,
+            "sent": {
+              "item": "hammock",
+              "quote": "Pmt: hammock, $150."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Lawn ornaments",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E574",
+            "date": "2026-07-17",
+            "quote": "Add the lawn ornaments, 3 broken, $75.",
+            "item": "lawn ornaments",
+            "reason": null,
+            "sent": {
+              "item": "lawn ornaments",
+              "quote": "Add the lawn ornaments, 3 broken, $75."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E615",
+            "date": "2026-07-22",
+            "quote": "Never mind the ornaments, not worth it.",
+            "item": "ornaments",
+            "reason": "not worth it",
+            "sent": {
+              "item": "ornaments",
+              "quote": "Never mind the ornaments, not worth it."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Doghouse roof",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E593",
+            "date": "2026-07-20",
+            "quote": "The doghouse roof has holes. $190 to fix?",
+            "item": "doghouse roof",
+            "reason": null,
+            "sent": {
+              "item": "doghouse roof",
+              "quote": "The doghouse roof has holes. $190 to fix?"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E600",
+            "date": "2026-07-21",
+            "quote": "Doghouse: asked insd how it's built and what it's made of.",
+            "item": "doghouse roof",
+            "reason": null,
+            "sent": {
+              "item": "doghouse roof",
+              "quote": "Doghouse: asked insd how it's built and what it's made of."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Metal roof",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E638",
+            "date": "2026-07-24",
+            "quote": "Insd asked if the roof money can go to a metal roof instead.",
+            "item": "metal roof",
+            "reason": null,
+            "sent": {
+              "item": "metal roof",
+              "quote": "Insd asked if the roof money can go to a metal roof instead."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E638",
+            "date": "2026-07-24",
+            "quote": "Told insd they can pay the difference themselves.",
+            "item": "metal roof",
+            "reason": null,
+            "sent": {
+              "item": "metal roof",
+              "quote": "Told insd they can pay the difference themselves."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Window well covers",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E675",
+            "date": "2026-08-03",
+            "quote": "2 basement window well covers cracked, $360.",
+            "item": "window well covers",
+            "reason": null,
+            "sent": {
+              "item": "window well covers",
+              "quote": "2 basement window well covers cracked, $360."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E743",
+            "date": "2026-08-12",
+            "quote": "covers in that size are discontinued, the next size up with brackets is $520.",
+            "item": "window well covers",
+            "reason": null,
+            "sent": {
+              "item": "window well covers",
+              "quote": "covers in that size are discontinued, the next size up with brackets is $520."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E750",
+            "date": "2026-08-17",
+            "quote": "Not hail. No.",
+            "item": "window well covers",
+            "reason": "the plastic is brittle and yellow, cracked from age. Not hail.",
+            "sent": {
+              "item": "window well covers",
+              "quote": "Not hail. No."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Deck speakers",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E765",
+            "date": "2026-08-21",
+            "quote": "the deck speakers are a no",
+            "item": "deck speakers",
+            "reason": "They play fine, the hail only pitted the metal grilles.",
+            "sent": {
+              "item": "deck speakers",
+              "quote": "the deck speakers are a no"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E788",
+            "date": "2026-08-24",
+            "quote": "The deck speakers should be covered, $640 for the pair.",
+            "item": "deck speakers",
+            "reason": null,
+            "sent": {
+              "item": "deck speakers",
+              "quote": "The deck speakers should be covered, $640 for the pair."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Boat hull",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E818",
+            "date": "2026-09-02",
+            "quote": "Not hail.",
+            "item": "boat hull",
+            "reason": "the hull has dry rot and the crack runs along the rot. Years of sitting out.",
+            "sent": {
+              "item": "boat hull",
+              "quote": "Not hail."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      }
+    ],
+    "items": [
+      {
+        "id": "gazebo-roof",
+        "name": "Gazebo roof",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 10 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the wood shake roof on the gazebo, lots of splits, $3,300"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E240",
+            "date": "2026-06-10",
+            "quote": "Told insd the gazebo shakes aren't covered."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3300,
+        "amountPaid": null,
+        "amountOpen": 3300,
+        "days": 203,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Policy start inspection from 3/2025 already notes the split shakes, that's the 2024 storm.",
+          "entryId": "E240"
+        }
+      },
+      {
+        "id": "playset-canopy",
+        "name": "Playset canopy",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 11 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the kids' playset canopy is torn, $240"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E263",
+            "date": "2026-06-11",
+            "quote": "Not paying."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E263",
+            "date": "2026-06-11",
+            "quote": "Not paying."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 240,
+        "amountPaid": null,
+        "amountOpen": 240,
+        "days": 203,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "it was sun rotted and split at the seams, it was going anyway.",
+          "entryId": "E263"
+        }
+      },
+      {
+        "id": "north-wall-siding",
+        "name": "North wall siding",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $4,300 of $5,600",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E143",
+            "date": "2026-06-01",
+            "quote": "north wall vinyl siding, cracked and holed panels, replace the wall, $5,600."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E649",
+            "date": "2026-07-28",
+            "quote": "Pmt: north wall vinyl siding, $4,300."
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E649",
+            "date": "2026-07-28",
+            "quote": "Pmt: north wall vinyl siding, $4,300."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 5600,
+        "amountPaid": 4300,
+        "amountOpen": 1300,
+        "days": 197,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "porch-railing-recoat",
+        "name": "Porch railing recoat",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 3 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-06-02",
+            "quote": "The front porch railing has dings everywhere in the powder coat. Recoat is $1,480."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E165",
+            "date": "2026-06-03",
+            "quote": "Porch railing: dings are from the 2024 storm, before the policy. Not covered."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E724",
+            "date": "2026-08-10",
+            "quote": "Still not owed.",
+            "takesBackReason": true
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1480,
+        "amountPaid": null,
+        "amountOpen": 1480,
+        "days": 196,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the dings are only marks in the metal coating, the railing is sound and nothing leaks.",
+          "entryId": "E724"
+        }
+      },
+      {
+        "id": "ac-condenser",
+        "name": "AC condenser",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 5 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E188",
+            "date": "2026-06-04",
+            "quote": "HVAC company says swap the condenser, $4,200."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E690",
+            "date": "2026-08-05",
+            "quote": "The swap insd wants rides on insd's own budget."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4200,
+        "amountPaid": null,
+        "amountOpen": 4200,
+        "days": 194,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Fins pressed flat but the unit cools to spec. That keeps it in the dent only lane of the form.",
+          "entryId": "E690"
+        }
+      },
+      {
+        "id": "canoe",
+        "name": "Canoe",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 2 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E199",
+            "date": "2026-06-05",
+            "quote": "Replacement is $1,600."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E818",
+            "date": "2026-09-02",
+            "quote": "Not hail."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1600,
+        "amountPaid": null,
+        "amountOpen": 1600,
+        "days": 193,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Cedar Creek says the hull has dry rot and the crack runs along the rot. Years of sitting out.",
+          "entryId": "E818"
+        }
+      },
+      {
+        "id": "house-roof",
+        "name": "House roof",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $12,200 of $16,100",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-06-15",
+            "quote": "House roof tear off and reshingle $11,400"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E368",
+            "date": "2026-06-24",
+            "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E368",
+            "date": "2026-06-24",
+            "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 16100,
+        "amountPaid": 12200,
+        "amountOpen": 3900,
+        "days": 183,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "garage-roof-shingles",
+        "name": "Garage roof shingles",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 24 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-06-15",
+            "quote": "Detached garage roof shingles $3,900"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E375",
+            "date": "2026-06-24",
+            "quote": "Inv 2290: garage roof line not paid."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 16100,
+        "amountPaid": null,
+        "amountOpen": 16100,
+        "days": 183,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "The 3/2025 policy start inspection notes hail hits on the garage roof already, from the 2024 storm.",
+          "entryId": "E375"
+        }
+      },
+      {
+        "id": "ridge-vent",
+        "name": "Ridge vent",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $12,200 of $16,100",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-06-15",
+            "quote": "Ridge vent $420"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E368",
+            "date": "2026-06-24",
+            "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 16100,
+        "amountPaid": 12200,
+        "amountOpen": 3900,
+        "days": 183,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "dumpster",
+        "name": "Dumpster",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $12,200 of $16,100",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-06-15",
+            "quote": "Dumpster $380"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E368",
+            "date": "2026-06-24",
+            "quote": "Pmt: Cornbelt Roofing inv 2290, $12,200."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 16100,
+        "amountPaid": 12200,
+        "amountOpen": 3900,
+        "days": 183,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "copper-bay-roof",
+        "name": "Copper bay roof",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 9 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E315",
+            "date": "2026-06-18",
+            "quote": "The copper roof over the bay window is $2,700 to redo, quote attached."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E825",
+            "date": "2026-09-09",
+            "quote": "Bay window copper roof: denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2700,
+        "amountPaid": null,
+        "amountOpen": 2700,
+        "days": 180,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "metal-roof",
+        "name": "Metal roof",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 24 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E638",
+            "date": "2026-07-24",
+            "quote": "Insd asked if the roof money can go to a metal roof instead."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E638",
+            "date": "2026-07-24",
+            "quote": "Told insd they can pay the difference themselves."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 144,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "deck-restain",
+        "name": "Deck restain",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 30 Jul, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E113",
+            "date": "2026-05-28",
+            "quote": "the deck guy wants to strip and restain, $1,100"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E124",
+            "date": "2026-05-29",
+            "quote": "Deck restain: approved, $1,100."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E668",
+            "date": "2026-07-30",
+            "quote": "Deck restain: approval from 5/29 is off."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1100,
+        "amountPaid": null,
+        "amountOpen": 1100,
+        "days": 138,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Deck guy's photos show the stain peeling bare in big patches, that is age, not hail.",
+          "entryId": "E668"
+        }
+      },
+      {
+        "id": "window-well-covers",
+        "name": "Window well covers",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 17 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E675",
+            "date": "2026-08-03",
+            "quote": "2 basement window well covers cracked, $360."
+          },
+          {
+            "kind": "request",
+            "entryId": "E743",
+            "date": "2026-08-12",
+            "quote": "covers in that size are discontinued, the next size up with brackets is $520."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E750",
+            "date": "2026-08-17",
+            "quote": "Not hail. No."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 360,
+        "amountPaid": null,
+        "amountOpen": 360,
+        "days": 134,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the plastic is brittle and yellow, cracked from age. Not hail.",
+          "entryId": "E750"
+        }
+      },
+      {
+        "id": "deck-speakers",
+        "name": "Deck speakers",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 21 Aug",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E765",
+            "date": "2026-08-21",
+            "quote": "the deck speakers are a no"
+          },
+          {
+            "kind": "request",
+            "entryId": "E788",
+            "date": "2026-08-24",
+            "quote": "The deck speakers should be covered, $640 for the pair."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 640,
+        "amountPaid": null,
+        "amountOpen": 640,
+        "days": 113,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "They play fine, the hail only pitted the metal grilles.",
+          "entryId": "E765"
+        }
+      },
+      {
+        "id": "boat-hull",
+        "name": "Boat hull",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 2 Sept",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E818",
+            "date": "2026-09-02",
+            "quote": "Not hail."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 104,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the hull has dry rot and the crack runs along the rot. Years of sitting out.",
+          "entryId": "E818"
+        }
+      },
+      {
+        "id": "trim-paint",
+        "name": "Trim paint",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 16 Sept, after it was approved",
+        "events": [
+          {
+            "kind": "approval",
+            "entryId": "E90",
+            "date": "2026-05-27",
+            "quote": "Fiber cement trim paint, front and east: approved, chips through the paint to the board. $1,950."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E218",
+            "date": "2026-06-08",
+            "quote": "Trim paint: hold."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E349",
+            "date": "2026-06-22",
+            "quote": "Approved again."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E840",
+            "date": "2026-09-16",
+            "quote": "Trim paint: denied after all."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 90,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "gate-code",
+        "name": "Gate code",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 10 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E256",
+            "date": "2026-06-10",
+            "quote": "we need the gate code for next week"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 188,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "doghouse-roof",
+        "name": "Doghouse roof",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 21 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E593",
+            "date": "2026-07-20",
+            "quote": "The doghouse roof has holes. $190 to fix?"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E600",
+            "date": "2026-07-21",
+            "quote": "Doghouse: asked insd how it's built and what it's made of."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 190,
+        "amountPaid": null,
+        "amountOpen": 190,
+        "days": 148,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "car-sunroof-glass",
+        "name": "Car sunroof glass",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 12 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the sunroof glass on my car cracked, $1,350"
+          },
+          {
+            "kind": "request",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Car sunroof glass"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Declined. 2) Hostas"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E274",
+            "quote": "Car sunroof glass: the policy reads 'We do not cover motor vehicles or their parts, including glass.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1350,
+        "amountPaid": null,
+        "amountOpen": 1350,
+        "days": 203,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the policy reads 'We do not cover motor vehicles or their parts, including glass.'",
+          "entryId": "E274"
+        }
+      },
+      {
+        "id": "hostas-and-beds",
+        "name": "Hostas and beds",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 12 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the hostas and perennial beds are shredded, $900"
+          },
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the hostas and perennial beds are shredded, $900"
+          },
+          {
+            "kind": "request",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Hostas and perennial beds"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Declined. 3) Aluminum"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E274",
+            "quote": "Hostas and perennial beds: the policy reads 'We do not cover lawns, trees, shrubs or plants for loss caused by hail or wind.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 900,
+        "amountPaid": null,
+        "amountOpen": 900,
+        "days": 203,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the policy reads 'We do not cover lawns, trees, shrubs or plants for loss caused by hail or wind.'",
+          "entryId": "E274"
+        }
+      },
+      {
+        "id": "window-aluminum-wraps",
+        "name": "Window aluminum wraps",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 12 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-05-26",
+            "quote": "the aluminum wraps around the windows are dented all over, $2,100"
+          },
+          {
+            "kind": "request",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Aluminum window wraps"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E274",
+            "date": "2026-06-12",
+            "quote": "Declined."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E274",
+            "quote": "Aluminum window wraps: the dents do not let water in. The policy reads 'We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 2100,
+        "amountPaid": null,
+        "amountOpen": 2100,
+        "days": 203,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the dents do not let water in. The policy reads 'We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.'",
+          "entryId": "E274"
+        }
+      },
+      {
+        "id": "pickup-bed-cover",
+        "name": "Pickup bed cover",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L4, 9 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E424",
+            "date": "2026-07-01",
+            "quote": "The cover on my pickup bed is cracked in 3 spots, $1,050."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L4",
+            "entryId": "E488",
+            "quote": "We decline the $1,050.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1050,
+        "amountPaid": null,
+        "amountOpen": 1050,
+        "days": 167,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the policy reads 'We do not cover motor vehicles or their parts, including glass.'",
+          "entryId": "E488"
+        }
+      },
+      {
+        "id": "patio-table-top",
+        "name": "Patio table top",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 23 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E38",
+            "date": "2026-05-22",
+            "quote": "the glass top on the patio table shattered. $280 for a new top."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E49",
+            "date": "2026-05-23",
+            "quote": "Pmt: patio table glass top, $280."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L2",
+            "entryId": "E300",
+            "quote": "Patio table top: paid 5/23.",
+            "namesReason": false
+          }
+        ],
+        "amountAsked": 280,
+        "amountPaid": 280,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "downspout-elbows",
+        "name": "Downspout elbows",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 16 Jul",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E68",
+            "date": "2026-05-25",
+            "quote": "Not paying them."
+          },
+          {
+            "kind": "request",
+            "entryId": "E525",
+            "date": "2026-07-14",
+            "quote": "6 downspout elbows crushed, water backs up at 2 of them. Replace, $210."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E540",
+            "date": "2026-07-15",
+            "quote": "Paying."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E540",
+            "date": "2026-07-15",
+            "quote": "Elbows do back up per Clearwater."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E563",
+            "date": "2026-07-16",
+            "quote": "Pmt: downspout elbows, $210."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 210,
+        "amountPaid": 210,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "second-slope",
+        "name": "Second slope",
+        "tray": "closed",
+        "whatHappened": "Approved, 24 Jun",
+        "events": [
+          {
+            "kind": "approval",
+            "entryId": "E153",
+            "date": "2026-06-02",
+            "quote": "Told them to go ahead."
+          },
+          {
+            "kind": "request",
+            "entryId": "E329",
+            "date": "2026-06-18",
+            "quote": "wants next week for the second slope"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E329",
+            "date": "2026-06-18",
+            "quote": "Told them to go ahead."
+          },
+          {
+            "kind": "request",
+            "entryId": "E367",
+            "date": "2026-06-23",
+            "quote": "Prairie Roof Inspection wants in about 10 days for the second slope."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E367",
+            "date": "2026-06-23",
+            "quote": "Told them to go ahead."
+          },
+          {
+            "kind": "request",
+            "entryId": "E379",
+            "date": "2026-06-24",
+            "quote": "Clearwater Gutters wants next week for the second slope."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E379",
+            "date": "2026-06-24",
+            "quote": "Told them to go ahead."
+          },
+          {
+            "kind": "request",
+            "entryId": "E380",
+            "date": "2026-06-24",
+            "quote": "Stonebridge Exteriors wants in 3 days for the second slope."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E380",
+            "date": "2026-06-24",
+            "quote": "Told them to go ahead."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": null,
+        "flags": [],
+        "repeatCount": 4,
+        "reason": null
+      },
+      {
+        "id": "attic-fan-cover",
+        "name": "Attic fan cover",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 7 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E390",
+            "date": "2026-06-26",
+            "quote": "The attic fan cover on the roof has a hole in it, $340."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E450",
+            "date": "2026-07-06",
+            "quote": "Paying the fan cover.",
+            "takesBackReason": true
+          },
+          {
+            "kind": "approval",
+            "entryId": "E450",
+            "date": "2026-07-06",
+            "quote": "Paying the fan cover.",
+            "takesBackReason": true
+          },
+          {
+            "kind": "payment",
+            "entryId": "E465",
+            "date": "2026-07-07",
+            "quote": "Pmt: attic fan cover, $340."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E413",
+            "quote": "We decline the $340.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 340,
+        "amountPaid": 340,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the marks are dents with no hole, and no water came in. The policy reads 'We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.'",
+          "entryId": "E413"
+        }
+      },
+      {
+        "id": "hammock-fabric",
+        "name": "Hammock fabric",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 13 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E499",
+            "date": "2026-07-10",
+            "quote": "Hammock fabric got holes, $150."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E518",
+            "date": "2026-07-13",
+            "quote": "Pmt: hammock, $150."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 150,
+        "amountPaid": 150,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "lawn-ornaments",
+        "name": "Lawn ornaments",
+        "tray": "closed",
+        "whatHappened": "Withdrawn, 22 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E574",
+            "date": "2026-07-17",
+            "quote": "Add the lawn ornaments, 3 broken, $75."
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E615",
+            "date": "2026-07-22",
+            "quote": "Never mind the ornaments, not worth it."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 75,
+        "amountPaid": null,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 288373,
+  "outputTokens": 22330,
+  "durationMs": 115367
+}

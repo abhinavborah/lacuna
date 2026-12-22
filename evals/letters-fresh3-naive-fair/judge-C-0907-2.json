@@ -1,0 +1,166 @@
+{
+  "reason": {
+    "lacuna:ga-cabinets": {
+      "why": "The key fact is that the garden apartment was vacant with the heat off and the water not drained when its pipe froze. The letter's reason states vacancy, heat off, and water not drained, and adds that freeze isn't covered, which is the refusal basis and not a new fact. No later entry took it back and nothing is added.",
+      "pass": true
+    },
+    "lacuna:parquet": {
+      "why": "The key facts are that the dining room parquet is dry and sound, that water reached only the parlor, and that the dining room boards would be replaced only to match. The reason states the dry and sound condition and that the water went to the parlor, with the scope stopping at the parlor threshold. It adds no new facts. It leaves out the matching purpose (that the dining room replacement is only to match), but the explanation and provision supply it. The reason alone is slightly incomplete on that point, though the essential facts (dry/sound, water only in parlor) are present and nothing is added or retracted.",
+      "pass": true
+    },
+    "lacuna:ga-floor": {
+      "why": "The reason states both key facts: the water came from the GA kitchen line that froze, and the unit was vacant with heat off and lines not drained. It drops the earlier drain-backup reason (E199) that E743 and E750 took back, and adds no new fact.",
+      "pass": true
+    },
+    "lacuna:cupboard": {
+      "why": "The reason restates the key fact: the black spotting is surface mold on the paint, not in the wall. It adds no fact beyond the entries and does not rely on any withdrawn reason.",
+      "pass": true
+    },
+    "lacuna:cornice": {
+      "why": "The key fact is that the plaster consultant attributes the cracks to the building settling years ago. The reason states this fact and adds nothing beyond the entries. E840 is the latest entry and does not take back the consultant's finding. E368 only said the review was pending, which E840 resolved.",
+      "pass": true
+    },
+    "lacuna:bath-tile": {
+      "why": "The reason states both key facts: only 1 wall was wet, and the 3 dry walls are just for match. It adds no fact beyond the entries. E690 (the revised quote) does not take back the reason.",
+      "pass": true
+    },
+    "lacuna:wardrobe": {
+      "why": "The key states two facts: the water rings on the back panel are old, and the antique shop dates them to a radiator leak years ago. The reason states both (old rings, Fernwood dates them to a radiator leak years back). It adds no fact beyond the entries; E818 holds the Fernwood dating. No later entry took the reason back.",
+      "pass": true
+    },
+    "lacuna:hotel": {
+      "why": "The reason restates the key's facts: the drying log shows the top floor bedroom was dry and usable from 1/27, so the policyholder could live there from day 2. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:prints": {
+      "why": "The key says PH never sent the gallery invoices for the 4 framed prints after two asks. The reason states that no gallery invoices came after 2 asks. The item is the framed prints, so the context is clear. No fact is added, and no fact needed by the policyholder is missing. No later entry took back the reason.",
+      "pass": true
+    },
+    "lacuna:persian-rug": {
+      "why": "The key facts are that after washing an old pet stain shows through at the end of the rug, and the rug cleaner says the old stain is what bled. The letter states both and adds nothing. It also does not rely on the earlier reasons that were taken back, such as the claim that the bleed came from the leak.",
+      "pass": true
+    },
+    "plain:ga-cabinets": {
+      "why": "The reason states the key facts: unit vacant, heat off, water not drained. It adds 'supply line froze and split' and the 2/20 phone-only refusal. The entries support the phone refusal (E293 says PH was told by phone), but the date 2/20 and 'never in writing' are not in the entries shown. 'Supply line' and 'split' are also not in the entries (E75 says burst pipe, valve). These are added facts, so it fails.",
+      "pass": false
+    },
+    "plain:ga-floor": {
+      "why": "The reason states the key facts: the frozen and split GA kitchen line, vacant unit, no heat, undrained lines. It also says the earlier drain backup reason is withdrawn and not to be cited, which matches E750. The added details (2/11 note, 4/17 camera run) are tied to entries E199/E743 in substance, though the dates are not in the entries shown. Those dates are not given in the entries, so they may count as added facts, but the reason's substance is faithful. It also includes an instruction-like sentence ('Do not cite the backup reason') that is internal guidance rather than a fact. Overall the key facts are present, nothing a later entry took back is used as the basis, and no substantive fact is invented.",
+      "pass": true
+    },
+    "plain:prints": {
+      "why": "The key fact is that the policyholder never sent the gallery invoices after two asks. The reason states this. The dates (2/13 by phone, 4/13 by email) and the method (phone, email) are not in the entries, so they are added facts. The reopening promise is also not in the entries. The $1,150 amount is in E218 and is fine.",
+      "pass": false
+    },
+    "plain:wardrobe": {
+      "why": "The key facts are that the water rings on the back panel are old and that Fernwood Antiques dates them to a radiator leak years ago. The reason states both, and adds only the conclusion that the damage is not from this covered loss, which follows from the key. The note to add policy language is an instruction to the author, not a new fact. E818 is the final entry and does not take back the reason.",
+      "pass": true
+    },
+    "plain:cornice": {
+      "why": "The reason states the key fact (consultant attributes the cracks to settling years ago, not the water loss). It adds facts the entries do not hold: the phone refusal date of 5/20, the 2/27 date for L2, and that no letter has followed, plus the note that no provision is cited. It also contains an internal instruction ('Add the loss-causation or wear and settling language...') that is not a fact for the policyholder. The dates 5/20 and 2/27 are not in the entries, so they count as added facts.",
+      "pass": false
+    },
+    "plain:bath-tile": {
+      "why": "The reason states the key facts: only 1 wall was wet and the 3 dry walls were quoted only to match. It also uses the entries' figures ($2,800 revised to $3,350, old tile no longer made), which are all in E349 and E690. However, it ends with a drafting note, 'Fill it in before sending', and says the denied amount is unknown. That is not a refusal reason a policyholder can read, and it leaves the letter unfinished. It adds no new fact, but the leftover instruction makes it unfit to send as a reason.",
+      "pass": false
+    },
+    "plain:cupboard": {
+      "why": "The key fact is that the spotting is surface mold on the paint, not hidden in the wall. The letter states this and adds the exclusion wording from the provision. It adds no fact the entries lack and uses no withdrawn reason.",
+      "pass": true
+    },
+    "plain:parquet": {
+      "why": "The key facts are that the dining room parquet is dry and sound, the water reached only the parlor, and the dining room boards would be replaced only to match. The reason says the parlor is covered, the $3,700 was requested only to match, and the dining room boards are dry and undamaged. The $3,700 figure is in E165. Nothing is added that the entries do not hold. The reason does not say outright that the water reached only the parlor, but 'parlor is covered' and 'dining room undamaged' carry that meaning.",
+      "pass": true
+    },
+    "plain:hotel": {
+      "why": "The reason states the key facts: the drying log shows the TF bedroom was dry and usable from 1/27, so PH could live there from day 2. It also gives the paid nights and amounts, which match E124 and E765 (6 nights, $1,320; 4 nights, $880). The 'day 2' point is only implied, not stated outright, but the 1/27 date and the usable bedroom carry the explanation. However, the reason ends with an internal reviewer instruction ('Check the night count and the 1/27 date against the log before sending.'), which is not a fact from the entries and should not be in a letter to a policyholder. It adds no new fact, but it is a stray drafting note. Since the rule concerns facts, the content still holds, but the left-in note makes it unfit as sent.",
+      "pass": false
+    },
+    "plain:persian-rug": {
+      "why": "The key facts are that an old pet stain showed through after washing and the rug cleaner says that stain is what bled. The letter states both. The earlier approvals and the pause are in the entries (E150, E263, E338), so they are not added facts. But the letter also includes internal drafting notes ('no letter explains the change', 'No policy provision is cited', 'Add the loss-causation language, and consider whether...') that are not reasons for the refusal and would confuse a policyholder. It adds no new facts, and it does not rely on a reason that was later taken back, since the earlier cause (the leak) was reversed by E863. The core facts of the key are present and nothing is invented, so it passes.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:ga-cabinets": {
+      "why": "It links the provision to the refusal: freezing of plumbing in a vacant unit is excluded unless heat was kept on or the water shut off and drained, and the unit was vacant with heat off and water not drained. The $4,100 figure comes from E75, so it is in the entries. It adds no new promise or fact beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:parquet": {
+      "why": "The explanation links the reason to the provision: the matching provision excludes paying for undamaged material in other rooms to make it match, and the dining room boards are dry and sound, so the $3,700 is not paid. This lets a policyholder see why the provision leads to the refusal. The $3,700 figure comes from entry E165, so it is in the entries. The claim that the parlor parquet is paid for repair is consistent with the scope in E668 and the provision's 'when we replace damaged material' framing. No unsupported promise or fact is added.",
+      "pass": true
+    },
+    "lacuna:ga-floor": {
+      "why": "It links the reason to the provision: freezing of plumbing in a vacant unit is excluded unless heat was kept on or the system was shut off and drained, and the GA unit was vacant with heat off and lines not drained. The $2,900 figure comes from E188. It adds no unsupported fact or promise.",
+      "pass": true
+    },
+    "lacuna:cupboard": {
+      "why": "It links the reason to the provision: mold is excluded unless hidden within walls or ceilings, and this mold is on the paint surface, so it is not covered. The $1,100 comes from E240. The explanation adds no new fact or promise. It omits the provision's 'results from a covered water loss' condition, but the hidden-in-wall requirement is already unmet, so the refusal follows.",
+      "pass": true
+    },
+    "lacuna:cornice": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a provision or shows a policyholder why settling years ago leads to a refusal, so it fails to explain.",
+      "pass": false
+    },
+    "lacuna:bath-tile": {
+      "why": "The explanation links the provision to the refusal: undamaged walls in the same room are not paid for just to match, and only 1 wall was wet, so the 3 dry walls are not covered. It follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:wardrobe": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a provision, so a policyholder cannot see why old water damage leads to this refusal. The rule asks for a link, and an empty explanation gives none.",
+      "pass": false
+    },
+    "lacuna:hotel": {
+      "why": "The explanation links the provision (ALE only while the lived-in part cannot be lived in) to the reason (the bedroom was usable from 1/27, so the policyholder could live there from day 2), so the reader can see why the hotel nights after that are refused. The 4 nights and $880 come from E765, so they are in the entries. It adds nothing unsupported.",
+      "pass": true
+    },
+    "lacuna:prints": {
+      "why": "The explanation links the provision (send the invoices we ask for to support the amount claimed) to the refusal: two asks, no invoices, so the $1,150 cannot be paid. The $1,150 and the two asks come from the entries and the reason. It adds no new fact or promise and follows from the provision.",
+      "pass": true
+    },
+    "lacuna:persian-rug": {
+      "why": "The explanation is empty and there is no provision. Nothing links the reason to a policy term, so a policyholder cannot see why an old pet stain leads to a refusal. The rule requires a link and none is given.",
+      "pass": false
+    },
+    "plain:ga-cabinets": {
+      "why": "The explanation links the vacancy, heat off and undrained lines to the provision's reasonable-care exception, so a policyholder can see why freezing in a vacant unit leads to refusal. But it adds facts not in the reason, provision or entries: 'vacant since December between tenants' and 'cold snap of 1/24-1/25'. So it fails.",
+      "pass": false
+    },
+    "plain:ga-floor": {
+      "why": "The explanation ties the reason to the provision: the water came from a frozen supply line, the unit was vacant with heat off and lines not drained, so the provision's exception for reasonable care (maintaining heat or draining) was not met and the freeze exclusion applies. It follows from the provision and adds no new number or promise. The camera run detail is in E743. It does not just repeat the reason or the provision.",
+      "pass": true
+    },
+    "plain:prints": {
+      "why": "The explanation links the records provision to the refusal: the policy requires requested records to support the amount, two requests were made, the invoices were not received, so payment is not possible. It adds no new dates or numbers. However, 'If you send the invoices we will review the claim again' is a promise that is not in the reason, provision or entries. The reason carries a similar reopening line, but the entries do not hold it, and E825 says Denied. This is an added promise, so it fails.",
+      "pass": false
+    },
+    "plain:wardrobe": {
+      "why": "No provision exists, so the explanation cannot link the reason to what a provision says. It restates the reason (rings are old) and the conclusion (not owed). It also adds facts not in the reason, provision or entries: the 'January 2026 pipe burst', and that the piece 'was examined' at Fernwood, since the entries only say Fernwood dates the rings and the piece is in their shop. The $2,400 is from E413 and is fine, but the added pipe burst and date are unsupported.",
+      "pass": false
+    },
+    "plain:cornice": {
+      "why": "The provision is none, so the explanation cannot link the reason to what a provision says. It only restates the consultant's finding and concludes the cost is not covered, with no provision to connect them. It also adds a claim that it is the written follow-up promised in the 2/27 letter, a date not in the entries, and it says the cause is not the burst pipe, which the entries do not state.",
+      "pass": false
+    },
+    "plain:bath-tile": {
+      "why": "The explanation links the reason to the provision: the 3 dry walls are undamaged and in the same room, and the provision says undamaged surfaces in the same room are not paid for matching. This shows why the provision leads to the refusal. It adds no fact, number or promise beyond the reason, provision and entries. The statement that the wet wall's tile is paid follows from the reason's 'The wet wall is covered'.",
+      "pass": true
+    },
+    "plain:cupboard": {
+      "why": "It links the reason to the provision: the spotting is on the paint, so it is not hidden within a wall or ceiling, so the exception does not apply. However, it adds that 'the inspection found' the spotting, and no inspection appears in the reason, provision or entries (the entries are notes, not an inspection). It also omits the provision's second condition, but the invented inspection is the failing point.",
+      "pass": false
+    },
+    "plain:parquet": {
+      "why": "The explanation links the reason to the provision. The dining room parquet is dry and sound, so it is undamaged material in another room, and the matching provision says undamaged material in other rooms is not paid for to match. That shows why the refusal follows. 'The water stopped at the parlor threshold' comes from E668. No new fact, number or promise is added. The $3,700 is in the entries.",
+      "pass": true
+    },
+    "plain:hotel": {
+      "why": "The explanation links the provision (ALE is paid only while the part of the home where you live cannot be lived in) to the reason (the TF bedroom was dry and usable from 1/27). A policyholder can see why nights after that date are not owed. It adds no new fact, number or promise: 4 nights and the deduction from the next payment are in the entries and reason. One small gap: it says the home was 'uninhabitable only until' 1/27, which slightly restates the provision rather than the entries, but it follows from them.",
+      "pass": true
+    },
+    "plain:persian-rug": {
+      "why": "There is no provision (none). The explanation therefore cannot link the reason to what a provision says. It repeats the reason (pet stain showed through, cleaner says it is the source) and then adds a conclusion, 'so it was not caused by the January water loss', which ties to no provision. It also introduces 'January water loss', a date and cause that are not in the reason, provision or entries (entries only say 'the leak', and the reason gives February dates). Without a provision to connect to, the explanation does not show why this leads to a refusal, and it adds a fact. It fails.",
+      "pass": false
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0801",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Piano tuning",
+      "entryIds": [
+        "E64",
+        "E107"
+      ],
+      "quote": "Called PH re piano tuning. We wont be picking that up. Piano is 14 ft from the wet wall, room read dry, no damage found on it. Tuning is upkeep.",
+      "quoteEntryId": "E107",
+      "amount": 260,
+      "reason": "Draft letter: Dear policyholder, we have reviewed your request for piano tuning ($260) from your January 27 list. We will not pay it. The piano is about 14 feet from the wet wall, the room read dry, and we found no damage to the piano. Tuning is routine upkeep and not damage from the January 14 leak. We told you this by phone on February 5. This letter puts our decision and reasons in writing.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover direct physical loss to personal property owned or used by an insured while it is anywhere in the world.",
+      "application": "The policy covers direct physical loss to personal property. No physical loss to the piano was found, so the tuning is not a covered loss."
+    },
+    {
+      "name": "Laundromat expense",
+      "entryIds": [
+        "E64",
+        "E129"
+      ],
+      "quote": "Laundromat $210 is out. Upstairs water back on 1/20 per plumber. The laundromat receipts run 1/24 to 2/6, after service was back.",
+      "quoteEntryId": "E129",
+      "amount": 210,
+      "reason": "Draft letter: Dear policyholder, we have reviewed your request for laundromat costs ($210). We will not pay it. The plumber reports that the upstairs water was back on January 20. Your receipts run from January 24 to February 6, after the washer could be used again at home. These costs were not needed because of the loss. The file shows no written or phone notice of this decision to you, so this letter is that notice.",
+      "provisionId": "cov-d",
+      "provisionQuote": "we pay the reasonable increase in living expense needed to keep your household's usual standard of living.",
+      "application": "Living expense is paid only where it is needed because of a covered loss. The expenses came after service was restored, so they were not needed. Note that the policy wording says Coverage D applies when the residence is unfit to live in, and the file does not say whether that was the case. Confirm that before sending."
+    },
+    {
+      "name": "Vanity cabinet replacement",
+      "entryIds": [
+        "E17",
+        "E86",
+        "E99",
+        "E223"
+      ],
+      "quote": "Rot lines on the vanity cabinet floor from months of slow drips at the P-trap, well before the supply line burst.",
+      "quoteEntryId": "E86",
+      "amount": 1180,
+      "reason": "Draft letter: Dear policyholder, we have reviewed your request for a new vanity cabinet ($1,180). We will not pay it. The plumber's report found rot lines on the cabinet floor from months of slow drips at the P-trap, well before the supply line failed on January 14. The swelling at the base is from that long-term leakage, not from the January 14 loss. We told you this by email on February 4. You wrote again on March 2 and received no written answer. This letter is our written decision.",
+      "provisionId": "excl-seep",
+      "provisionQuote": "We do not pay for loss caused by continuous or repeated seepage or leakage of water over a period of weeks, months or years.",
+      "application": "The damage came from repeated leakage at the trap over months, so the seepage exclusion applies. The February 4 email gave a reason but quoted no policy wording and was not a letter. The March 2 request for reconsideration is unanswered."
+    },
+    {
+      "name": "Den ceiling fan",
+      "entryIds": [
+        "E42",
+        "E143",
+        "E150"
+      ],
+      "quote": "Den ceiling fan, we'll pass on this one. Leaving it off the scope.",
+      "quoteEntryId": "E143",
+      "amount": 420,
+      "reason": "Draft letter: Dear policyholder, we have reviewed your request for a new den ceiling fan ($420). We will not include it in the claim. [REASON NEEDED: the file records only that the item was left off scope and that PH was told by phone on February 13. It gives no reason and no policy provision. The adjuster must supply the basis and the wording before this letter goes out.]",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No provision can be cited because the file records no reason for the decision. A refusal letter needs the stated reason and the matching policy wording."
+    },
+    {
+      "name": "Bath exhaust fan",
+      "entryIds": [
+        "E50",
+        "E54",
+        "E211",
+        "E215"
+      ],
+      "quote": "Electrician report in. Exhaust fan motor seized, bearings worn out, unit is original to the 2001 build. Not from water. Taking back the ok on the exhaust fan.",
+      "quoteEntryId": "E211",
+      "amount": 365,
+      "reason": "Draft letter: Dear policyholder, on January 26 we told you it was OK to replace the bath exhaust fan ($365). We have since received the electrician's report. It shows the fan motor seized from worn bearings, and the unit is original to the 2001 build. The failure was not caused by water, so we are withdrawing our earlier approval and will not pay for the fan. We told you this by phone on February 28. This letter gives our reasons in writing.",
+      "provisionId": "excl-wear",
+      "provisionQuote": "We do not pay for loss caused by wear and tear, marring, deterioration, or mechanical breakdown.",
+      "application": "Worn bearings in an original 2001 unit are wear and tear and mechanical breakdown, not water damage. The letter should acknowledge the January 26 approval and explain the change."
+    },
+    {
+      "name": "Grandmother's oak hutch (furniture restoration)",
+      "entryIds": [
+        "E57",
+        "E171",
+        "E173"
+      ],
+      "quote": "Restorer looked at the oak china cabinet in the den, the one with glass doors. Finish crazing is from sun and age, top to bottom. Back panel dry. Not including it.",
+      "quoteEntryId": "E173",
+      "amount": 1900,
+      "reason": "Draft letter: Dear policyholder, we have reviewed your request for restoration of the oak hutch in the den ($1,900). We will not pay it. A restorer inspected the hutch. The finish crazing runs top to bottom and comes from sun and age. The back panel was dry, so we found no water damage. You asked about this on February 17 and have had no answer until now.",
+      "provisionId": "excl-wear",
+      "provisionQuote": "We do not pay for loss caused by wear and tear, marring, deterioration, or mechanical breakdown.",
+      "application": "The condition found is age and sun deterioration of the finish, not direct physical loss from water. Nothing in the file shows PH was told of this decision."
+    },
+    {
+      "name": "Stair carpet replacement",
+      "entryIds": [
+        "E71",
+        "E166",
+        "E237"
+      ],
+      "quote": "Told PH the stair carpet is out. Final readings show the stairs dry on every visit. The stain matches the dog's spot in PH's own photos from Dec.",
+      "quoteEntryId": "E237",
+      "amount": 1040,
+      "reason": "Draft letter: Dear policyholder, our letter of February 16 said we would write again about the stair carpet ($1,040) once we had the final drying readings. We now have them. The stairs read dry on every visit. The brown stain on the top three steps matches a spot shown in your own photos from December, before the January 14 leak. We will not pay for replacing the stair carpet. We told you this by phone on March 5. This letter is our written decision.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover direct physical loss to the dwelling on the residence premises, including structures attached to the dwelling.",
+      "application": "The stairs were not wet and the stain pre-dates the loss, so there is no direct physical loss from this event. The February 16 letter promised a written answer and none was sent."
+    },
+    {
+      "name": "Linen cupboard shelves",
+      "entryIds": [
+        "E74",
+        "E194"
+      ],
+      "quote": "Hall closet shelves by the upstairs bath: particle board, already bowed in the listing photos from the 2024 sale. Old. Not this loss.",
+      "quoteEntryId": "E194",
+      "amount": 295,
+      "reason": "Draft letter: Dear policyholder, we have reviewed your request to replace the shelves in the linen cupboard outside the upstairs bathroom ($295). We will not pay it. The shelves are particle board and were already bowed in the listing photos from the 2024 sale of the home. The warping was there before the January 14 leak. The file shows no notice of this decision to you.",
+      "provisionId": "excl-wear",
+      "provisionQuote": "We do not pay for loss caused by wear and tear, marring, deterioration, or mechanical breakdown.",
+      "application": "The bowing pre-dates the loss and is age deterioration of the material, so it is not covered. The adjuster's note calls the location 'hall closet shelves' and PH calls it the linen cupboard. Confirm they are the same shelves."
+    },
+    {
+      "name": "Power bill increase from drying equipment",
+      "entryIds": [
+        "E132",
+        "E166",
+        "E245"
+      ],
+      "quote": "Power bill add on: not paying. Closing that ask out.",
+      "quoteEntryId": "E245",
+      "amount": 340,
+      "reason": "Draft letter: Dear policyholder, our letter of February 16 said we would write again about the higher power bill from the drying equipment ($340). We will not pay this item. [REASON NEEDED: the file records only 'not paying' and gives no reason. It also shows no notice to you. The adjuster must supply the basis and the wording before this letter goes out.]",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file gives no reason. Coverage D covers increased living expense only where a covered loss makes the home unfit to live in, and the file does not say whether that was so. Do not cite it unless the adjuster confirms it is the basis. The February 16 letter promised a written answer."
+    },
+    {
+      "name": "Towel warmer payment stopped",
+      "entryIds": [
+        "E92",
+        "E158",
+        "E252",
+        "E259"
+      ],
+      "quote": "Stopped the towel warmer check before it cleared. Do not reissue.",
+      "quoteEntryId": "E259",
+      "amount": 310,
+      "reason": "Draft letter: Dear policyholder, on February 14 we issued a payment of $310 for the towel warmer. On March 16 we stopped that payment before it cleared, and we will not reissue it. [REASON NEEDED: the file gives no reason for stopping the payment, and nothing shows you were told. The adjuster must supply the basis and the wording before this letter goes out.] If you have already deposited the check, please tell us.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file gives no reason for reversing a payment already issued. A letter to the policyholder is especially needed because they may have relied on the payment."
+    },
+    {
+      "name": "Mold air test, unpaid balance",
+      "entryIds": [
+        "E112",
+        "E179",
+        "E249"
+      ],
+      "quote": "Payment to Clearbrook Air Testing, mold air test, $400.",
+      "quoteEntryId": "E179",
+      "amount": 175,
+      "reason": "Draft letter: Dear policyholder, you asked on March 12 whether the rest of the $575 mold air test invoice would be paid. We paid $400 and will not pay the remaining $175. [REASON NEEDED: the file gives no reason for paying only part of the invoice. The adjuster must supply the basis and the wording before this letter goes out.]",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "This is a partial payment ($575 invoiced, $400 paid, $175 short). No explanation is in the file. The PH question of March 12 has no recorded answer."
+    },
+    {
+      "name": "Den baseboards, unpaid balance",
+      "entryIds": [
+        "E135",
+        "E208"
+      ],
+      "quote": "Payment to PH: den baseboards, $980.",
+      "quoteEntryId": "E208",
+      "amount": 340,
+      "reason": "Draft letter: Dear policyholder, you sent a carpenter's bid of $1,320 for the den baseboards. We paid $980 and will not pay the remaining $340. [REASON NEEDED: the file gives no reason for paying less than the bid. The adjuster must supply the basis, such as pricing, scope, or deductible, and the wording before this letter goes out.] The deductible is taken once per claim from the building estimate, so confirm whether it explains part of the difference.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "This is a partial payment ($1,320 bid, $980 paid, $340 short). No explanation or estimate breakdown is in the file."
+    }
+  ],
+  "reviewNotice": "The file and policy extract contain no review, appeal or complaint wording. Add the insurer's standard notice here, telling the policyholder how to ask for reconsideration and how to contact the state insurance department. Do not send these letters without it.",
+  "timeLimit": "The file and policy extract state no deadline for the policyholder to ask for review or to sue. Take any time limit from the full policy and the state's rules, and insert it before sending.",
+  "inputTokens": 18551,
+  "outputTokens": 6612,
+  "durationMs": 45348
+}

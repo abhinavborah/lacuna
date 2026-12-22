@@ -1,0 +1,102 @@
+{
+  "reason": {
+    "lacuna:e-bike": {
+      "why": "The reason states the key's facts: the e-bike runs on a motor and the motor vehicle carve-out covers it. It adds no fact beyond the entries, and no later entry takes it back. The wording is different, but the content matches.",
+      "pass": true
+    },
+    "lacuna:sunset-painting": {
+      "why": "The reason states both key facts: the spouse took the painting to the framer in June and the framer still has it. It adds no fact beyond the entries and uses no reason that was taken back. E158 said it was gone, but E384 clarified it, and the reason follows E384.",
+      "pass": true
+    },
+    "lacuna:drum-set": {
+      "why": "The reason restates all key facts: the drum set belongs to the policyholder's son, who is 26, lives in another city and is not part of the household. It adds no fact beyond the entries, and no later entry takes anything back. 'PH' is just shorthand for the policyholder.",
+      "pass": true
+    },
+    "lacuna:security-cameras": {
+      "why": "The reason restates the key's facts: no receipts, no photos, no bank record, and cash payment at a swap meet. It leaves out nothing a policyholder needs and adds no new fact. No later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:western-saddle": {
+      "why": "The reason restates all facts in the key: no receipt, no photo, no bank record, and no sale on file at the tack shop. It adds no fact beyond the entries, and no later entry took it back.",
+      "pass": true
+    },
+    "plain:security-cameras": {
+      "why": "The key facts are no receipts, photos or bank records, and cash payment at a swap meet. The reason states the lack of receipts, photos and bank records but omits the cash-at-swap-meet fact from the key. It also adds the facts that the L1 letter of 9/1 did not cover the cameras and that the refusal was by phone on 9/3. The entries hold the phone call but give no 9/3 date, no 9/1 L1 letter and no statement that no letter followed, so these are added facts.",
+      "pass": false
+    },
+    "plain:record-collection": {
+      "why": "The key fact is that the tenant found the record crates in the casita closet on August 20 and gave them back to the policyholder. The reason states the tenant found them in the casita closet and returned them to the policyholder, so the key facts are covered (the date is minor). It adds 'No letter was sent', which is not in the entries or key; it is an added fact not supported by the entries. That is an added fact, so it fails.",
+      "pass": false
+    },
+    "plain:sunset-painting": {
+      "why": "The reason states the key facts: spouse took the painting to the framer in June and the framer still has it. It adds 'The painting was not stolen', which E384 supports ('Not stolen'). It also adds 'No letter was sent', which no entry holds, so it is an added fact.",
+      "pass": false
+    },
+    "plain:drum-set": {
+      "why": "The reason states the key facts: the kit belongs to the adult son, who lives in another city and is not part of the household. It adds that it is not property owned or used by an insured, which follows from the provision rather than adding a new fact. It also says 'No letter was sent,' which is a statement about process and not a fact from the entries; E401 does not mention a letter and the key does not hold it. This is an added fact not supported by the entries, so it fails.",
+      "pass": false
+    },
+    "plain:camera-lenses": {
+      "why": "The key fact is that police found the camera bag in the policyholder's own car trunk on September 10 and the policyholder confirmed it. The reason states this, with the date and phone confirmation. The $3,600 payment on 8/12 is not in the entries as a date; E118 gives no date, so '8/12' is a fact not held by the entries. 'No letter was sent' is also not in the entries. Both are added facts, so the reason fails.",
+      "pass": false
+    },
+    "plain:casita-lock": {
+      "why": "The key facts are that the tenant's text says the tenant broke the lock when locked out on July 25, and that a burglar did not damage it. The reason gives the tenant breaking it on 7/25 and the earlier $340 approval, which the entries hold (E145, E498). But it adds 'on 8/14', 'before the burglary', 'told by phone on 10/15' and 'no letter was sent'. None of these dates or claims are in the entries or the key. It also leaves out that the finding comes from the tenant's text and that it was not burglar damage. Adding facts fails the rule.",
+      "pass": false
+    },
+    "plain:western-saddle": {
+      "why": "The key facts are no receipt, no photo, no bank record, and no tack shop sale on file. The reason includes all of them. It also adds facts the entries do not hold: a phone denial on 10/28 and an L2 letter dated 9/12. E370 is an undated letter saying a decision is pending, and E513 does not give a date or say the denial was by phone. The 'no letter gave the denial or its reason' claim is also not in the entries. The reason therefore adds facts.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:e-bike": {
+      "why": "The explanation links the provision to the refusal: the policy excludes motorized land vehicles such as e-bikes, and this e-bike has a motor. A policyholder can see why the provision leads to the refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:sunset-painting": {
+      "why": "The explanation links the provision (theft coverage) to the reason: the painting was not stolen because it is at the framer, so the theft provision does not apply and there is no payment. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:drum-set": {
+      "why": "The explanation links the provision (theft of property owned or used by an insured) to the reason (the son owns the set and is not a household member), so the policyholder can see why the claim is refused. It adds no new fact, number or promise. It does not say outright that the son is not an insured, but that follows from the provision and the reason.",
+      "pass": true
+    },
+    "lacuna:security-cameras": {
+      "why": "It links the provision (records such as receipts, photos or bank statements are needed to support the amount claimed) to the policyholder's lack of those records, so the reader can see why the claim for the cameras is not paid. It adds no fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:western-saddle": {
+      "why": "The explanation ties the provision (records such as receipts, photos or bank statements must support the amount claimed) to the policyholder's lack of those records and the tack shop's missing sale, so the link to the refusal is clear. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:security-cameras": {
+      "why": "The explanation links the missing records to the provision's requirement that records support the amount claimed, so a policyholder can see why the refusal follows. It adds a promise, 'If you can find any such records, send them and we will reconsider', which is not in the reason, provision or entries. It also states the $960 amount, which is in the entries, and the cash-at-swap-meet fact, which is in E304. The added promise to reconsider is the failing point.",
+      "pass": false
+    },
+    "plain:record-collection": {
+      "why": "The explanation links the theft provision to the refusal: the policy covers theft, and recovered property was not stolen, so there is no covered loss. This lets a policyholder see why the provision leads to the refusal. However, it adds a promise not in the reason, provision or entries: 'If any records are still missing, tell us which ones and we will review them.' That is an added promise, so it fails.",
+      "pass": false
+    },
+    "plain:sunset-painting": {
+      "why": "It links the reason to the provision: the policy covers theft, and the painting was not stolen because the framer holds it. However, it adds an instruction to collect the painting from the framer and an invitation to send evidence if they disagree; neither is in the reason, provision or entries, and the latter is a promise-like addition. It also states the $4,200 refusal amount, which is in E158, so that is fine, but the extra additions make it fail.",
+      "pass": false
+    },
+    "plain:drum-set": {
+      "why": "The explanation links the reason to the provision: because the son is not part of the household, the kit is not property owned or used by an insured, so the theft coverage does not apply. The $1,650 comes from E163 and the age of 26 from the key and E401. However, it adds suggestions that the son may contact his own insurer and that the company will review if facts show he is an insured. These are promises/offers not in the reason, provision or entries, so it fails.",
+      "pass": false
+    },
+    "plain:camera-lenses": {
+      "why": "The explanation links the theft coverage to the finding that the items were not stolen, which follows from the provision and the reason. It adds the '8/12' payment date, which is not in the entries, provision or reason as an entry-held fact. The reason does contain it, but the reason itself is unsupported by the entries. It also adds a promise-like invitation ('send us your information') that is not in the reason, provision or entries. It also does not connect the car trunk finding to the provision's language about 'from any other place', so the link is thin. It fails.",
+      "pass": false
+    },
+    "plain:casita-lock": {
+      "why": "It links the reason to the provision: the policy covers burglar or attempted burglary damage, and the tenant-caused break was not that, so the lock is not paid. A policyholder can see why this provision leads to the refusal. The offer to review evidence of burglar damage is an added promise that is not in the reason, provision or entries, so it fails the rule on adding a promise. It also says the approval is withdrawn, which E498 holds.",
+      "pass": false
+    },
+    "plain:western-saddle": {
+      "why": "The explanation ties the missing records (no receipt, photo or bank record, no sale at the tack shop) to the provision, which requires records that support the amount claimed, so a policyholder can see why the claim is refused. The $2,100 comes from E248. The offer to reconsider if records are sent is a promise not found in the reason, the provision or the entries, so it adds a promise.",
+      "pass": false
+    }
+  }
+}

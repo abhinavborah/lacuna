@@ -1,0 +1,188 @@
+{
+  "claimId": "C-0910",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Rental car for commuting",
+      "entryIds": [
+        "E105",
+        "E306"
+      ],
+      "quote": "Told PH the rental car is off. Hotel is 2 miles from PH's office, the unit is 2.5 miles. No extra commute cost.",
+      "quoteEntryId": "E306",
+      "amount": 410,
+      "reason": "Refused by phone on 10/1. No letter was sent. The hotel is closer to your office than your unit is, so staying there did not add to your commute cost.",
+      "provisionId": "USE",
+      "provisionQuote": "We pay the added cost to live elsewhere while the unit cannot be lived in.",
+      "application": "Loss of use pays only the added cost of living elsewhere. The hotel is 2 miles from your office and the unit is 2.5 miles, so the car rental is not an added cost caused by the loss."
+    },
+    {
+      "name": "Sectional couch",
+      "entryIds": [
+        "E231",
+        "E264",
+        "E861",
+        "E936"
+      ],
+      "quote": "Couch: receipt came in, so the no proof reason is dropped. But Ashby got the smoke out of the sectional in one cleaning. Cleaning, not replacing. Not owed.",
+      "quoteEntryId": "E936",
+      "amount": 3200,
+      "reason": "The 9/29 note declined the couch for lack of a receipt. You sent the receipt on 11/13, so that reason no longer applies. The couch is declined because Ashby cleaned it and removed the smoke. No letter was sent for either reason.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.",
+      "application": "One professional cleaning restored the sectional, so we pay for the cleaning and not for a new couch. The letter should say the missing-receipt reason is withdrawn."
+    },
+    {
+      "name": "Gaming PC",
+      "entryIds": [
+        "E336",
+        "E369",
+        "E1014"
+      ],
+      "quote": "Gaming PC: tech cleaned the board and it boots and runs. Replacement not owed.",
+      "quoteEntryId": "E1014",
+      "amount": 2600,
+      "reason": "The 10/7 status letter (L2) said we would write again with an answer. No answer letter was sent. The technician cleaned the board and the PC boots and runs, so no replacement is owed.",
+      "provisionId": "TECH",
+      "provisionQuote": "We pay to clean and test electronics. We replace electronics only when a qualified technician finds they cannot be made to work.",
+      "application": "A technician cleaned the PC and it works, so the replacement condition is not met. We pay for the cleaning and testing only."
+    },
+    {
+      "name": "Balcony glass railing",
+      "entryIds": [
+        "E384",
+        "E831"
+      ],
+      "quote": "Balcony rail. It sits in the association's column on the master policy. PH can take it to the HOA manager.",
+      "quoteEntryId": "E831",
+      "amount": 1700,
+      "reason": "The balcony railing is listed under the association's master policy, so it is not covered under your unit owner policy. No letter was sent. The 11/10 note only records that you can take it to the HOA manager.",
+      "provisionId": "MASTER",
+      "provisionQuote": "We do not cover any part of the building that the association's master policy must insure, such as the roof, outer walls and common halls.",
+      "application": "The railing is part of the building and sits in the association's column on the master policy. The letter should tell you to take the $1,700 claim, including the cracked panel, to the HOA manager."
+    },
+    {
+      "name": "Window blinds (7)",
+      "entryIds": [
+        "E411",
+        "E840",
+        "E999"
+      ],
+      "quote": "Blinds: ultrasonic cleaning restored all 7. Denied.",
+      "quoteEntryId": "E999",
+      "amount": 1060,
+      "reason": "Ultrasonic cleaning restored all 7 blinds, so replacement is denied. No letter was sent. The claim was $780 on 10/9 and the revised quote on 11/12 is $1,060. The letter should state the revised amount and note the $780 figure.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.",
+      "application": "Cleaning restored the blinds, so we pay for the cleaning and not for replacement. The new cordless model and the old model being discontinued do not change this."
+    },
+    {
+      "name": "Kitchen island stools (3)",
+      "entryIds": [
+        "E279",
+        "E945"
+      ],
+      "quote": "Counter seats at the island: wiped and degreased by Pinon, they came up like new. No.",
+      "quoteEntryId": "E945",
+      "amount": 660,
+      "reason": "Pinon wiped and degreased the three stools and they came up like new. We do not pay for new ones. No letter was sent.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.",
+      "application": "Cleaning fully restored the stools, so replacement is not owed."
+    },
+    {
+      "name": "Nursery rocking chair (glider)",
+      "entryIds": [
+        "E489",
+        "E894",
+        "E1041"
+      ],
+      "quote": "Nursery seat: Ashby got the smoke out of the cushions. A new one isn't owed.",
+      "quoteEntryId": "E1041",
+      "amount": 1250,
+      "reason": "Ashby Upholstery cleaned the chair and removed the smoke from the cushions, so a new chair is not owed. No letter was sent.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.",
+      "application": "Cleaning restored the cushions, so we pay for the cleaning and not for a $1,250 replacement."
+    },
+    {
+      "name": "Vinyl records (about 200)",
+      "entryIds": [
+        "E105",
+        "E126",
+        "E1050",
+        "E1071"
+      ],
+      "quote": "Records: no list of titles since we asked on 9/21. Denied.",
+      "quoteEntryId": "E1050",
+      "amount": 3000,
+      "reason": "On 9/21 we told you by phone that the records can be paid once you send a list of titles with a value for each. We have not received a list, and on 12/5 you said you would not provide one. The claim is denied for now. No letter was sent.",
+      "provisionId": "LISTS",
+      "provisionQuote": "Send us the receipts, bills and lists we ask for to show your loss.",
+      "application": "We asked for a title list with values to show the loss and none was sent. The letter should say the claim can be reopened and paid if you send the list."
+    },
+    {
+      "name": "24 bottles of wine",
+      "entryIds": [
+        "E1104",
+        "E1119"
+      ],
+      "quote": "Late entry. On 12/1 I told PH by phone the wine bottles are a no: the bottles are sealed, smoke can't get in, the labels just need a wipe.",
+      "quoteEntryId": "E1104",
+      "amount": 1150,
+      "reason": "Refused by phone on 12/1, and the note was only entered on 12/9. You disagreed on 12/11. No letter was sent. The bottles are sealed, so smoke could not get in, and only the labels need wiping.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.",
+      "application": "The contents were not smoke damaged and the surface soot comes off with a wipe, so replacement is not owed. At most the cost of cleaning the bottles applies."
+    },
+    {
+      "name": "Interior paint after cleaning (approval withdrawn)",
+      "entryIds": [
+        "E159",
+        "E174",
+        "E966"
+      ],
+      "quote": "Interior paint: approval taken back.",
+      "quoteEntryId": "E966",
+      "amount": 4400,
+      "reason": "We approved $4,400 for painting on 9/23 and withdrew that approval on 11/23. No letter was sent. The file gives no reason for the withdrawal. The adjuster must supply the reason, and the provision, before this letter is sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No provision can be cited because the file does not say why the approval was withdrawn. Cleaning may be the basis (CLEAN), but that is not recorded and should not be assumed."
+    },
+    {
+      "name": "Unit 3C wall and ceiling soot removal (partial payment)",
+      "entryIds": [
+        "E210",
+        "E804"
+      ],
+      "quote": "Pmt: Pinon Cleaning Co, unit 3C walls and ceilings, $3,100.",
+      "quoteEntryId": "E804",
+      "amount": 800,
+      "reason": "Pinon quoted $3,900 and we paid $3,100, leaving $800 unpaid. No letter explains the $800 reduction, and the file does not record the reason. The adjuster must supply it, and the provision, before this letter is sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file gives no basis for the $800 difference, so no policy provision can be applied."
+    },
+    {
+      "name": "Laptop replacement payment (reversed)",
+      "entryIds": [
+        "E201",
+        "E909"
+      ],
+      "quote": "Laptop: tech cleaned it and it works fine, no fault found. Taking the $1,400 back from PH's next payment.",
+      "quoteEntryId": "E909",
+      "amount": 1400,
+      "reason": "We paid $1,400 for a laptop replacement on 9/24. A technician later cleaned it and found it works with no fault, so the replacement is not owed. We plan to recover the $1,400 from your next payment. No letter was sent.",
+      "provisionId": "TECH",
+      "provisionQuote": "We replace electronics only when a qualified technician finds they cannot be made to work.",
+      "application": "The technician found the laptop works, so the replacement condition is not met and the $1,400 was paid in error. The letter must explain the recovery clearly. The adjuster should confirm that the recovery is allowed before sending."
+    }
+  ],
+  "reviewNotice": "Not stated in the file or the policy excerpts provided. No wording about the right to ask for a review, an appeal or a complaint to the state insurance department can be drafted from them. The adjuster must add the required notice for the policy's state.",
+  "timeLimit": "Not stated in the file or the policy excerpts provided. No deadline for asking for a review, for suing, or for sending documents can be stated. The adjuster must add any deadline from the full policy or state rules.",
+  "inputTokens": 60084,
+  "outputTokens": 5376,
+  "durationMs": 36063
+}

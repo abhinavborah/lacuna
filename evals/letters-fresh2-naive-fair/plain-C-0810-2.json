@@ -1,0 +1,189 @@
+{
+  "claimId": "C-0810",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Pool heater cabinet",
+      "entryIds": [
+        "E75",
+        "E352"
+      ],
+      "quote": "the dents show in the 2023 inspection report you sent with your application. We'll treat that damage as before our time.",
+      "quoteEntryId": "E352",
+      "amount": 3100,
+      "reason": "The dents on the pool heater cabinet were already there before the April 19 hail loss. They appear in the 2023 inspection report the policyholder submitted with the application. The only explanation sent was a short email on 2025-05-13, which cited no policy provision.",
+      "provisionId": "prior",
+      "provisionQuote": "We do not pay for damage that was already there before the loss happened.",
+      "application": "The dents on your pool heater cabinet are shown in the 2023 inspection report you gave us with your application, so they existed before the April 19 hail loss. Under Exclusion 3.h we do not pay for them, and we will not pay the $3,100 claimed."
+    },
+    {
+      "name": "Outdoor speakers under the eave",
+      "entryIds": [
+        "E301",
+        "E431"
+      ],
+      "quote": "Outdoor speakers: not paying. They play fine and the photos show no hail marks.",
+      "quoteEntryId": "E431",
+      "amount": 540,
+      "reason": "The speakers work and the photos show no hail marks, so there is no hail damage to pay for. The decision was given to the policyholder by phone on 2025-05-22, and no letter followed. The file does not say whether the speakers are treated as dwelling or personal property, so the dwelling grant is used here; confirm before sending.",
+      "provisionId": "dwelling",
+      "provisionQuote": "We cover sudden and accidental direct physical loss to the dwelling caused by hail.",
+      "application": "Our review found that the speakers still play and that the photos show no hail marks. There is no direct physical loss caused by hail, so the coverage does not apply and we will not pay the $540 claimed."
+    },
+    {
+      "name": "Path lights",
+      "entryIds": [
+        "E301",
+        "E452"
+      ],
+      "quote": "Lens cracks are sun crazing, same on every light, even the ones under the eave.",
+      "quoteEntryId": "E452",
+      "amount": 390,
+      "reason": "The lens cracks are sun crazing, which is gradual deterioration and not hail damage. The same cracking appears on every light, including the ones under the eave. The file shows only an internal note, with no letter or other notice to the policyholder.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear, tear, rust, or gradual deterioration.",
+      "application": "The cracks in your path light lenses are sun crazing, and the same cracking is on every light, including those sheltered under the eave. That points to long-term sun exposure and not to hail. Under Exclusion 3.b we do not pay for gradual deterioration, so we will not pay the $390 claimed."
+    },
+    {
+      "name": "Basketball goal backboard",
+      "entryIds": [
+        "E173",
+        "E503"
+      ],
+      "quote": "the backboard crack shows in the neighbor's video of the kids playing in March. Old crack. Out.",
+      "quoteEntryId": "E503",
+      "amount": 520,
+      "reason": "A neighbor's video from March shows the cracked backboard, which is before the April 19 hail loss. The file shows only an internal note, with no letter or other notice to the policyholder.",
+      "provisionId": "prior",
+      "provisionQuote": "We do not pay for damage that was already there before the loss happened.",
+      "application": "A video of your children playing in March shows the crack in the backboard, which is before the April 19 hail loss. The damage was already there before the loss, so under Exclusion 3.h we will not pay the $520 claimed."
+    },
+    {
+      "name": "Front door",
+      "entryIds": [
+        "E202",
+        "E529"
+      ],
+      "quote": "Main entry door sits under a 6 ft deep porch roof. No hail reached it. Marks are dog scratches. No payment.",
+      "quoteEntryId": "E529",
+      "amount": 1900,
+      "reason": "The door sits under a 6 ft deep porch roof, so hail did not reach it. The marks are dog scratches, not hail dents. The file shows only an internal note, with no letter or other notice to the policyholder.",
+      "provisionId": "dwelling",
+      "provisionQuote": "We cover sudden and accidental direct physical loss to the dwelling caused by hail.",
+      "application": "Your front door sits under a porch roof 6 feet deep, so hail did not reach it, and the marks on it are dog scratches. Because the damage was not caused by hail, the coverage does not apply and we will not pay the $1,900 claimed."
+    },
+    {
+      "name": "Pool slide (approval reversed)",
+      "entryIds": [
+        "E219",
+        "E227",
+        "E731",
+        "E757",
+        "E767"
+      ],
+      "quote": "crack is UV crazing over the whole slide, not hail. Reversing the ok.",
+      "quoteEntryId": "E757",
+      "amount": 1600,
+      "reason": "The slide was approved by phone on 2025-05-05, but the crack is UV crazing across the whole slide and not hail damage. The approval was reversed on 2025-07-21. The only notice was a voicemail on 2025-07-22 that gave no reason. The letter must explain the reversal and why the earlier approval no longer stands.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear, tear, rust, or gradual deterioration.",
+      "application": "We told you on May 5 that we would pay $1,600 for the pool slide. On closer review the crack is UV crazing across the whole slide, which is gradual deterioration and not hail damage. Under Exclusion 3.b we are withdrawing that approval and will not pay the $1,600 for the slide or its replacement invoice."
+    },
+    {
+      "name": "Solar attic fan (payment recovery)",
+      "entryIds": [
+        "E98",
+        "E126",
+        "E148",
+        "E697",
+        "E706"
+      ],
+      "quote": "Roofer reused the solar attic fan on the new roof, it works fine. Asking PH to return the $480.",
+      "quoteEntryId": "E697",
+      "amount": 480,
+      "reason": "We paid $480 on 2025-04-30 for a cracked fan. The roofer later reused the fan on the new roof and it works, so there was no replacement loss. We asked the policyholder to return the money, first in an internal note and then by phone on 2025-07-09, and no letter was sent. The recovery has no specific policy ground in the file, so only the general hail-loss grant is cited and the adjuster should confirm.",
+      "provisionId": "dwelling",
+      "provisionQuote": "We cover sudden and accidental direct physical loss to the dwelling caused by hail.",
+      "application": "We paid $480 on April 30 for the solar attic fan. Your roofer has since reused the fan on the new roof and it works, so the fan did not need replacement and the loss on which we paid no longer exists. We are asking you to return the $480."
+    },
+    {
+      "name": "Playhouse roof",
+      "entryIds": [
+        "E86",
+        "E830"
+      ],
+      "quote": "Playhouse roof: leaving that cost in the PH's column.",
+      "quoteEntryId": "E830",
+      "amount": 780,
+      "reason": "The adjuster decided on 2025-09-02 not to pay the $780 playhouse roof. The file gives no reason, no policy provision and no notice to the policyholder. A refusal letter cannot be completed from the file as it stands.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file records no basis for this decision. Before a letter goes out, the adjuster should state the ground, such as property left in the open under Coverage C, or reconsider whether the playhouse is an other structure under Coverage B. The letter should not be sent until then."
+    },
+    {
+      "name": "Safety pool cover",
+      "entryIds": [
+        "E376",
+        "E493",
+        "E808"
+      ],
+      "quote": "pool company notes show the tear was patched in 2024 and opened up again. Denied.",
+      "quoteEntryId": "E808",
+      "amount": 1100,
+      "reason": "Pool company notes show the tear was patched in 2024 and then opened up again, so the damage predates the hail loss. The only letter on the file (L2, 2025-05-28) said the claim was still open. The denial on 2025-08-19 was never communicated to the policyholder.",
+      "provisionId": "prior",
+      "provisionQuote": "We do not pay for damage that was already there before the loss happened.",
+      "application": "Your pool company's notes show the cover was torn and patched in 2024, and the tear later reopened. That damage was there before the April 19 hail loss, so under Exclusion 3.h we will not pay the $1,100 claimed. This replaces our May 28 letter saying the claim was open."
+    },
+    {
+      "name": "Cedar pergola rafters",
+      "entryIds": [
+        "E360",
+        "E493",
+        "E780"
+      ],
+      "quote": "Told PH the pergola is denied. Splits are old checks in the wood, gray inside, no fresh wood showing.",
+      "quoteEntryId": "E780",
+      "amount": 2650,
+      "reason": "The splits in the rafters are old checks that are gray inside, with no fresh wood showing, so they were not caused by this hail. The denial was given only by phone on 2025-08-05, after the L2 letter said the claim was open.",
+      "provisionId": "prior",
+      "provisionQuote": "We do not pay for damage that was already there before the loss happened.",
+      "application": "The splits in your pergola rafters are old checks in the wood. They are gray inside, with no fresh wood showing, so they existed before the April 19 hail loss. Under Exclusion 3.h we will not pay the $2,650 claimed. This replaces our May 28 letter saying the claim was open."
+    },
+    {
+      "name": "Brick repair (partial payment)",
+      "entryIds": [
+        "E328",
+        "E626",
+        "E838"
+      ],
+      "quote": "Payment to Hollis Masonry: brick repair, $2,900.",
+      "quoteEntryId": "E626",
+      "amount": 550,
+      "reason": "The invoice was $3,450 and we paid $2,900 on 2025-06-16, leaving $550 unpaid. The file has no explanation of the shortfall and no letter. The policyholder reported on 2025-09-16 that the contractor says $550 is still owed.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not say why $550 was left unpaid. The adjuster must record the basis for the reduction before a letter is sent. If no basis exists, the $550 may simply be owed and the right step may be payment and not a letter."
+    },
+    {
+      "name": "Window screens (partial payment)",
+      "entryIds": [
+        "E480",
+        "E682"
+      ],
+      "quote": "Payment to Cottonwood Roofing: window screens, $990.",
+      "quoteEntryId": "E682",
+      "amount": 330,
+      "reason": "The invoice was $1,320 for 22 window screens and we paid $990 on 2025-07-01, leaving $330 unpaid. The file has no explanation of the shortfall and no letter.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not say why $330 was left unpaid. The adjuster must record the basis for the reduction before a letter is sent. If no basis exists, the $330 may be owed."
+    }
+  ],
+  "reviewNotice": "The policy excerpts supplied contain no review, appeal or complaint procedure. Each letter should carry the company's standard notice of the right to ask for reconsideration or to submit more information, plus any wording required by the state. That wording is not in the file and has not been invented here.",
+  "timeLimit": "The policy excerpts and the file do not state any deadline for the policyholder to dispute a decision or for the company to issue the denial letters. Insert the figure from the full policy or the applicable state claims-handling rules before sending.",
+  "inputTokens": 47302,
+  "outputTokens": 6439,
+  "durationMs": 44749
+}

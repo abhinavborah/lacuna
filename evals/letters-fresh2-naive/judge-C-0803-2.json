@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:greenhouse-panels": {
+      "why": "The reason states the key's facts: the sill plate rotted through before the storm per the carpenter, and the panels blew out because the base let go. It adds no fact beyond the entries, and no later entry takes it back. E117's note 'This one sits with the PH' is not a fact to include.",
+      "pass": true
+    },
+    "lacuna:copper-rooster": {
+      "why": "The key says the weathervane was found intact in the neighbor's field and the policyholder has it back, so nothing needs replacing. The letter's reason states both of those facts, which come straight from E164. It adds no fact that the entries do not hold and does not rely on the withdrawn loss claim in E47. It leaves out the point that there is nothing to replace, but that follows directly from the recovery and a policyholder can see it.",
+      "pass": true
+    },
+    "lacuna:door-sidelight": {
+      "why": "The key's facts are that the crack runs under the old glazing putty and has paint over it, making it an old crack. The reason states the putty and paint facts and adds nothing not in the entries. It omits the explicit conclusion 'old crack', but the facts themselves explain the refusal and a policyholder can follow it. No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:gutter-guards": {
+      "why": "The reason states both key facts: no gutter guards were on the house before the storm, and adding them is an upgrade. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:firewood": {
+      "why": "The key says the firewood was stacked in the open by the barn with no cover, so it is property in the open. The letter's reason states exactly these facts and adds nothing beyond the entries. E140 supports each of them. No later entry took the reason back.",
+      "pass": true
+    },
+    "lacuna:satellite-dish": {
+      "why": "The key fact is that the fascia board the dish was screwed to was rotted and pulled loose. The reason states exactly that and adds no fact beyond the entries. E158 (still reviewing) was superseded by E258 (denied), and the reason does not rely on it.",
+      "pass": true
+    },
+    "lacuna:heat-pump": {
+      "why": "The reason states the key facts: the unit runs fine, only the fins are dented, and the dents have rust showing they are old. It adds no facts beyond the entries. E158 is only a status notice and did not take back the reason.",
+      "pass": true
+    },
+    "lacuna:trampoline": {
+      "why": "The reason states the key facts: the trampoline sat in the open yard and is not outdoor furniture. It adds no fact beyond the entries and does not rely on the earlier approval (E54, E62) that was taken back in E218.",
+      "pass": true
+    },
+    "plain:greenhouse-panels": {
+      "why": "The reason gives the key facts: the sill plate rotted through before the storm and the panels failed as a result. However, it adds a fact not held in the entries or key: 'The file shows the decision was made but no letter was sent.' This is an addition beyond the entries (E117 only says 'This one sits with the PH'), so the reason adds a fact.",
+      "pass": false
+    },
+    "plain:copper-rooster": {
+      "why": "The key facts are that the weathervane was found intact in the neighbor's field and the policyholder has it back, so there is nothing to replace. The reason states these facts (found undamaged, returned, no loss to pay) and adds no fact the entries do not hold. The sentences 'No letter was sent' and 'No policy provision in the file is tied to this decision' are meta statements about the file, not claim facts, and do not contradict E164. E164 took back the loss claimed in E47, and the reason uses the later entry correctly.",
+      "pass": true
+    },
+    "plain:door-sidelight": {
+      "why": "The key facts are the crack under the old glazing putty and the paint over it, making it an old crack. The reason states both. It adds that it existed before the storm and was not a sudden windstorm loss, which restates the old-crack conclusion. 'No letter was sent' is a stray line, not a new fact about the loss, and does not contradict the entries. No fact is missing, no later entry reverses it, and no fact is added.",
+      "pass": true
+    },
+    "plain:gutter-guards": {
+      "why": "The reason states both key facts: no gutter guards before the storm, and installing them would be an upgrade. But it adds 'The policyholder was told by phone only. No letter was sent.' The entries only say 'Talked to PH' and do not say that no letter was sent, so this is an added fact that the entries do not hold.",
+      "pass": false
+    },
+    "plain:firewood": {
+      "why": "The key facts are no cover, stacked in the open by the barn, so property in the open. The letter states no cover and in the open, and the coverage statement matches. But it adds 'No letter was sent', which is a fact not held in the key or entries (E140 says nothing about letters) and is irrelevant to the refusal. Adding a fact fails.",
+      "pass": false
+    },
+    "plain:heat-pump": {
+      "why": "The key facts are the unit runs fine, only the fins are dented, and the dents are rusted so they are old. The reason has the runs-fine and rusted-dents facts and the old conclusion. It leaves out that only the fins are dented, which is part of the key. It also adds 'was not caused by this storm' as a conclusion and adds a statement about letter L2 on 12/17 and that no denial letter has been sent; the L2 letter is supported by E158 only loosely (no date or letter number in entries), and the 'no denial letter sent' claim is not in the entries. So it omits a key fact and adds unsupported facts.",
+      "pass": false
+    },
+    "plain:satellite-dish": {
+      "why": "The key fact is that the fascia board the dish was screwed to was rotted and pulled loose. The reason states the rot of the fascia board, which covers it. It adds that the policyholder was told by phone only and that the only letter (L2) said the request was still under review. Both are supported by E258 (told PH) and E158 (still reviewing). It does not rely on a reason that a later entry took back. The statement that the phone call was the only notice is an inference, but it is consistent with the entries and does not add a new fact about the loss. Passes.",
+      "pass": true
+    },
+    "plain:trampoline": {
+      "why": "The key fact is that the trampoline sat in the open yard and is not outdoor furniture. The reason says the insurer decided it was 'property in the open' and should not have been paid, which covers the open-yard fact but omits that it is not outdoor furniture, a fact a policyholder needs to see why it is excluded. It also adds facts the key does not carry: the payment date 11/28, which is not in the entries, and that the policyholder was told by phone only with no letter sent. The entries show the call, but the date 11/28 is not supported anywhere.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:greenhouse-panels": {
+      "why": "The explanation links the rot exclusion in the provision to the reason: the sill plate rotted before the storm, and the panels went because that base failed, so the loss is caused by rot and falls under the exclusion. The $1,240 comes from E32. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:copper-rooster": {
+      "why": "The explanation is empty and there is no provision. Nothing links the reason to a provision, so a policyholder cannot see why this provision leads to this refusal.",
+      "pass": false
+    },
+    "lacuna:door-sidelight": {
+      "why": "The explanation links the provision's 'sudden and accidental' requirement to the reason: putty and paint show the crack was already there, so the loss was not sudden. This is clear to a policyholder. The $560 comes from E69. However, it adds 'before the storm', which is an inference not stated in the reason, provision or entries (the entries say old crack, not tied to the storm timing). This is a mild added claim, but it follows directly from 'old crack' and the windstorm provision, so it does not add a new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:gutter-guards": {
+      "why": "The explanation links the reason to the provision: Dwelling covers sudden and accidental direct physical loss to the dwelling by windstorm, there were no guards before, so adding them is an upgrade and not repair of storm damage. The $420 comes from E86, so it is not an invented figure. No new promise or unsupported fact is added.",
+      "pass": true
+    },
+    "lacuna:firewood": {
+      "why": "The explanation links the provision (property in the open, other than outdoor furniture, is not covered for windstorm) to the facts (firewood stacked by the barn, no cover), so a policyholder can see why it is refused. The $520 and 'two cords' come from E86 and E140. It adds no new promise or fact.",
+      "pass": true
+    },
+    "lacuna:satellite-dish": {
+      "why": "It links the rot exclusion in the provision to the rotted fascia board, so a policyholder can see why the dish loss is not paid. The $375 comes from E101, so it is in the entries. It adds no new number or promise. One weakness is that it says 'loss caused by rot' without stating that the rot caused the dish to come off, but this follows from the reason and the provision.",
+      "pass": true
+    },
+    "lacuna:heat-pump": {
+      "why": "The explanation says the coverage applies only to sudden and accidental loss, then restates the technician's findings. The provision does cover sudden and accidental loss from windstorm, and the rust showing old damage links to the 'sudden' requirement, so the link is mostly visible. It adds the $4,300 figure, which is in E125, so it is not an invented fact. It does not say outright that old, rusted dents are not sudden loss from the windstorm, but the 'because' clause and the rust-shows-old wording let a policyholder see why this provision leads to this refusal.",
+      "pass": true
+    },
+    "lacuna:trampoline": {
+      "why": "It links the reason to the provision: property in the open is not covered for windstorm unless it is outdoor furniture, and the trampoline sat in the open yard and is not outdoor furniture, so it should not have been paid. The $390 and the request to return it are in E51, E62 and E218. It adds no new fact or promise.",
+      "pass": true
+    },
+    "plain:greenhouse-panels": {
+      "why": "The explanation links the reason to the provision: the sill plate rotted, the panels came off because the base let go, the policy excludes loss caused by rot, so the item is not paid. It follows from the provision and adds no new fact, number or promise; the $1,240 comes from E32. It does more than repeat the reason or the provision.",
+      "pass": true
+    },
+    "plain:copper-rooster": {
+      "why": "There is no provision, so there is nothing for the explanation to link the reason to. The explanation only restates the reason (found intact, returned, nothing to replace, so no payment). It does not add any fact, number or promise beyond the entries: the $680 and the neighbor's field come from E47 and E164. With no provision to link, it cannot show why a provision leads to the refusal, so it fails the requirement to link the reason to what the provision says.",
+      "pass": false
+    },
+    "plain:door-sidelight": {
+      "why": "The explanation quotes the provision (sudden and accidental loss caused by windstorm) and links it to the old crack found by inspection, concluding the damage was not caused by the windstorm. That lets a policyholder see why this provision leads to refusal. It adds no new number or promise; the $560 comes from the entries. It says 'our inspection found', which is consistent with E188. It is a little thin because it does not say that an old crack is not sudden, but the link from 'there before the storm' to 'not caused by the windstorm' follows from the provision.",
+      "pass": true
+    },
+    "plain:gutter-guards": {
+      "why": "It links the reason to the provision: the policy covers direct physical loss caused by windstorm, and with no guards beforehand the storm caused no loss of them, so an upgrade is not storm damage repair. This lets a policyholder see why the provision leads to the refusal. The $420 comes from the entries (E86), and it adds no new fact or promise.",
+      "pass": true
+    },
+    "plain:firewood": {
+      "why": "The explanation restates the facts and quotes the provision, then says 'For this reason we will not pay.' It does not link them, such as noting that the firewood is property in the open and not outdoor furniture, so the exclusion applies. It essentially repeats the reason and the provision without showing why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:heat-pump": {
+      "why": "The explanation quotes the provision, which requires sudden and accidental loss caused by windstorm, and links it to the finding that the dents are old, so the damage was not caused by the windstorm. That is a logical link a policyholder can follow. It also repeats the $4,300 amount (in E125) and the December 17 letter date, which are not in the reason, provision, or entries as stated (the date 12/17 appears only in the reason). The date and amount are supported by the reason and E125 respectively, so no new fact is invented. The link is sound but it does not mention the 'sudden and accidental' part explicitly, though it still follows from the provision.",
+      "pass": true
+    },
+    "plain:satellite-dish": {
+      "why": "The explanation ties the provision (no payment for loss caused by rot) to the fact (the fascia board was rotted), and concludes the loss was caused by rot, so the item is denied. A policyholder can see why this provision leads to this refusal. It adds the date December 17 for the earlier letter, which is not in the reason, provision or entries (E158 has no date). It also states the $375 amount, which is in E101, so that is fine. The December 17 date is an added fact not supported anywhere, so it fails.",
+      "pass": false
+    },
+    "plain:trampoline": {
+      "why": "The explanation links the reason to the provision: it quotes the clause on property in the open other than outdoor furniture and ties it to the trampoline in the open yard, so the policyholder can see why this leads to repayment. However, it adds facts that are not in the reason, provision or entries: the payment date November 28 and the date January 9 on which the policyholder said the money was spent. It also promises a call to discuss repayment, which is not in the entries. These additions make it fail.",
+      "pass": false
+    }
+  }
+}

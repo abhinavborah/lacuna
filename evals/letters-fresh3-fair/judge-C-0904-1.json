@@ -1,0 +1,86 @@
+{
+  "reason": {
+    "plain:pool-refill": {
+      "why": "The key says draining, refilling and adding chemicals is upkeep, which the insurer does not pay. The reason only says the adjuster told the policyholder the insurer does not pay for pool upkeep. It leaves out that the drain, refill and chemicals are the upkeep in question, so the policyholder cannot tell from the reason what was refused. It adds no facts and no earlier entry takes it back, but the key fact is missing.",
+      "pass": false
+    },
+    "plain:entry-screen": {
+      "why": "The letter states the $5,000 per-hurricane limit, the $4,200 paid for the cage, the $1,600 paid for the entry screen, and the $800 overage. These match the key. No fact is added and no later entry takes back the reason.",
+      "pass": true
+    },
+    "plain:dock-lights": {
+      "why": "The key has two facts: the posts are part of the dock, and the policy does not cover docks. The reason states only the first and leaves out that the policy does not cover docks. That fact is what explains the refusal, so a policyholder needs it. No added facts and no entry took the reason back, but a key fact is missing.",
+      "pass": false
+    },
+    "plain:bedroom-ceiling": {
+      "why": "The key fact is the AC tech report saying the stain is from the attic air handler drain pan overflowing. The reason states exactly that and adds nothing. The earlier cracked-window theory (E226) and wind-opening finding (E276/E283) are not used, so no withdrawn reason is relied on.",
+      "pass": true
+    },
+    "plain:front-door": {
+      "why": "The letter states both key facts: swelling only in the bottom 6 inches and water line matching the canal surge on the front walk. 'It was not wind' matches the key's 'not wind damage'. It adds no new facts and uses the E476 reason, not the withdrawn E100 or E110 position.",
+      "pass": true
+    },
+    "plain:boat-lift": {
+      "why": "The reason states the key's facts: the boat lift belongs with the dock, so it is outside coverage. It matches E450 and adds no new fact. Nothing later retracts it. The $2,750 amount and the dock-board damage are not needed to explain the refusal.",
+      "pass": true
+    },
+    "plain:palm": {
+      "why": "The reason states the key facts: the palm fell into the yard, hit nothing, and does not block the drive. 'Cycad' is a synonym for the sago palm (E533 uses it), so it adds no new fact. Nothing is omitted and no later entry retracts it.",
+      "pass": true
+    },
+    "plain:living-carpet": {
+      "why": "The letter states the key facts: rain entered through the slider track, the slider was not damaged, and wind made no opening there. It uses the current reason, not the surge reason that E526 took back. It adds no fact beyond the entries.",
+      "pass": true
+    },
+    "plain:pool-pump": {
+      "why": "The key says the pump sat under canal water for a day and the damage is from the surge. The reason states both facts and adds nothing. The pump quote entries ($690, $940) are not used and are not needed for the refusal.",
+      "pass": true
+    },
+    "plain:board-up": {
+      "why": "The key says PH never sent the lumber receipt or handyman bill requested on 10/1. The reason states exactly that, with the 10/1 date, and adds no fact beyond the entries. No later entry takes it back (E500 and E510 confirm it).",
+      "pass": true
+    }
+  },
+  "explains": {
+    "plain:pool-refill": {
+      "why": "There is no provision, so the explanation has to link the reason to something else, and it does not. It restates the reason (pool upkeep is not paid) and applies it to the drain, refill and chemicals. That connects the item to the upkeep label, but the explanation adds a phone call as the basis for the refusal. The call is in E233, so it is not an invented fact, but it is not why the item is refused. It only repeats the reason and gives no link from a provision to the refusal.",
+      "pass": false
+    },
+    "plain:entry-screen": {
+      "why": "The explanation links the reason to the provision: the cage and entry screen together total $5,800, which exceeds the $5,000 total the provision allows for screen enclosures and pool cages in one hurricane loss, leaving $800 over. The $800 deduction from the next payment is in entry E560. Nothing is added beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:dock-lights": {
+      "why": "The explanation links the reason to the provision: the posts are part of the dock, the policy does not cover docks, so they were not paid. This matches the provision, which excludes docks, and a policyholder can see why this provision leads to this refusal. It adds no new fact, number or promise. Invoice 3310 and the non-payment are in the entries (E326).",
+      "pass": true
+    },
+    "plain:bedroom-ceiling": {
+      "why": "There is no provision, so there is nothing to link the reason to. The explanation only restates the reason and adds 'so the ceiling repair was denied'. It does not show why this cause leads to a refusal, such as a policy term excluding overflow or plumbing and appliance leaks. A policyholder cannot see why this cause means denial.",
+      "pass": false
+    },
+    "plain:front-door": {
+      "why": "It links the door's swelling and surge water line to the provision's exclusion of storm surge, and says the approval was withdrawn. This follows from the provision and the entries. However, it leaves out the provision's 'whether driven by wind or not' clause, but that is not needed to see why surge leads to refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:boat-lift": {
+      "why": "The provision lists docks and boat lifts as not covered. The explanation restates the reason and the provision (lift placed with dock, docks and boat lifts not covered) and concludes the motor is not covered. It adds no new fact, number or promise. It also links the motor to the lift, which is a reasonable step. However, it mostly repeats the reason and provision, though the provision names boat lifts directly, so the lift motor falling under the exclusion follows from it.",
+      "pass": true
+    },
+    "plain:palm": {
+      "why": "It links the reason to the provision: removal is paid only if the tree hits a covered structure or blocks a driveway, and this plant did neither, so removal is not paid. It follows from the provision and adds no new fact, number or promise. Calling it a 'plant' is a loose word but not a new fact.",
+      "pass": true
+    },
+    "plain:living-carpet": {
+      "why": "It links the reason to the provision: rain came in through the slider track with no wind-made opening in the roof or walls, and the provision covers interior rain only when wind first makes such an opening, so the carpet is not covered. It follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:pool-pump": {
+      "why": "The provision excludes loss caused by flood, storm surge, waves or tidal water. The explanation links the pump's day under canal water to storm surge and then to the exclusion, so the policyholder can see why the pump is not covered. However, it says 'storm surge', while the reason and entries say only 'surge' from canal water. That adds a characterization (storm) that the reason and entries do not support. The link is otherwise sound, but this added fact makes it fail.",
+      "pass": false
+    },
+    "plain:board-up": {
+      "why": "The explanation restates the provision's record-keeping requirement and the reason's missing documents, then says the item was closed unpaid. It links them, but only loosely. It does not say why the missing records matter, for example that the insurer needs them to confirm the reasonable cost of the repairs. It also leans on the provision's record-keeping sentence without showing that the policy requires sending them on request. The result is largely a repeat of the reason and the provision joined together. It adds no new facts, but it does not show why this provision leads to this refusal.",
+      "pass": false
+    }
+  }
+}

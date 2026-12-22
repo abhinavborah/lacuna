@@ -1,0 +1,126 @@
+{
+  "reason": {
+    "lacuna:furniture-rental": {
+      "why": "The key fact is that the policyholder moved back home on April 2. The reason says PH moved back home and was back home, which conveys the fact, though it gives no date. It relies on E291 ('today per the HOA'), which is not a fact the policyholder can use, but it adds no fact beyond the entries and does not use a reason that was taken back. However, the reason omits the April 2 date, which is the key fact a policyholder needs to understand why April is refused. It also does not state that April was billed because of a late pickup. The date is the central fact in the key, so it is missing.",
+      "pass": false
+    },
+    "lacuna:hardwood-floors": {
+      "why": "The key has two facts: the hardwood came with the building so the HOA master policy covers it, and the HOA's adjuster has it on his sheet. The reason states the first fact and adds nothing not in the entries. It omits the adjuster fact, but that fact is supporting detail and not needed to explain the refusal. No facts are added and no retracted reason is used.",
+      "pass": true
+    },
+    "lacuna:velvet-sofa": {
+      "why": "The reason states the three facts in the key: ozone treated twice, fabric tests clean, smell gone. It adds no fact beyond the entries. E511 supersedes E179's complaint about the smell, and the reason uses the later entry correctly.",
+      "pass": true
+    },
+    "lacuna:blackout-curtains": {
+      "why": "The reason restates both facts in the key: the door was shut with a towel under it, and the restorer found no soot or odor on the drapes. It adds no fact beyond the entries, and E518 is the entry that holds both facts. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:bow-rehair": {
+      "why": "The key facts are that the hair was due for a routine rehair and the bows showed no residue. The letter's reason states both and adds no other fact. Rewording is fine.",
+      "pass": true
+    },
+    "lacuna:temp-parking": {
+      "why": "The key fact is that the temporary apartment lease includes a free assigned parking spot. The reason states this and adds no other facts. It leaves out nothing needed and uses no retracted reason.",
+      "pass": true
+    },
+    "lacuna:sheet-music": {
+      "why": "The reason restates the key's facts: specialist wiped the binders, no odor, scores inside are clean. E495 (still looking) was superseded by E756, which is the basis for denial. Nothing is added and nothing a policyholder needs is missing.",
+      "pass": true
+    },
+    "lacuna:recessed-lights": {
+      "why": "The key says the fixtures are original building fixtures and the HOA master policy pays for them. The reason states both facts and adds nothing new. E495 (still looking) was superseded by E764, not a retracted reason.",
+      "pass": true
+    },
+    "plain:furniture-rental": {
+      "why": "The key fact is that the policyholder moved back home on April 2. The reason states this and explains the refusal. But it adds a fact not in the entries: 'asked for April on 15 May and no letter explains the refusal'. No entry holds a request date of 15 May or the claim about a missing letter. So it adds a fact and fails.",
+      "pass": false
+    },
+    "plain:cello-case": {
+      "why": "The key fact is that the restorer got the smell out of the old case. The reason states this. But it adds facts the entries do not hold: that the approval was withdrawn 'by phone only' and that the policyholder bought the case on 2 June 'before being told'. E699 gives no date, and the entries show the purchase (E699) was logged before the withdrawal (E717), but nothing gives 2 June or says the purchase came before being told. The 'phone only' detail is also unsupported (entries say 'told PH', not phone). So it adds facts.",
+      "pass": false
+    },
+    "plain:blackout-curtains": {
+      "why": "The reason states both key facts (door shut with a towel under it, no soot or odor found by the restorer). The added conclusion 'no direct smoke loss' follows from those facts and mirrors the entry's 'Not replacing'; it adds no new fact. No later entry withdrew the reason.",
+      "pass": true
+    },
+    "plain:bow-rehair": {
+      "why": "The key facts are that the luthier said the hair was due for routine rehair and the bows showed no residue. The reason states both. The added sentence 'This was refused by phone only' is supported by E403, which records a phone call, though 'phone only' is a slight inference. No fact is added that the entries contradict, and no later entry took the reason back.",
+      "pass": true
+    },
+    "plain:temp-parking": {
+      "why": "The key fact is that the temp apartment lease includes a free assigned parking spot. The reason states it. The added inference that parking is not an extra cost caused by the loss follows directly from that fact. The phrase 'No letter was sent' is odd and irrelevant, but it adds no fact that conflicts with the entries, and it is not a fact about the refusal's cause. No needed fact is missing and no taken-back reason is used.",
+      "pass": true
+    },
+    "plain:sheet-music": {
+      "why": "The key facts (specialist wiped binders, no odor, scores clean) are all present. However, the reason adds facts that are not in the key: that a letter L2 dated 20 April said the item was still under review, and that the denial was given by phone only. The 'L2, 20 April' detail and the claim the denial was phone-only are not held by the entries (E495 is an undated letter, and E756 says 'Told PH' without specifying phone). These are added facts, so it fails.",
+      "pass": false
+    },
+    "plain:recessed-lights": {
+      "why": "The reason states the key facts: original building fixtures and the HOA master policy pays for them. It adds a statement that L2 (20 April) only said the request was under review and no denial letter followed. This matches E495 (the review letter), but the date '20 April' is not in the entries, and 'No denial letter followed' is an added claim not held by the entries. E764 is the denial entry, so asserting no denial letter followed is an unsupported added fact.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:furniture-rental": {
+      "why": "The explanation links the reason to the provision: ALE applies only while the unit is unfit to live in, and being home ends that. It follows from the provision. The facts it adds (March paid, $890 April rental billed for the late pickup) all come from the entries E149, E648. It adds no new number or promise. It does not mention the April 2 date, but the link between reason and provision is sound.",
+      "pass": true
+    },
+    "lacuna:hardwood-floors": {
+      "why": "The explanation links the reason to the provision: the hardwood falls under the association's master policy, and the provision says the insurer does not pay for loss the master policy pays for, so the refusal follows. The $4,600 comes from E136 and the adjuster detail from E332. The direction to look to the HOA adds no new fact or promise. However, it says the master policy covers it as a settled fact, which matches the key.",
+      "pass": true
+    },
+    "lacuna:velvet-sofa": {
+      "why": "It links the provision (coverage only for direct physical loss caused by smoke) to the reason (treated, tests clean, smell gone), so the policyholder can see that no loss remains. The $2,800 figure comes from E179 and the sofa description matches the entries, so no unsupported fact or promise is added. It does more than repeat the reason or the provision.",
+      "pass": true
+    },
+    "lacuna:blackout-curtains": {
+      "why": "It ties the provision's condition (direct physical loss caused by smoke) to the reason (door sealed, no soot or odor), so the policyholder can see why no smoke loss leads to refusal. The $460 comes from E223 and is in the entries. It adds no new promise or fact.",
+      "pass": true
+    },
+    "lacuna:bow-rehair": {
+      "why": "The explanation links the reason to the provision: coverage requires direct physical loss caused by smoke, and the luthier's findings (routine rehair due, no residue) show the cost did not come from smoke damage. It adds no new fact, number or promise. The $180 comes from entry E275, and 'two bows' is also in the entries.",
+      "pass": true
+    },
+    "lacuna:temp-parking": {
+      "why": "The explanation ties the provision's 'extra cost' wording to the refusal: the provision pays extra costs to keep the household's normal way of living, and the free spot means there is no extra parking cost. However, it adds a fact not in the reason, provision or entries as a basis for the link: it says the $275 is a 'monthly' parking cost, but E275 does say monthly parking, so that is held. It also says 'Additional living expense pays only extra costs', which follows from the provision's 'extra cost' wording. No new number or promise is added.",
+      "pass": true
+    },
+    "lacuna:sheet-music": {
+      "why": "It links the provision (coverage only for direct physical loss caused by smoke) to the reason (no odor, scores clean), concluding there is no smoke loss, so the refusal follows. The $2,400 figure comes from E339, an entry, so it is not an invented fact. No new promises are added.",
+      "pass": true
+    },
+    "lacuna:recessed-lights": {
+      "why": "It links the reason to the provision: the master policy pays for these fixtures, and the provision excludes any loss the master policy pays for. The $1,560 and twelve lights come from E359. The advice to look to the HOA master policy follows from the provision and adds no new fact or promise.",
+      "pass": true
+    },
+    "plain:furniture-rental": {
+      "why": "The explanation links the provision (unit not fit to live in, extra cost) to the refusal: the policyholder moved back, so the unit was fit and April rental is not an extra cost caused by the loss. That follows from the provision. The approval at $890 and March payment come from E110 and E149, and the late pickup billing from E648. However, it includes a staff note about prorating 1-2 April, which raises a possible payment not supported by the entries, and it is an internal instruction left in the letter. This adds an open promise that is not in the reason, provision or entries, so it fails.",
+      "pass": false
+    },
+    "plain:cello-case": {
+      "why": "The explanation links the reason to the provision: the provision covers direct physical loss caused by smoke, the restorer removed the smell, so no smoke damage remains and there is no loss to pay for a replacement. That link is sound. But it adds facts not in the reason, provision or entries: the date 'On 26 March', and the 'bought the case on 2 June before we told you' claim. It also includes a stray instruction-like sentence ('The letter should acknowledge...') that is not an explanation. The unsupported date facts make it fail.",
+      "pass": false
+    },
+    "plain:blackout-curtains": {
+      "why": "It links the reason to the provision: coverage is for direct physical loss caused by smoke, and with no smoke damage there is no covered loss, so the drapes are not paid. The $460 comes from E223. It adds no unsupported fact or promise. It mostly restates the reason, but the step to the provision's smoke-loss requirement is present and lets a policyholder see why this leads to refusal.",
+      "pass": true
+    },
+    "plain:bow-rehair": {
+      "why": "The explanation links the reason (routine maintenance, no smoke residue) to the provision (direct physical loss caused by smoke), so a policyholder can see why rehairing does not qualify. The $180 figure comes from E275 in the entries. It adds no unsupported promise or fact. It also says the hair on 'both bows' was due, which matches the item of two bows.",
+      "pass": true
+    },
+    "plain:temp-parking": {
+      "why": "The explanation links the lease fact to the provision's wording: since a free spot is already included, paying for parking is not an extra cost needed to keep the household's normal way of living. This lets a policyholder see why the provision leads to the refusal. The $275 figure comes from the entries. It adds no new fact or promise.",
+      "pass": true
+    },
+    "plain:sheet-music": {
+      "why": "The explanation links the provision (coverage for direct physical loss caused by smoke) to the finding (no odor, scores clean, so no smoke damage and no direct physical loss), which makes clear why this leads to refusal. But it adds a fact not supported by the reason, provision or entries: the '20 April' date for the earlier letter, which the entries do not give. It also opens with the earlier letter, which is not part of the reason. The added date means it fails.",
+      "pass": false
+    },
+    "plain:recessed-lights": {
+      "why": "The explanation restates the reason (original fixtures, HOA pays) but does not link it to the provision's wording that the policy does not pay for any part of a loss the master policy pays for. It also adds a fact not in the sources: the '20 April' letter date, and the promise/direction to raise it with the HOA's adjuster. The $1,560 comes from E359 so that is fine, but the added date and adjuster referral are not supported.",
+      "pass": false
+    }
+  }
+}

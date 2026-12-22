@@ -1,0 +1,118 @@
+{
+  "reason": {
+    "lacuna:storage-unit": {
+      "why": "The key states two facts: the house is fit to live in, and the family moved back on 24 February, so the boxes can go home. The letter's reason gives the move-back on the 24th and the boxes going home, but leaves out that the house is fit to live in (E176). That fact matters because the provision ends payment when the home is fit to live in again, so a policyholder needs it. No fact is added and no later entry takes anything back.",
+      "pass": false
+    },
+    "lacuna:cattery": {
+      "why": "The reason gives the key facts: the cat goes to the cattery every January for the ski trip, the stay was booked in November before the smoke, so the household planned the cost anyway. It adds no fact beyond the entries and does not rely on a retracted reason.",
+      "pass": true
+    },
+    "lacuna:violin-bow-case": {
+      "why": "The reason restates the key fact exactly: the shop cleaned both items for free and found no residue. It leaves out nothing the policyholder needs and adds no new fact. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:restaurant-bills": {
+      "why": "The reason matches the key exactly: full kitchen, so eating out was a choice and not a need. It adds no fact and relies on no entry that was taken back. E114 only said the request was under review, and E201 gives the refusal.",
+      "pass": true
+    },
+    "lacuna:humidifier": {
+      "why": "The reason restates the key's facts exactly: the white dust is minerals from tap water and has nothing to do with smoke. It adds no new fact, and no later entry reverses it (E206 confirms it).",
+      "pass": true
+    },
+    "lacuna:wardrobe": {
+      "why": "The reason restates the key's fact that no smell is left after the ozone treatment. It adds no new fact and does not rely on E161, which E237 superseded. Omitting that the adjuster checked in person is minor, since the key's core explanatory fact is the absence of smell after treatment.",
+      "pass": true
+    },
+    "plain:cattery": {
+      "why": "The key facts are the yearly January ski-trip cattery stay and the November booking before the smoke, so the household had planned the cost anyway. The reason states both. It adds 'It was refused by phone only', which the entries do not hold: E69 records a phone talk but not that the refusal was by phone only. That is an added fact.",
+      "pass": false
+    },
+    "plain:violin-bow-case": {
+      "why": "The key fact is that the violin shop cleaned both items for free and found no residue. The reason states that cleaning restored both items, which follows from the key. But it adds 'PH was only told \"that is as far as we go\". No letter was sent.' E135 does say to let PH know that is as far as we go, but the claim that PH was only told this and that no letter was sent is not held by the entries. It is an added fact about process. It also does not name the violin shop or the no-residue finding explicitly.",
+      "pass": false
+    },
+    "plain:furnace-filters": {
+      "why": "The key says only that the insurer does not pay for filters. The letter's reason says the refusal was by phone and that the only apparent basis is routine maintenance. The phone refusal is in E124, so that part is supported. But 'routine maintenance' is not in the key or the entries; E124 says only that the insurer said it doesn't do filters. The letter is adding a basis the entries do not hold, even though it hedges with 'apparent'.",
+      "pass": false
+    },
+    "plain:restaurant-bills": {
+      "why": "The key says the rental has a full kitchen, so eating out was a choice and not a need. The reason in the letter only gives the history: a phone refusal on 4 March, a follow-up on 3 April, and an earlier letter that said the request was under review. It never states the full kitchen or that eating out was a choice, so it leaves out the fact that explains the refusal.",
+      "pass": false
+    },
+    "plain:humidifier": {
+      "why": "The key facts are that the white dust is minerals from tap water and has nothing to do with smoke. The letter says the dust is from tap water, not smoke, which covers both. But it also adds 'Declined, with PH told. The note does not say how, and no letter was sent.' The 'no letter was sent' claim is not in the entries (E206 only says 'PH told'), so it adds a fact the entries do not hold.",
+      "pass": false
+    },
+    "plain:duct-cleaning": {
+      "why": "The key facts are that the duct report shows years of household dust and no soot was found. The reason never states them. It only covers the go-ahead timing and the phone-only notice, and adds dates (20 January, 18 February) that the entries do not hold. It also adds an instruction for the adjuster to check whether work was done, which is not in the entries. It leaves out a needed fact and adds facts.",
+      "pass": false
+    },
+    "plain:wardrobe": {
+      "why": "The key facts are that the adjuster checked in person and that no smell remained after the ozone treatment. The reason states both. It also says PH was told in person, which E237 supports ('said so to PH at the door'). 'No letter was sent' is not in the entries, so it adds a fact. It is also an odd statement to put in a refusal reason. It adds a fact the entries do not hold.",
+      "pass": false
+    },
+    "plain:storage-unit": {
+      "why": "The reason gives the family's move back on 24 February but never says the house was fit to live in or that the boxes can go home. It also adds facts the entries do not hold: the 16 January approval date, the 26 February phone date, 'no letter was sent', and 'no dollar amount is withheld'.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:storage-unit": {
+      "why": "The explanation mostly repeats the reason (family back since the 24th, boxes can go home) and adds the earlier fact that we paid $165 a month, which is in E20 and E23. It never links this to the provision: it does not say that payments end when the home is fit to live in again, or that the storage cost is no longer an increase caused by the smoke. The end date 'end of February' is in E181, so it is not invented. Still, a policyholder cannot see why this provision leads to this refusal, because the provision is not used.",
+      "pass": false
+    },
+    "lacuna:cattery": {
+      "why": "It links the provision's exclusion of costs the household would have had anyway to the reason: a stay booked in November before the smoke for the January ski trip is such a cost. The $490 and 14 nights come from E61, and the explanation adds no promise or fact beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:violin-bow-case": {
+      "why": "The explanation links the provision (replace only when cleaning cannot restore) to the reason (cleaned, no residue), so the policyholder can see that cleaning restored the items and replacement is not owed. The $640 figure and the daughter come from E74, so they are in the entries. It adds no new promise or unsupported fact. The conclusion that cleaning restored them follows from the finding of no residue.",
+      "pass": true
+    },
+    "lacuna:restaurant-bills": {
+      "why": "The explanation restates the provision's 'necessary increase' test and then repeats the reason, so a policyholder can see that a choice rather than a need falls outside what is paid. It adds no new fact. The $1,130 figure comes from E102 and E268. However, it does not mention the provision's condition that the home be unfit to live in because of smoke, and the link to the refusal is mostly the reason repeated against the word 'necessary'. Even so, it follows from the provision and ties the 'necessary' requirement to the refusal, so a policyholder can see why this leads to this result.",
+      "pass": true
+    },
+    "lacuna:humidifier": {
+      "why": "The explanation links the provision (pay to clean smoke-soiled property) to the reason (dust is minerals, not smoke), so a policyholder can see why this item is not covered. The $85 comes from E140 and the twins' room from the entries, so nothing is invented. It does not mention the replacement-only-when-cleaning-fails part of the provision, but that is not needed to show why the refusal follows.",
+      "pass": true
+    },
+    "lacuna:wardrobe": {
+      "why": "It links the provision (replace only when cleaning cannot restore) to the reason (no smell after ozone treatment), so cleaning restored it and replacement is not owed. This lets a policyholder see why the provision leads to the refusal. The $900 figure comes from E161 in the entries, and the upstairs landing location from E237, so no unsupported fact, number or promise is added.",
+      "pass": true
+    },
+    "plain:cattery": {
+      "why": "The explanation says the household would have paid for the stay without the fire, which follows from the provision's exclusion of costs the household would have had without the loss. But it ends with an instruction to the letter writer ('The letter should cite the November booking...') instead of explaining. It does not tie the booking and yearly pattern to the provision's 'necessary increase' wording. It is mostly a restatement of the conclusion and the provision. It also introduces '$490 is not covered' only from E61, which is fine, but the linking is thin and partly meta text.",
+      "pass": false
+    },
+    "plain:violin-bow-case": {
+      "why": "The explanation links the provision (replace only when cleaning cannot restore) to the facts (cleaning found no residue, so items restored) and concludes the $640 is not payable. The $640 comes from E74, so it is held by the entries. It adds no new promise or unsupported fact, and it does more than repeat the reason or provision.",
+      "pass": true
+    },
+    "plain:furnace-filters": {
+      "why": "The provision excludes the cost of normal upkeep, and the explanation links filter changes to normal household upkeep, so the logical link is reasonable. However, it states flatly that the $96 is not covered because of upkeep, while the reason only calls this an 'apparent' basis and the entries never give that basis. It also adds a promise-like step, that the adjuster should confirm the basis, which is not in the reason, provision or entries. The explanation therefore adds content beyond what the sources support.",
+      "pass": false
+    },
+    "plain:restaurant-bills": {
+      "why": "The explanation ties the full kitchen to the provision's wording 'necessary increase in living costs', so a policyholder can see why eating out does not qualify. It adds no new fact, number or promise: the $1,130 comes from the entries, and the full kitchen comes from the key. It does more than repeat the provision, since it applies the 'necessary' test to the facts.",
+      "pass": true
+    },
+    "plain:humidifier": {
+      "why": "The explanation links the reason (mineral residue from tap water, not smoke) to the provision (pays to clean property that smoke has soiled), concluding the machine is not smoke-soiled property so the cost is not payable. This follows from the provision. The $85 comes from E140, so it is in the entries. It adds no new fact or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The explanation links the report's finding of long-accumulated dust and no soot to the provision on dust and dirt that builds up over time, so a policyholder can see why the cleaning is not covered. But it adds that the $700 is not payable, which follows from the entries' $700 figure and the non-coverage. However, it does not tie to the stated reason, which is about the withdrawn go-ahead, and it brings in the dust finding that the reason does not contain. The link from provision to refusal is still clear and adds no new number or promise.",
+      "pass": true
+    },
+    "plain:wardrobe": {
+      "why": "It links the reason (no smell after ozone treatment) to the provision (replacement is paid only when cleaning cannot restore the item), so a policyholder can see why replacement is refused. The $900 figure comes from E161, so it is in the entries. It adds no new promise or number.",
+      "pass": true
+    },
+    "plain:storage-unit": {
+      "why": "It links the reason to the provision. The check found the house fit to live in and the family moved back, and the provision says payments end once the home is fit again, so the storage payments end. The end-of-February cutoff comes from E181, and the explanation adds no unsupported fact, number or promise.",
+      "pass": true
+    }
+  }
+}

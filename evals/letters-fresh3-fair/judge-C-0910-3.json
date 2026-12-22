@@ -1,0 +1,166 @@
+{
+  "reason": {
+    "lacuna:rental-car": {
+      "why": "The key facts are the hotel at 2 miles, the unit at 2.5 miles, and no extra commute cost. The reason states all of them and adds nothing beyond what E306 holds. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:couch": {
+      "why": "The key says the upholsterer got the smoke out in one cleaning, so it was cleaned, not replaced. The letter's reason states that Ashby got the smoke out of the sectional in one cleaning, which matches the key. It does not use the withdrawn no-proof reason and adds no new fact.",
+      "pass": true
+    },
+    "lacuna:stools": {
+      "why": "The key fact is that the cleaner wiped and degreased the stools and they came up like new. The reason states exactly that, and adds no fact beyond the entries. E945 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:gaming-pc": {
+      "why": "The key fact is that the tech cleaned the board and the PC boots and runs. The reason states exactly this and adds no fact beyond the entries. E369 said an answer was pending, but E1014 gave the final result, and no entry took back this reason.",
+      "pass": true
+    },
+    "lacuna:balcony-rail": {
+      "why": "The key says the railing is part of the building the master policy insures. The reason says it sits in the association's column on the master policy, which carries that fact in entry wording (E831). It adds no outside fact. A policyholder can see the railing is on the association's policy, though it never says outright that it is part of the building.",
+      "pass": true
+    },
+    "lacuna:blinds": {
+      "why": "The key fact is that ultrasonic cleaning restored all 7 blinds. The reason states exactly that, adds no fact, and relies on no entry that was taken back. The earlier replacement quotes (E411, E840) are not used as the reason.",
+      "pass": true
+    },
+    "lacuna:rocker": {
+      "why": "The key says the upholsterer got the smoke out of the cushions, so a new chair is not owed. The reason states the core fact that Ashby got the smoke out of the cushions, which is what explains the refusal. It adds no fact the entries do not hold. It leaves out the 'new chair is not owed' conclusion, but that is the refusal itself, not a fact a policyholder needs in the reason.",
+      "pass": true
+    },
+    "lacuna:laptop": {
+      "why": "The key fact is that the tech cleaned the laptop and it works fine with no fault found. The reason states exactly this and adds no fact not in the entries. E909 is not taken back by any later entry.",
+      "pass": true
+    },
+    "lacuna:records": {
+      "why": "The key fact is that the policyholder never sent the requested list of record titles with values. The reason states the list was asked for and no list of titles arrived since 9/21. E1050 supports the 9/21 date and the missing list. It adds no unsupported fact and no later entry took it back.",
+      "pass": true
+    },
+    "lacuna:wine": {
+      "why": "The reason restates the key facts: bottles are sealed, smoke can't get in, labels only need a wipe. It adds no fact beyond the entries. E1119 only disputes the refusal and does not retract anything. E1104 is labeled a late entry but supports the key.",
+      "pass": true
+    },
+    "plain:rental-car": {
+      "why": "The reason restates the key's facts (hotel 2 miles, unit 2.5 miles, no extra commute cost) with no added facts and no omissions. E306 supports it and nothing later retracts it.",
+      "pass": true
+    },
+    "plain:records": {
+      "why": "The key fact is that the policyholder never sent the list of record titles with values the insurer asked for. The reason states this and the 9/21 request date matches E1050. E126 supports that the list was requested. No extra fact is added.",
+      "pass": true
+    },
+    "plain:laptop": {
+      "why": "The reason restates the key's facts (technician cleaned the laptop, it works fine, no fault found) and adds nothing beyond the entries. E909 supports it, and no later entry retracts it.",
+      "pass": true
+    },
+    "plain:gaming-pc": {
+      "why": "The key fact is that the tech cleaned the board and the PC boots and runs. The reason states exactly this and adds no other fact. E1014 supports it and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:balcony-rail": {
+      "why": "The key says the railing is part of the building the association's master policy insures. The reason says it sits in the association's column on the master policy, which is what E831 holds and conveys that the master policy covers it. It adds no new fact and omits nothing a policyholder needs. The next step (take it to the HOA manager) is not a required fact of the key.",
+      "pass": true
+    },
+    "plain:blinds": {
+      "why": "The key says ultrasonic cleaning restored all 7 blinds, and the reason states exactly that. It adds no fact beyond the entries. The replacement quotes in E411 and E840 are not used as the reason, and E999 is the latest entry and supports the key.",
+      "pass": true
+    },
+    "plain:couch": {
+      "why": "The key's fact is that Ashby got the smoke out in one cleaning, so the sectional was cleaned, not replaced. The letter states exactly this and adds no fact beyond the entries. It does not rely on the dropped no-proof reason.",
+      "pass": true
+    },
+    "plain:stools": {
+      "why": "The key fact is that the cleaner wiped and degreased the stools and they came up like new. The reason states this and adds no fact beyond the entries. E945 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:rocker": {
+      "why": "The key says the upholsterer got the smoke out of the cushions, so a new chair is not owed. The reason states the key fact (Ashby got the smoke out). It adds no fact not in the entries, and E894 and E1041 support it. It does not use a retracted reason. The 'no new chair' conclusion is the refusal itself and is implied. A policyholder can see why from the reason plus the decision.",
+      "pass": true
+    },
+    "plain:wine": {
+      "why": "The reason restates the key's facts (sealed bottles, smoke cannot get in, labels need only a wipe) and adds no new fact. E1104 supports it, and E1119 (a disagreement) does not take it back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:rental-car": {
+      "why": "It links the reason to the provision: loss of use pays added cost of living elsewhere, and the commute would only count if it added cost. With 2 miles vs 2.5 miles there is no added cost, so no payment. The $410 figure comes from E105, so it is in the entries. It adds no new promise or fact. One caveat: it frames the rental car as paid only for added commute cost, a reasonable reading of 'added cost to live elsewhere'.",
+      "pass": true
+    },
+    "lacuna:couch": {
+      "why": "The explanation links the provision (pay to clean when cleaning restores it, not replace) to the facts (Ashby cleaned it once and the smoke is out), so it is clear why a replacement is refused. The $3,200 figure is in E231, and nothing else is added beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:stools": {
+      "why": "It links the provision (cleaning is paid when it restores the property, replacement is not) to the facts (Pinon cleaned the 3 stools and they came up like new), so a policyholder can see why replacement is refused. The 3 stools and $660 come from E279, so no new fact, number or promise is added.",
+      "pass": true
+    },
+    "lacuna:gaming-pc": {
+      "why": "It links the provision (replace only when a qualified technician finds the item cannot be made to work) to the reason (the technician cleaned it and it boots and runs), so the policyholder can see why replacement is not owed. The $2,600 comes from E336, and no new fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:balcony-rail": {
+      "why": "It links the provision (parts of the building the master policy must insure are not covered) to the reason (the railing is in the association's column), so the refusal follows. But it adds a fact not in the reason or provision: the $1,700 amount comes from E384 and is in the entries, so that is fine. The 'take it to the HOA manager' step is from E831, also in the entries. Nothing is invented. The link is thin but real: it ties the railing to the provision's category.",
+      "pass": true
+    },
+    "lacuna:blinds": {
+      "why": "It links the provision (pay to clean, not replace, when cleaning restores the property) to the fact that cleaning restored all 7 blinds, so replacement is not paid. This follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:rocker": {
+      "why": "The explanation restates the provision (pay to clean smoke damaged property when cleaning restores it, not to replace it) and links it to the reason (Ashby got the smoke out of the cushions), so a policyholder can see why a new chair is not paid for. The $1,250 figure comes from E489. Calling it a 'rocking chair' is consistent with E489, even though E894 calls it a glider; this is the same nursery corner item. No unsupported fact, number or promise is added.",
+      "pass": true
+    },
+    "lacuna:laptop": {
+      "why": "The explanation links the provision (replace only when a qualified technician finds the item cannot be made to work) to the reason (technician cleaned it, works fine, no fault), so the policyholder can see why the replacement was not owed. The recovery from the next payment is in E909. The $1,400 is in E201. It adds no unsupported fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:records": {
+      "why": "It links the provision (send the lists we ask for to show your loss) to the refusal: the insurer asked for the list, it has not come, so the loss is not shown and the $3,000 cannot be paid. The statement that the records can be paid once the list is sent matches E126. The $3,000 comes from E105. It adds no unsupported fact or promise.",
+      "pass": true
+    },
+    "lacuna:wine": {
+      "why": "The explanation links the provision (clean when cleaning restores, no replacement) to the facts (sealed bottles, labels need only a wipe), so a policyholder can see why replacement is refused. The 24 bottles and $1,150 come from E1119. It adds no unsupported fact or promise.",
+      "pass": true
+    },
+    "plain:rental-car": {
+      "why": "It links the provision (policy pays the added cost of living elsewhere) to the facts: since the hotel is closer than the unit, there is no added commute cost to pay. This shows why the provision leads to refusal, and it adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:records": {
+      "why": "It links the provision (send the lists we ask for to show your loss) to the refusal: a list was asked for on 9/21 and not received. This follows from the provision and the entries, and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:laptop": {
+      "why": "It links the provision's condition (replacement only when a qualified technician finds the electronics cannot be made to work) to the finding that the laptop works fine, so the policyholder can see why the replacement payment is recovered. It adds no new fact, number or promise. The explanation does not state the recovery from the next payment, but that is not needed to link the reason to the provision.",
+      "pass": true
+    },
+    "plain:gaming-pc": {
+      "why": "The explanation restates the provision's replacement condition and then repeats the reason. It never draws the link that, because the PC works, the condition for replacement (a technician finding it cannot be made to work) is not met, so no replacement is owed. It adds no new facts, but it does not connect the reason to the provision, so a policyholder is left to infer why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:balcony-rail": {
+      "why": "The explanation restates the provision's exclusion and then repeats the reason. It does not link the two, for example by saying that being in the association's column means the railing is a part the master policy must insure, and so falls under the exclusion. It only places the provision and the reason side by side, so it largely repeats both without showing why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:blinds": {
+      "why": "The explanation restates the provision (pays to clean smoke damaged property when cleaning restores it, does not pay to replace it in that case) and then applies it to the fact that cleaning restored all 7 blinds. That links the reason to the provision so a policyholder can see why replacement is refused. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:couch": {
+      "why": "The explanation restates the provision (pays to clean, not replace, when cleaning restores it) and then repeats the reason (Ashby got the smoke out in one cleaning). It never links the two by saying that cleaning restored the sectional, so replacement is not owed. A policyholder is left to draw that connection, so it mostly repeats the provision and reason side by side. It adds no new facts.",
+      "pass": false
+    },
+    "plain:stools": {
+      "why": "The explanation restates the provision (pay to clean smoke damaged property when cleaning restores it, not to replace it) and then the reason (cleaning restored the stools). Together these show why replacement is refused. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:rocker": {
+      "why": "The explanation restates the provision (pays to clean when cleaning restores, does not pay to replace) and then states the reason (Ashby got the smoke out). Together they link the cleaning result to the no-replacement outcome. It adds no new fact, number or promise. It does not explicitly state the final step that the cleaning restored the chair so replacement is not paid, but the juxtaposition makes the link clear enough for a policyholder.",
+      "pass": true
+    },
+    "plain:wine": {
+      "why": "There is no provision, and the explanation repeats the reason word for word. It does not link a provision to the refusal, so a policyholder cannot see why any provision leads to this refusal.",
+      "pass": false
+    }
+  }
+}

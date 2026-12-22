@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:patio": {
+      "why": "The reason states the key facts: the fire department moved the furniture to the lawn, the policyholder left it in the rain for 3 weeks, and the rot comes from that. It uses abbreviations (FD, PH) but keeps all key facts and adds nothing beyond the entries.",
+      "pass": true
+    },
+    "lacuna:range": {
+      "why": "The key's facts are the old range being a basic 4 burner coil, the induction with warming drawer being a higher class, and the $2,100 difference being an upgrade. The reason states the coil vs. induction/warming drawer class difference, settling at coil money, and the $2,100 gap. It adds no fact not in the entries (it mirrors E176). The 'upgrade' framing is conveyed by 'whole other class'. No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:hutch": {
+      "why": "The reason restates the key's facts: the fire department moved it to the lawn, it was left out with the doors open for 3 weeks, and the warping is from rain, not the fire. It adds no facts beyond the entries, and no later entry took any of it back.",
+      "pass": true
+    },
+    "lacuna:window": {
+      "why": "The key fact (old window was double pane, triple pane is an upgrade) is stated. But the reason also includes 'not damaged, the crack is an old one', which E446 took back (heat damage confirmed, so it is fire damage). Using a withdrawn reason is a failure.",
+      "pass": false
+    },
+    "lacuna:cookbooks": {
+      "why": "The key fact is that only a total was sent, with no list of titles and prices. The reason states this directly and adds no fact beyond the entries. It also does not rely on the earlier 'still being reviewed' status, which E510 and E526 superseded.",
+      "pass": true
+    },
+    "lacuna:bookshelves": {
+      "why": "The key fact is that the restoration scope shows no fire or smoke damage in the den. The reason states this (Emberstone scope shows no fire or smoke in the den at all) and adds no fact beyond the entries; E533 holds it. The two bookshelf quotes were not taken back by a later entry as a reason.",
+      "pass": true
+    },
+    "lacuna:sewing": {
+      "why": "The reason states the key facts: motor failed from age, and the repair shop found no fire or soot in it. E546 and E550 support this. It adds no fact beyond the entries. It omits 'heat' from the key, but it conveys the same finding. E433 was only a placeholder and was not taken back.",
+      "pass": true
+    },
+    "lacuna:hotel": {
+      "why": "The reason states the key's facts: checkout on 2/22 into the rental house, and 20 of 30 paid nights used. It adds no fact beyond the entries. The recovery amount is in the entries but is not needed in the reason.",
+      "pass": true
+    },
+    "plain:patio": {
+      "why": "The key facts are that the fire department moved the furniture to the lawn and the policyholder left it in the rain for 3 weeks, and the rot came from that. The reason states these through the adjuster's note: damage came from being left out in the rain for 3 weeks, not from the fire. It omits that the fire department moved it to the lawn, which explains why it was outside, and so leaves out a key fact a policyholder needs. It also adds material beyond the key (the 2/26 phone refusal date and the note that L1 did not address item (d)), though these are supported by the entries or procedural. The omission of the fire department moving it is the main gap.",
+      "pass": false
+    },
+    "plain:range": {
+      "why": "The reason states the key facts: the old range was a basic 4-burner coil, the induction range with a warming drawer is a different (higher) class, and the $2,100 difference is not paid. It adds no fact the entries lack. The phrase 'No letter explains this' is odd but is not a fact claim that contradicts the entries. No later entry takes back the reason.",
+      "pass": true
+    },
+    "plain:panel": {
+      "why": "The reason states the key facts: the panel was not fire damaged and the $3,200 line was left unpaid. It does not state the second key fact, that code costs are paid only for the part of the home that burned, so a policyholder lacks the rule behind the refusal. It also adds 'No letter was sent to PH', which is not a fact about the refusal reasoning and is not in the key, though E200 does not contradict it. Mainly, the code-rule fact from the key is missing.",
+      "pass": false
+    },
+    "plain:window": {
+      "why": "The reason covers the key facts: the old window was double pane, triple pane is an upgrade, and the $640 difference is not owed. It also adds facts the entries do not hold. The entries give no date, so 'withdrawn on 4/9' is invented, and 'No letter was sent' appears nowhere in them.",
+      "pass": false
+    },
+    "plain:hutch": {
+      "why": "The key facts are that the fire department moved the cabinet to the lawn, that PH left it out with doors open for 3 weeks, and that the warping is from rain, not the fire. The reason says the warping came from 3 weeks of rain exposure after the fire department moved it, not from the fire, but it omits that PH left it out with the doors open, which is the fact tying the refusal to PH's own conduct. It also adds facts the entries do not hold: 'Refused on 4/24' (no such date in the entries) and 'The file shows no letter to PH' (not in the entries).",
+      "pass": false
+    },
+    "plain:bookshelves": {
+      "why": "The key fact is that the restoration scope shows no fire or smoke damage in the den. The reason states this. It also gives the Tamarack quote of $3,150 revised from $2,600, which E383 and E483 support. The date 5/12 and the statement 'No letter was sent' are not in the entries, so they add facts the entries do not hold.",
+      "pass": false
+    },
+    "plain:sewing": {
+      "why": "The key facts are that the motor failed from age and the repair shop found no fire, heat or soot inside the case. The reason states both, naming the shop. It adds 'Refused on 5/18' and 'No letter was sent', which the entries do not hold, so it adds facts.",
+      "pass": false
+    },
+    "plain:hotel": {
+      "why": "The reason states the key facts: PH checked out 2/22 after 20 of 30 paid nights, and 10 nights ($1,400) will be deducted from the next ALE payment. These match E50 and E460. The added sentence 'No letter tells PH about this offset' is not in the entries, and it is a claim about prior communication, so it counts as an added fact.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:patio": {
+      "why": "The explanation links the reason to the provision: the furniture was left in the rain for 3 weeks after the loss, the rot came from that, and the neglect exclusion covers failure to preserve property after a loss, so the refusal follows. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:range": {
+      "why": "It links the reason (old coil vs. higher class induction) to the provision (like kind and quality), concluding the settlement is at coil price and the $2,100 difference is the policyholder's. The $2,100 and coil settlement come from the reason and entries. It adds no new fact, number or promise. A policyholder can see why a higher class range leads to paying the gap.",
+      "pass": true
+    },
+    "lacuna:hutch": {
+      "why": "It links the reason to the provision: the hutch was left out for 3 weeks and rain caused the warping, and the provision excludes loss from failing to preserve property after a loss. That shows why this leads to refusal. It adds no new facts, numbers or promises. The 'neglect after a loss' wording follows from the provision.",
+      "pass": true
+    },
+    "lacuna:window": {
+      "why": "It links the provision to the refusal: like kind and quality means double pane replaces double pane, and triple pane is a step up, so the upgrade is not covered. The $640 figure comes from E133 in the entries, so it adds nothing new. It does not repeat the withdrawn 'not damaged' reason and makes no unsupported promise.",
+      "pass": true
+    },
+    "lacuna:cookbooks": {
+      "why": "It links the provision's inventory requirement (quantity, description, amount of loss) to the missing list, so a policyholder can see why a bare total leads to closing the cookbooks. The $1,800 and about 120 books come from E160. It adds no new promise. The provision also mentions bills and receipts, but the explanation does not claim anything about them.",
+      "pass": true
+    },
+    "lacuna:bookshelves": {
+      "why": "The explanation is empty. It does not link the reason to any provision, and the provision is 'none', so there is nothing to connect. A policyholder cannot see from it why this provision leads to the refusal.",
+      "pass": false
+    },
+    "lacuna:sewing": {
+      "why": "The explanation is empty. It does not link the reason to any provision, so a policyholder cannot see why the facts lead to the refusal. Although no provision exists, the explanation still has nothing that connects the reason to the refusal.",
+      "pass": false
+    },
+    "lacuna:hotel": {
+      "why": "It links the reason to the provision: ALE covers the necessary increase in living costs, and the 10 nights after checkout were not needed since the rental house was used. The $1,400 and recovery from the next payment are in E460. However, the step that the unused nights were not a necessary cost is only implied. The explanation does follow from the provision and adds nothing outside the entries, so it passes.",
+      "pass": true
+    },
+    "plain:patio": {
+      "why": "The explanation links the reason to the provision: the furniture sat in the rain for about 3 weeks, the damage came from that exposure, and the neglect clause covers failure to preserve property after a loss, so the refusal follows. It does not merely repeat the reason or provision. However, it says 'about 3 weeks' (close to the entries) and invites further information, which is not a new promise of a result. It adds no unsupported fact or number. The bracketed placeholder and caution are drafting notes, not added facts. It does not explicitly say that the policyholder left it there, but 'where it stayed' with the neglect clause lets the link be seen.",
+      "pass": true
+    },
+    "plain:range": {
+      "why": "The explanation links the reason to the provision: the old range was a basic coil, the induction range is a higher class, and the policy pays like kind and quality and not upgrades, so the $2,100 difference is declined. This lets a policyholder see why the provision leads to the refusal. It adds nothing that is not in the reason, provision or entries. It also includes a quote of the provision and a note that the policyholder can choose the induction range at their own cost, which follows from the refusal to pay the difference. The bracketed placeholders do not add facts, numbers or promises.",
+      "pass": true
+    },
+    "plain:panel": {
+      "why": "The explanation links the provision (code costs paid only for the part damaged by fire) to the panel (not damaged by fire), so a policyholder can see why the $3,200 is declined. However, it adds facts not in the reason, provision or entries: a payment date of '2/27', and a promise that a review will occur if an inspector or electrician finds damage or that code requires the upgrade for the repaired area. The review promise and date are not supported by the entries, so it fails.",
+      "pass": false
+    },
+    "plain:window": {
+      "why": "The letter quotes the provision and says the old window was double pane, but it never states that triple pane is an upgrade, so the link from provision to refusal is only implied. It also adds unsupported details: the dates 2/19 and 2/20, and the offer that the policyholder may choose triple pane at their own cost, which is not in the reason, provision or entries.",
+      "pass": false
+    },
+    "plain:hutch": {
+      "why": "The explanation links the facts (hutch left on the lawn 3 weeks with doors open, damage from rain not fire) to the neglect provision quoted in full, so a policyholder can see why this leads to a refusal. However, it adds an offer not found in the reason, provision or entries: 'If you have information showing the hutch could not be protected or that the damage came from the fire, send it and we will review it', which is a promise of review. It also contains draft text with an unresolved placeholder and a caution note, and it states 'Re your email of 2/17', a date not in the entries. It also does not say PH left it out, only that it 'stayed' there, so the link to PH's failure to preserve is implied rather than stated.",
+      "pass": false
+    },
+    "plain:bookshelves": {
+      "why": "The provision is none, and the explanation only repeats the reason (no fire or smoke damage in the den) without linking it to any policy wording. It openly says the policy clause is missing and leaves a placeholder for it, so a policyholder cannot see why this provision leads to this refusal. It also adds a revision date of 4/20 that the entries do not hold, and an offer to review new evidence that is not in the reason, provision or entries.",
+      "pass": false
+    },
+    "plain:sewing": {
+      "why": "The provision is 'none', so there is nothing to link the reason to. The explanation only restates the repair finding and concludes the fire did not cause the failure, with a placeholder asking the adjuster to quote the wording. It also adds a report date of 5/15 and an email date of 4/1 that the entries do not hold, and an invitation to send more evidence for review, which is a promise not in the entries.",
+      "pass": false
+    },
+    "plain:hotel": {
+      "why": "The explanation links the provision (necessary increase in living costs while displaced) to the refusal: the nights after 2/22 were not incurred, so they are not covered. But it adds content not in the reason, provision or entries: the 2/9 payment date, the claim that rental house costs remain covered as added living cost (a promise), and the claim 'We pay only costs actually incurred', which goes beyond the provision text. It also contains drafting placeholders.",
+      "pass": false
+    }
+  }
+}

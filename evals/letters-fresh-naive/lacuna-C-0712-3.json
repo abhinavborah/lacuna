@@ -1,0 +1,153 @@
+{
+  "claimId": "C-0712",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Oregon Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Workshop door",
+      "entryIds": [
+        "E92",
+        "E183"
+      ],
+      "quote": "Payment issued: workshop door, $905.",
+      "quoteEntryId": "E183",
+      "amount": 1260,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hens",
+      "entryIds": [
+        "E109",
+        "E446"
+      ],
+      "quote": "the new birds are for him to buy",
+      "quoteEntryId": "E446",
+      "amount": 280,
+      "reason": "poultry is not something this policy minds, so the new birds are for him to buy",
+      "provisionId": "K3",
+      "provisionQuote": "Farm animals, poultry, pets, crops and soil are not insured",
+      "application": "Your 14 hens were lost when the hen house blew over, but the policy leaves out poultry, so the wind does not change that for the birds. We will not pay the $280 to replace them."
+    },
+    {
+      "name": "Gazebo",
+      "entryIds": [
+        "E235",
+        "E571"
+      ],
+      "quote": "No payment, told him there and then.",
+      "quoteEntryId": "E571",
+      "amount": 1350,
+      "reason": "All four posts are rotten at the foot, two of them you can crumble by hand. PH says he has not treated the wood in 15 years.",
+      "provisionId": "K5",
+      "provisionQuote": "rot, decay",
+      "application": "All four posts of your gazebo are rotten at the foot, two so badly that they crumble by hand, and the wood has not been treated in 15 years. The policy leaves out rot and damage from poor upkeep, so we will not pay the $1,350 for the gazebo."
+    },
+    {
+      "name": "Bird houses and chimes",
+      "entryIds": [
+        "E235",
+        "E746"
+      ],
+      "quote": "I told him we will not be paying those",
+      "quoteEntryId": "E746",
+      "amount": 70,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Heater rental",
+      "entryIds": [
+        "E286",
+        "E377",
+        "E857"
+      ],
+      "quote": "you sent $410",
+      "quoteEntryId": "E857",
+      "amount": 585,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Cider press",
+      "entryIds": [
+        "E326",
+        "E611"
+      ],
+      "quote": "the press and the crates are a matter for a farm policy",
+      "quoteEntryId": "E611",
+      "amount": 1050,
+      "reason": "the press and the crates are a matter for a farm policy",
+      "provisionId": "K4",
+      "provisionQuote": "Tools, machines and supplies used to make or grow things for sale",
+      "application": "Your cider press and crates are used to press cider for the farm market, about 300 bottles each fall, and the policy leaves out equipment used to make things for sale. We will not pay the $1,050 for them, and a farm policy is the place to cover them."
+    },
+    {
+      "name": "Greenhouse panels",
+      "entryIds": [
+        "E343",
+        "E718"
+      ],
+      "quote": "Not a wind loss, refused, PH does not argue.",
+      "quoteEntryId": "E718",
+      "amount": 640,
+      "reason": "PH had taken all six down in Nov 2024 and stacked them in the barn for the winter. They broke in Feb 2025, weeks after the storm, when he dropped the stack.",
+      "provisionId": "K1",
+      "provisionQuote": "damage that the wind itself does",
+      "application": "Your six greenhouse panels were taken down in November 2024 and stacked in the barn, and they broke in February 2025, weeks after the storm, when the stack was dropped. The policy pays for damage done by the wind, and the wind did not break these panels, so we will not pay the $640."
+    },
+    {
+      "name": "Well house door",
+      "entryIds": [
+        "E360",
+        "E829"
+      ],
+      "quote": "Told him it's refused.",
+      "quoteEntryId": "E829",
+      "amount": 410,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Potting hut",
+      "entryIds": [
+        "E531",
+        "E774"
+      ],
+      "quote": "Declined, PH was with me.",
+      "quoteEntryId": "E774",
+      "amount": 1480,
+      "reason": "Ground on the downhill side has sunk by a hand's width over the years, the shed just followed. Wind had no part.",
+      "provisionId": "K2",
+      "provisionQuote": "ground that sinks, shifts or settles",
+      "application": "Your potting hut leans because the ground on its downhill side has sunk by a hand's width over the years and the shed followed it, and the wind had no part in it. The policy leaves out damage from ground that sinks, so we will not pay the $1,480 repair."
+    },
+    {
+      "name": "Ride-on mower",
+      "entryIds": [
+        "E548",
+        "E801"
+      ],
+      "quote": "So no, not from this storm.",
+      "quoteEntryId": "E801",
+      "amount": 390,
+      "reason": "hood crack is on his own picture from the 2024 summer fair, with tape over it. So no, not from this storm.",
+      "provisionId": "K1",
+      "provisionQuote": "damage that the wind itself does",
+      "application": "The crack across the hood of your ride-on mower is already visible, with tape over it, in your own picture from the 2024 summer fair, so the storm did not cause it. The policy pays only for damage done by the wind, so we will not pay the $390."
+    }
+  ],
+  "inputTokens": 238720,
+  "outputTokens": 11591,
+  "durationMs": 66418
+}

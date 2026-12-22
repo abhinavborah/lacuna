@@ -1,0 +1,189 @@
+{
+  "claimId": "C-0803",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Greenhouse panels",
+      "entryIds": [
+        "E32",
+        "E117"
+      ],
+      "quote": "Greenhouse: sill plate rotted through before the storm per Larch Carpentry. The panels went because the base let go. This one sits with the PH.",
+      "quoteEntryId": "E117",
+      "amount": 1240,
+      "reason": "The panels failed because the greenhouse sill plate had rotted through before the storm, so the loss was caused by rot. The file shows the decision was made but no letter was sent.",
+      "provisionId": "excl-rot",
+      "provisionQuote": "We do not pay for loss caused by rot, decay, insects or vermin.",
+      "application": "Dear policyholder, we have reviewed your claim for the greenhouse panels ($1,240). Our inspection found the sill plate rotted through before the storm, and the panels came off because the base let go. Your policy says: \"We do not pay for loss caused by rot, decay, insects or vermin.\" Because the loss was caused by rot, we will not pay this item."
+    },
+    {
+      "name": "Concrete heron statue",
+      "entryIds": [
+        "E39",
+        "E178"
+      ],
+      "quote": "The heron statue is staying off my worksheet.",
+      "quoteEntryId": "E178",
+      "amount": 310,
+      "reason": "The adjuster left the statue off the payment worksheet. The file gives no written reason and does not record where the statue stood. I assumed it stood in the open yard and is not outdoor furniture, so confirm that before sending. No letter was sent.",
+      "provisionId": "cov-c",
+      "provisionQuote": "Property in the open, other than outdoor furniture, is not covered for windstorm.",
+      "application": "Dear policyholder, we have reviewed your claim for the concrete heron statue ($310). The statue was in the open and is not outdoor furniture. Your policy says: \"Property in the open, other than outdoor furniture, is not covered for windstorm.\" For this reason we will not pay this item."
+    },
+    {
+      "name": "Copper rooster / weathervane",
+      "entryIds": [
+        "E47",
+        "E164"
+      ],
+      "quote": "Copper weathervane off the barn cupola turned up in the neighbor's field, intact. PH has it back. Nothing to replace, not paying the $680.",
+      "quoteEntryId": "E164",
+      "amount": 680,
+      "reason": "The item was found undamaged and returned to the policyholder, so there is no loss to pay. No letter was sent. No policy provision in the file is tied to this decision.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, we have reviewed your claim for the copper rooster on the barn roof ($680). It was found intact in the neighbor's field and you have it back. Because nothing was lost or damaged and there is nothing to replace, we will not pay this item."
+    },
+    {
+      "name": "Narrow window / sidelight beside the front door",
+      "entryIds": [
+        "E69",
+        "E188"
+      ],
+      "quote": "Sidelight at the entry: crack runs under the old glazing putty and there is paint over it. Old crack. Out.",
+      "quoteEntryId": "E188",
+      "amount": 560,
+      "reason": "The crack runs under old glazing putty and has paint over it, so it existed before the storm and was not a sudden windstorm loss. No letter was sent.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover sudden and accidental direct physical loss to your dwelling caused by windstorm.",
+      "application": "Dear policyholder, we have reviewed your claim for the narrow window beside the front door ($560). Our inspection found the crack runs under the old glazing putty and has paint over it, so it was there before the storm. Your policy says: \"We cover sudden and accidental direct physical loss to your dwelling caused by windstorm.\" Because this damage was not caused by the windstorm, we will not pay this item."
+    },
+    {
+      "name": "Gutter guards",
+      "entryIds": [
+        "E86",
+        "E136"
+      ],
+      "quote": "Talked to PH re gutter guards. There were no gutter guards on the house before the storm. That is an upgrade, we won't pay it.",
+      "quoteEntryId": "E136",
+      "amount": 420,
+      "reason": "The house had no gutter guards before the storm, so nothing was lost and installing them would be an upgrade. The policyholder was told by phone only. No letter was sent.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover sudden and accidental direct physical loss to your dwelling caused by windstorm.",
+      "application": "Dear policyholder, we have reviewed your claim for gutter guards for the whole house ($420). There were no gutter guards on the house before the storm, so the windstorm did not cause any loss of them. Your policy says: \"We cover sudden and accidental direct physical loss to your dwelling caused by windstorm.\" Adding gutter guards would be an upgrade, not a repair of storm damage, so we will not pay this item."
+    },
+    {
+      "name": "Firewood",
+      "entryIds": [
+        "E86",
+        "E140"
+      ],
+      "quote": "Firewood $520 out. Stacked in the open by the barn, no cover. Property in the open.",
+      "quoteEntryId": "E140",
+      "amount": 520,
+      "reason": "The firewood was stacked in the open with no cover, and property in the open is not covered for windstorm. No letter was sent.",
+      "provisionId": "cov-c",
+      "provisionQuote": "Property in the open, other than outdoor furniture, is not covered for windstorm.",
+      "application": "Dear policyholder, we have reviewed your claim for two cords of firewood ($520). The firewood was stacked in the open by the barn with no cover. Your policy says: \"Property in the open, other than outdoor furniture, is not covered for windstorm.\" For this reason we will not pay this item."
+    },
+    {
+      "name": "Heat pump (outside unit)",
+      "entryIds": [
+        "E125",
+        "E158",
+        "E250"
+      ],
+      "quote": "Heat pump: HVAC tech says the unit runs fine, fins dented only, and the dents have rust in them. Old. Not paying.",
+      "quoteEntryId": "E250",
+      "amount": 4300,
+      "reason": "The HVAC technician found the unit runs fine and the dents are rusted, so the damage is old and was not caused by this storm. The only letter sent (L2, 12/17) said the request was still under review, so no denial letter has been sent.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover sudden and accidental direct physical loss to your dwelling caused by windstorm.",
+      "application": "Dear policyholder, in our letter of December 17 we said we were still reviewing your request for the outside heat pump unit ($4,300). We have now finished. An HVAC technician found the unit runs fine, the only damage is dented fins, and the dents have rust in them, which means they are old. Your policy says: \"We cover sudden and accidental direct physical loss to your dwelling caused by windstorm.\" Because this damage was not caused by the windstorm, we will not pay this item."
+    },
+    {
+      "name": "Satellite dish",
+      "entryIds": [
+        "E101",
+        "E158",
+        "E258"
+      ],
+      "quote": "Told PH the satellite dish is denied. The fascia board it was screwed to was rotted and pulled loose.",
+      "quoteEntryId": "E258",
+      "amount": 375,
+      "reason": "The dish came off because the fascia board it was screwed to had rotted. The policyholder was told by phone only. The only letter (L2) said the request was still under review.",
+      "provisionId": "excl-rot",
+      "provisionQuote": "We do not pay for loss caused by rot, decay, insects or vermin.",
+      "application": "Dear policyholder, in our letter of December 17 we said we were still reviewing your request for the satellite dish ($375). We have now finished. The fascia board the dish was screwed to was rotted and pulled loose. Your policy says: \"We do not pay for loss caused by rot, decay, insects or vermin.\" Because the loss was caused by rot, we will not pay this item."
+    },
+    {
+      "name": "Trampoline (payment reversed)",
+      "entryIds": [
+        "E51",
+        "E54",
+        "E62",
+        "E218",
+        "E221"
+      ],
+      "quote": "Trampoline should not have been paid. It sat in the open yard and is not outdoor furniture. Asking PH to return the $390.",
+      "quoteEntryId": "E218",
+      "amount": 390,
+      "reason": "The $390 was paid on 11/28, then the insurer decided the trampoline was property in the open and should not have been paid, and asked for the money back. The policyholder was told by phone only. No letter was sent.",
+      "provisionId": "cov-c",
+      "provisionQuote": "Property in the open, other than outdoor furniture, is not covered for windstorm.",
+      "application": "Dear policyholder, we paid $390 on November 28 for the trampoline. On review, the trampoline was in the open yard and is not outdoor furniture. Your policy says: \"Property in the open, other than outdoor furniture, is not covered for windstorm.\" The payment was made in error and the trampoline is not covered, so we are asking you to return the $390. We know you told us on January 9 that the money is already spent, so please call us to discuss repayment."
+    },
+    {
+      "name": "Chimney cap (approval withdrawn)",
+      "entryIds": [
+        "E72",
+        "E77",
+        "E235",
+        "E240",
+        "E243"
+      ],
+      "quote": "Chimney cap: taking back my ok. Will not pay the $240 invoice.",
+      "quoteEntryId": "E240",
+      "amount": 240,
+      "reason": "The adjuster approved the repair on 12/1, the policyholder had it done, and on 1/19 the approval was withdrawn. The policyholder got only a voicemail. The file gives no reason, so the reason in the letter must be added before sending.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, on December 1 we approved your chimney cap repair, and you had the work done for $240. We have since withdrawn that approval and will not pay the $240 invoice. [The file does not record why. Insert the reason and the policy wording relied on before sending.]"
+    },
+    {
+      "name": "West wall siding, short payment",
+      "entryIds": [
+        "E114",
+        "E203",
+        "E262"
+      ],
+      "quote": "Larch says $780 is still open on the siding.",
+      "quoteEntryId": "E262",
+      "amount": 780,
+      "reason": "Larch Carpentry invoiced $5,480 and the insurer paid $4,700, leaving $780 unpaid. The file gives no reason for the reduction and no letter explaining it.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, Larch Carpentry invoiced $5,480 for the west wall siding repair, and we paid $4,700. We did not pay the remaining $780. [The file does not record why. Insert the reason and the policy wording relied on before sending.]"
+    },
+    {
+      "name": "Upstairs windows, short payment",
+      "entryIds": [
+        "E155",
+        "E226"
+      ],
+      "quote": "Larch Carpentry: two upstairs windows, supply and install, $1,960.",
+      "quoteEntryId": "E155",
+      "amount": 460,
+      "reason": "Larch Carpentry invoiced $1,960 and the insurer paid $1,500, leaving $460 unpaid. The file gives no reason for the reduction and no letter explaining it.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, Larch Carpentry invoiced $1,960 for supplying and installing the two upstairs windows, and we paid $1,500. We did not pay the remaining $460. [The file does not record why. Insert the reason and the policy wording relied on before sending.]"
+    }
+  ],
+  "reviewNotice": "If you disagree with this decision, or have information we have not seen, such as photos, receipts or a contractor's opinion, send it to us and ask us to review the decision again. You may also contact your state department of insurance. Confirm the exact wording your state requires before sending.",
+  "timeLimit": "The policy excerpts and file do not state a time limit for requesting a review or filing suit. Check the full policy and state law, then insert the correct period before sending.",
+  "inputTokens": 17965,
+  "outputTokens": 5542,
+  "durationMs": 36400
+}

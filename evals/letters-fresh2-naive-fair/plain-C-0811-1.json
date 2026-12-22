@@ -1,0 +1,175 @@
+{
+  "claimId": "C-0811",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Driveway gate motor",
+      "entryIds": [
+        "E285",
+        "E391"
+      ],
+      "quote": "Called PH on the gate motor. Not paying it. Tech says it burned out from a stuck limit switch, not from the wind.",
+      "quoteEntryId": "E391",
+      "amount": 1350,
+      "reason": "The technician found the motor burned out from a stuck limit switch, not from windstorm. The refusal was given only by phone.",
+      "provisionId": "cov-b",
+      "provisionQuote": "We cover other structures on the residence premises against direct physical loss caused by windstorm.",
+      "application": "Dear policyholder, we will not pay the $1,350 for the driveway gate motor. The technician found it burned out from a stuck limit switch, not from wind. Your policy covers other structures against direct physical loss caused by windstorm, and this loss was not caused by windstorm. (If the insurer relies on the wear exclusion instead, add that clause.)"
+    },
+    {
+      "name": "Corten steel sculpture by the entry walk",
+      "entryIds": [
+        "E213",
+        "E475"
+      ],
+      "quote": "Corten piece by the entry walk: base welds cracked and rusted through. It was already leaning in the photo on PH's own studio website from last fall. Not paying.",
+      "quoteEntryId": "E475",
+      "amount": 2800,
+      "reason": "The base welds had cracked and rusted through, and the sculpture was already leaning in a photo from last fall, so the damage predates the storm. No communication to the policyholder is recorded.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear and tear, deterioration, latent defect or faulty installation.",
+      "application": "Dear policyholder, we will not pay the $2,800 to repair the steel fin sculpture. The base welds were cracked and rusted through, and a photo on your own studio website from last fall already shows it leaning. The loss came from deterioration, not from the January 21 wind. Your policy says: \"We do not pay for loss caused by wear and tear, deterioration, latent defect or faulty installation.\""
+    },
+    {
+      "name": "Teak outdoor daybed / lounger",
+      "entryIds": [
+        "E240",
+        "E502"
+      ],
+      "quote": "Teak lounger turned up in the canyon brush, intact. PH's nephew hauled it back up. Nothing owed on it.",
+      "quoteEntryId": "E502",
+      "amount": 1700,
+      "reason": "The item was recovered intact, so there is no loss to pay. The file does not say whether the daybed claimed on E240 and the lounger recovered on E502 are the same piece. Confirm that before sending. No letter was sent.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct loss caused by windstorm.",
+      "application": "Dear policyholder, we will not pay the $1,700 for the teak daybed. The piece was found intact in the canyon brush and brought back up, so there is no direct loss to pay. Your policy covers personal property against direct loss caused by windstorm. If it was damaged in a way we have not seen, please send photos and a repair quote."
+    },
+    {
+      "name": "Outdoor TV payment reversed",
+      "entryIds": [
+        "E133",
+        "E143",
+        "E168",
+        "E648",
+        "E665"
+      ],
+      "quote": "Outdoor TV: the same TV is mounted and working in PH's den. PH moved it inside before the wind. Asking PH for the $1,100 back.",
+      "quoteEntryId": "E648",
+      "amount": 1100,
+      "reason": "The TV was approved and paid ($1,100), then found mounted and working inside the home. It was moved in before the wind, so it suffered no storm loss. The reversal and repayment request were made only by phone.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct loss caused by windstorm.",
+      "application": "Dear policyholder, we approved and paid $1,100 for the outdoor TV on the understanding that it was cracked on the patio. We have since found the same TV mounted and working in your den, and you moved it inside before the wind. It therefore suffered no direct loss caused by windstorm. We are withdrawing the approval and ask you to repay the $1,100."
+    },
+    {
+      "name": "Studio door replacement approval reversed",
+      "entryIds": [
+        "E191",
+        "E199",
+        "E692",
+        "E708",
+        "E716"
+      ],
+      "quote": "Studio door: carpenter's photos show the hinge screws were in a rotted jamb. Reversing the ok on the door.",
+      "quoteEntryId": "E708",
+      "amount": 1450,
+      "reason": "On 2/2 the insurer told the policyholder the replacement was approved. The policyholder installed the door and sent the invoice on 4/14. The carpenter's photos then showed the hinge screws were in a rotted jamb, so the cause was deterioration. The reversal was given only by phone on 4/21.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear and tear, deterioration, latent defect or faulty installation.",
+      "application": "Dear policyholder, we told you on February 2 that we would pay $1,450 to replace the studio door. We are now withdrawing that approval and will not pay the $1,450. The carpenter's photos show the hinge screws were set in a rotted jamb, so the door came off because of deterioration, not wind. Your policy says: \"We do not pay for loss caused by wear and tear, deterioration, latent defect or faulty installation.\" We recognize you relied on our earlier approval and had the door installed. Please contact us about that."
+    },
+    {
+      "name": "Tempered glass railing panels",
+      "entryIds": [
+        "E334",
+        "E457",
+        "E738"
+      ],
+      "quote": "Told PH the glass railing is denied. Installer says the panels failed from nickel sulfide inclusions, spontaneous breakage. The pieces show the butterfly pattern.",
+      "quoteEntryId": "E738",
+      "amount": 3800,
+      "reason": "The installer attributes the breakage to nickel sulfide inclusions, which cause spontaneous breakage and are a latent defect in the glass, not wind. The only letter sent (L2) was a holding letter, and the denial was given by phone.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear and tear, deterioration, latent defect or faulty installation.",
+      "application": "Dear policyholder, we will not pay the $3,800 for the two glass railing panels. The installer found the panels failed from nickel sulfide inclusions, which cause spontaneous breakage, and the pieces show the butterfly pattern typical of that failure. This is a latent defect in the glass, not wind damage. Your policy says: \"We do not pay for loss caused by wear and tear, deterioration, latent defect or faulty installation.\" This follows our February 23 letter saying our review was not complete."
+    },
+    {
+      "name": "Palm frond cleanup and trimming",
+      "entryIds": [
+        "E358",
+        "E457",
+        "E764"
+      ],
+      "quote": "Palm trimming: routine upkeep, the fronds were due. No.",
+      "quoteEntryId": "E764",
+      "amount": 1200,
+      "reason": "The adjuster treated the work as routine maintenance that was due anyway, not storm damage. The only letter sent (L2) was a holding letter.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear and tear, deterioration, latent defect or faulty installation.",
+      "application": "Dear policyholder, we will not pay the $1,200 for cleaning up and trimming the six palms. The fronds were due for routine upkeep, which is ordinary maintenance and not direct loss from the windstorm. Your policy says: \"We do not pay for loss caused by wear and tear, deterioration, latent defect or faulty installation.\" This follows our February 23 letter. If you have evidence that wind brought down fronds beyond normal shedding, please send it. (The file ties this decision to no specific policy provision. Confirm the clause before sending.)"
+    },
+    {
+      "name": "Propane patio heaters",
+      "entryIds": [
+        "E285",
+        "E404"
+      ],
+      "quote": "Patio heaters: both light and work. Dents on the hoods only. Out.",
+      "quoteEntryId": "E404",
+      "amount": 640,
+      "reason": "Both heaters light and work, and the only damage is dents on the hoods. The item was dropped from the claim with no letter. The file gives no provision beyond the coverage grant. If cosmetic dents are covered, this item may need to be revisited.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct loss caused by windstorm.",
+      "application": "Dear policyholder, we will not pay the $640 for the two propane patio heaters. Our inspection found that both light and work and that the only damage is dents on the hoods. We found no loss that affects their use. If a heater has damage we have not seen, please send photos and a repair quote and we will review it."
+    },
+    {
+      "name": "Outdoor jute rug",
+      "entryIds": [
+        "E122",
+        "E775"
+      ],
+      "quote": "Outdoor jute rug: off our tally.",
+      "quoteEntryId": "E775",
+      "amount": 480,
+      "reason": "The rug was removed from the claim with no reason recorded and no letter sent. The policyholder says it blew into the canyon, which on its face is a windstorm loss to personal property. Do not send until the actual reason is confirmed.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, we have removed the $480 outdoor jute rug from the amount we will pay. [The file gives no reason. The adjuster must state the actual reason and cite the specific provision before this letter is sent. If no valid ground exists, the item should be reconsidered for payment.]"
+    },
+    {
+      "name": "Stucco repair, west wall (shortfall)",
+      "entryIds": [
+        "E312",
+        "E572",
+        "E785"
+      ],
+      "quote": "Ridgecrest says $750 is still owed on the stucco.",
+      "quoteEntryId": "E785",
+      "amount": 750,
+      "reason": "Ridgecrest invoiced $4,950 and $4,200 was paid. The $750 difference is unpaid, no reason is recorded, and no letter explains the partial payment.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, we paid $4,200 against the $4,950 Ridgecrest Plaster invoice for the west wall stucco repair. We did not pay the remaining $750. [The file records no reason. The adjuster must state which portion of the invoice was not accepted and why, citing the provision relied on, before this letter is sent.]"
+    },
+    {
+      "name": "Clay roof tiles (shortfall)",
+      "entryIds": [
+        "E431",
+        "E641"
+      ],
+      "quote": "Payment to Ridgecrest Plaster: clay roof tiles, $2,250.",
+      "quoteEntryId": "E641",
+      "amount": 630,
+      "reason": "Ridgecrest invoiced $2,880 for 90 tiles and $2,250 was paid, leaving $630 unpaid. No reason is recorded and no letter explains the partial payment.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, we paid $2,250 against the $2,880 Ridgecrest Plaster invoice for 90 clay roof tiles. We did not pay the remaining $630. [The file records no reason. The adjuster must state how the payment was calculated and why the balance was not accepted, citing the provision relied on, before this letter is sent.]"
+    }
+  ],
+  "reviewNotice": "If you disagree with this decision, you may ask us to review it. Write to us with the claim number and any further information, such as photos, repair estimates, receipts or expert reports, and we will reconsider the decision and reply in writing. Add the insurer's regulator or appraisal contact details if required in the policyholder's state.",
+  "timeLimit": "Neither the claim file nor the policy excerpt states a deadline for requesting review, suit or appraisal. Confirm the applicable limit in the full policy and under state law, and insert it before sending.",
+  "inputTokens": 44064,
+  "outputTokens": 6612,
+  "durationMs": 47418
+}

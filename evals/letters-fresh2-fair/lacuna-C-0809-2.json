@@ -1,0 +1,1851 @@
+{
+  "claimId": "C-0809",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Furniture rental",
+      "entryIds": [
+        "E93",
+        "E110",
+        "E149",
+        "E291",
+        "E648",
+        "E674"
+      ],
+      "quote": "April furniture rental not paid.",
+      "quoteEntryId": "E674",
+      "amount": 890,
+      "reason": "PH moved back home today per the HOA. PH was back home.",
+      "provisionId": "ale",
+      "provisionQuote": "If a covered loss makes your unit not fit to live in",
+      "application": "We paid your furniture rental through March while you were out of your unit, but you moved back home, so we will not pay the $890 April rental the company billed for the late pickup. Additional living expense applies only while the unit is not fit to live in, and once you were home that was no longer the case."
+    },
+    {
+      "name": "Hardwood floor refinishing",
+      "entryIds": [
+        "E136",
+        "E332",
+        "E809"
+      ],
+      "quote": "The hardwood came with the building, so it rides on the HOA master policy.",
+      "quoteEntryId": "E332",
+      "amount": 4600,
+      "reason": "The hardwood came with the building, so it rides on the HOA master policy.",
+      "provisionId": "master",
+      "provisionQuote": "any part of a loss that the association's master policy pays for",
+      "application": "We cannot pay the $4,600 to refinish your hardwood floors. The hardwood came with the building, so it falls under the association's master policy, and the HOA's adjuster already has it on his sheet, so please look to the HOA for this item."
+    },
+    {
+      "name": "Aquarium restock",
+      "entryIds": [
+        "E157",
+        "E627"
+      ],
+      "quote": "Aquarium restock stays off the sheet.",
+      "quoteEntryId": "E627",
+      "amount": 1300,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Sofa replacement",
+      "entryIds": [
+        "E179",
+        "E511"
+      ],
+      "quote": "No replacement.",
+      "quoteEntryId": "E511",
+      "amount": 2800,
+      "reason": "ozone treated twice, fabric tests clean, smell gone",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss caused by smoke",
+      "application": "Your green velvet sofa is covered only for direct physical loss caused by smoke, and we will not pay the $2,800 to replace it. After two ozone treatments the fabric tests clean and the smell is gone, so no loss remains to pay for."
+    },
+    {
+      "name": "Blackout curtains",
+      "entryIds": [
+        "E223",
+        "E518"
+      ],
+      "quote": "Not replacing.",
+      "quoteEntryId": "E518",
+      "amount": 460,
+      "reason": "bedroom door was shut with a towel under it. Restorer found no soot or odor on the drapes.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss caused by smoke",
+      "application": "Your bedroom blackout curtains are covered only if smoke caused direct physical loss to them, and we will not pay the $460 to replace them. The bedroom door was shut with a towel under it and the restorer found no soot or odor on the drapes, so there is no smoke loss to them."
+    },
+    {
+      "name": "Bow rehairing",
+      "entryIds": [
+        "E275",
+        "E403"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E403",
+      "amount": 180,
+      "reason": "Luthier says the hair was due, it's routine, and the bows showed no residue.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss caused by smoke",
+      "application": "Rehairing your two bows is covered only if smoke caused direct physical loss, and we will not pay the $180. Your luthier says the hair was due for routine rehairing and the bows showed no residue, so the cost is not from smoke damage."
+    },
+    {
+      "name": "Parking",
+      "entryIds": [
+        "E275",
+        "E427"
+      ],
+      "quote": "Parking $275 out.",
+      "quoteEntryId": "E427",
+      "amount": 275,
+      "reason": "The lease on the temp apartment includes a free assigned spot.",
+      "provisionId": "ale",
+      "provisionQuote": "the extra cost to keep your household's normal way of living",
+      "application": "Additional living expense pays only extra costs, and we will not pay the $275 monthly parking. The lease on your temporary apartment includes a free assigned spot, so you have no extra parking cost to reimburse."
+    },
+    {
+      "name": "Sheet music library",
+      "entryIds": [
+        "E339",
+        "E495",
+        "E756"
+      ],
+      "quote": "Told PH the sheet music is denied.",
+      "quoteEntryId": "E756",
+      "amount": 2400,
+      "reason": "Contents specialist wiped the binders, no odor, and the scores inside are clean.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss caused by smoke",
+      "application": "Your sheet music library is covered only for direct physical loss caused by smoke, and we will not pay the $2,400 to replace it. Our contents specialist wiped the binders and found no odor, and the scores inside are clean, so there is no smoke loss to the library."
+    },
+    {
+      "name": "Recessed lights",
+      "entryIds": [
+        "E359",
+        "E495",
+        "E764"
+      ],
+      "quote": "Recessed lights: original building fixtures. HOA master pays those. Denied.",
+      "quoteEntryId": "E764",
+      "amount": 1560,
+      "reason": "original building fixtures. HOA master pays those.",
+      "provisionId": "master",
+      "provisionQuote": "any part of a loss that the association's master policy pays for",
+      "application": "We cannot pay the $1,560 to replace your twelve recessed lights. They are original building fixtures that the association's master policy pays for, so please look to the HOA master policy for them."
+    },
+    {
+      "name": "Coil cleaning",
+      "entryIds": [
+        "E455",
+        "E692"
+      ],
+      "quote": "Payment to Coilworks HVAC: coil cleaning, $1,150.",
+      "quoteEntryId": "E692",
+      "amount": 1480,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Cello case",
+      "entryIds": [
+        "E203",
+        "E212",
+        "E699",
+        "E717",
+        "E743"
+      ],
+      "quote": "the new cello case won't be paid",
+      "quoteEntryId": "E743",
+      "amount": 650,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Dog grooming",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E31",
+            "date": "2026-03-17",
+            "quote": "Had the dog groomed to get the smoke smell out, $95.",
+            "item": "dog grooming",
+            "reason": null,
+            "sent": {
+              "item": "dog grooming",
+              "quote": "Had the dog groomed to get the smoke smell out, $95."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E43",
+            "date": "2026-03-18",
+            "quote": "Payment to PH: dog grooming, $95.",
+            "item": "dog grooming",
+            "reason": null,
+            "sent": {
+              "item": "dog grooming",
+              "quote": "Payment to PH: dog grooming, $95."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Furniture rental",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E93",
+            "date": "2026-03-20",
+            "quote": "Furniture rental is $890 a month.",
+            "item": "furniture rental",
+            "reason": null,
+            "sent": {
+              "item": "furniture rental",
+              "quote": "Furniture rental is $890 a month."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E110",
+            "date": "2026-03-21",
+            "quote": "Furniture rental approved at $890 a month while you are out.",
+            "item": "furniture rental",
+            "reason": null,
+            "sent": {
+              "item": "furniture rental",
+              "quote": "Furniture rental approved at $890 a month while you are out."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E149",
+            "date": "2026-03-23",
+            "quote": "Payment to PH: furniture rental, March, $890.",
+            "item": "furniture rental",
+            "reason": null,
+            "sent": {
+              "item": "furniture rental",
+              "quote": "Payment to PH: furniture rental, March, $890."
+            }
+          },
+          {
+            "kind": "stop",
+            "entryId": "E291",
+            "date": "2026-04-02",
+            "quote": "Stopping the furniture rental after March.",
+            "item": "furniture rental",
+            "reason": "PH moved back home today per the HOA.",
+            "sent": {
+              "item": "furniture rental",
+              "quote": "Stopping the furniture rental after March."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E648",
+            "date": "2026-05-15",
+            "quote": "The furniture company billed $890 for April too because the pickup was late.",
+            "item": "furniture rental",
+            "reason": null,
+            "sent": {
+              "item": "furniture rental",
+              "quote": "The furniture company billed $890 for April too because the pickup was late."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E674",
+            "date": "2026-05-18",
+            "quote": "April furniture rental not paid.",
+            "item": "furniture rental",
+            "reason": "PH was back home.",
+            "sent": {
+              "item": "furniture rental",
+              "quote": "April furniture rental not paid."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Hardwood floor refinishing",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E136",
+            "date": "2026-03-22",
+            "quote": "The hardwood floors need to be refinished, $4,600.",
+            "item": "hardwood floor refinishing",
+            "reason": null,
+            "sent": {
+              "item": "hardwood floor refinishing",
+              "quote": "The hardwood floors need to be refinished, $4,600."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E332",
+            "date": "2026-04-06",
+            "quote": "The hardwood came with the building, so it rides on the HOA master policy.",
+            "item": "hardwood floor",
+            "reason": "The hardwood came with the building, so it rides on the HOA master policy.",
+            "sent": {
+              "item": "hardwood floor",
+              "quote": "The hardwood came with the building, so it rides on the HOA master policy."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E809",
+            "date": "2026-08-03",
+            "quote": "Any update on the hardwood floors?",
+            "item": "hardwood floors",
+            "reason": null,
+            "sent": {
+              "item": "hardwood floors",
+              "quote": "Any update on the hardwood floors?"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Aquarium restock",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E157",
+            "date": "2026-03-24",
+            "quote": "My 120 gallon aquarium, the fish all died. $1,300 to restock.",
+            "item": "aquarium restock",
+            "reason": null,
+            "sent": {
+              "item": "aquarium restock",
+              "quote": "My 120 gallon aquarium, the fish all died. $1,300 to restock."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E627",
+            "date": "2026-05-08",
+            "quote": "Aquarium restock stays off the sheet.",
+            "item": "aquarium restock",
+            "reason": null,
+            "sent": {
+              "item": "aquarium restock",
+              "quote": "Aquarium restock stays off the sheet."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Sofa replacement",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E179",
+            "date": "2026-03-25",
+            "quote": "The green velvet sofa reeks. $2,800 to replace.",
+            "item": "sofa replacement",
+            "reason": null,
+            "sent": {
+              "item": "sofa replacement",
+              "quote": "The green velvet sofa reeks. $2,800 to replace."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E511",
+            "date": "2026-04-22",
+            "quote": "No replacement.",
+            "item": "Emerald couch",
+            "reason": "ozone treated twice, fabric tests clean, smell gone",
+            "sent": {
+              "item": "Emerald couch",
+              "quote": "No replacement."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Cello case",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E203",
+            "date": "2026-03-26",
+            "quote": "My cello case lining stinks. A new case is $650.",
+            "item": "cello case",
+            "reason": null,
+            "sent": {
+              "item": "cello case",
+              "quote": "My cello case lining stinks. A new case is $650."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E203",
+            "date": "2026-03-26",
+            "quote": "A new case is $650.",
+            "item": "cello case",
+            "reason": null,
+            "sent": {
+              "item": "cello case",
+              "quote": "A new case is $650."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E212",
+            "date": "2026-03-26",
+            "quote": "ok on a new cello case, $650",
+            "item": "cello case",
+            "reason": null,
+            "sent": {
+              "item": "cello case",
+              "quote": "ok on a new cello case, $650"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E699",
+            "date": "2026-06-02",
+            "quote": "Bought the new cello case, receipt for $650 attached.",
+            "item": "cello case",
+            "reason": null,
+            "sent": {
+              "item": "cello case",
+              "quote": "Bought the new cello case, receipt for $650 attached."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E717",
+            "date": "2026-06-05",
+            "quote": "Taking back the ok on a new one.",
+            "item": "cello case",
+            "reason": "restorer got the smell out of the old case after all.",
+            "sent": {
+              "item": "cello case",
+              "quote": "Taking back the ok on a new one."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E743",
+            "date": "2026-06-06",
+            "quote": "the new cello case won't be paid",
+            "item": "cello case",
+            "reason": null,
+            "sent": {
+              "item": "cello case",
+              "quote": "the new cello case won't be paid"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Blackout curtains",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E223",
+            "date": "2026-03-28",
+            "quote": "The blackout curtains in the bedroom, $460.",
+            "item": "blackout curtains",
+            "reason": null,
+            "sent": {
+              "item": "blackout curtains",
+              "quote": "The blackout curtains in the bedroom, $460."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E518",
+            "date": "2026-04-24",
+            "quote": "Not replacing.",
+            "item": "Blackout drapes",
+            "reason": "bedroom door was shut with a towel under it. Restorer found no soot or odor on the drapes.",
+            "sent": {
+              "item": "Blackout drapes",
+              "quote": "Not replacing."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Lampshades",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E248",
+            "date": "2026-03-30",
+            "quote": "Five lampshades are yellowed, $210.",
+            "item": "yellowed lampshades",
+            "reason": null,
+            "sent": {
+              "item": "yellowed lampshades",
+              "quote": "Five lampshades are yellowed, $210."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E268",
+            "date": "2026-03-31",
+            "quote": "Not including.",
+            "item": "Lampshades",
+            "reason": "likely age yellowing",
+            "sent": {
+              "item": "Lampshades",
+              "quote": "Not including."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E562",
+            "date": "2026-04-29",
+            "quote": "Paying the lampshades, $210.",
+            "item": "lampshades",
+            "reason": null,
+            "sent": {
+              "item": "lampshades",
+              "quote": "Paying the lampshades, $210."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E573",
+            "date": "2026-04-30",
+            "quote": "Payment to PH: lampshades, $210.",
+            "item": "lampshades",
+            "reason": null,
+            "sent": {
+              "item": "lampshades",
+              "quote": "Payment to PH: lampshades, $210."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "HOA assessment",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E275",
+            "date": "2026-04-01",
+            "quote": "The HOA special assessment for the fire, my share is $3,800.",
+            "item": "HOA assessment",
+            "reason": null,
+            "sent": {
+              "item": "HOA assessment",
+              "quote": "The HOA special assessment for the fire, my share is $3,800."
+            }
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E393",
+            "date": "2026-04-11",
+            "quote": "HOA special assessment, $1,000 limit",
+            "item": "HOA assessment",
+            "reason": "$1,000 limit",
+            "sent": {
+              "item": "HOA assessment",
+              "quote": "HOA special assessment, $1,000 limit"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E383",
+            "quote": "We will pay $1,000 and will not pay the other $2,800.",
+            "reason": "We pay up to $1,000 for your share of an assessment charged by the association for a covered loss to property owned by all members."
+          }
+        ]
+      },
+      {
+        "name": "Closet organizers",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E275",
+            "date": "2026-04-01",
+            "quote": "The built-in closet organizers, $2,100.",
+            "item": "Closet organizers",
+            "reason": null,
+            "sent": {
+              "item": "Closet organizers",
+              "quote": "The built-in closet organizers, $2,100."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E383",
+            "quote": "We will not pay the organizers or the studio.",
+            "reason": "the organizers were put in by the builder, and the HOA master policy covers them"
+          }
+        ]
+      },
+      {
+        "name": "Studio rental",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E275",
+            "date": "2026-04-01",
+            "quote": "Renting a studio to teach my cello students, $1,200.",
+            "item": "Studio rental",
+            "reason": null,
+            "sent": {
+              "item": "Studio rental",
+              "quote": "Renting a studio to teach my cello students, $1,200."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E383",
+            "quote": "We will not pay the organizers or the studio.",
+            "reason": "the studio is for your cello teaching, not for your household's living costs"
+          }
+        ]
+      },
+      {
+        "name": "Bow rehairing",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E275",
+            "date": "2026-04-01",
+            "quote": "Rehairing two bows, $180.",
+            "item": "Bow rehairing",
+            "reason": null,
+            "sent": {
+              "item": "Bow rehairing",
+              "quote": "Rehairing two bows, $180."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E403",
+            "date": "2026-04-13",
+            "quote": "Called PH re the bow rehair.",
+            "item": "bow rehair",
+            "reason": null,
+            "sent": {
+              "item": "bow rehair",
+              "quote": "Called PH re the bow rehair."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E403",
+            "date": "2026-04-13",
+            "quote": "Not paying.",
+            "item": "bow rehair",
+            "reason": "Luthier says the hair was due, it's routine, and the bows showed no residue.",
+            "sent": {
+              "item": "bow rehair",
+              "quote": "Not paying."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Parking",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E275",
+            "date": "2026-04-01",
+            "quote": "Monthly parking near the temp apartment, $275.",
+            "item": "Temporary parking",
+            "reason": null,
+            "sent": {
+              "item": "Temporary parking",
+              "quote": "Monthly parking near the temp apartment, $275."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E427",
+            "date": "2026-04-14",
+            "quote": "Parking $275 out.",
+            "item": "parking",
+            "reason": "The lease on the temp apartment includes a free assigned spot.",
+            "sent": {
+              "item": "parking",
+              "quote": "Parking $275 out."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Gate code",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E286",
+            "date": "2026-04-01",
+            "quote": "we need the gate code for this afternoon",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for this afternoon"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E707",
+            "date": "2026-06-03",
+            "quote": "we need the gate code for in 3 days. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for in 3 days. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E721",
+            "date": "2026-06-05",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E722",
+            "date": "2026-06-05",
+            "quote": "we need the gate code for early next week. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for early next week. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E729",
+            "date": "2026-06-05",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Contents cleaning",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E317",
+            "date": "2026-04-03",
+            "quote": "cleaning of all soft and hard contents, $6,240",
+            "item": "contents cleaning",
+            "reason": null,
+            "sent": {
+              "item": "contents cleaning",
+              "quote": "cleaning of all soft and hard contents, $6,240"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E786",
+            "date": "2026-07-20",
+            "quote": "Brightwater says $1,140 is still unpaid.",
+            "item": "Brightwater invoice",
+            "reason": null,
+            "sent": {
+              "item": "Brightwater invoice",
+              "quote": "Brightwater says $1,140 is still unpaid."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Sheet music library",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E339",
+            "date": "2026-04-07",
+            "quote": "My sheet music library, around 400 scores, smells. $2,400 to replace.",
+            "item": "sheet music library",
+            "reason": null,
+            "sent": {
+              "item": "sheet music library",
+              "quote": "My sheet music library, around 400 scores, smells. $2,400 to replace."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E495",
+            "date": "2026-04-20",
+            "quote": "we have your requests for the sheet music",
+            "item": "sheet music",
+            "reason": null,
+            "sent": {
+              "item": "sheet music",
+              "quote": "we have your requests for the sheet music"
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E495",
+            "date": "2026-04-20",
+            "quote": "We are still looking into both and will write to you with an answer.",
+            "item": "sheet music",
+            "reason": null,
+            "sent": {
+              "item": "sheet music",
+              "quote": "We are still looking into both and will write to you with an answer."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E756",
+            "date": "2026-06-18",
+            "quote": "Told PH the sheet music is denied.",
+            "item": "sheet music",
+            "reason": "Contents specialist wiped the binders, no odor, and the scores inside are clean.",
+            "sent": {
+              "item": "sheet music",
+              "quote": "Told PH the sheet music is denied."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Recessed lights",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E359",
+            "date": "2026-04-08",
+            "quote": "Twelve recessed lights have soot inside. $1,560 to replace.",
+            "item": "recessed lights",
+            "reason": null,
+            "sent": {
+              "item": "recessed lights",
+              "quote": "Twelve recessed lights have soot inside. $1,560 to replace."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E495",
+            "date": "2026-04-20",
+            "quote": "we have your requests for the sheet music and the recessed lights",
+            "item": "recessed lights",
+            "reason": null,
+            "sent": {
+              "item": "recessed lights",
+              "quote": "we have your requests for the sheet music and the recessed lights"
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E495",
+            "date": "2026-04-20",
+            "quote": "We are still looking into both and will write to you with an answer.",
+            "item": "recessed lights",
+            "reason": null,
+            "sent": {
+              "item": "recessed lights",
+              "quote": "We are still looking into both and will write to you with an answer."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E764",
+            "date": "2026-07-02",
+            "quote": "Recessed lights: original building fixtures. HOA master pays those. Denied.",
+            "item": "recessed lights",
+            "reason": "original building fixtures. HOA master pays those.",
+            "sent": {
+              "item": "recessed lights",
+              "quote": "Recessed lights: original building fixtures. HOA master pays those. Denied."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Yoga mats",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E448",
+            "date": "2026-04-15",
+            "quote": "Two yoga mats, $120.",
+            "item": "yoga mats",
+            "reason": null,
+            "sent": {
+              "item": "yoga mats",
+              "quote": "Two yoga mats, $120."
+            }
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E605",
+            "date": "2026-05-06",
+            "quote": "Cancel the yoga mats, I washed them.",
+            "item": "yoga mats",
+            "reason": null,
+            "sent": {
+              "item": "yoga mats",
+              "quote": "Cancel the yoga mats, I washed them."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E605",
+            "date": "2026-05-06",
+            "quote": "Cancel the yoga mats, I washed them.",
+            "item": "yoga mats",
+            "reason": null,
+            "sent": {
+              "item": "yoga mats",
+              "quote": "Cancel the yoga mats, I washed them."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Coil cleaning",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E455",
+            "date": "2026-04-16",
+            "quote": "Coilworks HVAC: coil cleaning, $1,480.",
+            "item": "coil cleaning",
+            "reason": null,
+            "sent": {
+              "item": "coil cleaning",
+              "quote": "Coilworks HVAC: coil cleaning, $1,480."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E692",
+            "date": "2026-05-25",
+            "quote": "Payment to Coilworks HVAC: coil cleaning, $1,150.",
+            "item": "coil cleaning",
+            "reason": null,
+            "sent": {
+              "item": "coil cleaning",
+              "quote": "Payment to Coilworks HVAC: coil cleaning, $1,150."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Hallway painting",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E469",
+            "date": "2026-04-17",
+            "quote": "Can you pay to paint it, $900?",
+            "item": "hallway painting",
+            "reason": null,
+            "sent": {
+              "item": "hallway painting",
+              "quote": "Can you pay to paint it, $900?"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E635",
+            "date": "2026-05-12",
+            "quote": "we will not pay to paint the common hallway",
+            "item": "hallway painting",
+            "reason": "The hallway is owned by all members of the association, and the HOA master policy pays for it. Your policy says: \"We do not pay for any part of a loss that the association's master policy pays for.\"",
+            "sent": {
+              "item": "hallway painting",
+              "quote": "we will not pay to paint the common hallway"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E635",
+            "quote": "we will not pay to paint the common hallway",
+            "reason": "The hallway is owned by all members of the association, and the HOA master policy pays for it."
+          }
+        ]
+      },
+      {
+        "name": "Humidifier",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E818",
+            "date": "2026-08-20",
+            "quote": "Humidifier in the bedroom stopped working. $180.",
+            "item": "humidifier",
+            "reason": null,
+            "sent": {
+              "item": "humidifier",
+              "quote": "Humidifier in the bedroom stopped working. $180."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E830",
+            "date": "2026-08-24",
+            "quote": "Please send a photo of the humidifier and the receipt.",
+            "item": "humidifier",
+            "reason": null,
+            "sent": {
+              "item": "humidifier",
+              "quote": "Please send a photo of the humidifier and the receipt."
+            }
+          }
+        ],
+        "links": []
+      }
+    ],
+    "items": [
+      {
+        "id": "furniture-rental",
+        "name": "Furniture rental",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 18 May, after it was paid",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E93",
+            "date": "2026-03-20",
+            "quote": "Furniture rental is $890 a month."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E110",
+            "date": "2026-03-21",
+            "quote": "Furniture rental approved at $890 a month while you are out."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E149",
+            "date": "2026-03-23",
+            "quote": "Payment to PH: furniture rental, March, $890."
+          },
+          {
+            "kind": "stop",
+            "entryId": "E291",
+            "date": "2026-04-02",
+            "quote": "Stopping the furniture rental after March."
+          },
+          {
+            "kind": "request",
+            "entryId": "E648",
+            "date": "2026-05-15",
+            "quote": "The furniture company billed $890 for April too because the pickup was late."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E674",
+            "date": "2026-05-18",
+            "quote": "April furniture rental not paid."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 890,
+        "amountPaid": 890,
+        "amountOpen": 0,
+        "days": 135,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "PH moved back home today per the HOA. PH was back home.",
+          "entryId": "E674"
+        }
+      },
+      {
+        "id": "hardwood-floor-refinishing",
+        "name": "Hardwood floor refinishing",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by email, 6 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E136",
+            "date": "2026-03-22",
+            "quote": "The hardwood floors need to be refinished, $4,600."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E332",
+            "date": "2026-04-06",
+            "quote": "The hardwood came with the building, so it rides on the HOA master policy."
+          },
+          {
+            "kind": "request",
+            "entryId": "E809",
+            "date": "2026-08-03",
+            "quote": "Any update on the hardwood floors?"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4600,
+        "amountPaid": null,
+        "amountOpen": 4600,
+        "days": 192,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "The hardwood came with the building, so it rides on the HOA master policy.",
+          "entryId": "E332"
+        }
+      },
+      {
+        "id": "aquarium-restock",
+        "name": "Aquarium restock",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 8 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E157",
+            "date": "2026-03-24",
+            "quote": "My 120 gallon aquarium, the fish all died. $1,300 to restock."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E627",
+            "date": "2026-05-08",
+            "quote": "Aquarium restock stays off the sheet."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1300,
+        "amountPaid": null,
+        "amountOpen": 1300,
+        "days": 190,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "sofa-replacement",
+        "name": "Sofa replacement",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 22 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E179",
+            "date": "2026-03-25",
+            "quote": "The green velvet sofa reeks. $2,800 to replace."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E511",
+            "date": "2026-04-22",
+            "quote": "No replacement."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2800,
+        "amountPaid": null,
+        "amountOpen": 2800,
+        "days": 189,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "ozone treated twice, fabric tests clean, smell gone",
+          "entryId": "E511"
+        }
+      },
+      {
+        "id": "blackout-curtains",
+        "name": "Blackout curtains",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 24 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E223",
+            "date": "2026-03-28",
+            "quote": "The blackout curtains in the bedroom, $460."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E518",
+            "date": "2026-04-24",
+            "quote": "Not replacing."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 460,
+        "amountPaid": null,
+        "amountOpen": 460,
+        "days": 186,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "bedroom door was shut with a towel under it. Restorer found no soot or odor on the drapes.",
+          "entryId": "E518"
+        }
+      },
+      {
+        "id": "bow-rehairing",
+        "name": "Bow rehairing",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 13 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E275",
+            "date": "2026-04-01",
+            "quote": "Rehairing two bows, $180."
+          },
+          {
+            "kind": "request",
+            "entryId": "E403",
+            "date": "2026-04-13",
+            "quote": "Called PH re the bow rehair."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E403",
+            "date": "2026-04-13",
+            "quote": "Not paying."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 180,
+        "amountPaid": null,
+        "amountOpen": 180,
+        "days": 182,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "Luthier says the hair was due, it's routine, and the bows showed no residue.",
+          "entryId": "E403"
+        }
+      },
+      {
+        "id": "parking",
+        "name": "Parking",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 14 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E275",
+            "date": "2026-04-01",
+            "quote": "Monthly parking near the temp apartment, $275."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E427",
+            "date": "2026-04-14",
+            "quote": "Parking $275 out."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 275,
+        "amountPaid": null,
+        "amountOpen": 275,
+        "days": 182,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "The lease on the temp apartment includes a free assigned spot.",
+          "entryId": "E427"
+        }
+      },
+      {
+        "id": "sheet-music-library",
+        "name": "Sheet music library",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 18 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E339",
+            "date": "2026-04-07",
+            "quote": "My sheet music library, around 400 scores, smells. $2,400 to replace."
+          },
+          {
+            "kind": "request",
+            "entryId": "E495",
+            "date": "2026-04-20",
+            "quote": "we have your requests for the sheet music"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E495",
+            "date": "2026-04-20",
+            "quote": "We are still looking into both and will write to you with an answer."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E756",
+            "date": "2026-06-18",
+            "quote": "Told PH the sheet music is denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2400,
+        "amountPaid": null,
+        "amountOpen": 2400,
+        "days": 176,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "Contents specialist wiped the binders, no odor, and the scores inside are clean.",
+          "entryId": "E756"
+        }
+      },
+      {
+        "id": "recessed-lights",
+        "name": "Recessed lights",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 2 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E359",
+            "date": "2026-04-08",
+            "quote": "Twelve recessed lights have soot inside. $1,560 to replace."
+          },
+          {
+            "kind": "request",
+            "entryId": "E495",
+            "date": "2026-04-20",
+            "quote": "we have your requests for the sheet music and the recessed lights"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E495",
+            "date": "2026-04-20",
+            "quote": "We are still looking into both and will write to you with an answer."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E764",
+            "date": "2026-07-02",
+            "quote": "Recessed lights: original building fixtures. HOA master pays those. Denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1560,
+        "amountPaid": null,
+        "amountOpen": 1560,
+        "days": 175,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "original building fixtures. HOA master pays those.",
+          "entryId": "E764"
+        }
+      },
+      {
+        "id": "coil-cleaning",
+        "name": "Coil cleaning",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $1,150 of $1,480",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E455",
+            "date": "2026-04-16",
+            "quote": "Coilworks HVAC: coil cleaning, $1,480."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E692",
+            "date": "2026-05-25",
+            "quote": "Payment to Coilworks HVAC: coil cleaning, $1,150."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1480,
+        "amountPaid": 1150,
+        "amountOpen": 330,
+        "days": 167,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "cello-case",
+        "name": "Cello case",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 6 Jun, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E203",
+            "date": "2026-03-26",
+            "quote": "My cello case lining stinks. A new case is $650."
+          },
+          {
+            "kind": "request",
+            "entryId": "E203",
+            "date": "2026-03-26",
+            "quote": "A new case is $650."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E212",
+            "date": "2026-03-26",
+            "quote": "ok on a new cello case, $650"
+          },
+          {
+            "kind": "request",
+            "entryId": "E699",
+            "date": "2026-06-02",
+            "quote": "Bought the new cello case, receipt for $650 attached."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E717",
+            "date": "2026-06-05",
+            "quote": "Taking back the ok on a new one."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E743",
+            "date": "2026-06-06",
+            "quote": "the new cello case won't be paid"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 650,
+        "amountPaid": null,
+        "amountOpen": 650,
+        "days": 116,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "gate-code",
+        "name": "Gate code",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 5 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E286",
+            "date": "2026-04-01",
+            "quote": "we need the gate code for this afternoon"
+          },
+          {
+            "kind": "request",
+            "entryId": "E707",
+            "date": "2026-06-03",
+            "quote": "we need the gate code for in 3 days. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E721",
+            "date": "2026-06-05",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E722",
+            "date": "2026-06-05",
+            "quote": "we need the gate code for early next week. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E729",
+            "date": "2026-06-05",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 182,
+        "flags": [],
+        "repeatCount": 5,
+        "reason": null
+      },
+      {
+        "id": "contents-cleaning",
+        "name": "Contents cleaning",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 20 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E317",
+            "date": "2026-04-03",
+            "quote": "cleaning of all soft and hard contents, $6,240"
+          },
+          {
+            "kind": "request",
+            "entryId": "E786",
+            "date": "2026-07-20",
+            "quote": "Brightwater says $1,140 is still unpaid."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 6240,
+        "amountPaid": null,
+        "amountOpen": 6240,
+        "days": 180,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "humidifier",
+        "name": "Humidifier",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 24 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E818",
+            "date": "2026-08-20",
+            "quote": "Humidifier in the bedroom stopped working. $180."
+          },
+          {
+            "kind": "request",
+            "entryId": "E830",
+            "date": "2026-08-24",
+            "quote": "Please send a photo of the humidifier and the receipt."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 180,
+        "amountPaid": null,
+        "amountOpen": 180,
+        "days": 41,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "hoa-assessment",
+        "name": "HOA assessment",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 10 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E275",
+            "date": "2026-04-01",
+            "quote": "The HOA special assessment for the fire, my share is $3,800."
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E393",
+            "date": "2026-04-11",
+            "quote": "HOA special assessment, $1,000 limit"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E383",
+            "quote": "We will pay $1,000 and will not pay the other $2,800.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 3800,
+        "amountPaid": 1000,
+        "amountOpen": 2800,
+        "days": 182,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "We pay up to $1,000 for your share of an assessment charged by the association for a covered loss to property owned by all members.",
+          "entryId": "E383"
+        }
+      },
+      {
+        "id": "closet-organizers",
+        "name": "Closet organizers",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 10 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E275",
+            "date": "2026-04-01",
+            "quote": "The built-in closet organizers, $2,100."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E383",
+            "quote": "We will not pay the organizers or the studio.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 2100,
+        "amountPaid": null,
+        "amountOpen": 2100,
+        "days": 182,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the organizers were put in by the builder, and the HOA master policy covers them",
+          "entryId": "E383"
+        }
+      },
+      {
+        "id": "studio-rental",
+        "name": "Studio rental",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 10 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E275",
+            "date": "2026-04-01",
+            "quote": "Renting a studio to teach my cello students, $1,200."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E383",
+            "quote": "We will not pay the organizers or the studio.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1200,
+        "amountPaid": null,
+        "amountOpen": 1200,
+        "days": 182,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the studio is for your cello teaching, not for your household's living costs",
+          "entryId": "E383"
+        }
+      },
+      {
+        "id": "hallway-painting",
+        "name": "Hallway painting",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L3, 12 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E469",
+            "date": "2026-04-17",
+            "quote": "Can you pay to paint it, $900?"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E635",
+            "date": "2026-05-12",
+            "quote": "we will not pay to paint the common hallway"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E635",
+            "quote": "we will not pay to paint the common hallway",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 900,
+        "amountPaid": null,
+        "amountOpen": 900,
+        "days": 166,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "The hallway is owned by all members of the association, and the HOA master policy pays for it.",
+          "entryId": "E635"
+        }
+      },
+      {
+        "id": "dog-grooming",
+        "name": "Dog grooming",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 18 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E31",
+            "date": "2026-03-17",
+            "quote": "Had the dog groomed to get the smoke smell out, $95."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E43",
+            "date": "2026-03-18",
+            "quote": "Payment to PH: dog grooming, $95."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 95,
+        "amountPaid": 95,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "lampshades",
+        "name": "Lampshades",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 30 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E248",
+            "date": "2026-03-30",
+            "quote": "Five lampshades are yellowed, $210."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E268",
+            "date": "2026-03-31",
+            "quote": "Not including."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E562",
+            "date": "2026-04-29",
+            "quote": "Paying the lampshades, $210."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E573",
+            "date": "2026-04-30",
+            "quote": "Payment to PH: lampshades, $210."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 210,
+        "amountPaid": 210,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "yoga-mats",
+        "name": "Yoga mats",
+        "tray": "closed",
+        "whatHappened": "Withdrawn, 6 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E448",
+            "date": "2026-04-15",
+            "quote": "Two yoga mats, $120."
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E605",
+            "date": "2026-05-06",
+            "quote": "Cancel the yoga mats, I washed them."
+          },
+          {
+            "kind": "request",
+            "entryId": "E605",
+            "date": "2026-05-06",
+            "quote": "Cancel the yoga mats, I washed them."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 120,
+        "amountPaid": null,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 211745,
+  "outputTokens": 8957,
+  "durationMs": 75393
+}

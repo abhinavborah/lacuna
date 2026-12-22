@@ -1,0 +1,193 @@
+{
+  "claimId": "C-0912",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Rental utilities",
+      "entryIds": [
+        "E114",
+        "E373"
+      ],
+      "quote": "Told PH the rental utilities are off the table.",
+      "quoteEntryId": "E373",
+      "amount": 260,
+      "reason": "You suspended your home utility accounts on 4/8 while the house is empty, so the rental's bills replace them and there is no extra cost.",
+      "provisionId": "COSTS",
+      "provisionQuote": "The increase is your total cost less the costs you no longer have, such as your usual utility bills.",
+      "application": "Additional living expense pays only the increase in your cost of living. Because you no longer have your usual utility bills at the home, the rental's utility bills do not add to your cost."
+    },
+    {
+      "name": "Garage wall cabinets",
+      "entryIds": [
+        "E114",
+        "E943",
+        "E1064"
+      ],
+      "quote": "Garage wall cabinets: denied.",
+      "quoteEntryId": "E1064",
+      "amount": 3650,
+      "reason": "The burned cabinets were hauled to the dump on 4/9, before our inspection, so there was nothing to look at.",
+      "provisionId": "KEEP",
+      "provisionQuote": "You must keep damaged property for our inspection",
+      "application": "The policy requires you to keep damaged property for our inspection. The cabinets were hauled away before we could inspect them."
+    },
+    {
+      "name": "Washer and dryer",
+      "entryIds": [
+        "E145",
+        "E158",
+        "E285",
+        "E430",
+        "E443",
+        "E468",
+        "E1133"
+      ],
+      "quote": "Washer and dryer: denied.",
+      "quoteEntryId": "E1133",
+      "amount": 1800,
+      "reason": "You had the washer and dryer scrapped before the 2nd inspection, after our 5/6 email asked you to keep them.",
+      "provisionId": "KEEP",
+      "provisionQuote": "You must keep damaged property for our inspection",
+      "application": "The policy requires you to keep damaged property for our inspection. The washer and dryer were scrapped before the 2nd inspection, after we asked you to keep them."
+    },
+    {
+      "name": "Bedroom carpet",
+      "entryIds": [
+        "E183",
+        "E190",
+        "E969"
+      ],
+      "quote": "Taking back the bedroom carpet approval.",
+      "quoteEntryId": "E969",
+      "amount": 1900,
+      "reason": "Your own photos from 3/2026 show the carpet already pulled up for the planned remodel, with bare subfloor before the fire.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Your photos from 3/2026 show the carpet was already pulled up before the fire, so we withdrew the approval."
+    },
+    {
+      "name": "Pottery kiln",
+      "entryIds": [
+        "E240",
+        "E918"
+      ],
+      "quote": "The homeowner form is the wrong pocket for it.",
+      "quoteEntryId": "E918",
+      "amount": 4300,
+      "reason": "The kiln is the engine of your pottery sales, which makes it business property.",
+      "provisionId": "SALES",
+      "provisionQuote": "We do not cover property held for sale or used for a business.",
+      "application": "The kiln is used for your pottery sales, so it is business property. The policy does not cover property used for a business."
+    },
+    {
+      "name": "Freezer food",
+      "entryIds": [
+        "E253",
+        "E278",
+        "E1000",
+        "E1013"
+      ],
+      "quote": "Still not paying.",
+      "quoteEntryId": "E1013",
+      "amount": 650,
+      "reason": "You threw the food out before our inspection and made no list of it, so there is nothing to check.",
+      "provisionId": "KEEP",
+      "provisionQuote": "You must keep damaged property for our inspection",
+      "application": "The policy requires you to keep damaged property for our inspection. The food was thrown out before our inspection and no list was made, so we could not check it."
+    },
+    {
+      "name": "Tool chest and tools",
+      "entryIds": [
+        "E304",
+        "E335",
+        "E1038",
+        "E1108"
+      ],
+      "quote": "Closed unpaid.",
+      "quoteEntryId": "E1108",
+      "amount": 2400,
+      "reason": "We asked for a list of the tools with prices and the list never came.",
+      "provisionId": "KEEP",
+      "provisionQuote": "send us the lists, bills and receipts we ask for",
+      "application": "The policy requires you to send us the lists we ask for. We asked for a list of the tools with prices and did not receive it."
+    },
+    {
+      "name": "Maple dresser",
+      "entryIds": [
+        "E348",
+        "E1045"
+      ],
+      "quote": "We pay laminate like for like, not maple. No.",
+      "quoteEntryId": "E1045",
+      "amount": 1350,
+      "reason": "The old dresser was laminate on particleboard and the maple one is better wood, so we pay laminate like for like, not maple.",
+      "provisionId": "SAME",
+      "provisionQuote": "We pay for like kind and quality, not for better or bigger.",
+      "application": "The old dresser was laminate on particleboard. The policy pays for like kind and quality, so it does not pay for a better maple dresser."
+    },
+    {
+      "name": "Golf cart",
+      "entryIds": [
+        "E494",
+        "E475",
+        "E1095"
+      ],
+      "quote": "Golf cart: no. It's a motorized land vehicle.",
+      "quoteEntryId": "E1095",
+      "amount": 6200,
+      "reason": "The golf cart is a motorized land vehicle.",
+      "provisionId": "MOTOR",
+      "provisionQuote": "We do not cover motorized land vehicles.",
+      "application": "The golf cart is a motorized land vehicle, and the policy does not cover motorized land vehicles."
+    },
+    {
+      "name": "Debris haul",
+      "entryIds": [
+        "E209",
+        "E905"
+      ],
+      "quote": "Pmt: Tamarack Builders, fire debris haul, $2,150.",
+      "quoteEntryId": "E905",
+      "amount": 2700,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "EV charger",
+      "entryIds": [
+        "E525",
+        "E633",
+        "E658"
+      ],
+      "quote": "Inv 318: EV charger not paid, there was no charger before the fire. That is a new addition.",
+      "quoteEntryId": "E658",
+      "amount": 1850,
+      "reason": "There was no charger before the fire, so the EV charger is a new addition.",
+      "provisionId": "SAME",
+      "provisionQuote": "We pay for like kind and quality, not for better or bigger.",
+      "application": "There was no charger before the fire, so a new EV charger is an addition. The policy pays for like kind and quality, not for better or bigger."
+    },
+    {
+      "name": "Rental deposit",
+      "entryIds": [
+        "E95",
+        "E950"
+      ],
+      "quote": "Taking the $3,000 back from the next ALE payment.",
+      "quoteEntryId": "E950",
+      "amount": 3000,
+      "reason": "The landlord says the deposit goes back to you at lease end, so it is not a cost to you.",
+      "provisionId": "COSTS",
+      "provisionQuote": "We pay the increase in living cost while your home is unfit to live in.",
+      "application": "Additional living expense pays the increase in your living cost. The deposit returns to you at lease end, so it is not a cost to you."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 60071,
+  "outputTokens": 4891,
+  "durationMs": 31138
+}

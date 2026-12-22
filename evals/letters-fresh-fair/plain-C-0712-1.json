@@ -1,0 +1,186 @@
+{
+  "claimId": "C-0712",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Generator fuel",
+      "entryIds": [
+        "E51",
+        "E58",
+        "E161"
+      ],
+      "quote": "Told him we are done with fuel.",
+      "quoteEntryId": "E161",
+      "amount": null,
+      "reason": "Power on the road came back on 1 Feb, and the fuel bought after that was for running the generator just in case.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The power came back on 1 Feb, so we stopped paying for generator fuel from that point."
+    },
+    {
+      "name": "Workshop door",
+      "entryIds": [
+        "E92",
+        "E183"
+      ],
+      "quote": "Payment issued: workshop door, $905.",
+      "quoteEntryId": "E183",
+      "amount": 1260,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hens",
+      "entryIds": [
+        "E109",
+        "E446"
+      ],
+      "quote": "poultry is not something this policy minds, so the new birds are for him to buy",
+      "quoteEntryId": "E446",
+      "amount": 280,
+      "reason": "Poultry is not covered by the policy, so the cost of new hens is not paid.",
+      "provisionId": "K3",
+      "provisionQuote": "Farm animals, poultry, pets, crops and soil are not insured.",
+      "application": "Your hens are poultry, and the policy says poultry is not insured, so we do not pay to replace them."
+    },
+    {
+      "name": "Swing bench",
+      "entryIds": [
+        "E126",
+        "E138",
+        "E656"
+      ],
+      "quote": "PH informed that my ok is off.",
+      "quoteEntryId": "E656",
+      "amount": 220,
+      "reason": "The swing bench was found in a neighbor's field and set up again with no damage, so there is no loss to pay.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The bench was found and set up again undamaged, so we withdrew our earlier approval of the $220."
+    },
+    {
+      "name": "Heater rental",
+      "entryIds": [
+        "E286",
+        "E377",
+        "E857"
+      ],
+      "quote": "Payment issued: rental of two heaters, $410.",
+      "quoteEntryId": "E377",
+      "amount": 585,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Gazebo",
+      "entryIds": [
+        "E235",
+        "E571"
+      ],
+      "quote": "No payment, told him there and then.",
+      "quoteEntryId": "E571",
+      "amount": 1350,
+      "reason": "All four posts are rotten at the foot, two of them crumble by hand, and the wood had not been treated in 15 years.",
+      "provisionId": "K5",
+      "provisionQuote": "We do not pay for rot, decay, or damage that is there because a thing was not kept in repair.",
+      "application": "The gazebo posts are rotten at the foot and the wood was not treated for 15 years, so the damage falls under the policy's rule on rot and lack of upkeep."
+    },
+    {
+      "name": "Bird houses, wind chimes",
+      "entryIds": [
+        "E235",
+        "E746"
+      ],
+      "quote": "Bird houses and wind chimes: I told him we will not be paying those.",
+      "quoteEntryId": "E746",
+      "amount": 70,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Cider press",
+      "entryIds": [
+        "E326",
+        "E611"
+      ],
+      "quote": "I said that the press and the crates are a matter for a farm policy",
+      "quoteEntryId": "E611",
+      "amount": 1050,
+      "reason": "The cider press and crates are used to make cider for sale at the farm market, which is a matter for a farm policy.",
+      "provisionId": "K4",
+      "provisionQuote": "Tools, machines and supplies used to make or grow things for sale are not insured.",
+      "application": "The press and crates are used to make cider for sale at the farm market, so they fall under the policy's rule on equipment used to make things for sale."
+    },
+    {
+      "name": "Greenhouse panels",
+      "entryIds": [
+        "E343",
+        "E394",
+        "E718"
+      ],
+      "quote": "Not a wind loss, refused, PH does not argue.",
+      "quoteEntryId": "E718",
+      "amount": 640,
+      "reason": "You took all six panels down in Nov 2024 and stacked them in the barn. They broke in Feb 2025, weeks after the storm, when the stack was dropped, so it was not a wind loss.",
+      "provisionId": "K1",
+      "provisionQuote": "We pay for damage that the wind itself does",
+      "application": "The panels broke when the stack was dropped weeks after the storm, not from wind, so this is not damage the wind itself did."
+    },
+    {
+      "name": "Well house door",
+      "entryIds": [
+        "E360",
+        "E394",
+        "E829",
+        "E880"
+      ],
+      "quote": "Told him it's refused.",
+      "quoteEntryId": "E829",
+      "amount": 410,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Potting hut",
+      "entryIds": [
+        "E531",
+        "E774"
+      ],
+      "quote": "Declined, PH was with me.",
+      "quoteEntryId": "E774",
+      "amount": 1480,
+      "reason": "The ground on the downhill side has sunk by a hand's width over the years and the shed followed it. The wind had no part in it.",
+      "provisionId": "K2",
+      "provisionQuote": "We do not pay for damage by a slide, by mud, or by ground that sinks, shifts or settles.",
+      "application": "The shed leans because the ground under it sank over the years, so the damage falls under the policy's rule on ground that sinks or settles."
+    },
+    {
+      "name": "Ride-on mower",
+      "entryIds": [
+        "E548",
+        "E801"
+      ],
+      "quote": "So no, not from this storm.",
+      "quoteEntryId": "E801",
+      "amount": 390,
+      "reason": "The crack in the hood is on your own picture from the 2024 summer fair, with tape over it, so it did not come from this storm.",
+      "provisionId": "K1",
+      "provisionQuote": "We pay for damage that the wind itself does",
+      "application": "The crack was already there before this storm, so it is not damage the wind itself did."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Oregon Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "There is a time limit to sue us over this decision. The last date to start a suit is [date].",
+  "inputTokens": 46857,
+  "outputTokens": 4682,
+  "durationMs": 31887
+}

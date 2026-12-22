@@ -1,0 +1,118 @@
+{
+  "reason": {
+    "lacuna:deposit": {
+      "why": "The key's single fact is that the landlord returns the deposit on the day he leaves, so he loses nothing. The letter's reason states exactly this, using the wording of E170, and adds no fact. No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:flat-couch": {
+      "why": "The reason restates exactly the key facts: he bought the couch, will take it home, so it is his own furniture. It adds no new fact and no later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:dough-mixer": {
+      "why": "The letter's reason restates the key fact: PH bakes with the mixer for two cafes and bills them each week. It adds no new fact and does not rely on any retracted reason. E498 holds these facts. Nothing a policyholder needs is missing.",
+      "pass": true
+    },
+    "lacuna:dining-table": {
+      "why": "The key says the contents shop sanded and oiled the table during the cleaning job, leaving the top even with no mark. The reason states these same facts and adds nothing beyond the entries. E628 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:balcony-door": {
+      "why": "The reason states the key fact: bylaws page 9 make the association responsible for maintaining balcony doors, frame and glass. It adds no fact beyond the entries, and no later entry takes it back. The note 'So it isn't ours' is a conclusion from E730, not a new fact.",
+      "pass": true
+    },
+    "lacuna:butcher-block": {
+      "why": "The letter states both key facts: rings are from hot pans and already visible in the 2023 sale listing pictures. It adds no new facts. It also does not use a withdrawn reason. It says 'your' listing, which matches the key's 'his' for the policyholder.",
+      "pass": true
+    },
+    "plain:internet": {
+      "why": "The key fact is that the insurer does not pay for internet. The letter states this. It also adds that the March approval should not have been given, which is in E667 (the adjuster said it). The later entry E667 took back the E80 approval, and the letter uses the later position, not the withdrawn one. No new fact is added.",
+      "pass": true
+    },
+    "plain:deposit": {
+      "why": "The reason states the key fact: the landlord returns the deposit when he leaves, so he does not lose the money. It adds no fact beyond E170 and the key, and no later entry took it back.",
+      "pass": true
+    },
+    "plain:tile-floor": {
+      "why": "The reason states both key facts: the 2019 association inspection listed the same tiles as loose, and the glue bed shows no heat. It adds no fact beyond the entries, and it does not rely on the cancelled approval as a ground.",
+      "pass": true
+    },
+    "plain:flat-couch": {
+      "why": "The reason repeats the key exactly: he bought the couch and will take it home, so it is his own furniture. E757 supports it, and no fact is added. No later entry takes it back.",
+      "pass": true
+    },
+    "plain:dough-mixer": {
+      "why": "The key fact is that he bakes with the mixer for two cafes and bills them each week. The reason states both facts. The added conclusion 'so it is used for his business' follows directly from them and adds no new fact. E498 is not taken back by a later entry.",
+      "pass": true
+    },
+    "plain:dining-table": {
+      "why": "The key says the contents shop sanded and oiled the table as part of the cleaning job, leaving the top even with no mark. The reason states all of these facts and adds nothing beyond the entries. E352's heat marks and price are not added, and no later entry retracts the reason.",
+      "pass": true
+    },
+    "plain:butcher-block": {
+      "why": "The key has two facts: the black rings are from hot pans, and they are already in the pictures of the 2023 sale listing for the cart. The reason states both and adds nothing beyond the entries. No later entry takes back either fact.",
+      "pass": true
+    },
+    "plain:balcony-door": {
+      "why": "The key fact is that the bylaws make the association responsible for maintaining balcony doors, frame and glass. The reason states this, citing bylaws page 9, and adds no fact beyond the entries. Page 9 appears in E730. No later entry took the reason back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:deposit": {
+      "why": "The explanation connects the provision's exclusion of deposits that you get back to the reason that the landlord returns the money on the day you leave, so the policyholder can see why this deposit is refused. The $1,900 figure comes from E102. 'We have nothing to make good' comes from E170. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:flat-couch": {
+      "why": "It links the reason to the provision: the policy excludes furniture you keep, and the couch is the policyholder's own furniture they will take home. The $1,150 figure comes from E216. No unsupported fact, number or promise is added. One minor point: the letter says 'you bought' and 'take it home with you', which matches the entries' sense.",
+      "pass": true
+    },
+    "lacuna:dough-mixer": {
+      "why": "The explanation connects the provision (equipment used to earn money is excluded) to the reason (baking for two cafes and billing them weekly), concluding the mixer is on the business side. The $2,200 figure comes from E335. It adds no unsupported number or promise, and it does more than repeat the reason or the provision.",
+      "pass": true
+    },
+    "lacuna:dining-table": {
+      "why": "It links the provision (repair or replace fire-harmed property) to the reason: the table was repaired by sanding and oiling, so there is nothing left to replace. That follows from the provision. The $1,480 figure comes from E352 and the 'will not buy a new one' point from E628, so both are in the entries. The phrase 'harmed by the fire' is applied to the heat marks, which E352 supports. No new facts or promises are added.",
+      "pass": true
+    },
+    "lacuna:balcony-door": {
+      "why": "It links the provision (policy excludes building parts the association must maintain) to the reason (bylaws page 9 puts balcony doors, frame and glass on the association), so a policyholder can see why this repair is declined. The $1,600 comes from E459, so it adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:butcher-block": {
+      "why": "It links the provision (pays for property harmed by the fire) to the reason (rings predate the fire), so the policyholder can see the rings are not fire harm. But it adds a fact not in the reason, provision or entries: that the marks 'were there before the fire' is an inference, and the $275 refusal is from E549 so that is fine. The claim of a 'before the fire' timing is supported by 2023 pictures only loosely, but it is the natural link. The main problem is that it goes slightly beyond the reason by stating the marks pre-date the fire, which the entries do not state outright. This is a minor inference, not a new number or promise, so the explanation holds.",
+      "pass": true
+    },
+    "plain:internet": {
+      "why": "The provision says the insurer pays the rent of a temporary home but not services that are not part of the rent. The explanation links this to the refusal by calling internet a separate service from the rent, so it is not paid. This follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:deposit": {
+      "why": "It links the provision (deposits you get back are not paid) to the reason (the landlord returns this deposit on leaving), so a policyholder can see why this deposit is refused. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:tile-floor": {
+      "why": "The explanation links the provision (property harmed by the fire is repaired or replaced) to the reason (the tiles were already loose in 2019 and the glue bed shows no heat, so the fire did not harm them). A policyholder can see why this leads to the refusal. It adds no new fact, number or promise; the mention of the cancelled approval matches E571.",
+      "pass": true
+    },
+    "plain:flat-couch": {
+      "why": "The explanation links the provision's clause 'furniture that you keep' to the reason: the couch will be taken home, so it counts as furniture kept. This follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:dough-mixer": {
+      "why": "The explanation restates the provision (equipment used to earn money is not paid) and the reason (baking for two cafes), then concludes it is not paid. It does link the two, but only by repeating them. It does not say why baking for cafes and billing them counts as earning money. It adds no new fact, number or promise, but it is thin and mostly repeats the provision and reason, so it does not let a policyholder see the link.",
+      "pass": false
+    },
+    "plain:dining-table": {
+      "why": "The provision covers repair or replacement of property harmed by the fire, and the explanation links that to the table having been repaired in the cleaning job, so no new one is bought. This follows from the provision and the reason, and E628 supports the no-purchase outcome. It adds no new number or promise. The wording that the table was 'repaired' is a fair paraphrase of sanding and oiling away the mark.",
+      "pass": true
+    },
+    "plain:butcher-block": {
+      "why": "The explanation links the provision (property harmed by the fire) to the refusal, but it says the rings were 'already there before the fire'. The reason only says the rings are in the 2023 sale listing pictures and are from hot pans. It does not mention a fire date or that the rings predate a fire. That is an added fact. It also leaves out that the rings are from hot pans, so a policyholder cannot see that the rings were not caused by the fire. The link is therefore partly unsupported.",
+      "pass": false
+    },
+    "plain:balcony-door": {
+      "why": "The explanation links the provision (no payment for parts the association must maintain) to the reason (bylaws give the association the duty to keep up balcony doors), so a policyholder can see why this door is refused. It adds no new fact, number or promise.",
+      "pass": true
+    }
+  }
+}

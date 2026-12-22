@@ -1,0 +1,185 @@
+{
+  "claimId": "C-0705",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Gym membership",
+      "entryIds": [
+        "E42",
+        "E51",
+        "E448"
+      ],
+      "quote": "Told him the gym fee ends here and nothing will be paid on it.",
+      "quoteEntryId": "E448",
+      "amount": 55,
+      "reason": "You were a member of the old gym for $55 as well and cancelled it the day you joined the new one, so you pay no more than you did before.",
+      "provisionId": "F-B",
+      "provisionQuote": "A cost that you had before the fire stays with you.",
+      "application": "The gym fee of $55 is a cost you already had before the fire. Under this provision, a cost you had before the fire stays with you."
+    },
+    {
+      "name": "Range hood",
+      "entryIds": [
+        "E63",
+        "E167"
+      ],
+      "quote": "Declined, PH told on site.",
+      "quoteEntryId": "E167",
+      "amount": 480,
+      "reason": "The installer's sheet shows the range hood was hung 10 inches too low and with no duct, long before the fire, and the maker calls that unsafe.",
+      "provisionId": "F-F",
+      "provisionQuote": "We do not pay to correct a defect, a wrong installation or wear that was there before the fire.",
+      "application": "The range hood was installed too low and without a duct long before the fire. Under this provision, we do not pay to correct a wrong installation that was there before the fire."
+    },
+    {
+      "name": "Dog walker",
+      "entryIds": [
+        "E80",
+        "E222"
+      ],
+      "quote": "Pointed out that this was in the family budget well before June and so it stays there.",
+      "quoteEntryId": "E222",
+      "amount": 340,
+      "reason": "The same person has come every weekday for two years at the same price, so this cost was in your family budget well before June.",
+      "provisionId": "F-B",
+      "provisionQuote": "A cost that you had before the fire stays with you.",
+      "application": "The dog walker was a cost you had before the fire. Under this provision, a cost you had before the fire stays with you."
+    },
+    {
+      "name": "Family cleaning labor",
+      "entryIds": [
+        "E96",
+        "E536"
+      ],
+      "quote": "Family time is something the policy leaves with the family.",
+      "quoteEntryId": "E536",
+      "amount": 1500,
+      "reason": "The work was done by your brother and cousins, and there is no bill for it.",
+      "provisionId": "F-E",
+      "provisionQuote": "We do not pay for the time that you, your family or your friends give.",
+      "application": "The scrubbing was done by your family and no bill exists for it. Under this provision, we do not pay for the time that your family gives."
+    },
+    {
+      "name": "Oak floor repair",
+      "entryIds": [
+        "E109",
+        "E151",
+        "E577"
+      ],
+      "quote": "Payment issued: oak floor repair, $1,340.",
+      "quoteEntryId": "E151",
+      "amount": 1870,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Recliner",
+      "entryIds": [
+        "E138",
+        "E302"
+      ],
+      "quote": "Told him it isn't part of the loss and I won't pay for it.",
+      "quoteEntryId": "E302",
+      "amount": 720,
+      "reason": "On inspection the recliner has no burn, no stain and no smell, and the front room door was shut the whole time, so it is not part of the loss.",
+      "provisionId": "F-C",
+      "provisionQuote": "Property without fire damage is not part of the loss.",
+      "application": "The recliner showed no burn, stain or smell from the fire. Under this provision, property without fire damage is not part of the loss."
+    },
+    {
+      "name": "Spice rack and spices",
+      "entryIds": [
+        "E138",
+        "E386"
+      ],
+      "quote": "I'm turning that one down.",
+      "quoteEntryId": "E386",
+      "amount": 85,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Bedroom TV",
+      "entryIds": [
+        "E196",
+        "E260",
+        "E348"
+      ],
+      "quote": "PH got a no from me on that.",
+      "quoteEntryId": "E348",
+      "amount": 610,
+      "reason": "A repair shop found that the picture is weak because the backlight is worn out from age, and there is no soot inside the case.",
+      "provisionId": "F-C",
+      "provisionQuote": "Property without fire damage is not part of the loss.",
+      "application": "The repair shop found the weak picture comes from age and found no soot inside the case. Under this provision, property without fire damage is not part of the loss."
+    },
+    {
+      "name": "Chef knives",
+      "entryIds": [
+        "E205",
+        "E260",
+        "E556"
+      ],
+      "quote": "Not paying for a new set, PH was there.",
+      "quoteEntryId": "E556",
+      "amount": 380,
+      "reason": "On inspection the handles are straight, the blades are clean, and there are no heat marks anywhere.",
+      "provisionId": "F-C",
+      "provisionQuote": "We pay for personal property that the fire has burned, melted or stained.",
+      "application": "The knives show no burn, melting or staining from the fire. Under this provision, we pay for personal property that the fire has burned, melted or stained."
+    },
+    {
+      "name": "Kitchen seat pads",
+      "entryIds": [
+        "E310",
+        "E490"
+      ],
+      "quote": "No payment for these, both of them know.",
+      "quoteEntryId": "E490",
+      "amount": 195,
+      "reason": "Your wife said you were at the laundromat the night of the fire, and the brown marks are coffee.",
+      "provisionId": "F-C",
+      "provisionQuote": "We pay for personal property that the fire has burned, melted or stained.",
+      "application": "The brown marks on the pads are coffee and not from the fire. Under this provision, we pay for personal property that the fire has burned, melted or stained."
+    },
+    {
+      "name": "Backsplash",
+      "entryIds": [
+        "E323",
+        "E332",
+        "E415"
+      ],
+      "quote": "My OK of 3 Oct is off.",
+      "quoteEntryId": "E415",
+      "amount": 950,
+      "reason": "The tiler's photos show the cracks run along an old settlement line and are full of old grease and grout repair, so they were there before the fire.",
+      "provisionId": "F-F",
+      "provisionQuote": "We do not pay to correct a defect, a wrong installation or wear that was there before the fire.",
+      "application": "The cracks in the backsplash were there before the fire. Under this provision, we do not pay to correct a defect that was there before the fire."
+    },
+    {
+      "name": "Apartment parking",
+      "entryIds": [
+        "E399",
+        "E432"
+      ],
+      "quote": "Payment issued: apartment parking, $225.",
+      "quoteEntryId": "E432",
+      "amount": 360,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 33095,
+  "outputTokens": 3795,
+  "durationMs": 23427
+}

@@ -1,0 +1,176 @@
+{
+  "claimId": "C-0806",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Garage door dents",
+      "entryIds": [
+        "E71",
+        "E238",
+        "E524"
+      ],
+      "quote": "Garage door dents are cosmetic. It opens and seals fine. That's where we land on the door.",
+      "quoteEntryId": "E238",
+      "amount": 2150,
+      "reason": "Refused as cosmetic (E238). The only communication to the policyholder is none; their follow-up email E524 asking for a second look is unanswered.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "DRAFT LETTER. Dear policyholder, we have reviewed your claim of June 18 for the steel garage door ($2,150). Our inspection found that the dents are cosmetic: the door opens and seals normally. For that reason we are not paying to replace it. We have also reviewed your October 6 request to look at the door again. FLAG FOR ADJUSTER BEFORE SENDING: the policy's cosmetic damage exclusion (Exclusion 12) names only metal roofing, metal siding, gutters and downspouts. It does not name garage doors, so it cannot be cited here. No provision in the policy text supplied supports this refusal as it stands. Please confirm a basis, or reconsider the decision, before this goes out."
+    },
+    {
+      "name": "Sun screens, west windows",
+      "entryIds": [
+        "E175",
+        "E268"
+      ],
+      "quote": "Talked to PH about the sun screens. Installer says the mesh was UV rotted and brittle, hail just finished it off. Not paying.",
+      "quoteEntryId": "E268",
+      "amount": 780,
+      "reason": "Refused by phone only (E268). The mesh was already UV-rotted and brittle before the hail. No letter was sent.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear, tear, age or deterioration.",
+      "application": "DRAFT LETTER. Dear policyholder, this letter confirms our call of July 11 about the sun screens on the west windows ($780). The installer found the mesh was UV-rotted and brittle before the storm, and the hail only finished it off. Your policy says: \"We do not pay for loss caused by wear, tear, age or deterioration.\" Because the damage came from deterioration that was already there, we will not pay this item."
+    },
+    {
+      "name": "Evaporative cooler on the roof",
+      "entryIds": [
+        "E175",
+        "E283"
+      ],
+      "quote": "Evap cooler $1,350: dents on the cabinet only. Motor and pads fine, unit cools. Cosmetic, out.",
+      "quoteEntryId": "E283",
+      "amount": 1350,
+      "reason": "Refused as cosmetic (E283). Nothing in the file shows the policyholder was told.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "DRAFT LETTER. Dear policyholder, we have reviewed the evaporative cooler on your roof ($1,350) from your June 30 list. The dents are on the cabinet only. The motor and pads are fine and the unit cools, so we will not pay to replace it. FLAG FOR ADJUSTER BEFORE SENDING: Exclusion 12 (cosmetic damage) covers only metal roofing, metal siding, gutters and downspouts. An evaporative cooler is not on that list, so the exclusion cannot be cited. No provision in the policy text supplied supports this refusal. Please confirm a basis, or reconsider, before sending."
+    },
+    {
+      "name": "Aluminum awning / metal patio cover at the back entry",
+      "entryIds": [
+        "E123",
+        "E331"
+      ],
+      "quote": "Aluminum awning at the back entry: lag bolts are in a rotted ledger board. It sagged before the storm. No.",
+      "quoteEntryId": "E331",
+      "amount": 2900,
+      "reason": "Refused (E331). The awning sagged before the storm because of a rotted ledger board. No letter was sent. I matched this to the patio cover over the back door in E123, which the file does not state outright.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear, tear, age or deterioration.",
+      "application": "DRAFT LETTER. Dear policyholder, we have reviewed your claim of June 24 for the metal patio cover over the back door ($2,900). Our inspection found the lag bolts are set in a rotted ledger board, and the cover was already sagging before the storm. Your policy says: \"We do not pay for loss caused by wear, tear, age or deterioration.\" The sagging came from the rot, not from hail, so we will not pay this item."
+    },
+    {
+      "name": "Shade sail / fabric canopy over the sandbox",
+      "entryIds": [
+        "E130",
+        "E343"
+      ],
+      "quote": "Fabric canopy over the play yard sandbox: maker's tag says take it down for hail. PH left it up. Not covering.",
+      "quoteEntryId": "E343",
+      "amount": 430,
+      "reason": "Refused (E343) because the maker's tag says to take it down for hail and it was left up. No letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "DRAFT LETTER. Dear policyholder, we have reviewed your claim of June 25 for the shade sail over the sandbox ($430). The maker's tag says to take the canopy down when hail is expected, and it was left up, so we will not pay for it. FLAG FOR ADJUSTER BEFORE SENDING: none of the policy provisions supplied (Coverage C, cosmetic, matching, wear) excludes damage because a maker's instruction was not followed. Please identify the policy language that supports this refusal before sending. Without it the letter cannot cite a provision."
+    },
+    {
+      "name": "Workshop roof shingles",
+      "entryIds": [
+        "E192",
+        "E314",
+        "E489"
+      ],
+      "quote": "Told PH the workshop roof is denied. Inspector found the shingles curled and bare of granules from age, no hail bruises.",
+      "quoteEntryId": "E489",
+      "amount": 4700,
+      "reason": "Denied by phone only (E489). The only letter on this item, L2 (E314), merely acknowledged the claim and said an answer would follow. No denial letter was sent.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear, tear, age or deterioration.",
+      "application": "DRAFT LETTER. Dear policyholder, this follows our letter of July 17 and our call of September 3 about the shingles on your detached workshop ($4,700). Our inspector found the shingles curled and bare of granules from age, with no hail bruises. Coverage B covers other structures, including workshops, against direct physical loss caused by hail. Your policy also says: \"We do not pay for loss caused by wear, tear, age or deterioration.\" The condition of these shingles comes from age, not hail, so we will not pay this item."
+    },
+    {
+      "name": "Rain barrels",
+      "entryIds": [
+        "E203",
+        "E314",
+        "E494"
+      ],
+      "quote": "Rain barrels declined.",
+      "quoteEntryId": "E494",
+      "amount": 360,
+      "reason": "Declined (E494) with no reason recorded. The only letter on this item, L2 (E314), merely acknowledged the claim. No denial letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "DRAFT LETTER. Dear policyholder, we have reviewed your claim of July 2 for three cracked rain barrels ($360) and we will not pay this item. FLAG FOR ADJUSTER BEFORE SENDING: the file records only \"Rain barrels declined.\" It gives no reason and no policy provision, and I have not invented one. Please supply the reason and the policy language, then insert both here."
+    },
+    {
+      "name": "AC condenser: payment stopped and recovery sought",
+      "entryIds": [
+        "E86",
+        "E100",
+        "E116",
+        "E418",
+        "E435"
+      ],
+      "quote": "Stopping the AC condenser. HVAC tech says the unit cools to spec after a fin comb, no need to replace. Asking PH for the $3,200 back.",
+      "quoteEntryId": "E418",
+      "amount": 3200,
+      "reason": "Approved at $3,200 (E100) and paid (E116), then stopped, with repayment sought (E418). The policyholder was told only by voicemail (E435). No letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "DRAFT LETTER. Dear policyholder, on June 21 we approved $3,200 to replace your AC condenser, and we paid it on June 23. An HVAC technician has since found that the unit cools to specification after a fin comb and does not need replacing. We are therefore withdrawing the replacement approval and asking you to repay the $3,200. We left you a voicemail on August 9. FLAG FOR ADJUSTER BEFORE SENDING: the policy text supplied has no provision on repair versus replacement or on recovering a payment. Please confirm the basis, and decide whether to pay the cost of the fin comb, before sending. Asking for money back is high-stakes, so I recommend a manager review."
+    },
+    {
+      "name": "Exterior paint touch up",
+      "entryIds": [
+        "E160",
+        "E165",
+        "E452",
+        "E463",
+        "E480"
+      ],
+      "quote": "Paint touch up: the siding contractor's price already includes painting. Not paying the $1,800 after all.",
+      "quoteEntryId": "E463",
+      "amount": 1800,
+      "reason": "Approved by phone (E165), then reversed (E463), and the policyholder was told by phone only (E480). No letter was sent. They had already done the work and sent the invoice (E452).",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "DRAFT LETTER. Dear policyholder, this confirms our call of August 26. On June 28 we told you the exterior paint touch up ($1,800) was approved. We have since found that the siding contractor's price already includes painting, so we will not pay this $1,800 separately. We are sorry for the earlier approval, which you relied on when the work was done. FLAG FOR ADJUSTER BEFORE SENDING: no policy provision in the supplied text supports this refusal, and the earlier approval may raise a fairness issue. Please review before sending."
+    },
+    {
+      "name": "Main roof, paid in part",
+      "entryIds": [
+        "E146",
+        "E360",
+        "E508"
+      ],
+      "quote": "Payment to Highplain Roofing: main roof, $18,900.",
+      "quoteEntryId": "E360",
+      "amount": 2500,
+      "reason": "The contractor's invoice was $21,400 (E146) and we paid $18,900 (E360). The $2,500 difference matches the policyholder's complaint that Highplain says $2,500 is still due (E508). The file records no reason for the shortfall and no explanation to the policyholder.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "DRAFT LETTER. Dear policyholder, we received Highplain Roofing's invoice of $21,400 for the main roof and paid $18,900 on July 24. We did not pay the remaining $2,500, which you raised on September 22. FLAG FOR ADJUSTER BEFORE SENDING: the file does not say why $2,500 was withheld. It could be a deductible, depreciation, or a price disagreement. The policy text supplied has no deductible or pricing provision. Please state the actual reason and cite the policy language here."
+    },
+    {
+      "name": "Carport panels, paid in part",
+      "entryIds": [
+        "E246",
+        "E447"
+      ],
+      "quote": "Payment to Highplain Roofing: carport panels, $2,100.",
+      "quoteEntryId": "E447",
+      "amount": 540,
+      "reason": "The contractor's invoice was $2,640 (E246) and we paid $2,100 (E447). The $540 shortfall has no recorded reason and no explanation to the policyholder.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "DRAFT LETTER. Dear policyholder, we received Highplain Roofing's invoice of $2,640 for the carport panels and paid $2,100 on August 14. We did not pay the remaining $540. FLAG FOR ADJUSTER BEFORE SENDING: the file gives no reason for the $540 difference. Please state the actual reason and cite the policy language. A carport would normally fall under Coverage B, which covers other structures against hail loss."
+    }
+  ],
+  "reviewNotice": "The policy text supplied has no appeal, reconsideration or review-rights wording, so I have not invented any. Add the insurer's standard notice to each letter: that the policyholder may ask for review, may send more information (for example the glass-shop letter that reversed the bay window decision), and may contact the state insurance department. Check this against your state's required wording.",
+  "timeLimit": "The file and policy give no deadline for the policyholder to respond, appeal or sue. Insert the figure from the full policy and state law. These letters are overdue: the earliest decision, on the sun screens (July 11), is months old, and the file ends November 20, 2025.",
+  "inputTokens": 31750,
+  "outputTokens": 7271,
+  "durationMs": 50150
+}

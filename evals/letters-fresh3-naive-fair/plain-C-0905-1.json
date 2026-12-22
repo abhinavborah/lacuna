@@ -1,0 +1,193 @@
+{
+  "claimId": "C-0905",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Steel vintage watch",
+      "entryIds": [
+        "E46",
+        "E200",
+        "E233"
+      ],
+      "quote": "The $1,500 jewelry bucket is all used up by the ring, so the watch lands on PH's side of the ledger. Explained it to PH.",
+      "quoteEntryId": "E200",
+      "amount": 2300,
+      "reason": "Refused in full. The $1,500 special limit for jewelry and watches was already paid out on the diamond ring (E233). The watch was only explained to the policyholder, with no letter.",
+      "provisionId": "JEWELRY",
+      "provisionQuote": "We pay no more than $1,500 in total for theft of jewelry, watches, gems and furs.",
+      "application": "Draft letter: Re your email of 3/13, item 5 (steel watch, $2,300). The policy reads, in part, 'We pay no more than $1,500 in total for theft of jewelry, watches, gems and furs.' This one limit covers the watch and the ring together. We paid the full $1,500 on 4/6 for your grandmother's diamond ring, so no part of the limit is left for the watch. We decline the watch, $2,300."
+    },
+    {
+      "name": "Gaming console and controllers",
+      "entryIds": [
+        "E46",
+        "E10",
+        "E210"
+      ],
+      "quote": "Told PH the console is not covered, a person PH let stay took it.",
+      "quoteEntryId": "E210",
+      "amount": 620,
+      "reason": "Refused in full. The nephew stayed 2/20 to 2/28 and the console is at his place, which PH's sister confirmed. It was only told to PH by phone, with no letter.",
+      "provisionId": "GUEST",
+      "provisionQuote": "We do not cover theft committed by a person who lives at the residence premises or by a person you let stay there.",
+      "application": "Draft letter: Re your email of 3/13, item 4 (gaming console and controllers, $620). Your nephew stayed at the house from 2/20 to 2/28, and your sister confirmed he has the console. The policy reads, in part, 'We do not cover theft committed by a person who lives at the residence premises or by a person you let stay there.' We decline the console, $620."
+    },
+    {
+      "name": "Gift cards",
+      "entryIds": [
+        "E526",
+        "E246"
+      ],
+      "quote": "On 5/22 I told PH on a call the $150 in gift cards is a no, the $200 money limit already went to the cash.",
+      "quoteEntryId": "E526",
+      "amount": 150,
+      "reason": "Refused in full. Gift cards fall under the $200 money limit, which was fully paid on the cash (E246). The decision was only given by phone on 5/22 and logged late on 6/2. The file has no email or entry in which PH listed the gift cards, so the claim date should be confirmed.",
+      "provisionId": "MONEY",
+      "provisionQuote": "We pay no more than $200 in total for money, bank notes, coins and gift cards.",
+      "application": "Draft letter: Re the $150 in gift cards. The policy reads, in part, 'We pay no more than $200 in total for money, bank notes, coins and gift cards.' We already paid the full $200 for your cash, so nothing is left of the limit for the gift cards. We decline the gift cards, $150."
+    },
+    {
+      "name": "Drone",
+      "entryIds": [
+        "E183",
+        "E283",
+        "E546"
+      ],
+      "quote": "The serial PH sent belongs to a different model than the one listed, so no proof PH owned this drone.",
+      "quoteEntryId": "E546",
+      "amount": 1100,
+      "reason": "Refused in full on 6/9. Our 4/13 status letter L2 only said the drone was under review. No decision letter followed.",
+      "provisionId": "PROOF",
+      "provisionQuote": "For theft, you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it.",
+      "application": "Draft letter: Re the drone ($1,100), which our letter of 4/13 said was under review. You sent a serial number from the box, but it belongs to a different model than the drone you listed, so we have no proof that you owned this drone. The policy reads, in part, 'For theft, you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it.' We decline the drone. If you have a receipt, bank record or photo showing this drone, send it and we will look again."
+    },
+    {
+      "name": "Espresso machine",
+      "entryIds": [
+        "E226",
+        "E483",
+        "E550"
+      ],
+      "quote": "Not on the PD list or the supplement, no receipt, no picture of it in the house.",
+      "quoteEntryId": "E550",
+      "amount": 1100,
+      "reason": "Refused in full on 6/12 with no letter. The file shows no record that we asked PH for proof of ownership, so confirm that before sending. The claimed $1,100 is PH's own quote, not the $1,380 vendor quote for the current model.",
+      "provisionId": "PROOF",
+      "provisionQuote": "For theft, you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it.",
+      "application": "Draft letter: Re your email of 4/4 (espresso machine, $1,100). The machine is not on the police list or the supplement, and we have no receipt or photo showing you owned it. The policy reads, in part, 'For theft, you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it.' We decline the machine unless you send proof of ownership. A receipt, card or bank statement, or a photo showing it in the house would help."
+    },
+    {
+      "name": "Leather handbag",
+      "entryIds": [
+        "E133",
+        "E146",
+        "E496",
+        "E560"
+      ],
+      "quote": "Handbag: still nothing to show the purchase after 2 asks. Denied.",
+      "quoteEntryId": "E560",
+      "amount": 1200,
+      "reason": "Denied on 6/16 after two requests for a receipt or card statement (E146, E496). No denial letter was sent.",
+      "provisionId": "PROOF",
+      "provisionQuote": "For theft, you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it.",
+      "application": "Draft letter: Re your email of 3/24 (leather handbag, $1,200). We asked you on 3/25 and again by email on 5/20 for the receipt or a card statement showing the purchase, and we have not received either. The policy reads, in part, 'For theft, you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it.' We decline the handbag. If you find proof of purchase, send it and we will look again."
+    },
+    {
+      "name": "Camera body, 2 lenses and bag",
+      "entryIds": [
+        "E60",
+        "E76",
+        "E126",
+        "E160",
+        "E176",
+        "E576"
+      ],
+      "quote": "Camera kit: no.",
+      "quoteEntryId": "E576",
+      "amount": 3850,
+      "reason": "The kit was approved on 3/17, held on 3/23, and the approval was put back on 3/28 once the receipts matched PH's prior name. On 6/24 the file says only 'Camera kit: no.' with no reason, and no letter went out. The reason for the reversal must be confirmed before this letter is sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter (reason needed): Re your email of 3/16 (camera body, 2 lenses and bag, $3,850). We told you the kit was approved, and on 3/28 we confirmed the receipts match your prior name. We have now decided not to pay this item. [INSERT THE REASON AND THE POLICY WORDING FROM THE ADJUSTER. The file gives none, and none of the six listed provisions fits what is recorded.] If this reversal was a mistake, the kit should be paid, and the adjuster should correct it before any letter goes out."
+    },
+    {
+      "name": "Leather jacket / aviator coat (bomber)",
+      "entryIds": [
+        "E150",
+        "E500",
+        "E510"
+      ],
+      "quote": "A person PH let stay took it. Not covered.",
+      "quoteEntryId": "E500",
+      "amount": 780,
+      "reason": "Refused on 5/26. The nephew wore the coat out of the house when he left on 2/28. PH asked on 5/29 whether the bomber is being paid and the file shows no reply or letter. The file does not say outright that this is the $780 jacket from E150. Both are from the hall closet, which is the basis for linking them.",
+      "provisionId": "GUEST",
+      "provisionQuote": "We do not cover theft committed by a person who lives at the residence premises or by a person you let stay there.",
+      "application": "Draft letter: Re your email of 3/26 (leather jacket from the hall closet, $780) and your question of 5/29. Your sister told us your nephew wore the coat out of the house when he left on 2/28. The policy reads, in part, 'We do not cover theft committed by a person who lives at the residence premises or by a person you let stay there.' We decline the coat, $780."
+    },
+    {
+      "name": "Silver ultrabook (company notebook computer)",
+      "entryIds": [
+        "E100",
+        "E533"
+      ],
+      "quote": "PH's employer's IT confirms it is theirs, issued to PH for work. Not PH's to claim.",
+      "quoteEntryId": "E533",
+      "amount": 1450,
+      "reason": "Refused on 6/5. The computer belongs to PH's employer and was issued to PH for work. No letter was sent.",
+      "provisionId": "EMPLOYER",
+      "provisionQuote": "We do not cover property owned by your employer or furnished to you for your work.",
+      "application": "Draft letter: Re your email of 3/20 (silver ultrabook, $1,450). Your employer's IT department confirmed the computer belongs to them and was issued to you for work. The policy reads, in part, 'We do not cover property owned by your employer or furnished to you for your work.' We decline the computer, $1,450. Your employer may have its own cover for this."
+    },
+    {
+      "name": "Turntable",
+      "entryIds": [
+        "E83",
+        "E96",
+        "E476"
+      ],
+      "quote": "Turntable: approval from 3/19 withdrawn.",
+      "quoteEntryId": "E476",
+      "amount": 650,
+      "reason": "Approved by phone on 3/19, pending the order confirmation, then withdrawn on 5/14 with no reason recorded and no letter. The reason must be confirmed first. Nothing was paid.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter (reason needed): Re your email of 3/18 (turntable, $650). We told you on 3/19 that this was approved. We have since withdrawn that approval and will not pay this item. [INSERT THE REASON AND THE POLICY WORDING FROM THE ADJUSTER. The file gives none.] If the withdrawal was a mistake, the item should be paid instead."
+    },
+    {
+      "name": "Harbor invoice 512: new 6-camera system",
+      "entryIds": [
+        "E196",
+        "E260",
+        "E276"
+      ],
+      "quote": "Inv 512: not paying the new camera system line.",
+      "quoteEntryId": "E276",
+      "amount": 1900,
+      "reason": "The invoice came to $2,585 and we paid $685 on 4/10. That $685 is the window ($480), slider lock ($160) and first month of monitoring ($45). The $1,900 camera system line was refused with no reason given to PH and no letter.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter (reason needed): Re Harbor invoice 512. We paid $685 for the window board and reglaze, the slider lock and the first month of monitoring. We did not pay the $1,900 for the new 6-camera system with install. [INSERT THE REASON AND THE POLICY WORDING FROM THE ADJUSTER. None of the six listed provisions covers this, and the file gives only the decision, with no reason.]"
+    },
+    {
+      "name": "Juniper back door repair (part payment)",
+      "entryIds": [
+        "E110",
+        "E450"
+      ],
+      "quote": "Pmt: Juniper Door Works, back door repair, $610.",
+      "quoteEntryId": "E450",
+      "amount": 250,
+      "reason": "Juniper invoiced $860 (E110) and we paid $610 (E450). The $250 difference was not explained and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter (reason needed): Re the Juniper repair of the pried back door, new frame section and deadbolt, invoiced at $860. We paid $610 on 5/11 and did not pay the remaining $250. [INSERT THE REASON AND ANY POLICY WORDING FROM THE ADJUSTER. The file gives none, so confirm whether the $250 was a deliberate reduction or a payment error.]"
+    }
+  ],
+  "reviewNotice": "The policy text provided has no review, appeal, complaint or regulator wording, so none can be drafted from it. Each letter needs the company's standard wording on how to ask for a review, how to send new proof, and any state department of insurance contact details. Letters for the camera kit, turntable, camera system and Juniper items should not go out until the adjuster supplies the reason, and the camera kit and turntable should first be checked for a possible error, since both had been approved.",
+  "timeLimit": "The policy and file give no deadline for PH to ask for a review, so none is stated. Insert the period required by the company and the state. The refusals are already months old (the oldest, the watch, console and gift cards, date from April to May 2026), and the file shows no response to PH, so the letters should go out promptly. It also needs to be checked whether state rules required a written denial sooner.",
+  "inputTokens": 32362,
+  "outputTokens": 6709,
+  "durationMs": 45014
+}

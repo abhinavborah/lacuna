@@ -1,0 +1,185 @@
+{
+  "claimId": "C-0704",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Drone",
+      "entryIds": [
+        "E67",
+        "E79",
+        "E114"
+      ],
+      "quote": "Still not paying: no receipt, no picture of it, and he can't name the maker or model.",
+      "quoteEntryId": "E114",
+      "amount": 780,
+      "reason": "Refused for lack of proof of ownership. The 9 Dec yard-overnight reason was withdrawn on 19 Dec. It was never in a letter, and L1 on 16 Dec does not mention the drone.",
+      "provisionId": "T6",
+      "provisionQuote": "You must show us that you owned each stolen item at the time of the theft. A receipt, a photo, a manual or a bank record is enough.",
+      "application": "Draft letter: Dear Tobias, we cannot pay the $780 for the drone. The policy says you must show us that you owned each stolen item at the time of the theft, and that a receipt, a photo, a manual or a bank record is enough. We have no receipt or photo of the drone, and we do not have its maker or model. Our earlier note that it was left in the yard is withdrawn and is not the reason. If you can send any of the proof listed above, we will look at the drone again."
+    },
+    {
+      "name": "Golf bag with clubs",
+      "entryIds": [
+        "E67",
+        "E157"
+      ],
+      "quote": "Golf bag and clubs, refused. PH told today.",
+      "quoteEntryId": "E157",
+      "amount": 390,
+      "reason": "Refused on 12 Jan and the policyholder was told, but the file records no reason. L1 does not mention the golf bag. No letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter: Dear Tobias, we cannot pay the $390 for the golf bag and clubs. [Reason and policy provision to be inserted. The file does not record why this was refused, and none of the six policy provisions supplied clearly applies. The adjuster must confirm the basis before this letter is sent.]"
+    },
+    {
+      "name": "Gift cards",
+      "entryIds": [
+        "E42",
+        "E89"
+      ],
+      "quote": "Read the money clause aloud to PH, stored value is right there in it. He gets that this one stays with him.",
+      "quoteEntryId": "E89",
+      "amount": 200,
+      "reason": "Gift cards are stored value, which the policy excludes. The policyholder was told by phone only. L1 and L3 do not cover gift cards.",
+      "provisionId": "T2",
+      "provisionQuote": "Cash, coins, gift cards and other stored value are not covered.",
+      "application": "Draft letter: Dear Tobias, we cannot pay the $200 for the gift cards taken from your desk drawer. The policy says that cash, coins, gift cards and other stored value are not covered."
+    },
+    {
+      "name": "Laptop from the spare room",
+      "entryIds": [
+        "E48",
+        "E145"
+      ],
+      "quote": "Turns out the laptop belongs to Renzo, who rents the spare room.",
+      "quoteEntryId": "E145",
+      "amount": 1100,
+      "reason": "The laptop belongs to a tenant, not to the policyholder or a relative in the household. The adjuster only gave a tip by phone, and no refusal letter was sent.",
+      "provisionId": "T3",
+      "provisionQuote": "We cover property that you or a relative in your household owns. We do not cover the property of a roommate, tenant or guest.",
+      "application": "Draft letter: Dear Tobias, we cannot pay the $1,100 for the laptop. It belongs to Renzo, who rents your spare room. The policy covers property that you or a relative in your household owns, and does not cover the property of a roommate, tenant or guest. Renzo may wish to contact his own renter's insurer."
+    },
+    {
+      "name": "Tablet, 11 inch",
+      "entryIds": [
+        "E24",
+        "E33",
+        "E183"
+      ],
+      "quote": "Tablet pulled from the payment run. PH let slip that it is a device of his employer, who gave him a new one last month. Told him we are not paying the $430 after all.",
+      "quoteEntryId": "E183",
+      "amount": 430,
+      "reason": "The tablet was first accepted as good (E33). It was later found to belong to the policyholder's employer, so the payment was withdrawn. No letter was sent.",
+      "provisionId": "T5",
+      "provisionQuote": "Goods held for sale, and tools or devices that belong to an employer, are not covered.",
+      "application": "Draft letter: Dear Tobias, we cannot pay the $430 for the tablet. We earlier told you it was accepted, and that is withdrawn. The tablet is a device that belongs to your employer. The policy says that tools or devices that belong to an employer are not covered."
+    },
+    {
+      "name": "Steel watch",
+      "entryIds": [
+        "E92",
+        "E123",
+        "E201"
+      ],
+      "quote": "Steel watch: nothing left to pay from. Jewelry and watches share one limit of $1,500 and the ring took all of it.",
+      "quoteEntryId": "E201",
+      "amount": 900,
+      "reason": "The $1,500 jewelry and watch limit was used up by the wedding ring payment (E30). L2 on 22 Dec said a further letter would follow, and none was sent. The decision was given by phone only.",
+      "provisionId": "T1",
+      "provisionQuote": "For theft of jewelry and watches we pay up to $1,500 in total for each loss, whatever the number of pieces.",
+      "application": "Draft letter: Dear Tobias, following our letter of 22 December, we have decided we cannot pay the $900 for the steel watch. The policy pays up to $1,500 in total for jewelry and watches for each loss, whatever the number of pieces. We paid $1,500 for your wedding ring on 21 November, so the limit is used up and nothing is left for the watch."
+    },
+    {
+      "name": "Road bike",
+      "entryIds": [
+        "E96",
+        "E251"
+      ],
+      "quote": "His own messages show he sold it on 9 Nov, five days before the break-in, buyer picked it up the same day. No payment.",
+      "quoteEntryId": "E251",
+      "amount": 1250,
+      "reason": "The policyholder sold the bike before the theft, so he did not own it at the time of the theft. L2 said a further letter would follow, and none was sent. The adjuster went through it by phone only.",
+      "provisionId": "T6",
+      "provisionQuote": "You must show us that you owned each stolen item at the time of the theft.",
+      "application": "Draft letter: Dear Tobias, following our letter of 22 December, we cannot pay the $1,250 for the road bike. The policy requires you to show that you owned each stolen item at the time of the theft. Your own messages show you sold the bike on 9 November, and the buyer collected it that day. That was before the break-in on 14 November, so you did not own it at the time of the theft."
+    },
+    {
+      "name": "Hiking backpack",
+      "entryIds": [
+        "E54",
+        "E58",
+        "E262"
+      ],
+      "quote": "Hiking backpack: rang PH to say my ok from December no longer stands and it won't be paid.",
+      "quoteEntryId": "E262",
+      "amount": 150,
+      "reason": "The December approval was withdrawn by phone on 11 Mar. The file records no reason, and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter: Dear Tobias, we told you on 3 December that the $150 for the hiking backpack was approved. We have withdrawn that approval and will not pay this item. [Reason and policy provision to be inserted. The file does not record why the approval was withdrawn. The adjuster must confirm the basis before this letter is sent.]"
+    },
+    {
+      "name": "Brass spyglass (telescope)",
+      "entryIds": [
+        "E111",
+        "E216"
+      ],
+      "quote": "The brass telescope from the mantel was never stolen. PH's sister has had it since the summer, she told me herself. Refused, PH accepts.",
+      "quoteEntryId": "E216",
+      "amount": 310,
+      "reason": "The item was not stolen, because the policyholder's sister has had it since the summer. Refused with the policyholder's agreement, but no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter: Dear Tobias, we cannot pay the $310 for the brass spyglass. Your sister has had it since the summer, so it was not taken in the break-in and there is no theft loss to pay. We note that you accepted this when we spoke. None of the six policy provisions supplied addresses this, so the letter rests on the fact that the item was not stolen."
+    },
+    {
+      "name": "Black studio headphones",
+      "entryIds": [
+        "E139",
+        "E240"
+      ],
+      "quote": "They belong to the sound studio he works for, he only takes them home. So no payment for them.",
+      "quoteEntryId": "E240",
+      "amount": 260,
+      "reason": "The headphones belong to the policyholder's employer. The refusal was given by phone only, and no letter was sent.",
+      "provisionId": "T5",
+      "provisionQuote": "Goods held for sale, and tools or devices that belong to an employer, are not covered.",
+      "application": "Draft letter: Dear Tobias, we cannot pay the $260 for the studio headphones. They belong to the sound studio you work for. The policy says that tools or devices that belong to an employer are not covered."
+    },
+    {
+      "name": "Two suits (partial payment)",
+      "entryIds": [
+        "E195",
+        "E210",
+        "E276"
+      ],
+      "quote": "Payment issued: two suits, $700.",
+      "quoteEntryId": "E210",
+      "amount": 280,
+      "reason": "The claim was $980 and $700 was paid, leaving $280 unpaid. The file gives no explanation. The policyholder asked why on 24 Mar (E276), and no reply or letter is on file.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter: Dear Tobias, you asked why we paid $700 for the two suits when the tailor's bill was $980. We paid $700 and did not pay the remaining $280. [Reason and policy provision to be inserted. The file does not record how the $700 was reached. The adjuster must confirm the basis before this letter is sent.]"
+    },
+    {
+      "name": "Game console set (partial payment)",
+      "entryIds": [
+        "E151",
+        "E173"
+      ],
+      "quote": "Payment issued: game console set, $410.",
+      "quoteEntryId": "E173",
+      "amount": 230,
+      "reason": "The claim was $640 for the console, two controllers and eight games, and $410 was paid, leaving $230 unpaid. The file gives no explanation and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter: Dear Tobias, we paid $410 for the game console set, against the $640 you claimed. We did not pay the remaining $230. [Reason and policy provision to be inserted. The file does not record how the $410 was reached. The adjuster must confirm the basis before this letter is sent.]"
+    }
+  ],
+  "reviewNotice": "Neither the file nor the policy extracts supplied contain any wording on how a policyholder can ask for a review or appeal of a decision. Each letter should include the insurer's standard review notice, which must be added by the insurer. I did not invent one. Passport fees ($130, E222 and E228) are excluded because no decision has been made. The leather jacket (E177) is excluded because the policyholder withdrew it. The wedding ring, the sewing machine, the coin collection (L3) and the cash, car stereo and candles (L1) are excluded because they were paid in full or already covered by a letter.",
+  "timeLimit": "No deadline for sending refusal letters appears in the file or the policy extracts supplied, so I cannot state one. Several refusals are already months old. The earliest are the drone (19 Dec 2025), the gift cards (11 Dec 2025) and the golf bag (12 Jan 2026). They should be sent without further delay, and the insurer should check any statutory or regulatory deadline.",
+  "inputTokens": 17364,
+  "outputTokens": 5372,
+  "durationMs": 35628
+}

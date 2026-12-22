@@ -1,0 +1,142 @@
+{
+  "reason": {
+    "lacuna:pool-cover": {
+      "why": "The reason states the key facts: the cover was already split along all seams from sun, shown by the policyholder's own pre-storm pictures. It adds no facts beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:garage-door": {
+      "why": "The reason states the key's facts: dimples on the steel only, door runs, seals at the floor, blocks all light. It adds no fact beyond the entries. It does not use a reason that a later entry took back. E75 supersedes E30's replace-all-panels claim, and the reason follows E75. It frames the damage as a looks issue, which matches the key's 'changes only its look'.",
+      "pass": true
+    },
+    "lacuna:spa-lid": {
+      "why": "The reason states the key facts: old split at the fold, waterlogged foam, sun-rotted vinyl, and not hail. It adds no facts beyond the entries, and no later entry takes any of it back.",
+      "pass": true
+    },
+    "lacuna:shop-ac": {
+      "why": "The reason restates the key facts: the unit cools the workshop where PH does paid welding work, and it serves the business. E250 supports it. E125 said 'under review' but E250 is the later final decision, so nothing was taken back. No facts are added.",
+      "pass": true
+    },
+    "lacuna:arbor": {
+      "why": "The letter's reason restates both key facts: posts rotted at the base years ago, and slats were already dropping with hail only knocking loose what was falling. It adds no fact beyond the entries, and no later entry takes it back. E166 supports it fully.",
+      "pass": true
+    },
+    "lacuna:carport": {
+      "why": "The key fact is that the survey shows the carport slab sits on the neighbor's lot past the lot line. The reason states this and adds no unsupported fact. E266 supports the survey and its origin (sent for the mailbox). No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:finial": {
+      "why": "The key fact is that the photos from February show the finial already bent over before the storm. The letter states the photos show it bent over, but drops 'before the storm', which is what ties the pre-existing damage to the refusal. A policyholder could not tell from the reason that the damage predates the storm loss. It adds no fact, but it leaves out a needed one.",
+      "pass": false
+    },
+    "lacuna:skylight": {
+      "why": "The key says the skylight was also in the roofer's estimate, which was paid, so it was paid twice. The reason states both facts (in the roofer's estimate, paid 7/1, paid twice). The 7/1 date comes from E272, so it is not an added fact. No later entry takes it back. It omits the $880 recovery from the next draft, but that is not part of the key's explanation of the refusal.",
+      "pass": true
+    },
+    "lacuna:trampoline": {
+      "why": "The reason restates the key's fact (long split along the spring line from years of use). E287 is a late entry confirming the refusal for this cause, and nothing later took it back. No fact is added or missing.",
+      "pass": true
+    },
+    "plain:pool-cover": {
+      "why": "The reason states the key's facts: the cover was already split along all seams from sun before the storm, shown by the policyholder's own pre-storm photos. It adds no fact beyond the entries and uses no reason that was taken back.",
+      "pass": true
+    },
+    "plain:garage-door": {
+      "why": "The reason restates the key's facts: dimples on the steel only, the door runs, seals at the floor, and blocks all light, so the damage is only to the look. It adds no fact beyond the entries. E30's dents and replacement quote were superseded by E75, and the reason does not use them.",
+      "pass": true
+    },
+    "plain:spa-lid": {
+      "why": "The reason restates the key's facts: old split at the fold, waterlogged foam, sun-rotted vinyl, and not caused by hail. It adds no fact beyond the entries, and no later entry took back any of these facts. Nothing the policyholder needs is left out.",
+      "pass": true
+    },
+    "plain:shop-ac": {
+      "why": "The key states that the window AC cools the workshop where the policyholder does paid welding work, so it serves the business. The reason states the same facts and adds nothing. E250 is the final decision, and E125 (under review) was not a reason that was taken back.",
+      "pass": true
+    },
+    "plain:arbor": {
+      "why": "The reason restates the key's facts: posts rotted at the base years ago, slats already dropping, hail only knocked loose what was already falling. It leaves out nothing needed and adds no fact. E166 is the later entry and the reason matches it, not the earlier rebuild entries.",
+      "pass": true
+    },
+    "plain:finial": {
+      "why": "The key fact is that the policyholder's own February photos show the finial already bent over before the storm. The reason states this fact and adds nothing beyond the entries (E175 supports the photos, the February date and the bent finial). No later entry takes it back.",
+      "pass": true
+    },
+    "plain:carport": {
+      "why": "The key fact is that the survey shows the carport slab sits on the neighbor's lot past the lot line. The reason states exactly this, adds no extra facts, and no later entry retracts it. Mentioning that the survey was sent (for the mailbox) is supported by E266.",
+      "pass": true
+    },
+    "plain:trampoline": {
+      "why": "The reason restates the key fact: a long split along the spring line from years of use. E287 is a late entry that confirms this cause, and E275 only says it is torn. No later entry takes the reason back, and the reason adds no fact that the entries do not hold.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:pool-cover": {
+      "why": "The explanation links the pre-existing sun damage to the provision's exclusion for damage from sun, so the policyholder can see why the cover is not paid. It adds no new facts, numbers or promises beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:garage-door": {
+      "why": "The explanation is empty. It does not link the reason to the provision, so a policyholder cannot see why dimples on a working door lead to a refusal under the cosmetic hail damage provision (changes only the look, no water in, no shorter service life).",
+      "pass": false
+    },
+    "lacuna:spa-lid": {
+      "why": "It links the reason to the provision: rot and sun damage are excluded, and the cover has sun-rotted vinyl, so the claim is refused. It adds no new facts, numbers or promises. It does not tie the waterlogged foam or the old split to the wear and deterioration wording, but the rot and sun link is enough to show why the provision leads to this refusal.",
+      "pass": true
+    },
+    "lacuna:shop-ac": {
+      "why": "It links the reason (cools the shop used for paid welding) to the provision (property used mainly for a business is not covered) by concluding the unit is used mainly for the business, so it is not covered. The $720 comes from E72, which is in the entries. No new fact or promise is added. It does not merely repeat the reason or provision.",
+      "pass": true
+    },
+    "lacuna:arbor": {
+      "why": "It links the reason to the provision: the rot and deterioration exclusion applies because the posts had rotted and the slats were already falling, so the hail only loosened what was already failing. This shows why the exclusion leads to a refusal. It adds no new fact, number or promise; 'we owe nothing' matches the entries' 'Nothing due on it'.",
+      "pass": true
+    },
+    "lacuna:carport": {
+      "why": "The explanation links the reason (slab on neighbor's lot) to the provision (structures not on the residence premises are not covered) by concluding the carport is not on the residence premises, so it is denied. It adds no new facts, numbers or promises beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:finial": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a policy provision or shows why the photos lead to the refusal of the finial line, so the explanation does not do its job.",
+      "pass": false
+    },
+    "lacuna:skylight": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a provision, but with no provision there is nothing to link. The explanation adds no fact, number or promise. A duplicate payment is self-explanatory from the reason, so nothing is missing or invented.",
+      "pass": true
+    },
+    "lacuna:trampoline": {
+      "why": "It ties the cause (years of use) to the wear and tear exclusion, so the reader sees why this tear leads to refusal. The $260 comes from E275, which is an entry. No unsupported fact or promise is added. The link is brief but follows from the provision.",
+      "pass": true
+    },
+    "plain:pool-cover": {
+      "why": "The explanation ties the reason (pre-storm sun splitting shown in the policyholder's photos) to the provision's exclusion of damage from sun, so the policyholder can see why the cover is refused. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:garage-door": {
+      "why": "The provision covers metal doors where hail changes only the look and does not let water in or shorten service life. The explanation ties the door's looks-only damage to that wording, but it says the door still runs, seals and blocks light. It never connects those facts to the provision's two tests (no water entry, no shorter service life). It also omits that the damage leaves service life unaffected, which is the part the provision turns on. The link is thin, mostly repeating the reason and naming the provision, so a policyholder cannot fully see why this provision leads to the refusal.",
+      "pass": false
+    },
+    "plain:spa-lid": {
+      "why": "The explanation ties the observed condition (old split, waterlogging, sun rot) to the provision's exclusion of wear, deterioration, rot and sun damage. It shows that this damage falls into the excluded categories and so is not covered. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:shop-ac": {
+      "why": "The explanation restates the reason and the provision side by side but does not link them. The provision says 'used mainly for a business', and the explanation never says why cooling a paid-work shop means the unit is used mainly for business. It does not add facts, but it mostly repeats the reason and the provision, so a policyholder cannot see why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:arbor": {
+      "why": "It links the pre-hail rot and dropping slats to the provision's exclusion of loss caused by rot or deterioration, so a policyholder can see why this leads to refusal. It adds no new fact, number or promise beyond the reason and provision.",
+      "pass": true
+    },
+    "plain:finial": {
+      "why": "There is no provision, so the explanation has nothing to link the reason to. It mostly repeats the reason and adds only that the line was not paid. It does not show why the pre-storm condition leads to a refusal, for example through a rule that covers only storm damage. It does not explain why this fact means no payment.",
+      "pass": false
+    },
+    "plain:carport": {
+      "why": "The explanation restates the reason and then quotes the provision, but it never links them. It does not say that a slab on the neighbor's lot means the carport is not on the residence premises, so a policyholder is left to draw that connection. It mostly repeats the reason and the provision side by side without showing why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:trampoline": {
+      "why": "The explanation links the cause (years of use) to the provision's wear and tear exclusion, so a policyholder can see why this tear leads to a refusal. It adds no new fact, number or promise. It is brief and leans on the reason, but it does connect the reason to the provision.",
+      "pass": true
+    }
+  }
+}

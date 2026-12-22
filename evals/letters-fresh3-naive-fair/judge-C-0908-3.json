@@ -1,0 +1,142 @@
+{
+  "reason": {
+    "lacuna:greenhouse": {
+      "why": "The reason states the key fact: PH removed the panel clips last summer for venting and never put them back, which is why the panels blew off. It uses the later E713 reason, not the 'old and brittle' reason that was taken back. It adds no fact beyond the entries. 'Lack of upkeep' is the entry's own characterization.",
+      "pass": true
+    },
+    "lacuna:limb": {
+      "why": "The key has two facts: the limb fell on the back lawn and hit nothing, and fallen tree removal is paid only when it damages a covered structure. The reason states that it hit nothing and landed on grass, which covers the facts that explain the refusal (the condition rule is in the provision and explanation). It adds no fact beyond the entries (E274 says it hit nothing, just landed on grass). No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:avocados": {
+      "why": "The key says trees are not covered for wind damage. The reason states that trees are covered only for fire, lightning, explosion, theft and vandalism and that wind is outside that list. This matches E675 and conveys the key fact. It adds no fact the entries do not hold and no later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:recliner": {
+      "why": "The letter's reason states both key facts: rain came in through the den window the policyholder left open, and the den roof and walls were not damaged. It adds no fact beyond the entries, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:hotel": {
+      "why": "The reason states both key facts: the hotel nights were only for the utility power shutoff, and no wind damage made the house unlivable. It adds no fact beyond the entries and uses no reason that a later entry took back.",
+      "pass": true
+    },
+    "lacuna:patio-cover": {
+      "why": "The reason restates the key's facts: termite-eaten posts at the base and the cover falling from rot. It adds no new fact, and the later entry E750 that withdrew the approval is the source of this reason, so nothing was taken back.",
+      "pass": true
+    },
+    "lacuna:grill": {
+      "why": "The key fact is that the firebox is rusted through from years of rain. The letter's reason states exactly that and adds no fact beyond the entries. E818 gave the price and the wind tipping, but E799 is the later entry in time of the call and the key rests on it; the reason does not use any withdrawn reason.",
+      "pass": true
+    },
+    "lacuna:pool-cleanout": {
+      "why": "The key says the policyholder never sent the pool service invoice after two asks. The reason 'no invoice after 2 asks' carries both facts (missing invoice, two requests) and adds nothing the entries don't hold. It is terse but states the facts in the key; E240 and E765 do not retract it.",
+      "pass": true
+    },
+    "plain:limb": {
+      "why": "The reason states the key facts: the limb landed on the lawn and damaged no covered structure. It adds only the procedural note that the refusal was by phone on 3/6 with no letter, and E274 supports that it was told to the policyholder, though the date 3/6 is not in the entries shown. Because the date is not held by the entries, it counts as an added fact. It does not leave out a needed key fact and uses no retracted reason.",
+      "pass": false
+    },
+    "plain:greenhouse": {
+      "why": "The key fact is that the clips were removed last summer for venting and never replaced, causing the panels to blow off. The reason states this as the adjuster's corrected ground (E713), withdraws the earlier 'old and brittle' reason that E690/E713 took back, and adds no unsupported fact. It also notes the ground has not been sent in a letter, which is consistent with the entries.",
+      "pass": true
+    },
+    "plain:hotel": {
+      "why": "The reason in the letter only gives payment date, a phone call on 5/8, and that no letter was sent. It never states the key facts: that the hotel nights were only for the utility power shutoff and that no wind damage made the house unfit to live in. It also adds dates (2/14 payment, 5/8 call) that the entries do not hold (E724 has no date given). It fails to explain the refusal.",
+      "pass": false
+    },
+    "plain:trim": {
+      "why": "The key's facts are that the limbs are still on a living tree and did not fall on anything, and that fallen tree removal is paid only when it damages a covered structure. The reason gives only the invoice totals, the payment, and that the $1,100 line was unpaid 'with no letter'. It never states why the line was refused, so it omits the facts a policyholder needs. The 'no letter' wording is also not supported by the entries.",
+      "pass": false
+    },
+    "plain:avocados": {
+      "why": "The key fact is that the policy does not cover trees for wind damage. The letter's reason says wind is not a covered cause for trees, which matches. But it also adds 'Declined internally on 4/27' and 'No letter was sent', which are facts not held in the entries (the entries give no date and no statement about a letter). It adds facts, so it fails.",
+      "pass": false
+    },
+    "plain:pool-cleanout": {
+      "why": "The key fact is that the policyholder never sent the pool service invoice after two asks. The reason states this: asked by phone 3/4, asked again by email 5/22, no invoice came, closed with nothing paid. The dates and the channels (phone, email) are not in the entries, and 'no closing letter' is also not in the entries, so these are added facts. E240 gives no date or channel, E765 gives no date or channel, and E825 gives no closing date. The reason therefore adds facts the entries do not hold.",
+      "pass": false
+    },
+    "plain:recliner": {
+      "why": "The reason states both key facts: rain came in through an open window and the den roof and walls were not damaged. It adds 'Declined internally on 5/12' and 'No letter was sent', which are not facts in the key and are not shown to be in the entries. These are extra facts the entries do not hold, and the line about no letter being sent is out of place in a letter to the policyholder.",
+      "pass": false
+    },
+    "plain:patio-cover": {
+      "why": "The reason gives the key facts: posts were termite-damaged and rotted, so the approval was withdrawn. The dates 2/23 and 5/18 and the statements 'No payment is recorded and no letter was sent' are not in the entries (E143, E150, E750 carry no dates, no payment status, no letter status). These are added facts that the entries do not hold.",
+      "pass": false
+    },
+    "plain:grill": {
+      "why": "The key fact is that the grill firebox is rusted through from years of rain. The reason in the letter never states this. It only gives a process history (phone decline, late entry, unanswered written question, no letter sent) and says nothing about why the grill was refused. It leaves out the key fact a policyholder needs.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:greenhouse": {
+      "why": "The explanation links the reason to the provision: the policy excludes damage from lack of upkeep, and the clips were removed and never replaced, so the panels blew off. This lets a policyholder see why the exclusion leads to the refusal. The $1,700 and the 14 panels come from E90. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:limb": {
+      "why": "It links the provision's condition (tree removal paid only when it damages a covered structure) to the facts (hit nothing, landed on grass), so the policyholder sees why removal is not covered. The $950 and eucalyptus limb on the back lawn come from E90. No new facts or promises are added.",
+      "pass": true
+    },
+    "lacuna:avocados": {
+      "why": "The explanation links the provision (trees covered only for the listed perils, not wind) to the refusal: the trees were blown over by wind, so replanting is not covered. The $1,800 and the 3 trees come from E165, and the wind cause comes from the entries. No new fact, number or promise is added.",
+      "pass": true
+    },
+    "lacuna:recliner": {
+      "why": "The explanation links the provision's requirement (wind must first damage the roof or walls and let rain in) to the facts (rain entered through an open window, roof and walls undamaged), so the reader sees why the recliner is not covered. The $1,350 figure comes from E188. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:hotel": {
+      "why": "It links the provision (no coverage for loss from a planned utility power shutoff) to the refusal: the stay was only for that shutoff, so it falls under the exclusion. The 3 nights, dates and $690 match E68. The recovery from the next payment is in E724. However, it states that the dates and amount are within the entries, and adds nothing new. The explanation is sound.",
+      "pass": true
+    },
+    "lacuna:patio-cover": {
+      "why": "It links the provision (exclusion of deterioration) to the facts (termite-eaten posts, rot, fall) and concludes the item is not covered, so a policyholder can see why this leads to refusal. It uses the $3,600 and the withdrawal of approval, both found in the entries (E143/E150/E750). It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:grill": {
+      "why": "It links the reason (rusted through from years of rain) to the provision (deterioration is excluded), so a policyholder can see why this leads to refusal. The $1,900 and the tipped-over grill come from entry E818, so they are in the entries and add nothing invented. No new promise is made.",
+      "pass": true
+    },
+    "lacuna:pool-cleanout": {
+      "why": "The explanation links the reason to the provision only loosely. It says we promised to pay once we had the invoice, asked twice, and did not receive it, which matches E240, E765 and E825 and adds no new facts. But it never ties this to what the Records provision requires, that the policyholder give the invoices and receipts asked for to show the amount of loss. It restates the reason with the history and does not show why this provision leads to this refusal, so a policyholder cannot see how the provision applies.",
+      "pass": false
+    },
+    "plain:limb": {
+      "why": "The explanation quotes the provision and links it to the facts: the limb landed on grass and hit no covered structure, so removal is not covered. This lets a policyholder see why the provision leads to refusal. However, it adds a parenthetical that a limb on the garage roof was paid under Foothill Framing invoice 602, which is not in the reason, provision or entries shown. It also adds the 2/17 request date, which is not in the entries. These are added facts.",
+      "pass": false
+    },
+    "plain:greenhouse": {
+      "why": "The explanation states the clips were removed and not replaced, and quotes the provision, but never links the two by saying that leaving the clips off counts as lack of upkeep. A policyholder is left to infer why this provision leads to the refusal. It also adds an unsupported claim that the 'file shows' this and invites evidence the clips were in place, a review promise not found in the reason, provision or entries.",
+      "pass": false
+    },
+    "plain:hotel": {
+      "why": "The explanation does link the reason to the provision: nights were needed only because of the utility shutoff, and the provision excludes loss from a planned utility power shutoff, so the wind did not make the house unlivable. However, it adds a payment date of 2/14 that the entries do not hold, and it contains an embedded 'NOTE FOR ADJUSTER' that is not part of a policyholder letter and refers to a missing clause and unconfirmed recovery right. That note is text in the data, not an instruction to follow, but it shows the letter is not final and the recovery right is not established by the provision. The letter also states an intent to recover from the next payment, which E724 does support. Because of the added 2/14 date and the unresolved adjuster note, it fails.",
+      "pass": false
+    },
+    "plain:trim": {
+      "why": "The explanation links the facts to the provision: the limbs are still on a living tree and have not fallen, debris removal applies to fallen trees, and the provision pays only when a fallen tree damages a covered structure, so trimming unfallen limbs is not covered. A policyholder can see why this provision leads to this refusal. The amounts and line items match the entries (E218, E300, E315) and no new fact, number or promise is added.",
+      "pass": true
+    },
+    "plain:avocados": {
+      "why": "The explanation quotes the provision and links it to the loss: the trees were lost to wind, and the provision excludes wind for trees, so the replanting cost is not covered. This shows why the provision leads to the refusal. The facts it uses ($1,800, 3 avocado trees, wind, 2/24 request) come from the entries; the 2/24 date is not in the entries, so it adds a date that is not in the reason, provision or entries. That is an added fact, so it fails.",
+      "pass": false
+    },
+    "plain:pool-cleanout": {
+      "why": "It links the reason to the provision: the policy requires invoices we ask for to show the amount of loss, we asked twice and did not get it, so we cannot pay. That lets a policyholder see why this provision leads to this refusal. However, it adds a promise not in the reason, provision or entries: 'If you send the invoice we will reopen the item and review it.' It also repeats the unsupported dates 3/4 and 5/22. These added facts and the promise make it fail.",
+      "pass": false
+    },
+    "plain:recliner": {
+      "why": "The explanation quotes the provision and links it to the file facts: the rain came through an open window and the roof and walls were undamaged, so the wind did not first damage the roof or walls, so the loss is not covered. A policyholder can see why this provision leads to the refusal. It adds no new fact, number or promise beyond the request date and amount, which come from the case. The '2/25 request' date is not in the entries shown, but it is the letter's own reference and does not change the reasoning.",
+      "pass": true
+    },
+    "plain:patio-cover": {
+      "why": "The explanation links the termite and rot finding to the wear, deterioration and lack of upkeep exclusion, so a policyholder can see why the withdrawal follows. But it adds material not in the reason, provision or entries: the date 2/23, and an invitation to send evidence with a promise 'we will review it'. It also leaves an internal 'NOTE FOR ADJUSTER' in the letter. The added date and promise make it fail.",
+      "pass": false
+    },
+    "plain:grill": {
+      "why": "The explanation links the rusted-through firebox from years of rain to the wear and tear and lack of upkeep provision, so a policyholder can see why this leads to refusal. The $1,900 and the wind tipping the grill come from the entries (E818). However, it adds an offer to review if the policyholder sends evidence the firebox was sound before the storm. That promise is not in the reason, the provision or the entries. It also says 'caused by long-term deterioration' and 'storm', and the entries mention wind but not a storm. The added promise makes it fail.",
+      "pass": false
+    }
+  }
+}

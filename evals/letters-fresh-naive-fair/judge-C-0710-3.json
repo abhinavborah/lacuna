@@ -1,0 +1,126 @@
+{
+  "reason": {
+    "lacuna:patio-chairs": {
+      "why": "The key says the four chairs are solid and only have dimples. The reason states the dimples, and that dimples are not covered by the hail part of the policy. It omits that the chairs are solid, which is the fact that explains why they are not broken, holed or cracked, and a policyholder needs it to see why the claim fails. The reason also adds no fact the entries lack, but leaving out 'solid' is a missing key fact.",
+      "pass": false
+    },
+    "lacuna:wagon-windshield": {
+      "why": "The key says cars and their glass belong with his auto insurer. The letter's reason says the auto carrier is the place where cars and their glass are looked after. That holds the key's fact and adds nothing new. E430 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:rain-barrel": {
+      "why": "The key says the adjuster filled the barrel, it does not leak, and it only has scuffs. The reason states all of these facts (filled with the hose, not a drop comes out, only scuffs) and adds nothing beyond the entries. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:sunroom-carpet": {
+      "why": "The reason keeps the key's facts: panes broke 3 June, holes left open and uncovered until mid July, rain came in twice, carpet dry on 9 June photos. It adds no new facts. E370 only says the claim is under review and does not take back any reason. The wording is first person ('my photos', 'Arlo knows'), but the facts match the key.",
+      "pass": true
+    },
+    "lacuna:shade-cloth": {
+      "why": "The letter's reason restates both key facts: the cloth was rolled up in its bag in the basement all of June, and hail never touched it. The added detail 'they only hang it in July' comes from E613, so it is not an invented fact. E347 and E370 do not take back the reason. Nothing the policyholder needs is left out.",
+      "pass": true
+    },
+    "lacuna:swamp-cooler": {
+      "why": "The reason restates the key facts: one hour run, cold air, no leak, no crack, and chipped cabinet paint only. It adds no fact beyond the entries, and no later entry takes it back. A policyholder gets what they need.",
+      "pass": true
+    },
+    "lacuna:wicker-settee": {
+      "why": "The key says the insurer does not pay for wicker. The reason 'we don't pay for wicker' states exactly that fact and adds nothing the entries do not hold. It does not omit a needed fact or rely on a retracted reason.",
+      "pass": true
+    },
+    "plain:shed-door": {
+      "why": "The key fact (county survey shows the shed stands six feet over the line on the neighbor's lot) is stated. The approval date of 2025-07-07 is not in the entries (E102 has no date), so it is an added fact. The claims that the reversal was by phone only, that no letter was sent, and that no payment was issued are also not held by the entries (E672 says 'Called Arlo', but the entries say nothing about no letter or no payment). The reason adds facts.",
+      "pass": false
+    },
+    "plain:patio-chairs": {
+      "why": "The key facts are that the chairs are solid and only dimpled. The reason states dimples only with no break, hole or crack, which matches the entries (E263 says solid, dimples). The added detail that the adjuster told the policyholder in person on 2025-09-05 and that no letter followed is not in the entries: no date appears in E155 or E263, and nothing says no letter followed. This is an added fact, so it fails.",
+      "pass": false
+    },
+    "plain:wagon-windshield": {
+      "why": "The key says cars and their glass belong with his auto insurer. The reason gives the exclusion (windshield is part of a road vehicle) and the referral to the auto insurer, so the key facts are covered. But it says the referral was by phone and no letter was sent. E430 says only that Arlo was given the claims number and would ring them tomorrow. It does not say the call was by phone or that no letter was sent, so these are added facts.",
+      "pass": false
+    },
+    "plain:rain-barrel": {
+      "why": "The key facts are that the adjuster filled the barrel, it does not leak, and it only has scuffs. The reason says scuffs only, not hail damage, which captures the refusal ground. But it adds 'the policyholder did not state a price, and the refusal was not put in a letter.' The price point is supported by E239 (no recall of price), but the claim that the refusal was not put in a letter is not in the entries or the key, so it is an added fact. It also omits the filling/no-leak fact from the key.",
+      "pass": false
+    },
+    "plain:sunroom-carpet": {
+      "why": "The reason gives the key facts: the panes broke on 3 June, the openings stayed uncovered until mid July, rain got in twice, and the carpet was dry on 9 June. But it also adds facts the entries do not hold. It says the refusal was given 'by phone on 2025-12-22', and the entries do not say how or on what date Arlo was told. It also uses the label 'L2' for the earlier letter, which the entries do not name.",
+      "pass": false
+    },
+    "plain:shade-cloth": {
+      "why": "The key facts are that the cloth was rolled up in its bag in the basement all of June and hail never touched it. The reason says it was stored in its bag during the storm and was not hit by hail, which covers both facts. It does not use a retracted reason. But it adds facts the entries do not hold: that letter L2 left the claim open, and that the decline was by phone on 2026-02-18. The entries show no letter L2 and no date, so these are added facts.",
+      "pass": false
+    },
+    "plain:swamp-cooler": {
+      "why": "The letter states the key facts: the cooler runs, no leak or crack, only chipped paint. It adds the on-site decline date of 2026-03-31 and that no letter was sent. E696 says the decline was told on site but gives no date, and nothing in the entries says no letter was sent. These are added facts, so it fails.",
+      "pass": false
+    },
+    "plain:wicker-settee": {
+      "why": "The key fact is that the insurer does not pay for wicker. The reason states that wicker is not paid, which matches the key and the entries. It adds only a date (2026-05-19), a note that no provision excludes wicker, and a note that no letter was sent. The date is not in the entries, so it counts as an added fact. The reason also says 'by note', which the entries do not clearly support.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:patio-chairs": {
+      "why": "The explanation links the dimples to the provision: the provision pays only for property that hail has broken, holed or cracked, and says a dimple alone is not hail damage, so dimples lead to refusal. It does not add facts beyond the entries, since the $560 and the dimples all over come from E155. However, it never says the chairs are solid or unbroken, so it does not fully connect the facts to the provision, yet the link from dimples-only to the provision is clear and follows from it. It adds no promise or number that is unsupported.",
+      "pass": true
+    },
+    "lacuna:wagon-windshield": {
+      "why": "It links the provision to the refusal. The windshield is a part made for a car, and the provision leaves out cars and parts made for them. So the refusal follows. The $430 comes from E191. The pointer to the auto carrier comes from the reason. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:rain-barrel": {
+      "why": "It links the reason to the provision: the barrel holds water and only has scuffs, so it is not broken, holed or cracked, and a scuff alone is not hail damage. This follows from the provision's wording. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:sunroom-carpet": {
+      "why": "It links the reason to the provision: the openings were left uncovered, the provision requires covering openings after a storm, and damage that follows from not doing so is not paid. So the policyholder can see why the carpet is refused. The $1,240 comes from E334, which is an entry, so it is not an added fact. It adds no new promise. It says 'rain came in twice' and 'photos of 9 June' as in the reason.",
+      "pass": true
+    },
+    "lacuna:shade-cloth": {
+      "why": "The explanation ties the reason to the provision: hail damage means holes made by hail, the cloth was stored and not hit, so the holes are not hail damage. It follows from the provision, which pays for property hail has holed. The $180 comes from E347, so the number is not new. It adds no promise. It is more than a repeat of the reason or the provision.",
+      "pass": true
+    },
+    "lacuna:swamp-cooler": {
+      "why": "It links the reason to the provision: with no crack, hole or break and only chipped paint, which the provision says is not hail damage alone, the refusal follows. The $1,375 figure is in E465, so it is not an invented number. It adds no new promise.",
+      "pass": true
+    },
+    "lacuna:wicker-settee": {
+      "why": "The explanation is empty and the provision is none, so nothing links the reason to a provision or shows a policyholder why wicker leads to a refusal. It does not explain anything.",
+      "pass": false
+    },
+    "plain:shed-door": {
+      "why": "It links the provision (small buildings covered only on your own lot) to the survey finding and the refusal, so a policyholder can see why the shed on the neighbor's lot leads to withdrawal. However, it adds facts not in the reason, provision or entries: 'July 2025', 'March 2026' for the survey receipt, and an apology for the delay in putting it in writing. These dates and the regret are not supported, so it fails.",
+      "pass": false
+    },
+    "plain:patio-chairs": {
+      "why": "The explanation does link the reason to the provision: the chairs are dimpled but not broken, holed or cracked, the policy pays only for those, and a dimple alone is not hail damage, so the $560 is not payable. The $560 comes from E155, so it is in the entries. However, it is written as a draft letter addressed to Arlo with thanks for the lemonade, and it presents the adjuster's visit as the policyholder's. Arlo is the policyholder, so the lemonade thanks come from an odd angle, but it adds no unsupported fact, number or promise. The reasoning follows from the provision, so it passes.",
+      "pass": true
+    },
+    "plain:wagon-windshield": {
+      "why": "The explanation links the reason to the provision: the policy excludes cars, trucks, campers and parts made for them, and a windshield is a part of the vehicle, so the item is not payable. That is a real link, not a repeat. However, it adds 'As we discussed on 13 November 2025', a date and a discussion that appear nowhere in the reason, the provision or the entries. This is an added fact, so it fails.",
+      "pass": false
+    },
+    "plain:rain-barrel": {
+      "why": "The explanation links the test result (filled with a hose, holds water, only scuffs, no break, hole or crack) to the provision (a scuff alone is not hail damage), so a policyholder can see why this leads to refusal. It adds no unsupported promise. The statement that no price was given and no amount is stated is backed by E239 (the policyholder did not recall the price), so it is not an invented fact.",
+      "pass": true
+    },
+    "plain:sunroom-carpet": {
+      "why": "The explanation does link the reason to the provision: openings left uncovered after a storm means the damage that followed is not paid. But it adds facts that are not in the reason, the provision or the entries. It dates the earlier letter '17 October 2025', and it calls the 9 June photos 'our photos', while E507 says they are the policyholder's ('my photos').",
+      "pass": false
+    },
+    "plain:shade-cloth": {
+      "why": "The explanation links the reason to the provision: the policy pays for property that hail has broken, holed or cracked, and the cloth was rolled up so hail never touched it, so the holes did not come from this hail. That lets a policyholder see why this provision leads to a refusal. However, it adds facts not in the reason, provision or entries: the letter date of 17 October 2025 and the claim that the policyholder and their wife both told us this. E613 says only that the wife was spoken to, and it also says 'only hung in July', which is supported. The 'letter of 17 October 2025' is not in the entries, and 'You and your wife told us' is not supported since only the wife was spoken to. These are added facts.",
+      "pass": false
+    },
+    "plain:swamp-cooler": {
+      "why": "It links the provision to the facts: chipped paint alone is not hail damage, so the refusal follows. But it adds facts not in the reason, provision or entries: the date of 31 March 2026 as the day the cooler was run, and the claim that 'we ran' the cooler (the entries do not say who ran it or when). The $1,375 figure is in E465, so that is fine, but the unsupported date makes it fail.",
+      "pass": false
+    },
+    "plain:wicker-settee": {
+      "why": "There is no provision, so nothing links the reason to a provision. The explanation is a draft with an internal note to the adjuster, not an explanation to the policyholder. It also brings in C1 (hail coverage), which is not in the reason, provision or entries, so it adds a fact. It does not show why a provision leads to the refusal.",
+      "pass": false
+    }
+  }
+}

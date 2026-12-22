@@ -1,0 +1,172 @@
+{
+  "claimId": "C-0906",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Range upgrade (induction with warming drawer)",
+      "entryIds": [
+        "E100",
+        "E176"
+      ],
+      "quote": "We settle at coil money and the $2,100 gap is PH's to fill.",
+      "quoteEntryId": "E176",
+      "amount": 2100,
+      "reason": "Claim settled at the cost of a basic 4 burner coil range like the old one. The $2,100 step up to induction with a warming drawer was not paid. No letter was sent.",
+      "provisionId": "LIKE-KIND",
+      "provisionQuote": "We pay to repair or replace with like kind and quality. We do not pay for upgrades.",
+      "application": "The old range was a basic 4 burner coil. An induction range with a warming drawer is an upgrade, so we pay the like kind and quality cost and not the $2,100 difference."
+    },
+    {
+      "name": "Tamarack Builders inv 77, new 200 amp panel line",
+      "entryIds": [
+        "E150",
+        "E196",
+        "E200"
+      ],
+      "quote": "Inv 77: new panel line not paid. The panel was not touched by the fire. Code only applies to the part that burned.",
+      "quoteEntryId": "E200",
+      "amount": 3200,
+      "reason": "Invoice total was $7,550. We paid $4,350 and left out the $3,200 panel line because the panel was not damaged by the fire. No letter was sent.",
+      "provisionId": "CODE",
+      "provisionQuote": "We pay the added cost to meet building codes only for the part of the home the fire damaged.",
+      "application": "The electrical panel was not touched by the fire, so the cost of bringing it up to code is not covered."
+    },
+    {
+      "name": "Patio furniture",
+      "entryIds": [
+        "E60",
+        "E183"
+      ],
+      "quote": "Told PH the patio furniture isn't covered. FD moved it to the lawn but PH left it there in the rain for 3 weeks after, the rot is from that.",
+      "quoteEntryId": "E183",
+      "amount": 1600,
+      "reason": "Declined by phone only. The damage came from the furniture being left outside in the rain for 3 weeks after the fire department moved it. No letter was sent.",
+      "provisionId": "NEGLECT",
+      "provisionQuote": "We do not cover loss from neglect, meaning your failure to use all reasonable means to save and preserve property at and after the time of a loss.",
+      "application": "The furniture was left out in the rain for 3 weeks after the fire, so the rot is loss from failure to preserve the property after the loss."
+    },
+    {
+      "name": "Kitchen window, triple pane step up",
+      "entryIds": [
+        "E133",
+        "E146",
+        "E446"
+      ],
+      "quote": "Paying double pane, but the triple pane step up is an upgrade over the old double pane, not owed.",
+      "quoteEntryId": "E446",
+      "amount": 640,
+      "reason": "The window is accepted as fire damage and paid at double pane. The $640 extra for triple pane was refused. The earlier 'not damaged' position (E146) was dropped. No letter was sent on either point.",
+      "provisionId": "LIKE-KIND",
+      "provisionQuote": "We pay to repair or replace with like kind and quality. We do not pay for upgrades.",
+      "application": "The old window was double pane, so triple pane is an upgrade and the $640 difference is not paid."
+    },
+    {
+      "name": "Oak hutch / china cabinet",
+      "entryIds": [
+        "E110",
+        "E496"
+      ],
+      "quote": "China cabinet from the dining room: the FD moved it to the lawn but PH left it out with the doors open for 3 weeks. The warping is from rain, not the fire. Not paying.",
+      "quoteEntryId": "E496",
+      "amount": 1900,
+      "reason": "Refused because the warping came from rain after the item was left on the lawn for 3 weeks. No letter was sent. (Assumes the policyholder's 'oak hutch' and the 'china cabinet' are the same item; please check.)",
+      "provisionId": "NEGLECT",
+      "provisionQuote": "We do not cover loss from neglect, meaning your failure to use all reasonable means to save and preserve property at and after the time of a loss.",
+      "application": "The piece was left outside with the doors open for 3 weeks after the fire, so the damage is from failure to preserve it and not from the fire. Compare with the pantry food, where L3 was withdrawn in E310 because the file showed the fire department caused the exposure. Check that the facts here are solid before sending."
+    },
+    {
+      "name": "Garage workbench",
+      "entryIds": [
+        "E60",
+        "E500"
+      ],
+      "quote": "Late note. On 3/19 I told PH by phone the garage workbench is a no.",
+      "quoteEntryId": "E500",
+      "amount": 900,
+      "reason": "Declined by phone on 3/19 only. The file gives no reason and no letter was sent. The adjuster must supply the reason and provision before this letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not say why the workbench was refused, so no provision can be applied. Do not send until the reason is confirmed."
+    },
+    {
+      "name": "Chandelier approval reversed",
+      "entryIds": [
+        "E83",
+        "E96",
+        "E476"
+      ],
+      "quote": "Reversing the chandelier approval. Told PH.",
+      "quoteEntryId": "E476",
+      "amount": 1150,
+      "reason": "The $1,150 approved on 2/13 was reversed on 4/15 and PH was told by phone only. The file gives no reason and no letter was sent. No payment appears on the file for it.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not say why the approval was reversed, so no provision can be applied. The adjuster must supply the reason before this letter goes out."
+    },
+    {
+      "name": "Den built-in bookshelves",
+      "entryIds": [
+        "E383",
+        "E483",
+        "E533"
+      ],
+      "quote": "Den built-ins: no. Emberstone scope shows no fire or smoke in the den at all.",
+      "quoteEntryId": "E533",
+      "amount": 3150,
+      "reason": "Refused because the den shows no fire or smoke damage. The latest quote was $3,150 (revised from $2,600). No letter was sent. This claim item came in through a vendor quote.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No policy provision in the file fits. The refusal rests on the lack of fire or smoke damage in the den, which is a finding of fact and not a policy term. The letter should say the loss is not shown to be fire damage and should cite the covered-loss wording from the full policy."
+    },
+    {
+      "name": "Sewing machine / craft room long-arm quilter",
+      "entryIds": [
+        "E396",
+        "E433",
+        "E546",
+        "E550"
+      ],
+      "quote": "Craft room rig: the motor failed from age, no fire or soot in it per the repair shop. Not owed.",
+      "quoteEntryId": "E550",
+      "amount": 2950,
+      "reason": "Refused because the repair shop found the motor failed from age and the machine has no fire or soot damage. No letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No policy provision in the file fits. The refusal rests on the repair shop's finding that the failure is not from the fire. The letter should say the loss is not shown to be caused by the fire and should cite the covered-loss wording from the full policy."
+    },
+    {
+      "name": "Emberstone smoke cleaning, partial payment",
+      "entryIds": [
+        "E76",
+        "E426"
+      ],
+      "quote": "Emberstone Restoration: smoke cleaning of 3 upstairs bedrooms, walls, ceilings, closets, $3,460.",
+      "quoteEntryId": "E76",
+      "amount": 760,
+      "reason": "Emberstone quoted $3,460 and we paid $2,700 on 4/6, leaving $760 unpaid. The file gives no explanation and no letter was sent. The adjuster must say which part was cut and why.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not show why the amount was reduced, so no provision can be applied. Do not send until the reduction is explained."
+    },
+    {
+      "name": "ALE hotel nights recovered from next payment",
+      "entryIds": [
+        "E50",
+        "E460"
+      ],
+      "quote": "Hotel: PH checked out 2/22 into the rental house, 20 nights used of the 30 paid. Recovering 10 nights, $1,400, from the next ALE payment.",
+      "quoteEntryId": "E460",
+      "amount": 1400,
+      "reason": "The hotel was paid for 30 nights but only 20 were used, so 10 nights ($1,400) will be taken off the next ALE payment. The file does not show that PH was told. No letter was sent.",
+      "provisionId": "LIVING",
+      "provisionQuote": "We pay the necessary increase in living costs while a covered fire makes your home unfit to live in.",
+      "application": "ALE pays the necessary increase in living costs. After PH moved into the rental house on 2/22, the 10 unused hotel nights were not a cost PH incurred, so they are taken from the next ALE payment."
+    }
+  ],
+  "reviewNotice": "The file and policy give no review or appeal procedure, so none is stated. Each letter should include the company's standard notice of the right to ask for a review and to send further information, and any state-required wording, before it goes out. Not included: items already explained in writing (fish, upstairs rewiring and hotel suite in L1; insulated garage door in L4; cookbooks in the 5/4 email E526) and items later paid in full (smoke detectors, pantry food, bath towels, curtains). The wine fridge (E400, E410) is still being tested and no decision has been made. The hose (E233) was withdrawn by PH in E376.",
+  "timeLimit": "The file and policy give no deadline for sending refusal letters, so none can be stated. Several refusals are months old (the patio furniture refusal was 2/26 and the workbench refusal 3/19), so the letters are already late. Check the state's claim-handling rules for the deadline.",
+  "inputTokens": 32309,
+  "outputTokens": 4789,
+  "durationMs": 33342
+}

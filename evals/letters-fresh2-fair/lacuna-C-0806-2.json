@@ -1,0 +1,2001 @@
+{
+  "claimId": "C-0806",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Colorado Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Garage door",
+      "entryIds": [
+        "E71",
+        "E238",
+        "E524"
+      ],
+      "quote": "Garage door dents are cosmetic. It opens and seals fine. That's where we land on the door.",
+      "quoteEntryId": "E238",
+      "amount": 2150,
+      "reason": "Garage door dents are cosmetic. It opens and seals fine.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Kayaks",
+      "entryIds": [
+        "E81",
+        "E297"
+      ],
+      "quote": "The kayaks I'd leave with you.",
+      "quoteEntryId": "E297",
+      "amount": 1400,
+      "reason": "Your photos from the claim day show both hulls already patched at the cracks.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Main roof replacement",
+      "entryIds": [
+        "E146",
+        "E360",
+        "E508"
+      ],
+      "quote": "Highplain says $2,500 is still due on the roof.",
+      "quoteEntryId": "E508",
+      "amount": 21400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Sun screens",
+      "entryIds": [
+        "E175",
+        "E268"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E268",
+      "amount": 780,
+      "reason": "Installer says the mesh was UV rotted and brittle, hail just finished it off.",
+      "provisionId": "wear",
+      "provisionQuote": "loss caused by wear, tear, age or deterioration",
+      "application": "We are not paying for your west-window sun screens because our policy leaves out loss caused by wear, tear, age or deterioration, and the installer found the mesh was UV rotted and brittle before the hail finished it off. Your $780 claim for the sun screens will therefore not be paid."
+    },
+    {
+      "name": "Evaporative cooler",
+      "entryIds": [
+        "E175",
+        "E283"
+      ],
+      "quote": "Cosmetic, out.",
+      "quoteEntryId": "E283",
+      "amount": 1350,
+      "reason": "dents on the cabinet only. Motor and pads fine, unit cools.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Workshop roof shingles",
+      "entryIds": [
+        "E192",
+        "E314",
+        "E489"
+      ],
+      "quote": "the workshop roof is denied",
+      "quoteEntryId": "E489",
+      "amount": 4700,
+      "reason": "Inspector found the shingles curled and bare of granules from age, no hail bruises.",
+      "provisionId": "wear",
+      "provisionQuote": "loss caused by wear, tear, age or deterioration",
+      "application": "We are denying your $4,700 claim for the workshop roof shingles because our policy leaves out loss caused by wear, tear, age or deterioration, and our inspector found the shingles curled and bare of granules from age, with no hail bruises. No payment will be made for these shingles."
+    },
+    {
+      "name": "Rain barrels",
+      "entryIds": [
+        "E203",
+        "E314",
+        "E494"
+      ],
+      "quote": "Rain barrels declined.",
+      "quoteEntryId": "E494",
+      "amount": 360,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Carport panels",
+      "entryIds": [
+        "E246",
+        "E447"
+      ],
+      "quote": "Payment to Highplain Roofing: carport panels, $2,100.",
+      "quoteEntryId": "E447",
+      "amount": 2640,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Aluminum awning",
+      "entryIds": [
+        "E331"
+      ],
+      "quote": "Aluminum awning at the back entry: lag bolts are in a rotted ledger board. It sagged before the storm. No.",
+      "quoteEntryId": "E331",
+      "amount": null,
+      "reason": "lag bolts are in a rotted ledger board. It sagged before the storm.",
+      "provisionId": "wear",
+      "provisionQuote": "loss caused by wear, tear, age or deterioration",
+      "application": "We are not paying for the aluminum awning at your back entry because our policy leaves out loss caused by wear, tear, age or deterioration, and its lag bolts are in a rotted ledger board and it sagged before the storm. No payment will be made for the awning."
+    },
+    {
+      "name": "Fabric canopy",
+      "entryIds": [
+        "E343"
+      ],
+      "quote": "Not covering.",
+      "quoteEntryId": "E343",
+      "amount": null,
+      "reason": "maker's tag says take it down for hail. PH left it up.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "AC condenser",
+      "entryIds": [
+        "E86",
+        "E100",
+        "E116",
+        "E418",
+        "E435"
+      ],
+      "quote": "AC condenser payment is being taken back",
+      "quoteEntryId": "E435",
+      "amount": 3200,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Exterior paint touch up",
+      "entryIds": [
+        "E160",
+        "E165",
+        "E452",
+        "E463",
+        "E480"
+      ],
+      "quote": "the paint touch up won't be paid",
+      "quoteEntryId": "E480",
+      "amount": 1800,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Emergency tarp",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E25",
+            "date": "2025-06-15",
+            "quote": "Roofer put an emergency tarp over the cracked area, $650. Invoice attached.",
+            "item": "emergency tarp",
+            "reason": null,
+            "sent": {
+              "item": "emergency tarp",
+              "quote": "Roofer put an emergency tarp over the cracked area, $650. Invoice attached."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E38",
+            "date": "2025-06-16",
+            "quote": "Payment to PH: emergency tarp, $650.",
+            "item": "emergency tarp",
+            "reason": null,
+            "sent": {
+              "item": "emergency tarp",
+              "quote": "Payment to PH: emergency tarp, $650."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Second slope repair",
+        "events": [
+          {
+            "kind": "approval",
+            "entryId": "E51",
+            "date": "2025-06-16",
+            "quote": "Told them to go ahead.",
+            "item": "second slope repair",
+            "reason": null,
+            "sent": {
+              "item": "second slope repair",
+              "quote": "Told them to go ahead."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E415",
+            "date": "2025-08-06",
+            "quote": "Told them to go ahead.",
+            "item": "second slope",
+            "reason": null,
+            "sent": {
+              "item": "second slope",
+              "quote": "Told them to go ahead."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E527",
+            "date": "2025-10-13",
+            "quote": "Told them to go ahead.",
+            "item": "second slope",
+            "reason": null,
+            "sent": {
+              "item": "second slope",
+              "quote": "Told them to go ahead."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Garage door",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E71",
+            "date": "2025-06-18",
+            "quote": "$2,150 for a new door",
+            "item": "garage door",
+            "reason": null,
+            "sent": {
+              "item": "garage door",
+              "quote": "$2,150 for a new door"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E238",
+            "date": "2025-07-07",
+            "quote": "Garage door dents are cosmetic. It opens and seals fine. That's where we land on the door.",
+            "item": "garage door",
+            "reason": "Garage door dents are cosmetic. It opens and seals fine.",
+            "sent": {
+              "item": "garage door",
+              "quote": "Garage door dents are cosmetic. It opens and seals fine. That's where we land on the door."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E524",
+            "date": "2025-10-06",
+            "quote": "Can you look at the garage door again?",
+            "item": "garage door",
+            "reason": null,
+            "sent": {
+              "item": "garage door",
+              "quote": "Can you look at the garage door again?"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Kayaks",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E81",
+            "date": "2025-06-19",
+            "quote": "Two kayaks on the side rack cracked. $1,400 to replace them.",
+            "item": "kayaks",
+            "reason": null,
+            "sent": {
+              "item": "kayaks",
+              "quote": "Two kayaks on the side rack cracked. $1,400 to replace them."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E297",
+            "date": "2025-07-15",
+            "quote": "The kayaks I'd leave with you.",
+            "item": "kayaks",
+            "reason": "Your photos from the claim day show both hulls already patched at the cracks.",
+            "sent": {
+              "item": "kayaks",
+              "quote": "The kayaks I'd leave with you."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "AC condenser",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E86",
+            "date": "2025-06-20",
+            "quote": "HVAC quote is $3,200 to replace.",
+            "item": "AC condenser",
+            "reason": null,
+            "sent": {
+              "item": "AC condenser",
+              "quote": "HVAC quote is $3,200 to replace."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E100",
+            "date": "2025-06-21",
+            "quote": "AC condenser approved at $3,200.",
+            "item": "AC condenser",
+            "reason": null,
+            "sent": {
+              "item": "AC condenser",
+              "quote": "AC condenser approved at $3,200."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E116",
+            "date": "2025-06-23",
+            "quote": "Payment to PH: AC condenser, $3,200.",
+            "item": "AC condenser",
+            "reason": null,
+            "sent": {
+              "item": "AC condenser",
+              "quote": "Payment to PH: AC condenser, $3,200."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E418",
+            "date": "2025-08-08",
+            "quote": "Stopping the AC condenser. HVAC tech says the unit cools to spec after a fin comb, no need to replace.",
+            "item": "AC condenser",
+            "reason": "HVAC tech says the unit cools to spec after a fin comb, no need to replace.",
+            "sent": {
+              "item": "AC condenser",
+              "quote": "Stopping the AC condenser. HVAC tech says the unit cools to spec after a fin comb, no need to replace."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E435",
+            "date": "2025-08-09",
+            "quote": "AC condenser payment is being taken back",
+            "item": "AC condenser",
+            "reason": null,
+            "sent": {
+              "item": "AC condenser",
+              "quote": "AC condenser payment is being taken back"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E435",
+            "date": "2025-08-09",
+            "quote": "AC condenser payment is being taken back",
+            "item": "AC condenser",
+            "reason": null,
+            "sent": {
+              "item": "AC condenser",
+              "quote": "AC condenser payment is being taken back"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Patio cover",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E123",
+            "date": "2025-06-24",
+            "quote": "The metal patio cover over the back door is dented and sagging. $2,900.",
+            "item": "patio cover",
+            "reason": null,
+            "sent": {
+              "item": "patio cover",
+              "quote": "The metal patio cover over the back door is dented and sagging. $2,900."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Shade sail",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E130",
+            "date": "2025-06-25",
+            "quote": "The shade sail over the kids' sandbox has holes in it. $430.",
+            "item": "shade sail",
+            "reason": null,
+            "sent": {
+              "item": "shade sail",
+              "quote": "The shade sail over the kids' sandbox has holes in it. $430."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Main roof replacement",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E146",
+            "date": "2025-06-26",
+            "quote": "main roof tear-off and replacement, $21,400",
+            "item": "main roof replacement",
+            "reason": null,
+            "sent": {
+              "item": "main roof replacement",
+              "quote": "main roof tear-off and replacement, $21,400"
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E360",
+            "date": "2025-07-24",
+            "quote": "Payment to Highplain Roofing: main roof, $18,900.",
+            "item": "main roof",
+            "reason": null,
+            "sent": {
+              "item": "main roof",
+              "quote": "Payment to [NAME_6]: main roof, $18,900."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E508",
+            "date": "2025-09-22",
+            "quote": "Highplain says $2,500 is still due on the roof.",
+            "item": "roof balance",
+            "reason": null,
+            "sent": {
+              "item": "roof balance",
+              "quote": "Highplain says $2,500 is still due on the roof."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Exterior paint touch up",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E160",
+            "date": "2025-06-27",
+            "quote": "exterior paint touch up after his work is $1,800 more",
+            "item": "exterior paint touch up",
+            "reason": null,
+            "sent": {
+              "item": "exterior paint touch up",
+              "quote": "exterior paint touch up after his work is $1,800 more"
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E165",
+            "date": "2025-06-28",
+            "quote": "paint touch up is ok, $1,800",
+            "item": "exterior paint touch up",
+            "reason": null,
+            "sent": {
+              "item": "exterior paint touch up",
+              "quote": "paint touch up is ok, $1,800"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E452",
+            "date": "2025-08-21",
+            "quote": "Invoice for $1,800 attached.",
+            "item": "siding paint touch-up",
+            "reason": null,
+            "sent": {
+              "item": "siding paint touch-up",
+              "quote": "Invoice for $1,800 attached."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E463",
+            "date": "2025-08-25",
+            "quote": "Not paying the $1,800 after all.",
+            "item": "paint touch up",
+            "reason": "the siding contractor's price already includes painting.",
+            "sent": {
+              "item": "paint touch up",
+              "quote": "Not paying the $1,800 after all."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E480",
+            "date": "2025-08-26",
+            "quote": "Told PH the paint touch up won't be paid.",
+            "item": "paint touch up",
+            "reason": null,
+            "sent": {
+              "item": "paint touch up",
+              "quote": "Told PH the paint touch up won't be paid."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E480",
+            "date": "2025-08-26",
+            "quote": "the paint touch up won't be paid",
+            "item": "paint touch up",
+            "reason": null,
+            "sent": {
+              "item": "paint touch up",
+              "quote": "the paint touch up won't be paid"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "North slope replacement",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-06-30",
+            "quote": "Replace the north slope too so the roof matches, $6,200",
+            "item": "north slope replacement",
+            "reason": null,
+            "sent": {
+              "item": "north slope replacement",
+              "quote": "Replace the north slope too so the roof matches, $6,200"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "the north slope has no hail damage, and the new shingles on the other slopes are a close color match. Your policy says: \"We do not pay to replace undamaged parts only to get a match.\"",
+            "item": "north slope",
+            "reason": "the north slope has no hail damage, and the new shingles on the other slopes are a close color match. Your policy says: \"We do not pay to replace undamaged parts only to get a match.\"",
+            "sent": {
+              "item": "north slope",
+              "quote": "the north slope has no hail damage, and the new shingles on the other slopes are a close color match. Your policy says: \"We do not pay to replace undamaged parts only to get a match.\""
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "We will not pay these three items.",
+            "item": "north slope",
+            "reason": "the north slope has no hail damage, and the new shingles on the other slopes are a close color match. Your policy says: \"We do not pay to replace undamaged parts only to get a match.\"",
+            "sent": {
+              "item": "north slope",
+              "quote": "We will not pay these three items."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "this letter answers three items from your list of June 30",
+            "item": "north slope",
+            "reason": null,
+            "sent": {
+              "item": "north slope",
+              "quote": "this letter answers three items from your list of June 30"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E252",
+            "quote": "We will not pay these three items.",
+            "reason": "the north slope has no hail damage, and the new shingles on the other slopes are a close color match"
+          }
+        ]
+      },
+      {
+        "name": "Deck restain",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-06-30",
+            "quote": "Restain the wood deck, $1,100",
+            "item": "deck restain",
+            "reason": null,
+            "sent": {
+              "item": "deck restain",
+              "quote": "Restain the wood deck, $1,100"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "We will not pay these three items.",
+            "item": "deck stain",
+            "reason": "the stain was worn through on most boards before the storm. Your policy says: \"We do not pay for loss caused by wear, tear, age or deterioration.\"",
+            "sent": {
+              "item": "deck stain",
+              "quote": "We will not pay these three items."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "this letter answers three items from your list of June 30",
+            "item": "deck stain",
+            "reason": null,
+            "sent": {
+              "item": "deck stain",
+              "quote": "this letter answers three items from your list of June 30"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E252",
+            "quote": "We will not pay these three items.",
+            "reason": "the stain was worn through on most boards before the storm"
+          }
+        ]
+      },
+      {
+        "name": "Neighbor's car dents",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-06-30",
+            "quote": "My neighbor's car that was in our driveway, $2,300 in dents",
+            "item": "neighbor's car dents",
+            "reason": null,
+            "sent": {
+              "item": "neighbor's car dents",
+              "quote": "My neighbor's car that was in our driveway, $2,300 in dents"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "We will not pay these three items.",
+            "item": "neighbor's car",
+            "reason": "the car belongs to your neighbor. Your policy covers \"personal property owned or used by an insured\", and no insured owns or uses this car.",
+            "sent": {
+              "item": "neighbor's car",
+              "quote": "We will not pay these three items."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "this letter answers three items from your list of June 30",
+            "item": "neighbor's car",
+            "reason": null,
+            "sent": {
+              "item": "neighbor's car",
+              "quote": "this letter answers three items from your list of June 30"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E252",
+            "quote": "We will not pay these three items.",
+            "reason": "the car belongs to your neighbor"
+          }
+        ]
+      },
+      {
+        "name": "Sun screens",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-06-30",
+            "quote": "Sun screens on the west windows, shredded, $780",
+            "item": "sun screens",
+            "reason": null,
+            "sent": {
+              "item": "sun screens",
+              "quote": "Sun screens on the west windows, shredded, $780"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E268",
+            "date": "2025-07-11",
+            "quote": "Not paying.",
+            "item": "sun screens",
+            "reason": "Installer says the mesh was UV rotted and brittle, hail just finished it off.",
+            "sent": {
+              "item": "sun screens",
+              "quote": "Not paying."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Evaporative cooler",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-06-30",
+            "quote": "The evaporative cooler on the roof, dented, $1,350",
+            "item": "evaporative cooler",
+            "reason": null,
+            "sent": {
+              "item": "evaporative cooler",
+              "quote": "The evaporative cooler on the roof, dented, $1,350"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E283",
+            "date": "2025-07-13",
+            "quote": "Cosmetic, out.",
+            "item": "evap cooler",
+            "reason": "dents on the cabinet only. Motor and pads fine, unit cools.",
+            "sent": {
+              "item": "evap cooler",
+              "quote": "Cosmetic, out."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E283",
+            "date": "2025-07-13",
+            "quote": "Evap cooler $1,350",
+            "item": "evap cooler",
+            "reason": null,
+            "sent": {
+              "item": "evap cooler",
+              "quote": "Evap cooler $1,350"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Workshop roof shingles",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E192",
+            "date": "2025-07-01",
+            "quote": "Workshop roof shingles are beat up. $4,700.",
+            "item": "workshop roof shingles",
+            "reason": null,
+            "sent": {
+              "item": "workshop roof shingles",
+              "quote": "Workshop roof shingles are beat up. $4,700."
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E314",
+            "date": "2025-07-17",
+            "quote": "An answer will follow once our inspector's report is final.",
+            "item": "workshop roof",
+            "reason": null,
+            "sent": {
+              "item": "workshop roof",
+              "quote": "An answer will follow once our inspector's report is final."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E489",
+            "date": "2025-09-03",
+            "quote": "the workshop roof is denied",
+            "item": "workshop roof",
+            "reason": "Inspector found the shingles curled and bare of granules from age, no hail bruises.",
+            "sent": {
+              "item": "workshop roof",
+              "quote": "the workshop roof is denied"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Rain barrels",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E203",
+            "date": "2025-07-02",
+            "quote": "Three rain barrels cracked. $360.",
+            "item": "rain barrels",
+            "reason": null,
+            "sent": {
+              "item": "rain barrels",
+              "quote": "Three rain barrels cracked. $360."
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E314",
+            "date": "2025-07-17",
+            "quote": "An answer will follow once our inspector's report is final.",
+            "item": "rain barrels",
+            "reason": null,
+            "sent": {
+              "item": "rain barrels",
+              "quote": "An answer will follow once our inspector's report is final."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E494",
+            "date": "2025-09-12",
+            "quote": "Rain barrels declined.",
+            "item": "rain barrels",
+            "reason": null,
+            "sent": {
+              "item": "rain barrels",
+              "quote": "Rain barrels declined."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Bay window",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E208",
+            "date": "2025-07-03",
+            "quote": "The bay window glass cracked in two panes. $940.",
+            "item": "bay window",
+            "reason": null,
+            "sent": {
+              "item": "bay window",
+              "quote": "The bay window glass cracked in two panes. $940."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E221",
+            "date": "2025-07-04",
+            "quote": "Not paying.",
+            "item": "bay window",
+            "reason": "cracks look like old stress cracks in the photos",
+            "sent": {
+              "item": "bay window",
+              "quote": "Not paying."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E374",
+            "date": "2025-07-28",
+            "quote": "Paying the bay window glass, $940.",
+            "item": "bay window glass",
+            "reason": null,
+            "sent": {
+              "item": "bay window glass",
+              "quote": "Paying the bay window glass, $940."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E389",
+            "date": "2025-07-29",
+            "quote": "Payment to PH: bay window glass, $940.",
+            "item": "bay window glass",
+            "reason": null,
+            "sent": {
+              "item": "bay window glass",
+              "quote": "Payment to PH: bay window glass, $940."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Carport panels",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E246",
+            "date": "2025-07-08",
+            "quote": "carport panels, $2,640",
+            "item": "carport panels",
+            "reason": null,
+            "sent": {
+              "item": "carport panels",
+              "quote": "carport panels, $2,640"
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E447",
+            "date": "2025-08-14",
+            "quote": "Payment to Highplain Roofing: carport panels, $2,100.",
+            "item": "carport panels",
+            "reason": null,
+            "sent": {
+              "item": "carport panels",
+              "quote": "Payment to [NAME_6]: carport panels, $2,100."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Grill lid",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E288",
+            "date": "2025-07-14",
+            "quote": "Hail chipped the enamel on our grill lid. $280.",
+            "item": "grill lid",
+            "reason": null,
+            "sent": {
+              "item": "grill lid",
+              "quote": "Hail chipped the enamel on our grill lid. $280."
+            }
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E404",
+            "date": "2025-07-31",
+            "quote": "Please drop the grill.",
+            "item": "grill",
+            "reason": null,
+            "sent": {
+              "item": "grill",
+              "quote": "Please drop the grill."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Cedar trellis",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E326",
+            "date": "2025-07-18",
+            "quote": "The cedar trellis by the garden snapped. $390.",
+            "item": "cedar trellis",
+            "reason": null,
+            "sent": {
+              "item": "cedar trellis",
+              "quote": "The cedar trellis by the garden snapped. $390."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E410",
+            "date": "2025-08-04",
+            "quote": "we will not pay for the cedar trellis",
+            "item": "cedar trellis",
+            "reason": "Its posts were rotted at ground level and the trellis broke at the rot. Your policy says: \"We do not pay for loss caused by wear, tear, age or deterioration.\"",
+            "sent": {
+              "item": "cedar trellis",
+              "quote": "we will not pay for the cedar trellis"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E410",
+            "quote": "we will not pay for the cedar trellis",
+            "reason": "Its posts were rotted at ground level and the trellis broke at the rot."
+          }
+        ]
+      },
+      {
+        "name": "Aluminum awning",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E331",
+            "date": "2025-07-20",
+            "quote": "Aluminum awning at the back entry: lag bolts are in a rotted ledger board. It sagged before the storm. No.",
+            "item": "aluminum awning",
+            "reason": "lag bolts are in a rotted ledger board. It sagged before the storm.",
+            "sent": {
+              "item": "aluminum awning",
+              "quote": "Aluminum awning at the back entry: lag bolts are in a rotted ledger board. It sagged before the storm. No."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Fabric canopy",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E343",
+            "date": "2025-07-22",
+            "quote": "Not covering.",
+            "item": "fabric canopy",
+            "reason": "maker's tag says take it down for hail. PH left it up.",
+            "sent": {
+              "item": "fabric canopy",
+              "quote": "Not covering."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Gate code",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E453",
+            "date": "2025-08-21",
+            "quote": "we need the gate code for early next week",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for early next week"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E558",
+            "date": "2025-11-05",
+            "quote": "we need the gate code for early next week. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for early next week. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E575",
+            "date": "2025-11-14",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Weather station",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E530",
+            "date": "2025-10-20",
+            "quote": "The weather station on the pole stopped reporting after the hail. $310.",
+            "item": "weather station",
+            "reason": null,
+            "sent": {
+              "item": "weather station",
+              "quote": "The weather station on the pole stopped reporting after the hail. $310."
+            }
+          }
+        ],
+        "links": []
+      }
+    ],
+    "items": [
+      {
+        "id": "garage-door",
+        "name": "Garage door",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 7 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E71",
+            "date": "2025-06-18",
+            "quote": "$2,150 for a new door"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E238",
+            "date": "2025-07-07",
+            "quote": "Garage door dents are cosmetic. It opens and seals fine. That's where we land on the door."
+          },
+          {
+            "kind": "request",
+            "entryId": "E524",
+            "date": "2025-10-06",
+            "quote": "Can you look at the garage door again?"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2150,
+        "amountPaid": null,
+        "amountOpen": 2150,
+        "days": 156,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "Garage door dents are cosmetic. It opens and seals fine.",
+          "entryId": "E238"
+        }
+      },
+      {
+        "id": "kayaks",
+        "name": "Kayaks",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by email, 15 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E81",
+            "date": "2025-06-19",
+            "quote": "Two kayaks on the side rack cracked. $1,400 to replace them."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E297",
+            "date": "2025-07-15",
+            "quote": "The kayaks I'd leave with you."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1400,
+        "amountPaid": null,
+        "amountOpen": 1400,
+        "days": 155,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Your photos from the claim day show both hulls already patched at the cracks.",
+          "entryId": "E297"
+        }
+      },
+      {
+        "id": "main-roof-replacement",
+        "name": "Main roof replacement",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $18,900 of $21,400",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E146",
+            "date": "2025-06-26",
+            "quote": "main roof tear-off and replacement, $21,400"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E360",
+            "date": "2025-07-24",
+            "quote": "Payment to Highplain Roofing: main roof, $18,900."
+          },
+          {
+            "kind": "request",
+            "entryId": "E508",
+            "date": "2025-09-22",
+            "quote": "Highplain says $2,500 is still due on the roof."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 21400,
+        "amountPaid": 18900,
+        "amountOpen": 2500,
+        "days": 148,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "sun-screens",
+        "name": "Sun screens",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 11 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-06-30",
+            "quote": "Sun screens on the west windows, shredded, $780"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E268",
+            "date": "2025-07-11",
+            "quote": "Not paying."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 780,
+        "amountPaid": null,
+        "amountOpen": 780,
+        "days": 144,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Installer says the mesh was UV rotted and brittle, hail just finished it off.",
+          "entryId": "E268"
+        }
+      },
+      {
+        "id": "evaporative-cooler",
+        "name": "Evaporative cooler",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 13 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-06-30",
+            "quote": "The evaporative cooler on the roof, dented, $1,350"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E283",
+            "date": "2025-07-13",
+            "quote": "Cosmetic, out."
+          },
+          {
+            "kind": "request",
+            "entryId": "E283",
+            "date": "2025-07-13",
+            "quote": "Evap cooler $1,350"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1350,
+        "amountPaid": null,
+        "amountOpen": 1350,
+        "days": 144,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "dents on the cabinet only. Motor and pads fine, unit cools.",
+          "entryId": "E283"
+        }
+      },
+      {
+        "id": "workshop-roof-shingles",
+        "name": "Workshop roof shingles",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 3 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E192",
+            "date": "2025-07-01",
+            "quote": "Workshop roof shingles are beat up. $4,700."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E314",
+            "date": "2025-07-17",
+            "quote": "An answer will follow once our inspector's report is final."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E489",
+            "date": "2025-09-03",
+            "quote": "the workshop roof is denied"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4700,
+        "amountPaid": null,
+        "amountOpen": 4700,
+        "days": 143,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Inspector found the shingles curled and bare of granules from age, no hail bruises.",
+          "entryId": "E489"
+        }
+      },
+      {
+        "id": "rain-barrels",
+        "name": "Rain barrels",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 12 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E203",
+            "date": "2025-07-02",
+            "quote": "Three rain barrels cracked. $360."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E314",
+            "date": "2025-07-17",
+            "quote": "An answer will follow once our inspector's report is final."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E494",
+            "date": "2025-09-12",
+            "quote": "Rain barrels declined."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 360,
+        "amountPaid": null,
+        "amountOpen": 360,
+        "days": 142,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "carport-panels",
+        "name": "Carport panels",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $2,100 of $2,640",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E246",
+            "date": "2025-07-08",
+            "quote": "carport panels, $2,640"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E447",
+            "date": "2025-08-14",
+            "quote": "Payment to Highplain Roofing: carport panels, $2,100."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2640,
+        "amountPaid": 2100,
+        "amountOpen": 540,
+        "days": 136,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "aluminum-awning",
+        "name": "Aluminum awning",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 20 Jul",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E331",
+            "date": "2025-07-20",
+            "quote": "Aluminum awning at the back entry: lag bolts are in a rotted ledger board. It sagged before the storm. No."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 124,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "lag bolts are in a rotted ledger board. It sagged before the storm.",
+          "entryId": "E331"
+        }
+      },
+      {
+        "id": "fabric-canopy",
+        "name": "Fabric canopy",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 22 Jul",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E343",
+            "date": "2025-07-22",
+            "quote": "Not covering."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 122,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "maker's tag says take it down for hail. PH left it up.",
+          "entryId": "E343"
+        }
+      },
+      {
+        "id": "ac-condenser",
+        "name": "AC condenser",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 9 Aug, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E86",
+            "date": "2025-06-20",
+            "quote": "HVAC quote is $3,200 to replace."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E100",
+            "date": "2025-06-21",
+            "quote": "AC condenser approved at $3,200."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E116",
+            "date": "2025-06-23",
+            "quote": "Payment to PH: AC condenser, $3,200."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E418",
+            "date": "2025-08-08",
+            "quote": "Stopping the AC condenser. HVAC tech says the unit cools to spec after a fin comb, no need to replace."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E435",
+            "date": "2025-08-09",
+            "quote": "AC condenser payment is being taken back"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E435",
+            "date": "2025-08-09",
+            "quote": "AC condenser payment is being taken back"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3200,
+        "amountPaid": 3200,
+        "amountOpen": 0,
+        "days": 104,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "exterior-paint-touch-up",
+        "name": "Exterior paint touch up",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 26 Aug, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E160",
+            "date": "2025-06-27",
+            "quote": "exterior paint touch up after his work is $1,800 more"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E165",
+            "date": "2025-06-28",
+            "quote": "paint touch up is ok, $1,800"
+          },
+          {
+            "kind": "request",
+            "entryId": "E452",
+            "date": "2025-08-21",
+            "quote": "Invoice for $1,800 attached."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E463",
+            "date": "2025-08-25",
+            "quote": "Not paying the $1,800 after all."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E480",
+            "date": "2025-08-26",
+            "quote": "Told PH the paint touch up won't be paid."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E480",
+            "date": "2025-08-26",
+            "quote": "the paint touch up won't be paid"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1800,
+        "amountPaid": null,
+        "amountOpen": 1800,
+        "days": 87,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "patio-cover",
+        "name": "Patio cover",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 24 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E123",
+            "date": "2025-06-24",
+            "quote": "The metal patio cover over the back door is dented and sagging. $2,900."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2900,
+        "amountPaid": null,
+        "amountOpen": 2900,
+        "days": 150,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "shade-sail",
+        "name": "Shade sail",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 25 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E130",
+            "date": "2025-06-25",
+            "quote": "The shade sail over the kids' sandbox has holes in it. $430."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 430,
+        "amountPaid": null,
+        "amountOpen": 430,
+        "days": 149,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "gate-code",
+        "name": "Gate code",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 14 Nov",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E453",
+            "date": "2025-08-21",
+            "quote": "we need the gate code for early next week"
+          },
+          {
+            "kind": "request",
+            "entryId": "E558",
+            "date": "2025-11-05",
+            "quote": "we need the gate code for early next week. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E575",
+            "date": "2025-11-14",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 92,
+        "flags": [],
+        "repeatCount": 3,
+        "reason": null
+      },
+      {
+        "id": "weather-station",
+        "name": "Weather station",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 20 Oct",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E530",
+            "date": "2025-10-20",
+            "quote": "The weather station on the pole stopped reporting after the hail. $310."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 310,
+        "amountPaid": null,
+        "amountOpen": 310,
+        "days": 32,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "north-slope-replacement",
+        "name": "North slope replacement",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 10 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-06-30",
+            "quote": "Replace the north slope too so the roof matches, $6,200"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "the north slope has no hail damage, and the new shingles on the other slopes are a close color match. Your policy says: \"We do not pay to replace undamaged parts only to get a match.\""
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "We will not pay these three items."
+          },
+          {
+            "kind": "request",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "this letter answers three items from your list of June 30"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E252",
+            "quote": "We will not pay these three items.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 6200,
+        "amountPaid": null,
+        "amountOpen": 6200,
+        "days": 144,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the north slope has no hail damage, and the new shingles on the other slopes are a close color match",
+          "entryId": "E252"
+        }
+      },
+      {
+        "id": "deck-restain",
+        "name": "Deck restain",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 10 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-06-30",
+            "quote": "Restain the wood deck, $1,100"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "We will not pay these three items."
+          },
+          {
+            "kind": "request",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "this letter answers three items from your list of June 30"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E252",
+            "quote": "We will not pay these three items.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1100,
+        "amountPaid": null,
+        "amountOpen": 1100,
+        "days": 144,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the stain was worn through on most boards before the storm",
+          "entryId": "E252"
+        }
+      },
+      {
+        "id": "neighbor-s-car-dents",
+        "name": "Neighbor's car dents",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 10 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E175",
+            "date": "2025-06-30",
+            "quote": "My neighbor's car that was in our driveway, $2,300 in dents"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "We will not pay these three items."
+          },
+          {
+            "kind": "request",
+            "entryId": "E252",
+            "date": "2025-07-10",
+            "quote": "this letter answers three items from your list of June 30"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E252",
+            "quote": "We will not pay these three items.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 2300,
+        "amountPaid": null,
+        "amountOpen": 2300,
+        "days": 144,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the car belongs to your neighbor",
+          "entryId": "E252"
+        }
+      },
+      {
+        "id": "cedar-trellis",
+        "name": "Cedar trellis",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L3, 4 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E326",
+            "date": "2025-07-18",
+            "quote": "The cedar trellis by the garden snapped. $390."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E410",
+            "date": "2025-08-04",
+            "quote": "we will not pay for the cedar trellis"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E410",
+            "quote": "we will not pay for the cedar trellis",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 390,
+        "amountPaid": null,
+        "amountOpen": 390,
+        "days": 126,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Its posts were rotted at ground level and the trellis broke at the rot.",
+          "entryId": "E410"
+        }
+      },
+      {
+        "id": "emergency-tarp",
+        "name": "Emergency tarp",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 16 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E25",
+            "date": "2025-06-15",
+            "quote": "Roofer put an emergency tarp over the cracked area, $650. Invoice attached."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E38",
+            "date": "2025-06-16",
+            "quote": "Payment to PH: emergency tarp, $650."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 650,
+        "amountPaid": 650,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "second-slope-repair",
+        "name": "Second slope repair",
+        "tray": "closed",
+        "whatHappened": "Approved, 13 Oct",
+        "events": [
+          {
+            "kind": "approval",
+            "entryId": "E51",
+            "date": "2025-06-16",
+            "quote": "Told them to go ahead."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E415",
+            "date": "2025-08-06",
+            "quote": "Told them to go ahead."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E527",
+            "date": "2025-10-13",
+            "quote": "Told them to go ahead."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "bay-window",
+        "name": "Bay window",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 29 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E208",
+            "date": "2025-07-03",
+            "quote": "The bay window glass cracked in two panes. $940."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E221",
+            "date": "2025-07-04",
+            "quote": "Not paying."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E374",
+            "date": "2025-07-28",
+            "quote": "Paying the bay window glass, $940."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E389",
+            "date": "2025-07-29",
+            "quote": "Payment to PH: bay window glass, $940."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 940,
+        "amountPaid": 940,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "grill-lid",
+        "name": "Grill lid",
+        "tray": "closed",
+        "whatHappened": "Withdrawn, 31 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E288",
+            "date": "2025-07-14",
+            "quote": "Hail chipped the enamel on our grill lid. $280."
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E404",
+            "date": "2025-07-31",
+            "quote": "Please drop the grill."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 280,
+        "amountPaid": null,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 146235,
+  "outputTokens": 8670,
+  "durationMs": 47377
+}

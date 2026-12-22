@@ -1,0 +1,190 @@
+{
+  "claimId": "C-0901",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Box truck rental",
+      "entryIds": [
+        "E30",
+        "E191",
+        "E230"
+      ],
+      "quote": "the box truck is not something we pick up",
+      "quoteEntryId": "E230",
+      "amount": 460,
+      "reason": "The rental came furnished, so hauling the policyholder's own furniture there was the policyholder's choice and not a needed extra cost.",
+      "provisionId": "LOSS-USE",
+      "provisionQuote": "any necessary increase in living expenses",
+      "application": "The policy covers only a necessary increase in living expenses. The rental was furnished, so moving your own furniture there was not a needed extra cost."
+    },
+    {
+      "name": "Laundromat costs",
+      "entryIds": [
+        "E41",
+        "E116"
+      ],
+      "quote": "Told PH that line is denied.",
+      "quoteEntryId": "E116",
+      "amount": 312,
+      "reason": "The rental has an in-unit washer/dryer, so laundromat trips are not an extra cost owed.",
+      "provisionId": "LOSS-USE",
+      "provisionQuote": "any necessary increase in living expenses",
+      "application": "The policy covers only a necessary increase in living expenses. Your rental has an in-unit washer/dryer, so the laundromat trips are not an extra cost we owe."
+    },
+    {
+      "name": "Vanity upgrade",
+      "entryIds": [
+        "E41",
+        "E112"
+      ],
+      "quote": "our figure stays at the single",
+      "quoteEntryId": "E112",
+      "amount": 1450,
+      "reason": "Like for like is the 36 in single vanity that was there before. The move to the 60 in double is the policyholder's own project and money.",
+      "provisionId": "SETTLE",
+      "provisionQuote": "We do not pay for any increase in cost due to a change in style, grade or design.",
+      "application": "We pay to replace with material of like kind and quality, which is the 36 in single vanity that was there before. The 60 in double is a change in design, so the extra cost is not covered."
+    },
+    {
+      "name": "Walnut hall table",
+      "entryIds": [
+        "E50",
+        "E272",
+        "E275"
+      ],
+      "quote": "Not part of PH's contents.",
+      "quoteEntryId": "E275",
+      "amount": 520,
+      "reason": "The walnut entry console at the foot of the stairs is on the tenant's lease inventory. It belongs to the tenant, not the policyholder.",
+      "provisionId": "NOTCOV",
+      "provisionQuote": "We do not cover property of roomers, boarders and other tenants who are not related to you.",
+      "application": "The console is on the tenant's lease inventory and belongs to the tenant. The policy does not cover property of tenants who are not related to you."
+    },
+    {
+      "name": "Laundry closet drywall",
+      "entryIds": [
+        "E62",
+        "E66",
+        "E262"
+      ],
+      "quote": "Laundry closet drywall and insulation $2,140: denied.",
+      "quoteEntryId": "E66",
+      "amount": 2140,
+      "reason": "The policyholder's contractor tore out and dumped the drywall and insulation on 2/2, before our inspection, so there is nothing left for us to look at.",
+      "provisionId": "DUTIES",
+      "provisionQuote": "You must show us the damaged property as often as we reasonably require",
+      "application": "The policy requires you to show us the damaged property. The drywall and insulation were removed and discarded before our inspection, so we could not see them."
+    },
+    {
+      "name": "Branch line replacement",
+      "entryIds": [
+        "E12",
+        "E72",
+        "E75"
+      ],
+      "quote": "Inv 2207 line 3 left out on purpose.",
+      "quoteEntryId": "E75",
+      "amount": 1960,
+      "reason": "The galvanized branch line is corroded through in 2 more spots well away from the split. It is old pipe, not burst damage.",
+      "provisionId": "EXC-WEAR",
+      "provisionQuote": "wear and tear, marring, fading, deterioration, rust or corrosion",
+      "application": "The branch line is corroded through in places well away from the split. The policy does not cover loss caused by rust or corrosion."
+    },
+    {
+      "name": "Piano regulation",
+      "entryIds": [
+        "E80",
+        "E147",
+        "E255"
+      ],
+      "quote": "Told PH the regulation won't be covered.",
+      "quoteEntryId": "E255",
+      "amount": 640,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hardcover books",
+      "entryIds": [
+        "E87",
+        "E162",
+        "E250"
+      ],
+      "quote": "Closing that line, nothing paid.",
+      "quoteEntryId": "E250",
+      "amount": 900,
+      "reason": "No list of titles with the cost of each came in despite 2 requests.",
+      "provisionId": "DUTIES",
+      "provisionQuote": "give us records and documents we request",
+      "application": "The policy requires you to give us the records and documents we request. We asked twice for a list of the titles and what each cost, and none was received."
+    },
+    {
+      "name": "Front window armchair",
+      "entryIds": [
+        "E130",
+        "E166",
+        "E205"
+      ],
+      "quote": "Nothing owed on it.",
+      "quoteEntryId": "E205",
+      "amount": 1150,
+      "reason": "The pale band on the arms and seat is sun fade, not water. Under the cushion the fabric is still the original dark green.",
+      "provisionId": "EXC-WEAR",
+      "provisionQuote": "wear and tear, marring, fading, deterioration, rust or corrosion",
+      "application": "The pale band on the chair is sun fade, not water damage. The policy does not cover loss caused by fading."
+    },
+    {
+      "name": "Circuit check electrician",
+      "entryIds": [
+        "E47",
+        "E155",
+        "E172"
+      ],
+      "quote": "Do not pay Sparrowhawk for the circuit check.",
+      "quoteEntryId": "E172",
+      "amount": 410,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Kitchen ceiling texture",
+      "entryIds": [
+        "E55",
+        "E187",
+        "E266"
+      ],
+      "quote": "lower unit kitchen ceiling texture: $860",
+      "quoteEntryId": "E187",
+      "amount": 1180,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Pantry door",
+      "entryIds": [
+        "E105",
+        "E237",
+        "E241"
+      ],
+      "quote": "Pantry door: no.",
+      "quoteEntryId": "E241",
+      "amount": 1045,
+      "reason": "The swelling on the bottom rail is old. There is paint over the swollen edge and a 2019 picture the policyholder sent shows the same bulge.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The swelling on the bottom rail was there before this loss, as shown by the paint over the swollen edge and the 2019 picture you sent."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The policy text does not give the date: [date].",
+  "inputTokens": 20256,
+  "outputTokens": 5315,
+  "durationMs": 35943
+}

@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0805",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Upstairs bedroom carpet replacement",
+      "entryIds": [
+        "E94",
+        "E234",
+        "E536"
+      ],
+      "quote": "Upstairs bedroom carpet: Sunward deodorized it twice and the odor meter is back to baseline. The carpet stays put.",
+      "quoteEntryId": "E234",
+      "amount": 3900,
+      "reason": "The carpet was deodorized twice and the odor meter is back to baseline, so the smoke odor is gone and replacement is not needed. E234 is an email, not a formal letter, and the policyholder asked again on 5/28 (E536) with no recorded answer.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover direct physical loss by fire or lightning to the dwelling and to building fixtures attached to it.",
+      "application": "Dear policyholder, we have reviewed your request of 2/17 to replace the carpet in both upstairs bedrooms ($3,900), and your 5/28 note that the bedrooms still smell. Sunward deodorized the carpet twice and the odor meter reads at baseline. The carpet was cleaned and restored, so no direct physical loss remains that requires replacement. We will not pay the $3,900. If the odor persists, tell us and we will have it re-tested."
+    },
+    {
+      "name": "Whole-house rewire (balance beyond the burned circuits)",
+      "entryIds": [
+        "E203",
+        "E248",
+        "E569"
+      ],
+      "quote": "Rewire: we're funding the kitchen and dining circuits that burned, $3,100 of the bid. Rest of the house is the PH's call.",
+      "quoteEntryId": "E248",
+      "amount": 11100,
+      "reason": "Partial payment. We pay $3,100 of the $14,200 bid for the circuits the fire damaged. The remaining $11,100 is code-upgrade work on parts of the house the fire did not damage. The electrician asked on 6/22 (E569) and there is no recorded reply.",
+      "provisionId": "ordinance",
+      "provisionQuote": "We do not pay code upgrades to parts of the dwelling that the fire did not damage.",
+      "application": "Dear policyholder, we have reviewed the electrician's $14,200 bid to rewire the whole house. We will pay $3,100 for the kitchen and dining room circuits damaged by the fire, including the code-required cost of repairing them. We will not pay the remaining $11,100 because that work is on parts of the dwelling the fire did not damage, and the building codes coverage does not pay code upgrades to those parts. This answers the electrician's 6/22 question."
+    },
+    {
+      "name": "Range hood / vent hood over cooktop",
+      "entryIds": [
+        "E158",
+        "E357"
+      ],
+      "quote": "Vent hood over the cooktop: leaving it out of the rebuild number.",
+      "quoteEntryId": "E357",
+      "amount": 880,
+      "reason": "The hood was left out of the estimate. The file records no reason. The policyholder reported it melted in the fire, which on its face is covered fixture damage. Confirm the basis before sending, or reinstate it.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover direct physical loss by fire or lightning to the dwelling and to building fixtures attached to it.",
+      "application": "Dear policyholder, we reviewed your request of 2/23 for a new range hood ($880). We have not included it in the repair estimate. [The file gives no reason. State the actual reason here after confirming it. If the hood is fire-damaged and attached, the file supports paying it, and this letter should not be sent as a refusal.]"
+    },
+    {
+      "name": "Kitchen cabinets, unpaid balance",
+      "entryIds": [
+        "E217",
+        "E372",
+        "E524"
+      ],
+      "quote": "Sunward says $3,550 is still owed on the cabinets.",
+      "quoteEntryId": "E524",
+      "amount": 3550,
+      "reason": "Sunward invoiced $18,750 and we paid $15,200, a $3,550 shortfall. The file gives no reason for paying less. Confirm the basis before sending.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover direct physical loss by fire or lightning to the dwelling and to building fixtures attached to it.",
+      "application": "Dear policyholder, Sunward Restoration invoiced $18,750 for removing and replacing the kitchen cabinets. We paid $15,200 and did not pay the remaining $3,550. [Insert the specific reason, such as the scope or price difference. The file records none.] You may send us any information you think we missed and we will review it."
+    },
+    {
+      "name": "Pack-out, cleaning and return of contents, unpaid balance",
+      "entryIds": [
+        "E253",
+        "E457"
+      ],
+      "quote": "Sunward Restoration: pack-out, cleaning and return of contents, $4,860.",
+      "quoteEntryId": "E253",
+      "amount": 760,
+      "reason": "We paid $4,100 of the $4,860 invoice, leaving $760 unpaid. The file gives no reason. Confirm the basis before sending.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover direct physical loss by fire to personal property owned or used by an insured.",
+      "application": "Dear policyholder, Sunward Restoration invoiced $4,860 for pack-out, cleaning and return of your contents. We paid $4,100 and did not pay the remaining $760. [Insert the specific reason. The file records none.] Please send us anything you want us to consider."
+    },
+    {
+      "name": "Laptop drive data recovery",
+      "entryIds": [
+        "E168",
+        "E173",
+        "E463",
+        "E478",
+        "E493"
+      ],
+      "quote": "Data recovery: the drive is work issued, and PH's employer IT recovered the data at no cost. Not paying the lab.",
+      "quoteEntryId": "E478",
+      "amount": 900,
+      "reason": "The employer's IT department recovered the data at no cost, so the policyholder has no recovery expense. We first said ok on 2/24 (E173), then reversed by phone on 4/25 (E493). No letter was sent.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover direct physical loss by fire to personal property owned or used by an insured.",
+      "application": "Dear policyholder, on 2/24 we told you the $900 data recovery would be paid. We have since learned the drive is work-issued and your employer's IT department recovered the data at no cost, so there is no recovery expense for you to be reimbursed, and we will not pay the $900 invoice from the lab. We are sorry for the change from what we told you earlier."
+    },
+    {
+      "name": "Extra mileage from the rental to work",
+      "entryIds": [
+        "E210",
+        "E292"
+      ],
+      "quote": "Spoke with PH about the mileage. Not paying it. The rental is 3 mi closer to PH's work than the home is.",
+      "quoteEntryId": "E292",
+      "amount": 840,
+      "reason": "The rental is closer to work than the home, so there is no increase in driving cost. Claimed 1,200 miles at $0.70 is $840. The refusal was by phone only.",
+      "provisionId": "cov-d",
+      "provisionQuote": "we pay the necessary increase in living costs so your household can keep its usual standard of living",
+      "application": "Dear policyholder, you asked us to pay about 1,200 miles at 70 cents a mile ($840) for extra driving from the rental to work. The rental is 3 miles closer to your work than your home is, so your driving costs did not increase. The policy pays only the necessary increase in living costs, so we will not pay the mileage."
+    },
+    {
+      "name": "Holiday decorations",
+      "entryIds": [
+        "E210",
+        "E297"
+      ],
+      "quote": "Holiday decorations: Sunward walk-through found the garage untouched, boxes clean. Out.",
+      "quoteEntryId": "E297",
+      "amount": 650,
+      "reason": "The garage was untouched by the fire and the boxes were clean, so there is no direct physical loss.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover direct physical loss by fire to personal property owned or used by an insured.",
+      "application": "Dear policyholder, you asked us to pay $650 for holiday decorations stored in boxes in the garage. Sunward's walk-through found the garage untouched and the boxes clean. Because the decorations suffered no direct physical loss by fire, we will not pay this item. If you have photos of damage, please send them."
+    },
+    {
+      "name": "Wedding dress cleaning",
+      "entryIds": [
+        "E187",
+        "E335",
+        "E507"
+      ],
+      "quote": "Wedding dress: not paying.",
+      "quoteEntryId": "E507",
+      "amount": 1200,
+      "reason": "The decision is recorded without a reason. The only letter on it (L2, 3/18) said more time was needed. Confirm the basis, such as no smoke or soot found, before sending.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover direct physical loss by fire to personal property owned or used by an insured.",
+      "application": "Dear policyholder, on 3/18 we told you we needed more time on your request for $1,200 to have your wedding dress cleaned. We have completed our review and will not pay this item. [Insert the specific reason. The file records none, and it should show whether the dress had fire, smoke or soot damage.] Please send anything you want us to consider."
+    },
+    {
+      "name": "Dining room chandelier replacement",
+      "entryIds": [
+        "E111",
+        "E335",
+        "E499"
+      ],
+      "quote": "Told PH the chandelier is a no. Sunward cleaned it, it works and the glass is clear.",
+      "quoteEntryId": "E499",
+      "amount": 1450,
+      "reason": "Sunward cleaned the chandelier, it works and the glass is clear, so replacement is not needed. The refusal was by phone only, after the L2 delay letter.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover direct physical loss by fire or lightning to the dwelling and to building fixtures attached to it.",
+      "application": "Dear policyholder, on 3/18 we told you we needed more time on your request to replace the dining room chandelier ($1,450). Sunward cleaned it, it works and the glass is clear, so the fire left no damage that requires replacement. We will not pay the $1,450. Cleaning cost is part of the restoration work already being handled."
+    },
+    {
+      "name": "Walnut buffet refinish",
+      "entryIds": [
+        "E124",
+        "E341"
+      ],
+      "quote": "Walnut sideboard by the dining table: veneer lifting from old water rings. Fire never reached that wall and the piece cleaned up fine. Not paying the refinish.",
+      "quoteEntryId": "E341",
+      "amount": 2300,
+      "reason": "The veneer damage comes from old water rings, not the fire. The fire never reached that wall and the piece cleaned up fine.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover direct physical loss by fire to personal property owned or used by an insured.",
+      "application": "Dear policyholder, you asked us to pay $2,300 to refinish your walnut buffet. Our review found the lifting veneer comes from old water rings, the fire never reached that wall, and the piece cleaned up well. Because the damage was not caused by the fire, we will not pay the refinish."
+    },
+    {
+      "name": "Rental deposit recoupment",
+      "entryIds": [
+        "E64",
+        "E80",
+        "E86",
+        "E432",
+        "E449"
+      ],
+      "quote": "Rental deposit should not have been paid as a loss. It is refundable to PH at move-out. Taking the $2,400 back from the next ALE payment.",
+      "quoteEntryId": "E432",
+      "amount": 2400,
+      "reason": "The deposit is refundable to the policyholder at move-out, so it is not an increase in living costs. We advanced $2,400 on 2/15 and will deduct it from the next living-cost payment. This was explained by phone on 4/10 only.",
+      "provisionId": "cov-d",
+      "provisionQuote": "we pay the necessary increase in living costs so your household can keep its usual standard of living",
+      "application": "Dear policyholder, on 2/15 we advanced the $2,400 rental security deposit. That deposit is refundable to you at move-out, so it is not an increase in living costs and should not have been paid as a loss. We will deduct $2,400 from your next additional living cost payment. You will still receive the deposit back from your landlord at move-out. We are sorry for the confusion."
+    }
+  ],
+  "reviewNotice": "The policy text provided has no appeal, review or complaint provisions, so no wording can be quoted. Before sending, add the policy's review rights and any notice your state's claim-handling rules require, such as a contact for a complaint or a department of insurance reference.",
+  "timeLimit": "The policy text provided has no time limit for disputing a decision or suing, so none is stated. Insert the limit from the full policy or state law before sending. Do not guess one.",
+  "inputTokens": 32514,
+  "outputTokens": 5996,
+  "durationMs": 41693
+}

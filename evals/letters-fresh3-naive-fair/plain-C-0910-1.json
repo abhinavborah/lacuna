@@ -1,0 +1,188 @@
+{
+  "claimId": "C-0910",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Rental car for commuting",
+      "entryIds": [
+        "E105",
+        "E306"
+      ],
+      "quote": "I rented a car to commute from the hotel, $410 so far.",
+      "quoteEntryId": "E105",
+      "amount": 410,
+      "reason": "Declined. The hotel is closer to the policyholder's office than the unit is, so there is no added commuting cost. This was only told to the policyholder by phone on 10/1 and no letter followed.",
+      "provisionId": "USE",
+      "provisionQuote": "We pay the added cost to live elsewhere while the unit cannot be lived in.",
+      "application": "Coverage D pays only the added cost of living elsewhere. The hotel is 2 miles from the policyholder's office and the unit is 2.5 miles away, so the rental car is not an added cost caused by the loss."
+    },
+    {
+      "name": "Vinyl records (about 200)",
+      "entryIds": [
+        "E105",
+        "E126",
+        "E1050",
+        "E1071"
+      ],
+      "quote": "my vintage vinyl records, 200 or so, $3,000.",
+      "quoteEntryId": "E105",
+      "amount": 3000,
+      "reason": "Denied on 12/4 because no list of titles with values was received after it was requested on 9/21. The policyholder answered on 12/5 that they will not make a list. The request was made by phone only and no letter followed. The letter should say the claim can be reopened and paid once the list is received.",
+      "provisionId": "LISTS",
+      "provisionQuote": "Send us the receipts, bills and lists we ask for to show your loss.",
+      "application": "We asked on 9/21 for a list of the titles with what each is worth. None had arrived by 12/4, so the loss has not been shown and we cannot pay the $3,000."
+    },
+    {
+      "name": "Interior paint after cleaning (approval withdrawn)",
+      "entryIds": [
+        "E159",
+        "E174",
+        "E966"
+      ],
+      "quote": "The painter says all the walls need primer and paint after cleaning, $4,400.",
+      "quoteEntryId": "E159",
+      "amount": 4400,
+      "reason": "The $4,400 was approved on 9/23 and the approval was taken back on 11/23. The file gives no reason for the withdrawal and no letter was sent. The adjuster must supply the reason and the provision before this letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not say why the approval was withdrawn. No provision can be cited without inventing a basis. The adjuster must confirm the reason, and whether any part is still owed, before sending."
+    },
+    {
+      "name": "Pinon Cleaning Co wall and ceiling cleaning (paid in part)",
+      "entryIds": [
+        "E210",
+        "E804"
+      ],
+      "quote": "wash all walls and ceilings in unit 3C, soot removal, $3,900.",
+      "quoteEntryId": "E210",
+      "amount": 800,
+      "reason": "The vendor quoted $3,900 and $3,100 was paid on 11/9. That leaves $800 unpaid with no explanation to the policyholder and no letter. The file does not record why the amount was reduced.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The reason for paying $3,100 against $3,900 is not in the file. The adjuster must supply it, and the provision relied on, before sending."
+    },
+    {
+      "name": "Sectional couch",
+      "entryIds": [
+        "E231",
+        "E264",
+        "E861",
+        "E936"
+      ],
+      "quote": "The sectional couch reeks. New one is $3,200.",
+      "quoteEntryId": "E231",
+      "amount": 3200,
+      "reason": "Replacement declined because Ashby removed the smoke in one cleaning. The earlier no-receipt reason was dropped when the receipt arrived on 11/13, so the letter must not cite it. No letter was sent.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.",
+      "application": "Ashby Upholstery got the smoke out of the sectional in one cleaning. Cleaning restored it, so the policy pays for the cleaning and not for a new couch."
+    },
+    {
+      "name": "Nursery rocking chair / glider",
+      "entryIds": [
+        "E489",
+        "E894",
+        "E1041"
+      ],
+      "quote": "Mom's rocking chair from the nursery corner has a smoke film on the cushions. $1,250 for a new one.",
+      "quoteEntryId": "E489",
+      "amount": 1250,
+      "reason": "Replacement declined because Ashby cleaned the smoke out of the cushions. No letter was sent.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.",
+      "application": "Ashby picked up the glider on 11/16 and got the smoke out of the cushions. Cleaning restored it, so a new chair is not owed."
+    },
+    {
+      "name": "Kitchen island stools (3)",
+      "entryIds": [
+        "E279",
+        "E945"
+      ],
+      "quote": "The 3 kitchen island stools are covered in soot, $660 for new ones.",
+      "quoteEntryId": "E279",
+      "amount": 660,
+      "reason": "Replacement declined because Pinon wiped and degreased the stools and they came up like new. No letter was sent.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.",
+      "application": "Pinon cleaned the stools and they came up like new. Cleaning restored them, so replacement is not owed."
+    },
+    {
+      "name": "Window blinds (7)",
+      "entryIds": [
+        "E411",
+        "E840",
+        "E999"
+      ],
+      "quote": "Window blinds, all 7, quote $780 to replace.",
+      "quoteEntryId": "E411",
+      "amount": 1060,
+      "reason": "Replacement declined because ultrasonic cleaning restored all 7 blinds. The claim was first $780 and the revised quote on 11/12 was $1,060. No letter was sent.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.",
+      "application": "Ultrasonic cleaning restored all 7 blinds, so the policy pays for the cleaning and not for new blinds, including the revised $1,060 cordless quote."
+    },
+    {
+      "name": "Gaming PC",
+      "entryIds": [
+        "E336",
+        "E369",
+        "E1014"
+      ],
+      "quote": "My gaming PC won't boot, it was next to the shared wall. $2,600 to replace.",
+      "quoteEntryId": "E336",
+      "amount": 2600,
+      "reason": "Replacement declined because the technician cleaned the board and the PC boots and runs. Letter L2 on 10/7 only said we would write again with an answer, and no later letter was sent.",
+      "provisionId": "TECH",
+      "provisionQuote": "We pay to clean and test electronics. We replace electronics only when a qualified technician finds they cannot be made to work.",
+      "application": "The technician cleaned the board and the PC boots and runs. It can be made to work, so replacement is not owed. The cleaning and testing are what the policy pays for."
+    },
+    {
+      "name": "Laptop replacement payment (recovery of $1,400)",
+      "entryIds": [
+        "E201",
+        "E909"
+      ],
+      "quote": "Pmt: laptop replacement, $1,400.",
+      "quoteEntryId": "E201",
+      "amount": 1400,
+      "reason": "A $1,400 replacement was paid on 9/24. On 11/17 the file records that the technician cleaned the laptop, it works fine and no fault was found, so the adjuster plans to take the $1,400 back from the policyholder's next payment. No letter was sent to explain this.",
+      "provisionId": "TECH",
+      "provisionQuote": "We pay to clean and test electronics. We replace electronics only when a qualified technician finds they cannot be made to work.",
+      "application": "A qualified technician found no fault and the laptop works after cleaning, so it did not meet the test for replacement. The $1,400 is being deducted from the next payment. Confirm with the adjuster that the deduction is authorised before sending."
+    },
+    {
+      "name": "Balcony glass railing",
+      "entryIds": [
+        "E384",
+        "E831"
+      ],
+      "quote": "Balcony glass railing is coated with soot and one panel cracked from heat. $1,700.",
+      "quoteEntryId": "E384",
+      "amount": 1700,
+      "reason": "Declined because the railing is in the association's column on the master policy. The policyholder was never told in writing and can take it to the HOA manager. No letter was sent.",
+      "provisionId": "MASTER",
+      "provisionQuote": "We do not cover any part of the building that the association's master policy must insure, such as the roof, outer walls and common halls.",
+      "application": "The railing is listed in the association's column on the master policy, so it is part of the building the association must insure. This policy does not cover it, and the policyholder can take it to the HOA manager."
+    },
+    {
+      "name": "24 bottles of wine",
+      "entryIds": [
+        "E1104",
+        "E1119"
+      ],
+      "quote": "Re the 24 bottles of wine, $1,150, I don't agree.",
+      "quoteEntryId": "E1119",
+      "amount": 1150,
+      "reason": "Declined because the bottles are sealed, smoke cannot get in, and the labels only need a wipe. This was only told to the policyholder by phone on 12/1 and logged late on 12/9. The policyholder disputes it and no letter was sent.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay to clean smoke damaged property when cleaning restores it. We do not pay to replace it in that case.",
+      "application": "The bottles are sealed, so smoke cannot reach the wine. Only the labels are affected and wiping them restores them, so replacing the 24 bottles is not owed."
+    }
+  ],
+  "reviewNotice": "The policy excerpts supplied contain no review, appeal or complaint provision, so none is quoted here. Each letter should add the company's standard review and dispute wording, and the state department of insurance notice if the state requires one. The wine letter should also acknowledge that the policyholder disagreed on 12/11.",
+  "timeLimit": "The policy excerpts supplied state no time limit for asking for a review or for suing. Insert the correct time limit from the full policy and state rules before sending, and do not guess one. For the vinyl records, the letter should also say when the list of titles and values must be received for the claim to be reopened.",
+  "inputTokens": 60084,
+  "outputTokens": 6546,
+  "durationMs": 45039
+}

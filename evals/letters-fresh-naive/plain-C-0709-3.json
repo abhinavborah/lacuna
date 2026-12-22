@@ -1,0 +1,172 @@
+{
+  "claimId": "C-0709",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Movers' bill, partly paid",
+      "entryIds": [
+        "E153",
+        "E233",
+        "E840"
+      ],
+      "quote": "Payment issued: movers, $860.",
+      "quoteEntryId": "E233",
+      "amount": 265,
+      "reason": "Policyholder claimed $1,125 for the movers. Only $860 was paid, leaving $265 unpaid. The policyholder has asked about the gap (E840) and no one has answered. The file does not record why the amount was cut.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No policy provision is cited because the file gives no basis for the reduction. The adjuster must supply the reason, such as an invoice line or a part of the move not covered, before this letter is sent. If no basis exists, the $265 should be paid instead."
+    },
+    {
+      "name": "Internet at the temporary flat, approval withdrawn",
+      "entryIds": [
+        "E68",
+        "E80",
+        "E667"
+      ],
+      "quote": "I should not have said yes to that in March, we don't do internet.",
+      "quoteEntryId": "E667",
+      "amount": 80,
+      "reason": "The insurer first approved the $80 monthly internet plan as additional living expense (E80). It later stopped paying and told the policyholder by phone that nothing more would come. No letter followed.",
+      "provisionId": "7(d)",
+      "provisionQuote": "We do not pay deposits that you get back, services that are not part of the rent, or furniture that you keep.",
+      "application": "Internet is a service that is not part of the rent for the temporary home, so it falls outside what 7(d) pays. The letter should say the March approval was given in error, that future internet bills will not be paid, and whether amounts already paid will be recovered."
+    },
+    {
+      "name": "Security deposit for the temporary flat",
+      "entryIds": [
+        "E102",
+        "E170"
+      ],
+      "quote": "He gets that money back from the landlord the day he leaves",
+      "quoteEntryId": "E170",
+      "amount": 1900,
+      "reason": "The policyholder asked us to transfer a $1,900 security deposit. The adjuster refused by phone because the landlord returns the deposit when the policyholder leaves, so he suffers no loss. No letter was sent.",
+      "provisionId": "7(d)",
+      "provisionQuote": "We do not pay deposits that you get back",
+      "application": "The $1,900 deposit is refundable by the landlord at move-out, so 7(d) excludes it. Rent is covered, but a deposit you get back is not."
+    },
+    {
+      "name": "Kitchen tile floor, approval cancelled",
+      "entryIds": [
+        "E119",
+        "E131",
+        "E571"
+      ],
+      "quote": "My ok from March is cancelled",
+      "quoteEntryId": "E571",
+      "amount": 2250,
+      "reason": "We approved $2,250 for a new tile floor on 24 March and then cancelled the approval on 7 October. The owners association's 2019 inspection listed the same tiles as loose before the fire, and the glue bed shows no sign of heat. The policyholder was told by phone only.",
+      "provisionId": "7(a)",
+      "provisionQuote": "We repair or replace your property that was harmed by the fire, by its smoke, or by the water used to put it out.",
+      "application": "The loose tiles were already loose in 2019 and show no heat damage, so the fire did not harm them and 7(a) does not apply. The letter must say plainly that the earlier approval is withdrawn and why. It should also say the 2019 inspection report is the evidence relied on."
+    },
+    {
+      "name": "Twelve bottles of wine",
+      "entryIds": [
+        "E216",
+        "E442"
+      ],
+      "quote": "Said we will not pay for the twelve bottles.",
+      "quoteEntryId": "E442",
+      "amount": 310,
+      "reason": "The $310 for twelve bottles of wine was refused by phone. The policyholder asked why, and the call dropped before any reason was given. The file records no reason.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not say why the wine was refused. If the bottles were harmed by fire, smoke or water, 7(a) would favour payment. The adjuster must state the real ground, such as no damage found, before this letter is sent. No ground is invented here."
+    },
+    {
+      "name": "Couch for the temporary flat",
+      "entryIds": [
+        "E216",
+        "E757"
+      ],
+      "quote": "He bought it and will take it home with him, so that is his own furniture.",
+      "quoteEntryId": "E757",
+      "amount": 1150,
+      "reason": "The $1,150 couch bought for the temporary flat was refused by phone because the policyholder keeps it. The earlier letter L1 did not mention the couch, and no letter followed.",
+      "provisionId": "7(d)",
+      "provisionQuote": "We do not pay deposits that you get back, services that are not part of the rent, or furniture that you keep.",
+      "application": "The policyholder bought the couch and will take it home, so it is furniture he keeps. 7(d) excludes it."
+    },
+    {
+      "name": "Dough mixer",
+      "entryIds": [
+        "E335",
+        "E498"
+      ],
+      "quote": "PH bakes with it for two cafes and bills them each week.",
+      "quoteEntryId": "E498",
+      "amount": 2200,
+      "reason": "The $2,200 dough mixer was refused by phone because the policyholder uses it to bake for two cafes and bills them weekly. No letter was sent.",
+      "provisionId": "7(c)",
+      "provisionQuote": "We do not pay for equipment that is used to earn money, or for lost business income.",
+      "application": "The mixer earns money through the policyholder's baking for the cafes, so 7(c) excludes it. The letter should say that business equipment needs its own policy. It should not decide whether the mixer was wet or broken."
+    },
+    {
+      "name": "Dining table with heat marks",
+      "entryIds": [
+        "E352",
+        "E369",
+        "E628"
+      ],
+      "quote": "Told PH we won't buy a new one.",
+      "quoteEntryId": "E628",
+      "amount": 1480,
+      "reason": "The $1,480 replacement cost for the dining table was refused. L2 only said a decision would come later. The final decision was given by phone, with no letter. The contents shop sanded and oiled the table during cleaning, and the top is now even with no mark left.",
+      "provisionId": "7(a)",
+      "provisionQuote": "We repair or replace your property that was harmed by the fire, by its smoke, or by the water used to put it out.",
+      "application": "7(a) allows repair or replacement. The table was repaired during cleaning and no mark remains, so replacing it is not required. The letter should close out L2."
+    },
+    {
+      "name": "Framed harbor print",
+      "entryIds": [
+        "E386",
+        "E420",
+        "E785",
+        "E868"
+      ],
+      "quote": "Harbor print: gave PH a no on the phone.",
+      "quoteEntryId": "E785",
+      "amount": 220,
+      "reason": "The $220 harbor print was refused by phone. L3 only said it was being reviewed. On 7 April the policyholder asked in writing what is wrong with the claim, and there has been no written answer. The file does not record the reason for the refusal.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file gives no ground for the refusal. The adjuster must supply it before this letter is sent. This letter also answers the policyholder's written request (E868) and closes out L3."
+    },
+    {
+      "name": "September rent, partly paid",
+      "entryIds": [
+        "E532",
+        "E588"
+      ],
+      "quote": "Payment issued: temporary flat, September, $2,750.",
+      "quoteEntryId": "E588",
+      "amount": 650,
+      "reason": "The policyholder claimed $3,400 for September rent. $2,750 was paid, leaving $650 unpaid. No letter explained the difference, and the file does not say why it arose.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "7(d) pays rent for a similar temporary home, so a reduction might rest on what counts as similar. The file does not say that, so no provision is cited. The adjuster must supply the basis, or pay the $650 if there is none."
+    },
+    {
+      "name": "Balcony sliding glass door",
+      "entryIds": [
+        "E459",
+        "E730"
+      ],
+      "quote": "declined, PH has the page from me.",
+      "quoteEntryId": "E730",
+      "amount": 1600,
+      "reason": "The $1,600 claim for the balcony door was declined because the bylaws (page 9) make the owners association responsible for balcony doors, frame and glass. The policyholder was given only the bylaws page, with no letter of refusal.",
+      "provisionId": "7(b)",
+      "provisionQuote": "We do not pay for any part of the building that the owners association has the duty to maintain.",
+      "application": "The association must maintain balcony doors, so 7(b) excludes this repair even though the firemen forced the door. The letter should cite bylaws page 9 and suggest the policyholder raise the repair with the association."
+    }
+  ],
+  "reviewNotice": "The policy provided contains no review, appeal or complaint procedure. Each letter should carry the insurer's standard notice of the right to ask for a review, and how to do so. That wording must come from the insurer, and none is invented here.",
+  "timeLimit": "The policy provided states no time limit for requesting a review or disputing a decision. Each letter should include the insurer's own deadline where one applies.",
+  "inputTokens": 45951,
+  "outputTokens": 5319,
+  "durationMs": 37040
+}

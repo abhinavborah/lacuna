@@ -1,0 +1,171 @@
+{
+  "claimId": "C-0708",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Child care (sitter) hours after the school reopened",
+      "entryIds": [
+        "E47",
+        "E52",
+        "E170"
+      ],
+      "quote": "school is open again since Monday and the evacuation order is long over. Told PH we stop here, no more sitter hours from us.",
+      "quoteEntryId": "E170",
+      "amount": null,
+      "reason": "We stopped paying sitter hours because the evacuation order is over and the school has reopened. The amount is not stated in the file. Rate was $25 an hour, and PH had already booked the rest of January.",
+      "provisionId": "S4",
+      "provisionQuote": "we pay your added living costs, such as lodging and child care, for as long as the order is in force.",
+      "application": "Draft letter text: Dear Nasrin, we have stopped paying for child care. Your policy pays added living costs, such as child care, only for as long as the evacuation order is in force. The order has ended and the school is open again, so child care booked after that is not covered. Please send the sitter hours you worked while the order was in force so we can check them. The file does not give the exact date the order ended for child care purposes (the lodging entry says 4 Nov), so confirm the cut-off date and the January bookings before sending."
+    },
+    {
+      "name": "Lodge stay 5 to 11 November",
+      "entryIds": [
+        "E64",
+        "E233"
+      ],
+      "quote": "The order was lifted on 4 Nov at noon and all six nights come after that. Explained to PH that from then on the choice to stay away, and the bill for it, is her own.",
+      "quoteEntryId": "E233",
+      "amount": 1290,
+      "reason": "All six nights (5 to 11 Nov) fall after the evacuation order was lifted on 4 Nov at noon, so the $1,290 lodge bill is refused in full.",
+      "provisionId": "S4",
+      "provisionQuote": "we pay your added living costs, such as lodging and child care, for as long as the order is in force.",
+      "application": "Draft letter text: Dear Nasrin, we cannot pay the $1,290 lodge bill for 5 to 11 November. Your policy pays lodging only while the evacuation order is in force. The order was lifted on 4 November at noon, and all six nights came after that."
+    },
+    {
+      "name": "Pool drain and clean (approval withdrawn)",
+      "entryIds": [
+        "E77",
+        "E86",
+        "E359"
+      ],
+      "quote": "Taking back my go ahead of 3 Dec, not our loss.",
+      "quoteEntryId": "E359",
+      "amount": 750,
+      "reason": "The pool company reported that the pump had been dead since last spring and that the muck is old algae, with ash the smallest part. The 3 Dec go-ahead is withdrawn. PH was told and cancelled the job.",
+      "provisionId": "S1",
+      "provisionQuote": "Other causes are not part of this cover.",
+      "application": "Draft letter text: Dear Nasrin, we are withdrawing our approval of 3 December for the $750 pool drain and clean. The pool company found the pump had been dead since last spring and the muck is mostly old algae. The policy pays only for harm caused by smoke, soot or ash from this event, and other causes are not covered. We apologise for the earlier approval and for any confusion it caused."
+    },
+    {
+      "name": "Kids' stage costumes",
+      "entryIds": [
+        "E98",
+        "E300"
+      ],
+      "quote": "Dry cleaner had them for a week and says they came out like new, no smell. We won't buy new ones, told PH so.",
+      "quoteEntryId": "E300",
+      "amount": 130,
+      "reason": "The dry cleaner cleaned the costumes and says they came out like new with no smell, so they were restored and replacement is refused.",
+      "provisionId": "S5",
+      "provisionQuote": "We replace clothes, curtains and bedding only when a cleaner states that they cannot be restored.",
+      "application": "Draft letter text: Dear Nasrin, we cannot pay $130 for new stage costumes. The dry cleaner cleaned them and reports that they came out like new, with no smell. Your policy replaces clothes only when a cleaner states they cannot be restored, and that is not the case here."
+    },
+    {
+      "name": "Pharmacy receipt (inhaler and mask)",
+      "entryIds": [
+        "E132",
+        "E342"
+      ],
+      "quote": "PH asked about the pharmacy receipt. Suggested that she hands it to her health plan, because this policy looks at the house and the things in it and not at people.",
+      "quoteEntryId": "E342",
+      "amount": 235,
+      "reason": "The inhaler and mask are medicine and medical aids. They are not covered, and the adjuster pointed PH to her health plan by phone only. No letter confirmed the refusal.",
+      "provisionId": "S3",
+      "provisionQuote": "Doctor bills, medicine and medical aids are not covered under this policy.",
+      "application": "Draft letter text: Dear Nasrin, we cannot pay the $235 pharmacy bill for your daughter's inhaler and mask. Your policy does not cover doctor bills, medicine or medical aids. We suggest you send the receipt to your health plan."
+    },
+    {
+      "name": "Air purifier",
+      "entryIds": [
+        "E183",
+        "E217",
+        "E404"
+      ],
+      "quote": "PH said it is still in its box and meant for next summer, when the fires come back. Then it is nothing we can pay for, and I told her that.",
+      "quoteEntryId": "E404",
+      "amount": 360,
+      "reason": "The purifier is unused and bought for a future fire season. The 27 Jan letter only said the review would continue, so the refusal was given by phone only.",
+      "provisionId": "S2",
+      "provisionQuote": "We do not pay for equipment or building work that serves to protect you or the home in a later fire season.",
+      "application": "Draft letter text: Dear Nasrin, further to our letter of 27 January, we cannot pay the $360 for the air purifier. You told us it is still in its box and is meant for a future fire season. Your policy does not pay for equipment that serves to protect you or the home in a later fire season."
+    },
+    {
+      "name": "Three down comforters",
+      "entryIds": [
+        "E191",
+        "E217",
+        "E470"
+      ],
+      "quote": "Down comforters, cleaner's report is in. All three restored, he says so in writing. Refused the new ones, told PH by phone.",
+      "quoteEntryId": "E470",
+      "amount": 540,
+      "reason": "The cleaner's written report says all three comforters were restored, so new ones are refused. The 27 Jan letter only said the review would continue, so the refusal was given by phone only.",
+      "provisionId": "S5",
+      "provisionQuote": "We replace clothes, curtains and bedding only when a cleaner states that they cannot be restored.",
+      "application": "Draft letter text: Dear Nasrin, further to our letter of 27 January, we cannot pay $540 for new down comforters. The cleaner's written report says all three were restored. Your policy replaces bedding only when a cleaner states it cannot be restored."
+    },
+    {
+      "name": "Balcony bamboo screens",
+      "entryIds": [
+        "E98",
+        "E532"
+      ],
+      "quote": "Balcony bamboo screens from the December list, told PH that is a no from us.",
+      "quoteEntryId": "E532",
+      "amount": null,
+      "reason": "The file records a refusal by phone on 8 Jul but gives no reason and no amount, since PH had no quote. A reason must be confirmed before the letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter text: Dear Nasrin, we cannot pay for the bamboo screens on your balcony listed in your 8 December email. [Reason to be filled in. The file does not record why the item was refused, so no policy provision can be cited yet. Possible grounds are no proof of smoke or ash harm under S1, or an item that protects against a later fire under S2, but the file does not say which.]"
+    },
+    {
+      "name": "Outdoor lounge bed (daybed) on deck",
+      "entryIds": [
+        "E271",
+        "E454"
+      ],
+      "quote": "Daybed on the deck: ash was brushed off, cushions have no stain and no smell, family was sitting on it when I came by. No replacement, PH knows.",
+      "quoteEntryId": "E454",
+      "amount": 690,
+      "reason": "At the inspection the ash had been brushed off and the cushions had no stain and no smell, so there is no remaining harm from smoke or ash that would justify replacement. The refusal was not put in writing.",
+      "provisionId": "S1",
+      "provisionQuote": "We pay to clean, repair or replace covered property that smoke, soot or ash from this event has harmed.",
+      "application": "Draft letter text: Dear Nasrin, we cannot pay $690 for a new outdoor lounge bed. When our adjuster visited, the ash had been brushed off and the cushions had no stain and no smell. Your policy pays to clean, repair or replace property that smoke, soot or ash has harmed, and we found no remaining harm."
+    },
+    {
+      "name": "Window cleaning, partial payment",
+      "entryIds": [
+        "E326",
+        "E375"
+      ],
+      "quote": "Payment issued: window cleaning, $210.",
+      "quoteEntryId": "E375",
+      "amount": 135,
+      "reason": "PH claimed $345 for 22 panes and we paid $210, leaving $135 unpaid with no explanation in the file. The reason for the reduction is not recorded and must be confirmed before the letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter text: Dear Nasrin, on 7 April we paid $210 of your $345 claim for window cleaning. We have not paid the remaining $135. [Reason to be filled in. The file does not record how the $210 was worked out, so no policy provision can be cited yet.]"
+    },
+    {
+      "name": "Walls and ceilings washing, partial payment",
+      "entryIds": [
+        "E145",
+        "E204",
+        "E553"
+      ],
+      "quote": "Payment issued: washing of walls and ceilings, $1,210.",
+      "quoteEntryId": "E204",
+      "amount": 550,
+      "reason": "PH paid $1,760 and we paid $1,210, leaving $550 unpaid with no explanation. PH wrote on 22 Jul asking us to check, and the file shows no reply. The reason for the reduction is not recorded and must be confirmed before the letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Draft letter text: Dear Nasrin, thank you for your email of 22 July. We paid $1,210 of the $1,760 you were charged for washing walls and ceilings, and we have not paid the remaining $550. [Reason to be filled in. The file does not record how the $1,210 was worked out, so no policy provision can be cited yet.] Please give the figure and the basis once confirmed."
+    }
+  ],
+  "reviewNotice": "Not included in the policy text provided. Before sending, add the insurer's standard notice that Nasrin may ask for a review of any decision, may send further documents, and may complain to the state insurance regulator. Wording and contact details must come from the insurer's compliance team.",
+  "timeLimit": "The policy text provided states no time limit for asking for a review or for a reply. Do not state a deadline in the letters until the insurer's compliance team confirms the period required under the policy and local law.",
+  "inputTokens": 30901,
+  "outputTokens": 5188,
+  "durationMs": 35713
+}

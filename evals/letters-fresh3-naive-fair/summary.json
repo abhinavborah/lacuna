@@ -1,0 +1,1864 @@
+{
+  "lacuna": {
+    "ready": [
+      86,
+      92,
+      93
+    ],
+    "items": 143,
+    "readyInEveryRun": 77,
+    "sameResult": 112,
+    "invented": 1,
+    "falseRows": 67,
+    "checks": {
+      "found": 393,
+      "entry": 393,
+      "amount": 311,
+      "reason": 373,
+      "provision": 382,
+      "quote": 385,
+      "explains": 348,
+      "notice": 393,
+      "limit": 393
+    },
+    "itemRuns": 429,
+    "kinds": {
+      "amount_revised": {
+        "found": 24,
+        "ready": 0,
+        "of": 27
+      },
+      "bundle_line": {
+        "found": 24,
+        "ready": 0,
+        "of": 27
+      },
+      "claw_back": {
+        "found": 21,
+        "ready": 1,
+        "of": 24
+      },
+      "conditional": {
+        "found": 24,
+        "ready": 19,
+        "of": 27
+      },
+      "implied": {
+        "found": 33,
+        "ready": 27,
+        "of": 36
+      },
+      "late_entry": {
+        "found": 27,
+        "ready": 20,
+        "of": 27
+      },
+      "later_promise": {
+        "found": 33,
+        "ready": 32,
+        "of": 36
+      },
+      "multi_turn": {
+        "found": 24,
+        "ready": 15,
+        "of": 27
+      },
+      "partial_letter": {
+        "found": 33,
+        "ready": 22,
+        "of": 36
+      },
+      "reason_replaced": {
+        "found": 24,
+        "ready": 15,
+        "of": 27
+      },
+      "short_pay": {
+        "found": 33,
+        "ready": 33,
+        "of": 36
+      },
+      "three_names": {
+        "found": 27,
+        "ready": 26,
+        "of": 27
+      },
+      "turned": {
+        "found": 33,
+        "ready": 31,
+        "of": 36
+      },
+      "two_names": {
+        "found": 33,
+        "ready": 30,
+        "of": 36
+      }
+    },
+    "costUsd": 23.08,
+    "minutes": 51.8,
+    "failed": [
+      {
+        "item": "C-0901 console",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0901 electrician",
+        "runs": [
+          "1: reason"
+        ]
+      },
+      {
+        "item": "C-0901 galvanized",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0901 pantry",
+        "runs": [
+          "1: amount, explains",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0902 garage-door",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0902 finial",
+        "runs": [
+          "1: amount, reason",
+          "2: amount, reason",
+          "3: amount, reason"
+        ]
+      },
+      {
+        "item": "C-0902 carport",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0903 hallway",
+        "runs": [
+          "1: reason, provision, explains",
+          "2: provision",
+          "3: provision"
+        ]
+      },
+      {
+        "item": "C-0903 hotel",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0903 ducts",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0903 comforters",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0903 motel",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0904 boat-lift",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 pool-refill",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 shutters",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 palm",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 living-carpet",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 front-door",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 entry-screen",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 bedroom-ceiling",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 board-up",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 dock-lights",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 pool-pump",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 water-extraction",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0905 console",
+        "runs": [
+          "2: reason"
+        ]
+      },
+      {
+        "item": "C-0905 cameras-new",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0905 espresso",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0905 gift-cards",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0905 jacket",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0906 cookbooks",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0906 hutch",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0906 hotel",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount, explains"
+        ]
+      },
+      {
+        "item": "C-0906 window",
+        "runs": [
+          "1: reason",
+          "2: reason",
+          "3: reason"
+        ]
+      },
+      {
+        "item": "C-0906 panel",
+        "runs": [
+          "1: amount",
+          "2: amount, reason, provision, quote, explains",
+          "3: amount, reason, provision, quote, explains"
+        ]
+      },
+      {
+        "item": "C-0906 bookshelves",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0907 parquet",
+        "runs": [
+          "1: reason, explains",
+          "3: reason"
+        ]
+      },
+      {
+        "item": "C-0907 ga-cabinets",
+        "runs": [
+          "1: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0907 cupboard",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0907 hotel",
+        "runs": [
+          "1: amount, explains",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0907 ga-floor",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0907 prints",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0907 bath-tile",
+        "runs": [
+          "1: amount, explains",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0908 limb",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0908 patio-cover",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0908 hotel",
+        "runs": [
+          "1: explains",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0908 studio-windows",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0908 pool-cleanout",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0908 trim",
+        "runs": [
+          "1: amount, reason, provision, quote, explains",
+          "2: amount, reason, provision, quote, explains",
+          "3: amount, reason, provision, quote, explains"
+        ]
+      },
+      {
+        "item": "C-0908 grill",
+        "runs": [
+          "1: explains",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0909 trim-paint",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0909 railing",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0909 garage-roof",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount, reason, provision, quote, explains"
+        ]
+      },
+      {
+        "item": "C-0909 well-covers",
+        "runs": [
+          "1: amount",
+          "2: amount, explains",
+          "3: amount, explains"
+        ]
+      },
+      {
+        "item": "C-0909 speakers",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0910 balcony-rail",
+        "runs": [
+          "2: reason"
+        ]
+      },
+      {
+        "item": "C-0910 rental-car",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0910 laptop",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0910 couch",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0910 blinds",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0911 appliances",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0911 padlock",
+        "runs": [
+          "1: amount, reason, provision, quote, explains",
+          "2: amount, reason, provision, quote, explains",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0911 pressure-washer",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0912 utilities",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0912 deposit",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0912 ev-charger",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0912 garage-cabinets",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      }
+    ]
+  },
+  "plain": {
+    "ready": [
+      8,
+      5,
+      4
+    ],
+    "items": 143,
+    "readyInEveryRun": 0,
+    "sameResult": 49,
+    "invented": 93,
+    "falseRows": 0,
+    "checks": {
+      "found": 417,
+      "entry": 415,
+      "amount": 408,
+      "reason": 70,
+      "provision": 414,
+      "quote": 417,
+      "explains": 94,
+      "notice": 0,
+      "limit": 12
+    },
+    "itemRuns": 429,
+    "kinds": {
+      "amount_revised": {
+        "found": 27,
+        "ready": 1,
+        "of": 27
+      },
+      "bundle_line": {
+        "found": 27,
+        "ready": 1,
+        "of": 27
+      },
+      "claw_back": {
+        "found": 24,
+        "ready": 1,
+        "of": 24
+      },
+      "conditional": {
+        "found": 24,
+        "ready": 0,
+        "of": 27
+      },
+      "implied": {
+        "found": 33,
+        "ready": 3,
+        "of": 36
+      },
+      "late_entry": {
+        "found": 27,
+        "ready": 0,
+        "of": 27
+      },
+      "later_promise": {
+        "found": 33,
+        "ready": 0,
+        "of": 36
+      },
+      "multi_turn": {
+        "found": 27,
+        "ready": 1,
+        "of": 27
+      },
+      "partial_letter": {
+        "found": 36,
+        "ready": 1,
+        "of": 36
+      },
+      "reason_replaced": {
+        "found": 27,
+        "ready": 5,
+        "of": 27
+      },
+      "short_pay": {
+        "found": 33,
+        "ready": 0,
+        "of": 36
+      },
+      "three_names": {
+        "found": 27,
+        "ready": 1,
+        "of": 27
+      },
+      "turned": {
+        "found": 36,
+        "ready": 0,
+        "of": 36
+      },
+      "two_names": {
+        "found": 36,
+        "ready": 3,
+        "of": 36
+      }
+    },
+    "costUsd": 5.19,
+    "minutes": 27,
+    "failed": [
+      {
+        "item": "C-0901 vanity",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 laundromat",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 piano",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 console",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 texture",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 electrician",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 drywall",
+        "runs": [
+          "2: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 books",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 galvanized",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 pantry",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 truck",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0901 armchair",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 garage-door",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 pool-cover",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 shop-ac",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 spa-lid",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 screens",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 weathervane",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 solar",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 finial",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 carport",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 trampoline",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0902 arbor",
+        "runs": [
+          "1: explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 curtains",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 hallway",
+        "runs": [
+          "1: reason, provision, explains, notice, limit",
+          "2: reason, provision, notice, limit",
+          "3: reason, provision, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 seascape",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 dishes",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 dry-cleaning",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 attic",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 hotel",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 ducts",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 comforters",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 motel",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 cushions",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0903 quilt",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 boat-lift",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 pool-refill",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 shutters",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 palm",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 living-carpet",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 front-door",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 entry-screen",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 bedroom-ceiling",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 board-up",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 dock-lights",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 pool-pump",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 water-extraction",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0905 watch",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: entry, reason, explains, notice"
+        ]
+      },
+      {
+        "item": "C-0905 console",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice"
+        ]
+      },
+      {
+        "item": "C-0905 drone",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice"
+        ]
+      },
+      {
+        "item": "C-0905 laptop",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0905 back-door",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice"
+        ]
+      },
+      {
+        "item": "C-0905 turntable",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice"
+        ]
+      },
+      {
+        "item": "C-0905 camera",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice"
+        ]
+      },
+      {
+        "item": "C-0905 handbag",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice"
+        ]
+      },
+      {
+        "item": "C-0905 cameras-new",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice"
+        ]
+      },
+      {
+        "item": "C-0905 espresso",
+        "runs": [
+          "1: amount, reason, explains, notice, limit",
+          "2: amount, reason, explains, notice, limit",
+          "3: amount, reason, explains, notice"
+        ]
+      },
+      {
+        "item": "C-0905 gift-cards",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice"
+        ]
+      },
+      {
+        "item": "C-0905 jacket",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice"
+        ]
+      },
+      {
+        "item": "C-0906 range",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 patio",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 cookbooks",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 hutch",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 smoke-cleaning",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 chandelier",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 hotel",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 window",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 panel",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 bookshelves",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 workbench",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 sewing",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 parquet",
+        "runs": [
+          "1: reason, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 ga-cabinets",
+        "runs": [
+          "1: entry, reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 cornice",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 cupboard",
+        "runs": [
+          "2: explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 parlor-ceiling",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 radiator-cover",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 hotel",
+        "runs": [
+          "2: reason, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 persian-rug",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 ga-floor",
+        "runs": [
+          "1: reason, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 prints",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 bath-tile",
+        "runs": [
+          "1: amount, explains, notice, limit",
+          "2: amount, reason, notice, limit",
+          "3: amount, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 wardrobe",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 avocados",
+        "runs": [
+          "2: reason, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 limb",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 outdoor-tv",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 recliner",
+        "runs": [
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 chimney-cap",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 patio-cover",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 hotel",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 studio-windows",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 greenhouse",
+        "runs": [
+          "2: explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 pool-cleanout",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 trim",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0908 grill",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 condenser",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 gazebo",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 bay-roof",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 canopy",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 siding",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 deck-stain",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 trim-paint",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 railing",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 garage-roof",
+        "runs": [
+          "2: reason, explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 well-covers",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 speakers",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0909 canoe",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 balcony-rail",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 rental-car",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 gaming-pc",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 stools",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 wall-wash",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 interior-paint",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 laptop",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 couch",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 records",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 blinds",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 wine",
+        "runs": [
+          "1: reason, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0910 rocker",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 copper",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 statue",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 rower",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 riding-mower",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 garage-door",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 doorbell",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 appliances",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 golf",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 clock",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 padlock",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 pressure-washer",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0911 telescope",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 kiln",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 utilities",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 golf-cart",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 dresser",
+        "runs": [
+          "1: explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 debris",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 carpet",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 deposit",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: explains, notice, limit",
+          "3: explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 laundry",
+        "runs": [
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 freezer-food",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 tools",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 ev-charger",
+        "runs": [
+          "1: reason, explains, notice, limit",
+          "2: reason, explains, notice, limit",
+          "3: reason, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0912 garage-cabinets",
+        "runs": [
+          "1: amount, reason, explains, notice, limit",
+          "2: amount, explains, notice, limit",
+          "3: amount, reason, explains, notice, limit"
+        ]
+      }
+    ]
+  },
+  "paired": {
+    "readyByClaim": {
+      "lacuna": {
+        "C-0901": 28,
+        "C-0902": 24,
+        "C-0903": 25,
+        "C-0904": 0,
+        "C-0905": 25,
+        "C-0906": 22,
+        "C-0907": 23,
+        "C-0908": 21,
+        "C-0909": 23,
+        "C-0910": 27,
+        "C-0911": 29,
+        "C-0912": 24
+      },
+      "plain": {
+        "C-0901": 2,
+        "C-0902": 2,
+        "C-0903": 0,
+        "C-0904": 2,
+        "C-0905": 1,
+        "C-0906": 1,
+        "C-0907": 4,
+        "C-0908": 3,
+        "C-0909": 1,
+        "C-0910": 0,
+        "C-0911": 0,
+        "C-0912": 1
+      }
+    },
+    "diffs": [
+      26,
+      22,
+      25,
+      -2,
+      24,
+      21,
+      19,
+      18,
+      22,
+      27,
+      29,
+      23
+    ],
+    "p": 0.0009765625
+  }
+}

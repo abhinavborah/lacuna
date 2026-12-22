@@ -109,10 +109,21 @@ async function lacuna(claim: ClaimFile, model: ModelClient) {
   };
 }
 
+/** PLAIN=naive: what a person would type, with no decision rules. Saved as method "plain" so the judge and report stay the same. */
+const naivePrompt = (claim: ClaimFile, lines: string) => `Here is an insurance claim file and the policy. Find every item the insurer refused, stopped or paid only in part, where no letter was sent to the policyholder explaining why. For each one, draft the refusal letter.
+
+<file>
+${lines}
+</file>
+
+<policy>
+${claim.policy.provisions.map((p) => `- ${p.id} | ${p.section}, ${p.title} | ${p.text}`).join("\n")}
+</policy>`;
+
 async function plain(claim: ClaimFile, model: ModelClient) {
   const m = createMasker();
   const lines = claim.entries.map((e) => `${e.id} | ${e.date} | ${e.kind}${e.letterId ? ` ${e.letterId}` : ""} | ${e.author} | ${m.mask(e.text)}`).join("\n");
-  const { value } = await model.generate(letterPrompt(claim, lines), PlainLetters);
+  const { value } = await model.generate((process.env.PLAIN === "naive" ? naivePrompt : letterPrompt)(claim, lines), PlainLetters);
   const u = (s: string) => m.unmask(s).trim();
   return { ...value, items: value.items.map((i): LetterItem => ({ ...i, name: u(i.name), quote: u(i.quote), reason: u(i.reason), provisionQuote: i.provisionQuote.trim(), application: u(i.application) })) };
 }

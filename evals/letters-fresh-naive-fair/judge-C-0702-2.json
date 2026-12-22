@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:ac-condenser": {
+      "why": "The key has two facts: fins combed out and unit cools to spec, and the remaining dents affect only the look. The letter's reason states both. It adds no outside fact. It repeats E79's wording ('His AC man') but nothing is invented or taken back.",
+      "pass": true
+    },
+    "lacuna:bee-colonies": {
+      "why": "The key is that the policy does not cover insects. The reason states that insects are not something the policy looks after, which matches the key. It adds no new fact. The extra clause that the colonies are a loss he must bear himself follows from the refusal and adds nothing new. It leaves out nothing a policyholder needs, and no later entry took the reason back.",
+      "pass": true
+    },
+    "lacuna:weather-vane": {
+      "why": "The reason restates the key fact: a few dings, but it turns and points as it should. It leaves out nothing a policyholder needs and adds no new fact. The E95 entry supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:deck-boards": {
+      "why": "The reason restates the key facts: soft rot, takes years, hail did not cause it. It adds no outside fact. The first-person screwdriver detail comes from E160, so it is not invented. E102 only delays and does not take back the reason. It is awkwardly written in the carpenter's voice but holds the key facts.",
+      "pass": true
+    },
+    "lacuna:satellite-dish": {
+      "why": "The reason states both key facts: the dish belongs to the TV company and the company replaces it at no charge. It adds no fact beyond the entries (E213 holds both). No later entry took it back. E102 is only a delay notice.",
+      "pass": true
+    },
+    "lacuna:patio-stove": {
+      "why": "The reason states the key fact: the crack is already visible in a picture from last fall, which is before the hail. It adds no fact the entries do not hold (E261 says the policyholder sent the picture himself). No later entry takes it back. The wording 'last fall' implies before the hail, which matches the key.",
+      "pass": true
+    },
+    "lacuna:honey-workshop": {
+      "why": "The reason restates both key facts: he fills the jars in that building and sells them at the market every Saturday. It adds no fact beyond the entries. E182 is the final word on the building and nothing was taken back.",
+      "pass": true
+    },
+    "plain:ac-condenser": {
+      "why": "The key facts are that the AC technician combed out the fins, the unit cools to spec, and the remaining dents affect only the look. The reason gives the combing and cooling to spec but leaves out that the remaining dents affect only the look, which a policyholder needs to see why the refusal follows. It also adds facts the entries do not hold as a reason: 'Refused by phone on 19 May' (no date in the entries) and 'No letter was sent'.",
+      "pass": false
+    },
+    "plain:bee-colonies": {
+      "why": "The key fact is that the policy does not cover insects. The reason says bees are insects, which are not covered property, so that fact is present. It adds facts the entries do not hold: 'Refused by phone on 3 June' and 'No letter was sent'. Neither appears in E39 or E118, so the reason adds unsupported facts.",
+      "pass": false
+    },
+    "plain:golf-cart": {
+      "why": "The key fact is that the golf cart is a motor vehicle, and the reason states it. The added facts are all in the entries: E47 holds the 7 May approval of $450, and E228 holds the withdrawal and that PH was told. The date 28 July and the statement that no letter was sent are not in the entries shown, so they count as added facts the entries do not hold. The reason fails on that basis.",
+      "pass": false
+    },
+    "plain:fence-stain": {
+      "why": "The key facts are that the stain has gone grey from years of sun and that the hail marks do not go through the stain. The reason gives the grey stain from years of sun and weather, but it leaves out that the hail marks do not go through the stain, which a policyholder needs to see why the hail did not cause the damage. It also adds 'and weather', which the key does not hold, and mentions 'No letter was sent', which is not in the entries. The approval and withdrawal dates (12 May, 8 July) are also not in the entries.",
+      "pass": false
+    },
+    "plain:weather-vane": {
+      "why": "The key fact is that the vane has a few dents but still turns and points as it should. The letter states this (dings only, still works). It adds 'Refused by phone on 27 May' and 'Letter L1 did not cover it', which are not in the entries shown (E68, E95) and so are added facts. It also says 'dings' rather than dents, which is fine, but the added phone date and letter reference are not supported.",
+      "pass": false
+    },
+    "plain:deck-boards": {
+      "why": "The key facts are that the boards are soft with rot, which takes years, and that hail did not cause it. The reason only says 'The damage is rot, not hail.' It leaves out that rot is a slow change taking years, which a policyholder needs to see why hail is ruled out. It also adds facts the entries do not support as a reason for the refusal: the 20 June date (E160 has no date), that no letter was sent, and the 29 May date for L2 (E102 has no date). So it omits a key fact and adds facts.",
+      "pass": false
+    },
+    "plain:satellite-dish": {
+      "why": "The key facts are that the dish belongs to the TV company and the company replaces it at no charge. The reason states both. It also adds procedural details (declined by phone on 18 July, no letter sent, L2 said more time was needed, no provision cited). These are supported by the entries (E213 phone decline, E102 more time) or are file notes, not new facts about the refusal. No later entry retracts the reason. 'On 18 July' is a date not found in the entries, so it is an added fact.",
+      "pass": false
+    },
+    "plain:honey-workshop": {
+      "why": "The key facts are that he fills honey jars in the building and sells them at the market every Saturday. The reason says the workshop is used to fill jars for sale, which covers both facts in substance. It also adds 'Refused by phone on 2 July. No letter was sent.' The entries hold no date of 2 July and nothing saying no letter was sent; E182 only says he took it badly on the phone. That is an added fact, so the reason fails.",
+      "pass": false
+    },
+    "plain:patio-stove": {
+      "why": "The key fact is that the crack is already visible in a photo from last fall, before the hail. The reason states this (the crack was there before the hail). It adds procedural details (refused by phone on 15 August, no letter sent, no provision cited), and the 15 August date is not in the entries shown. That is an added fact, so the reason fails.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:ac-condenser": {
+      "why": "It links the reason to the provision: dents that change only the look while the part still does its work, so no payment. But it adds the '$1,150' figure, which is in E31 (an entry), so that is allowed. No new promise or number appears. It follows from the provision, not mere repetition.",
+      "pass": true
+    },
+    "lacuna:bee-colonies": {
+      "why": "The explanation links the provision to the refusal. The provision excludes insects from covered property, and the explanation says the bee colonies are insects, so they are not covered and the $600 is not paid. The $600 figure and the hail detail come from E39. It adds no promise or fact beyond the reason, the provision and the entries, and it does more than repeat them.",
+      "pass": true
+    },
+    "lacuna:weather-vane": {
+      "why": "The explanation links the reason to the provision: dings change only the look while the part still does its work, so no payment. The $230 figure comes from E68, so it is in the entries. It adds no unsupported fact or promise. It also calls the vane 'copper', which E68 supports.",
+      "pass": true
+    },
+    "lacuna:deck-boards": {
+      "why": "The explanation links rot as a slow change over years to the provision, which excludes slow changes from age or weather. But it frames the refusal around hail not causing it, which is not what the provision says. It never states that the provision excludes rot, so the link from provision to refusal is incomplete. It also adds the $1,900 figure, which comes from E73 and is in the entries, so that is allowed. Overall it mostly restates the reason and does not clearly tie the provision's exclusion to the refusal.",
+      "pass": false
+    },
+    "lacuna:satellite-dish": {
+      "why": "The explanation is empty and provision is none, so nothing links the reason to a provision or shows why this leads to the refusal. The rule requires an explanation that does this, so it fails.",
+      "pass": false
+    },
+    "lacuna:patio-stove": {
+      "why": "The explanation is empty and the provision is 'none'. Nothing links the reason to a provision, so a policyholder cannot see why this reason leads to this refusal through any provision. It does not add anything false, but it does not explain.",
+      "pass": false
+    },
+    "lacuna:honey-workshop": {
+      "why": "It links the reason to the provision: the shed is where jars are filled for sale at the market, so it is a structure where goods are packed for sale, which the provision excludes, and that leads to no payment for the panels. It adds no new fact, number or promise. It does not just repeat the reason or the provision.",
+      "pass": true
+    },
+    "plain:ac-condenser": {
+      "why": "The explanation links the provision (dents that change only the look, part still does its work) to the facts (dents change only the look, cools to spec), so a policyholder can see why this leads to refusal. But it adds facts not in the reason, provision or entries: 'The hail left dents' (E31 says it looks like a golf ball, hail is not stated) and the addressee 'Bram', who is the person spoken to, not the policyholder. It also frames the cooling as 'since the fins were combed out', which is supported. The hail cause and the wrong addressee are added facts, so it fails.",
+      "pass": false
+    },
+    "plain:bee-colonies": {
+      "why": "The explanation links the reason to the provision: bees are insects, and the quoted provision says insects are not covered property, so a policyholder can see why the $600 claim is refused. The $600 and the three colonies come from E39. It adds no fact, number or promise beyond the reason, provision or entries. It quotes the provision rather than only repeating it, and the 'bees are insects' step connects it to the refusal.",
+      "pass": true
+    },
+    "plain:golf-cart": {
+      "why": "The explanation links the reason to the provision: the golf cart is a motor vehicle, and the quoted provision says motor vehicles and their parts or covers are not covered property. A policyholder can see why the canopy and seat are refused. It adds nothing that is not in the entries, though 'No payment was issued' is consistent with E228 saying the item was taken out of the batch. It passes.",
+      "pass": true
+    },
+    "plain:fence-stain": {
+      "why": "The explanation links the grey stain from years of sun to the provision on fading and slow change from age or weather, so a policyholder can see why this provision leads to the refusal. It uses the facts from the key and quotes the provision. However, it adds dates (12 May, 8 July) and a $860 approval that are not tied to dates in the entries, and the provision it cites as 'Exclusions 6' is not stated in the provision text. It also does not spell out that hail marks not going through the stain means the damage is only the age-related grey. These additions and the missing link mean it does not fully pass.",
+      "pass": false
+    },
+    "plain:weather-vane": {
+      "why": "The explanation repeats the reason (dings, still turns and points) and quotes the provision, but never links them. It does not say that the dings change only the look and that the vane still does its work, so the provision applies. A policyholder is left to make that connection. It adds no new facts or promises, but the missing link means it does not explain why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:deck-boards": {
+      "why": "The explanation links the reason to the provision: rot is soft boards, rot takes years, and the provision excludes slow change from age or weather. A policyholder can see why this leads to refusal. But it adds facts not in the reason, provision or entries: the visit date of 20 June and the claim that the $1,900 is refused as the deck boards amount (that figure is in E73, so it is fine), while the 20 June date is not in any entry. The 'Exclusions 6' citation is also not in the provision text. These additions make it fail.",
+      "pass": false
+    },
+    "plain:satellite-dish": {
+      "why": "No provision is given, so the explanation cannot link the reason to what a provision says. It restates the reason (dish belongs to TV company, free replacement) and adds a request to contact the company, which is not in the reason, provision or entries. It also flags that the policy wording must be added, which confirms the link is missing.",
+      "pass": false
+    },
+    "plain:honey-workshop": {
+      "why": "The explanation links the reason to the provision: he fills jars there to sell, so it is a structure where goods are packed for sale, and the quoted provision excludes such structures. A policyholder can see why this leads to the refusal. It adds no new fact, number or promise beyond the $780 repair figure from E124 and the Coverage B quote from the provision. It does not merely repeat either one.",
+      "pass": true
+    },
+    "plain:patio-stove": {
+      "why": "No provision exists, so the explanation cannot link the reason to what a provision says. It mostly repeats the reason (photo shows crack, hail did not cause it) and leaves a placeholder for the adjuster to add wording. It also points to a rule about loss caused by the covered event that is not among the provisions given. It does not explain why a provision leads to the refusal, so it fails.",
+      "pass": false
+    }
+  }
+}

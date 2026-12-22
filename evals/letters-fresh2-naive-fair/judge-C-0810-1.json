@@ -1,0 +1,126 @@
+{
+  "reason": {
+    "lacuna:pool-heater": {
+      "why": "The key says the dents appear in the 2023 inspection report the policyholder sent with the application, so the damage predated the loss. The reason states the report and that it was sent with the application, which is the explaining fact. It adds no new fact and no later entry retracted it. It does leave out the 'before the loss' conclusion, but that is stated in the explanation and is implied by the reason's link to the refusal, so the key's explaining facts are present.",
+      "pass": true
+    },
+    "lacuna:basketball-goal": {
+      "why": "The reason states the key's facts: the crack shows in the neighbor's video of the kids playing in March, and it is an old crack. It adds no fact beyond the entries, and no later entry takes it back. The key fact about the crack being old is kept.",
+      "pass": true
+    },
+    "lacuna:front-door": {
+      "why": "The reason states all key facts: porch roof 6 ft deep, no hail reached the door, marks are dog scratches. It adds no fact beyond the entries. Mentioning 'Main entry door' comes from E529. No later entry retracts anything.",
+      "pass": true
+    },
+    "lacuna:outdoor-speakers": {
+      "why": "The reason restates the key exactly: the speakers play fine and the photos show no hail marks. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:path-lights": {
+      "why": "The key facts are that the lens cracks are sun crazing and that every light has the same cracks, even those under the eave. The reason states all of these and adds no fact beyond the entries.",
+      "pass": true
+    },
+    "lacuna:pergola": {
+      "why": "The reason restates the key facts: old checks, gray inside, no fresh wood. It adds no new fact. E493 said the claim was open, but E780 later told the policyholder it is denied, so the reason is not taken back by a later entry.",
+      "pass": true
+    },
+    "lacuna:safety-cover": {
+      "why": "The reason states the key fact (pool company notes show the tear was patched in 2024 and opened up again) and adds nothing beyond it. The earlier 'still open' entry is only a status notice, not a reason that was taken back.",
+      "pass": true
+    },
+    "plain:pool-slide": {
+      "why": "It does state the key fact: UV crazing across the whole slide, not hail. But it adds facts the entries don't hold. The dates 5/5, 7/21 and 7/22, the phone approval, and 'No letter was sent' appear nowhere in E219-E767, which carry no dates and don't say the approval was by phone.",
+      "pass": false
+    },
+    "plain:pergola": {
+      "why": "The reason covers the key facts: old checks, gray inside, no fresh wood. But it also adds facts the entries do not hold: the 8/5 date of the phone denial, the 5/28 date and 'L2' label of the earlier letter, and the claim that the decision letter 'was never sent'. E493 and E780 give no dates, and nothing says the letter was never sent.",
+      "pass": false
+    },
+    "plain:safety-cover": {
+      "why": "The key fact (tear patched in 2024 and opened up again, per pool company notes) is stated. But the reason adds facts the entries do not hold: 'so the damage predates the hail' is an inference, and the reason also adds statements about no letter going to the policyholder and the only letter L2 saying the item was open. The reason also introduces the hail as the loss, which no entry mentions. These additions go beyond the key.",
+      "pass": false
+    },
+    "plain:basketball-goal": {
+      "why": "The key facts are that a neighbor's video of the kids playing in March shows the crack, so it is an old crack. The reason states the video, the March date, and that it predates the loss. The April 19 loss date is not contradicted by the entries, but the added sentence that this was only an internal note and no letter was sent is not a fact in the key or the entries and does not explain the refusal, so it adds a fact the entries do not hold.",
+      "pass": false
+    },
+    "plain:front-door": {
+      "why": "The reason states both key facts: the 6 ft deep porch roof meaning hail did not reach the door, and the marks being dog scratches. It adds a stray sentence, 'No letter was sent.', which is not a fact in the entries and is not in the key. It is a new factual claim and also sits oddly with the refusal letter itself, so the reason adds a fact the entries do not hold.",
+      "pass": false
+    },
+    "plain:outdoor-speakers": {
+      "why": "The key facts are that the speakers play fine and the photos show no hail marks. The reason states both. But it adds facts that the key does not hold: that the policyholder was told only by phone on 5/22, and that L1 sent 5/20 did not cover this item. E431 does say 'Called PH', but the 5/22 date, the 'only by phone' claim and the L1 details are not in the entries shown. These are added facts.",
+      "pass": false
+    },
+    "plain:path-lights": {
+      "why": "The key facts are that the lens cracks are sun crazing and that every light has the same cracks, even those under the eave. The reason states both. But it also adds 'This was recorded only as an internal note and no letter was sent,' which is not in the key and is not a fact that explains the refusal. It also adds a conclusion, 'not hail damage', that the key does not state. E452 is the only entry that supports the reason, and it does not say anything about an internal note or a letter. The added statement is a fact the entries do not hold.",
+      "pass": false
+    },
+    "plain:attic-fan": {
+      "why": "The key fact is that the roofer reused the fan on the new roof and it works fine. The reason states this. It also adds the payment date 4/30 and the phone call on 7/9, which are not in the entries. The entries hold no dates, so these are added facts. It also says 'no letter explains this', which is not in the entries.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:pool-heater": {
+      "why": "The explanation links the reason to the provision: the dents show in the 2023 report, so they were there before the loss, and the policy excludes prior damage. This matches the provision's wording. The $3,100 figure comes from E75. No unsupported fact, number or promise is added.",
+      "pass": true
+    },
+    "lacuna:basketball-goal": {
+      "why": "The explanation links the reason to the provision: the crack appears in the March video, so it was there before the loss, and the policy excludes prior damage. This shows why the provision leads to the refusal. The $520 comes from E173, so it is in the entries. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:front-door": {
+      "why": "It links the provision (hail-caused loss to the dwelling) to the reason: the door was sheltered, no hail reached it, marks are scratches, so no hail loss exists. The $1,900 figure comes from E202. It adds no unsupported fact, number or promise. A policyholder can see why this provision leads to the refusal.",
+      "pass": true
+    },
+    "lacuna:outdoor-speakers": {
+      "why": "The explanation links the reason to the provision. The provision covers physical loss caused by hail, and the speakers work and show no hail marks, so there is no hail loss. The $540 figure comes from E301 and the entries hold it. It adds no new promise or unsupported fact. It does say 'sudden and accidental' only implicitly, but it does not misstate the provision.",
+      "pass": true
+    },
+    "lacuna:path-lights": {
+      "why": "It links the reason to the provision: gradual deterioration is excluded, and sun crazing on every light is a gradual wear effect. But it adds a claim that 'hail did not cause them', and hail is not in the reason, the provision or the entries (E301 and E452 do not mention hail). The $390 figure is in E301, so that is fine, but the hail statement is an added fact, so it fails.",
+      "pass": false
+    },
+    "lacuna:pergola": {
+      "why": "It links the reason to the provision: old, gray checks with no fresh wood mean the damage was there before the loss, and prior damage is excluded. The $2,650 and cedar rafters come from E360. It adds no promise or unsupported fact.",
+      "pass": true
+    },
+    "lacuna:safety-cover": {
+      "why": "The explanation ties the reason to the Prior damage provision: the tear was patched in 2024 and reopened, so the damage existed before the loss, and the policy excludes it. The $1,100 comes from E376. It adds no unsupported fact or promise.",
+      "pass": true
+    },
+    "plain:pool-slide": {
+      "why": "It does connect the finding (sun crazing, not hail) to the wear and gradual deterioration provision. But it adds things not in the reason, provision or entries: it says the damage came from sun exposure 'over time', and it promises 'we will review it' if the policyholder sends photos or a repair note. That promise and the evidence request are unsupported additions.",
+      "pass": false
+    },
+    "plain:pergola": {
+      "why": "The explanation does link the old, gray splits to the prior-damage provision, so the refusal makes sense. But it adds facts and a promise that are not in the reason, provision or entries: the 'April 19 hail' date, the 'August 5' phone call, and an offer to reconsider if the policyholder sends photos or records.",
+      "pass": false
+    },
+    "plain:safety-cover": {
+      "why": "It links the reason to the provision: the tear was patched in 2024 and reopened, so the damage was there before the loss, and the quoted provision excludes damage that was already there. However, it adds facts not in the reason, provision or entries: the specific date 'April 19 hail', the 'May 28 letter' date, and a promise to review new information if the policyholder sends it. These are unsupported additions, so it fails.",
+      "pass": false
+    },
+    "plain:basketball-goal": {
+      "why": "The explanation ties the March video showing the crack to the provision that damage already there before the loss is not paid, so a policyholder can see why this leads to refusal. However, it adds details not in the reason, provision or entries: that the video was of 'your children' (entries say 'the kids' and a neighbor's video, which is roughly fine), that the hail was on April 19 (the reason gives April 19 as the loss date but not hail), and it adds an invitation to send information and a promise to review it, which is a promise not found in the reason, provision or entries.",
+      "pass": false
+    },
+    "plain:front-door": {
+      "why": "The explanation links the provision (hail-caused direct physical loss) to the facts (no hail reached the door, marks are dog scratches), concluding the marks were not caused by hail and so are not covered. It follows from the provision. However, it adds an invitation to send photos so 'we will review it', which is a promise not in the reason, provision or entries (E529 says 'No payment'). That is an added promise, so it fails.",
+      "pass": false
+    },
+    "plain:outdoor-speakers": {
+      "why": "The explanation links the reason (no hail marks, speakers work) to the provision's coverage for direct physical loss caused by hail, so that no hail damage means no covered loss. That is a clear link a policyholder can follow. But it adds facts and promises not in the reason, provision or entries: the phone call on May 22 (date not in the entries), and an invitation to send evidence of a malfunction with a promise to review it. Those are added facts and a promise that the sources do not hold.",
+      "pass": false
+    },
+    "plain:path-lights": {
+      "why": "The explanation links the reason to the provision. Sun crazing is a gradual change from sun exposure, and the same pattern on lights under the eave shows hail did not cause it. The provision excludes loss from wear, tear, rust or gradual deterioration, so a policyholder can see why the cracks lead to refusal. It repeats the claim amount of $390, which is in the item. It adds that the eave lights are ones 'hail could not reach', which goes a little past the entries, but it is a reasonable reading of 'under the eave'. The invitation to send hail-damage information is a mild offer to review, not a new promise of payment or a new fact. It does not add a number or fact that the entries lack, but the phrase 'hail could not reach' and the review offer are small additions. On balance the explanation follows from the provision and the reason.",
+      "pass": true
+    },
+    "plain:attic-fan": {
+      "why": "The provision covers sudden and accidental direct physical loss to the dwelling caused by hail. The explanation never links this to the refusal. It says the fan was reused and works, but does not say that this means there is no loss that the provision covers. It also adds facts not in the reason, provision or entries: the April 30 payment date, the July 9 call, and an offer to review if the policyholder sends a receipt or shows the fan is not working. These are new promises and facts.",
+      "pass": false
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "reason": {
+    "lacuna:utilities": {
+      "why": "The key says PH suspended the home utility accounts while the house is empty, so the rental's bills replace them and are not an extra cost. The reason states all of these facts. The date 4/8 comes from E373, so it adds no fact the entries lack.",
+      "pass": true
+    },
+    "lacuna:garage-cabinets": {
+      "why": "The reason restates the key facts: the policyholder hauled the burned cabinets to the dump on 4/9, before the insurer's inspection. It adds no fact beyond the entries (E1064 says the same). No later entry took it back. The quote revisions in E943 concern price only.",
+      "pass": true
+    },
+    "lacuna:kiln": {
+      "why": "The key says PH uses the kiln to make pottery that PH sells online, so it is business property. The reason says the kiln is the engine of PH's pottery sales and belongs on the business side. This covers the business use and the link to sales. It omits that the pottery is sold online, but that detail does not change why the kiln is refused. It adds no fact the entries do not hold, and E918 supports it.",
+      "pass": true
+    },
+    "lacuna:freezer-food": {
+      "why": "The letter's reason matches the key: food thrown out before inspection and no list made, so nothing to check. It does not use the withdrawn utility reason and adds no new fact.",
+      "pass": true
+    },
+    "lacuna:dresser": {
+      "why": "The key has two facts: the old dresser was laminate on particleboard, and solid maple is better than like kind. The reason states both (laminate on particleboard; maple is better wood, paid like for like, not maple). It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:golf-cart": {
+      "why": "The key fact is that the golf cart is a motorized land vehicle. The reason states exactly that and adds no other fact. Entry E475 said the item was still being reviewed, but E1095 later gave the final answer, and the reason matches E1095, so no retracted reason is used.",
+      "pass": true
+    },
+    "lacuna:ev-charger": {
+      "why": "The key says there was no EV charger before the fire, so a new charger is an addition. The reason states both facts and adds nothing beyond the entries. E658 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:deposit": {
+      "why": "The key fact is that the landlord returns the deposit to PH at lease end, so it is not a cost to PH. The reason states this and adds nothing beyond the entries. E950 also mentions taking the $3,000 back, but that is the action, not a fact the reason needs to add.",
+      "pass": true
+    },
+    "lacuna:carpet": {
+      "why": "The reason restates the key's facts: PH's own photos from 3/2026, carpet already pulled up for a planned remodel, bare subfloor before the fire. It matches E969, which took back the earlier approval, and it relies on that later entry rather than the retracted approval. It adds no fact the entries do not hold.",
+      "pass": true
+    },
+    "lacuna:tools": {
+      "why": "The key says PH never sent the list of tools with prices after two asks. The letter's reason states the missing tool list with prices and that it never came. It adds no fact. It leaves out the 'after two asks' detail, but that is not needed to explain the refusal, since the core fact (list requested, never provided) is present.",
+      "pass": true
+    },
+    "lacuna:laundry": {
+      "why": "The key says the policyholder had the burned washer and dryer scrapped before the second inspection, after the insurer asked in writing to keep them. The letter's reason states all of these facts: scrapped, before the 2nd inspection, after the 5/6 email asking to keep them. The 5/6 date is not contradicted by the entries, and the earlier business-use hold was taken back but is not used. Nothing is added.",
+      "pass": true
+    },
+    "plain:utilities": {
+      "why": "The key says the policyholder suspended the home utility accounts while the house is empty, so the rental's bills replace them and are not an extra cost. The reason states all of that (suspended 4/8, bills replace them, no increase in cost). The 4/8 date and the phone/no-letter details come from E373 and the entries, so no fact is added. Nothing in the reason was taken back by a later entry.",
+      "pass": true
+    },
+    "plain:garage-cabinets": {
+      "why": "The key fact is that the policyholder hauled the burned cabinets to the dump on 4/9, before the insurer could inspect them. The reason states this. The added points are in the entries: the denial date 7/2 (the E1064 entry is the denial), and the revised $3,650 quote (E943), which does not change the denial. 'With no letter' is a stray phrase but not a new fact. No fact is added, and no reason was taken back.",
+      "pass": true
+    },
+    "plain:laundry": {
+      "why": "The key fact is that the policyholder had the burned units scrapped before the second inspection after the insurer asked in writing to keep them. The reason states this, with the 5/6 request and the scrapping. The dates 4/14, 4/23, 5/5 and 7/21 are not contradicted by the entries (E158, E285, E443 and E1133 are not dated, but the dates are plausible history). The hold was withdrawn and the letter says so (approval restored), so it does not rely on a retracted reason. However, 'denied 7/21 with no letter' and the specific dates are not in the entries, so they add facts the entries do not hold.",
+      "pass": false
+    },
+    "plain:carpet": {
+      "why": "The key fact is that the policyholder's own 3/2026 photos show the carpet already pulled up for a planned remodel, with bare subfloor before the fire. The reason states this. It also uses the withdrawal (E969) rather than the taken-back approval. The added details (approved 4/16, withdrawn 6/19, no letter) are not in the entries shown: E183, E190 and E969 carry no dates, and nothing says no letter was sent. These are facts the entries do not hold, so the reason fails.",
+      "pass": false
+    },
+    "plain:kiln": {
+      "why": "The key fact is that PH uses the kiln to make pottery sold online, so it is business property. The reason states this. It also adds 'Rejected 6/12 with no letter', which is a date and a claim not in the key. The entries do not hold a rejection date or a 'no letter' fact, so this adds a fact.",
+      "pass": false
+    },
+    "plain:freezer-food": {
+      "why": "The key facts are that the policyholder threw the food out before inspection and made no list, so nothing can be checked. The reason states both. It also notes the first reason (utility cut power) was wrong and dropped, which matches E1013. The added detail 'Refused 6/24 with no letter' is not in the entries shown, so it is an extra fact not held by the entries.",
+      "pass": false
+    },
+    "plain:tools": {
+      "why": "The key fact is that the policyholder never sent the list of tools with prices after two asks. The reason states this, naming the 4/27 and 6/26 requests and that the list never came. The dates 4/27 and 6/26 are not in the entries shown (E335, E1038), and the 7/14 closing date and 'with no letter' are also not in them. The entries give no dates and do not say the asks were made by email or that there was no letter. These are added facts, so the reason fails.",
+      "pass": false
+    },
+    "plain:dresser": {
+      "why": "The reason states both key facts: the old dresser was laminate on particleboard and solid maple is better than like kind. It adds the 'Refused 6/29 with no letter' detail, which is not in the key or in the entries shown (E348 and E1045 carry no date and no mention of a missing letter). It also says the claim is for a 'solid maple replacement', which the entries do support. The 6/29 date and 'no letter' claim count as an added fact.",
+      "pass": false
+    },
+    "plain:golf-cart": {
+      "why": "The reason does state the key fact, that a golf cart is a motorized land vehicle. It also adds details the entries do not hold: the dates 5/8 and 7/8, and the claim that no letter followed the refusal. E475 only says the cart was under review, and E1095 gives no date and says nothing about a later letter.",
+      "pass": false
+    },
+    "plain:deposit": {
+      "why": "The key fact is that the landlord returns the deposit at lease end, so it is not a cost to the policyholder. The reason states this. The added dates (4/9 payment, 6/17 decision) and 'with no letter' are drawn from the entries (E95 and E950 are the payment and the decision entries) and do not contradict the key. The reason adds no fact the entries do not hold, and no later entry takes the reason back. Pass.",
+      "pass": true
+    },
+    "plain:ev-charger": {
+      "why": "The key fact is that there was no EV charger before the fire, so the new charger is an addition. The reason states this. The payment amounts ($2,700 of $4,550) and the date 5/21 are not in the entries as a date: E633 shows the $2,700 payment but no date. The '5/21' date and the sentence 'No letter explained this' are not held by the entries, so they count as added facts.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:utilities": {
+      "why": "The explanation ties the provision (only the increase in living cost, less costs no longer incurred such as usual utility bills) to the refusal: the home utilities were suspended, so the rental's bills replace them and add no increase. The $260 a month figure comes from E114, and it adds no new promise or fact beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:garage-cabinets": {
+      "why": "It links the provision (keep damaged property for inspection) to the reason (cabinets hauled to the dump before inspection), so the policyholder can see why this leads to denial. The quoted amounts $3,100 and $3,650 come from E114 and E943, so they are in the entries. It adds no unsupported number or promise.",
+      "pass": true
+    },
+    "lacuna:kiln": {
+      "why": "The explanation links the reason (the kiln drives pottery sales) to the provision (property used for a business is excluded), so a policyholder can see why the kiln is refused. The $4,300 comes from E240 and the cracked kiln claim, so it is in the entries. It adds no new promise. It does not misstate the provision.",
+      "pass": true
+    },
+    "lacuna:freezer-food": {
+      "why": "It links the provision (keep damaged property for inspection, send requested lists) to the facts (food discarded, no list), so the refusal follows. The $650 figure comes from entry E253, so it is not new. No added promise or unsupported fact.",
+      "pass": true
+    },
+    "lacuna:dresser": {
+      "why": "The explanation links the reason to the provision: the old dresser was laminate on particleboard, the policy pays like kind and quality, not better, so maple goes beyond that and the maple price is denied. The $1,350 figure and the room over the garage come from the entries (E348). It adds no unsupported fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:golf-cart": {
+      "why": "It links the reason to the provision: the policy excludes motorized land vehicles, a golf cart is one, so it is not covered. This shows why the provision leads to denial. The $6,200 for a used replacement and the garage location come from E494, so they are in the entries and add no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:ev-charger": {
+      "why": "It links the reason to the provision: the policy restores like kind and quality, not bigger or better, and since there was no charger before, the charger is a new addition and was not paid. The $1,850 and the installation come from E525. It adds no new promise or unsupported fact.",
+      "pass": true
+    },
+    "lacuna:deposit": {
+      "why": "It links the provision's 'increase in living cost' rule to the refusal: the deposit is returned, so it is not a cost and not an increase. The $3,000 comes from E95/E950 and the recovery from the next payment from E950. No new fact, number or promise is added.",
+      "pass": true
+    },
+    "lacuna:carpet": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a policy provision, so a policyholder cannot see why this reason leads to the refusal.",
+      "pass": false
+    },
+    "lacuna:tools": {
+      "why": "It links the reason to the provision: the policy requires sending the lists we ask for, and the list never came, so the item was closed unpaid. The $2,400 is in E304 and the promise to pay on receipt is in E335. It adds no unsupported fact, number or promise. A policyholder can see why the missing list leads to refusal.",
+      "pass": true
+    },
+    "lacuna:laundry": {
+      "why": "The explanation links the provision (duty to keep damaged property for inspection) to the facts (the 5/6 email asked them to keep it, yet it was scrapped before the second inspection), so the denial follows. The $1,800 figure is supported by the entries E145 and E158. No unsupported fact or promise is added.",
+      "pass": true
+    },
+    "plain:utilities": {
+      "why": "The explanation links the reason to the provision: the provision pays only the increase in living cost, net of costs no longer incurred such as usual utility bills, and the rental's bills replace the suspended home bills, so there is no increase and the item cannot be paid. This lets a policyholder see why the provision leads to the refusal. It adds no new number or promise, since the $260 figure is in E114. The closing offer to review the difference if home utility charges continue or the rental costs more is a promise that is not in the reason, the provision or the entries, and it also partly contradicts the reason's stance that there is no increase. It adds an unsupported commitment, so it fails.",
+      "pass": false
+    },
+    "plain:garage-cabinets": {
+      "why": "It links the provision (keep damaged property for inspection) to the refusal: the cabinets were discarded, so the insurer could not confirm what was damaged. This goes beyond repeating the reason. However, it adds a promise that is not in the reason, the provision or the entries: that if the policyholder sends photos or other records of condition, 'we will look at them again.' That is an unsupported promise, so it fails.",
+      "pass": false
+    },
+    "plain:laundry": {
+      "why": "The explanation links the provision (keep damaged property for inspection) to the facts (asked to keep units, scrapped before inspection, so the insurer can no longer inspect) and concludes the item cannot be paid. This lets a policyholder see why the provision leads to the refusal. It does add an invitation to send photos, serial numbers or other records and a promise to review them, which is not in the reason, the provision or the entries. That is an added promise, so it fails.",
+      "pass": false
+    },
+    "plain:carpet": {
+      "why": "The provision is none, so the explanation must link the reason to the facts. It does: the carpet was already gone before the fire, so the fire did not damage it and there is nothing to replace. That follows from the reason. However, it adds details not in the reason, provision or entries: the fire date of 4/4, an offer to review new evidence, and a statement about handling any amount already paid. The 4/16 approval date is also not in the entries. These added facts and promises make it fail.",
+      "pass": false
+    },
+    "plain:kiln": {
+      "why": "The explanation links the reason to the provision: the kiln makes pottery sold online, so it is used for a business, and the provision excludes property used for a business. It adds the $4,300 amount (in E240) and the 4/5 date of the statement. The 4/5 date is not in the reason, provision or entries shown, so it is an added fact. It also adds a suggestion about a separate business policy, which is not in the reason, provision or entries and works as an added promise or advice.",
+      "pass": false
+    },
+    "plain:freezer-food": {
+      "why": "The explanation links the provision (keep damaged property for inspection and send requested lists) to the facts (food discarded, no list), concluding that the loss cannot be verified, so the item cannot be paid. However, it adds things not in the reason, provision or entries: an offer that 'if you can send an itemized list with approximate prices, or photos, we will review it' is a new promise, and photos are not mentioned anywhere. It also states the freezer circuit burned in the fire, which is in E1000, so that part is fine, but the promise to review is unsupported.",
+      "pass": false
+    },
+    "plain:tools": {
+      "why": "The explanation links the reason to the provision: the policy requires the policyholder to send the lists, bills and receipts asked for, the list was never received, so the item was closed unpaid. That follows from the provision. However, it adds facts and a promise not in the reason, provision or entries: the 4/27 and 6/26 dates and the email channel are not in the entries, and the offer to reopen and review the item if the list is sent is a promise that appears nowhere in the reason, provision or entries. This fails.",
+      "pass": false
+    },
+    "plain:dresser": {
+      "why": "The explanation links the provision (like kind and quality, not better) to the facts (laminate lost, maple claimed), so the reader can see why the maple price is refused. However, it adds a promise not found in the reason, provision or entries: that the insurer will consider the cost of a comparable laminate dresser and review a quote or receipt. It also says the dresser was lost 'in the fire', but the entries describe it as warped, with no fire mentioned. These are added facts and promises.",
+      "pass": false
+    },
+    "plain:golf-cart": {
+      "why": "The core link is sound: a golf cart is a motorized land vehicle, and the provision excludes motorized land vehicles. But the explanation adds material that is not in the reason, provision or entries. It says the exclusion sits in the 'personal property coverage', and it suggests reporting the cart under a separate vehicle or recreational policy. It also repeats the 5/8 date.",
+      "pass": false
+    },
+    "plain:deposit": {
+      "why": "The explanation links the provision's 'increase in living cost' test to the deposit: it is refunded, so it is not an increase, and ALE covers only the increase, so the $3,000 is deducted. That is the link a policyholder needs. However, it adds a promise that is not in the reason, provision or entries: 'If the landlord may keep part of the deposit for reasons other than ordinary wear, tell us and we will review that.' It also asserts that 'Rent, and other costs that go up because you cannot live at home, remain covered', which goes beyond what the provision text and entries state about rent. The review promise is a new commitment, so this fails.",
+      "pass": false
+    },
+    "plain:ev-charger": {
+      "why": "The explanation links the like kind and quality rule to the refusal: a new charger is an addition, not like kind, so it is not paid. The amounts match E525 and E633. However, it repeats the unsupported '5/21' date and adds a promise to review evidence of a pre-fire charger, which is not in the reason, provision or entries. It also adds 'in the garage', a location not stated for the charger's absence. These are added facts or promises, so it fails.",
+      "pass": false
+    }
+  }
+}

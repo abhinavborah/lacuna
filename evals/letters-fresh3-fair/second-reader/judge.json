@@ -1,0 +1,362 @@
+[
+ {
+  "case": 1,
+  "ref": "lacuna:pool-cleanout",
+  "reason": {
+   "why": "The key says PH never sent the pool service invoice after two asks. The reason 'no invoice after 2 asks' conveys that the invoice was not received after two requests. It adds no fact beyond the entries. It does not name the pool service invoice or the cleanout, but the item line gives that context, so a policyholder can understand it. No later entry took back this reason.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation is empty. It does not link the reason to the Records provision, so a policyholder cannot see why the missing invoice leads to no payment. It fails.",
+   "pass": false
+  }
+ },
+ {
+  "case": 2,
+  "ref": "plain:canoe",
+  "reason": {
+   "why": "The key facts are dry rot from years of sitting outside and the crack running along the rot. The letter states both (years of sitting out, dry rot, crack along the rot), attributes it to Cedar Creek, and adds only 'not hail', which is in E818. No fact is added or omitted.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation links the reason to the provision: the crack runs along dry rot from years outside, and the provision excludes loss caused by dry rot. It adds no new fact, number or promise. It states the link plainly, so a policyholder can see why the refusal follows.",
+   "pass": true
+  }
+ },
+ {
+  "case": 3,
+  "ref": "lacuna:avocados",
+  "reason": {
+   "why": "The key fact is that the policy does not cover trees for wind damage. The reason states that trees are covered only for fire, lightning, explosion, theft and vandalism, and that wind is outside that list. This matches E675 and the key, adds no fact the entries do not hold, and no later entry takes it back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "It links the provision (trees covered only for named perils, not wind) to the refusal by noting the trees were blown over by wind, so the replanting cost is not paid. The 3 trees and $1,800 come from E165. It adds no new promise or unsupported fact.",
+   "pass": true
+  }
+ },
+ {
+  "case": 4,
+  "ref": "plain:avocados",
+  "reason": {
+   "why": "The key fact is that the policy does not cover trees for wind damage. The reason says trees are covered only for fire, lightning, explosion, theft and vandalism and that wind is not on that list. This states the key fact and adds nothing the entries do not hold. No later entry took it back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation says the trees were blown over by wind, which matches E165. It then restates the provision's list and the wind exclusion. It does link the facts to the provision: wind is outside the listed perils, so the loss is not covered. It adds no new fact, number or promise. It is a little repetitive, but a policyholder can see why this provision leads to this refusal.",
+   "pass": true
+  }
+ },
+ {
+  "case": 5,
+  "ref": "lacuna:limb",
+  "reason": {
+   "why": "The key has two facts: the limb hit nothing and landed on the back lawn, and fallen tree removal is paid only when it damages a covered structure. The reason gives the first (hit nothing, landed on grass) and adds nothing unsupported. The second is the rule that explains the refusal, and it belongs to the provision and explanation, not the reason. The policyholder gets what happened, so the reason passes.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation is empty. It does not link the reason (the limb hit nothing) to the provision (fallen trees are paid only when they damage a covered structure), so a policyholder cannot see why this provision leads to the refusal.",
+   "pass": false
+  }
+ },
+ {
+  "case": 6,
+  "ref": "lacuna:greenhouse",
+  "reason": {
+   "why": "The key says PH took the panel clips off last summer for venting and never put them back, which is why the panels blew off. The letter states exactly this, and the added 'Lack of upkeep' is the conclusion from E713, not a new fact. It does not use the withdrawn 'old and brittle' reason and adds no fact outside the entries.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation ties the provision (no cover for damage from lack of upkeep) to the facts (clips removed and not put back, so the panels blew off), so a policyholder can see why this leads to a refusal. The $1,700 and 14 panels come from E90, and it adds no new promise or fact.",
+   "pass": true
+  }
+ },
+ {
+  "case": 7,
+  "ref": "plain:utilities",
+  "reason": {
+   "why": "The key says PH suspended the home utility accounts while the house is empty, so the rental's bills replace them with no extra cost. The letter states all of this. The date 4/8 comes from E373, so it is not an added fact. Nothing was left out and no entry was taken back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "It links the provision's rule (pays only the increase, net of costs you no longer have such as usual utility bills) to the refusal: the home utilities are no longer being paid, so the rental's bills add no cost. It adds no new fact, number or promise. It does not mention the suspension itself, but the provision and reason cover that, and the link is clear.",
+   "pass": true
+  }
+ },
+ {
+  "case": 8,
+  "ref": "lacuna:rental-car",
+  "reason": {
+   "why": "The reason restates the key's facts (hotel 2 miles, unit 2.5 miles, no extra commute cost) and adds nothing beyond the entries. E306 supports every fact, and no later entry retracts it.",
+   "pass": true
+  },
+  "explains": {
+   "why": "It links the provision (pays only added cost of living elsewhere) to the reason (the hotel is closer than the unit, so the commute adds no cost), so a policyholder can see why the $410 is refused. The $410 comes from E105. It adds no new fact or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 9,
+  "ref": "plain:deck-stain",
+  "reason": {
+   "why": "The reason states both key facts: the contractor's photos show the stain peeling bare in big patches, and this is age, not hail. It adds no facts beyond the entries. It also uses the later entry E668 that took back the approval, not the earlier approval.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation mostly repeats the reason and then restates the provision (wear and tear, aging). It does not link the two, for example by saying that because the peeling is age-related, it falls under the wear and age exclusion, so the loss is not covered. It leaves the policyholder to make the connection, so it only repeats the reason and the provision.",
+   "pass": false
+  }
+ },
+ {
+  "case": 10,
+  "ref": "plain:parquet",
+  "reason": {
+   "why": "The key's facts are that the dining room parquet is dry and sound, and that water reached only the parlor so the dining room would be replaced only to match. The letter states the boards are dry and sound and that the scope stops at the parlor threshold where the water went. That conveys water reached only the parlor. It omits the 'replaced only to match' fact, though that is carried by the explanation. A policyholder needs the matching purpose to understand the refusal, and the reason leaves it out. It adds no unsupported fact.",
+   "pass": false
+  },
+  "explains": {
+   "why": "The explanation links the reason to the provision: the dining room boards were undamaged, and replacing them only to match the parlor falls under the matching provision, which excludes paying for undamaged material in other rooms. It follows from the provision and adds no new fact, number or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 11,
+  "ref": "lacuna:blinds",
+  "reason": {
+   "why": "The key fact is that ultrasonic cleaning restored all 7 blinds. The reason states exactly that, and adds no fact beyond the entries. The replacement quotes (E411, E840) are not used as the reason, and E999 is the latest entry, so nothing was taken back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation links the provision (pay to clean, not replace, when cleaning restores the property) to the reason (ultrasonic cleaning restored all 7 blinds), so a policyholder can see why replacement is refused. It adds no new fact, number or promise beyond the reason, provision and entries.",
+   "pass": true
+  }
+ },
+ {
+  "case": 12,
+  "ref": "plain:trim",
+  "reason": {
+   "why": "The key has two facts: the limbs are still on a living tree and did not fall on anything, and fallen tree removal is paid only when it damages a covered structure. The reason states the first fact, which is what explains the refusal. It adds no fact beyond the entries (E315 says the same). The second key fact is the policy rule, which the explanation covers, and the reason does not need to repeat it for the policyholder to see why the line was refused.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation restates the provision (a fallen tree is removed only when it damages a covered structure) and ties it to the reason (the limbs are still on a living tree and fell on nothing), so the policyholder can see why this provision leads to the refusal. It adds no new fact, number or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 13,
+  "ref": "plain:doorbell",
+  "reason": {
+   "why": "The key has two facts: the wall camera was the contractor's temporary camera, and the policyholder's own camera is still in its box. The reason states both, attributes them to the foreman as in E920, and adds no new fact. It does not rely on the earlier approval (E200), which E920 took back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "It links the reason to the provision: the removed camera is said to be the contractor's, and the policy excludes property of contractors or workers. This shows why the refusal follows. It adds no new fact, number or promise. It is brief but does connect the two.",
+   "pass": true
+  }
+ },
+ {
+  "case": 14,
+  "ref": "lacuna:well-covers",
+  "reason": {
+   "why": "The key says the plastic covers are brittle, yellow and cracked from age, not from hail. The reason states exactly these facts and adds nothing beyond the entries. E743 (discontinued size, $520 replacement) is not used and nothing was taken back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation links the provision (wear, tear, aging, sun damage excluded) to the facts (brittle, yellow plastic cracked from age, not hail), so a policyholder can see why aging damage leads to refusal. It adds no new fact, number or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 15,
+  "ref": "lacuna:greenhouse",
+  "reason": {
+   "why": "The reason states the key fact: PH removed the panel clips last summer for venting and never put them back, which is why the panels blew off. It uses the later E713 reason, not the 'old and brittle' reason that was taken back. It adds no fact beyond the entries. 'Lack of upkeep' is the entry's own characterization.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation links the reason to the provision: the policy excludes damage from lack of upkeep, and the clips were removed and never replaced, so the panels blew off. This lets a policyholder see why the exclusion leads to the refusal. The $1,700 and the 14 panels come from E90. It adds no new fact or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 16,
+  "ref": "lacuna:doorbell",
+  "reason": {
+   "why": "The key says the camera taken from the wall was the contractor's temporary camera and the policyholder's own is still in its box. The reason states both facts and adds nothing beyond the entries. E920 withdrew the E200 approval, so the reason is not one a later entry took back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation links the provision (no cover for contractors' or workers' property) to the fact that the camera on the wall was the contractor's, so the reason leads to the refusal. The $260 matches E192, E200 and E920. It adds no new fact or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 17,
+  "ref": "plain:pressure-washer",
+  "reason": {
+   "why": "The reason states the key facts: the washer is the painter's machine and the painter confirmed it. It adds no fact beyond the entries, and E1020 supports it. No later entry takes it back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "It links the reason to the provision: the washer is the painter's own tool, and the policy excludes property of contractors or workers, including their tools. This shows why the refusal follows. It adds no new fact, number or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 18,
+  "ref": "plain:greenhouse",
+  "reason": {
+   "why": "The key says the clips were removed last summer for venting and never put back, which is why the panels blew off. The reason states these same facts and adds nothing beyond the entries. The earlier 'old and brittle' reason was taken back, and the reason does not use it.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation links the provision (no cover for damage from lack of upkeep) to the facts (clips removed and not put back, so panels blew off), so a policyholder can see why this leads to a refusal. It adds no new fact, number or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 19,
+  "ref": "plain:kiln",
+  "reason": {
+   "why": "The key says PH uses the kiln to make pottery that PH sells online, so it is business property. The reason says the kiln is the engine of the pottery sales, making it business property. This conveys the business use tied to sales, and adds no new fact. No later entry took it back. 'Engine of your pottery sales' is a loose paraphrase of making pottery that is sold, and it omits the online detail, but that detail is not needed to explain the refusal.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation links the kiln's use for pottery sales to the provision's exclusion of property used for a business, so a policyholder can see why this leads to refusal. It adds no number, promise or fact beyond the reason, provision and entries. It is close to a restatement, but it does connect the reason to the provision's wording on use for a business.",
+   "pass": true
+  }
+ },
+ {
+  "case": 20,
+  "ref": "plain:deposit",
+  "reason": {
+   "why": "The key fact is that the landlord returns the deposit to the policyholder at lease end, so it is not a cost to them. The letter states this, with 'you' for 'PH', and adds no fact beyond the entries. The entries also mention taking the $3,000 back from the next payment, but the key does not require it, and no later entry takes the reason back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The provision says additional living expense pays the increase in cost, and the explanation restates that. It then says the deposit returns to the policyholder, so it is not a cost. This links the reason to the provision and shows why the deposit is not covered. It adds no new fact, number or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 21,
+  "ref": "lacuna:well-covers",
+  "reason": {
+   "why": "The key says the plastic covers are brittle, yellow and cracked from age, not hail. The reason states all of these facts and adds nothing the entries do not hold. No later entry took back this reason.",
+   "pass": true
+  },
+  "explains": {
+   "why": "It links the aging exclusion to the covers being cracked from age, so the refusal follows from the provision. But it adds a fact that the reason and provision do not hold: the $520 larger size with brackets. It also states the $360 amount, which is in the entries but not in the reason or provision. The $520 replacement option was in a superseded entry about the discontinued size, and the letter brings it in as if it were part of the claim. This adds a number that is not in the reason or the provision.",
+   "pass": false
+  }
+ },
+ {
+  "case": 22,
+  "ref": "plain:trim",
+  "reason": {
+   "why": "The key has two facts: the limbs are still on a living tree and fell on nothing, and fallen tree removal is paid only when it damages a covered structure. The reason states the first fact, which is what explains the refusal for this line. It adds nothing beyond the entries (E315 says the same). The second key fact is the policy rule, which belongs to the provision and explanation, not the reason. No later entry took the reason back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The provision pays to remove a fallen tree only when it damages a covered structure. The explanation links this to the reason: the limbs are still on a living tree and have not fallen on a covered structure, so removal is not paid. A policyholder can see why this provision leads to this refusal. It adds no new fact, number or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 23,
+  "ref": "plain:wardrobe",
+  "reason": {
+   "why": "The key states two facts: the water rings are old, and the antique shop dates them to a radiator leak years ago. The reason states both. It adds no fact beyond the entries (E818 supports it). No later entry takes it back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "Provision is none, so there is nothing for the explanation to link the reason to. It only restates the reason and adds the conclusion 'not owed' without showing how any provision leads to the refusal. It does not let a policyholder see why this reason produces this refusal.",
+   "pass": false
+  }
+ },
+ {
+  "case": 24,
+  "ref": "plain:speakers",
+  "reason": {
+   "why": "The key facts are that the speakers still play and the hail only pitted the metal grilles. The reason states both and adds nothing. E765 is a late entry that supports the same reason, and no later entry takes it back (E788 is a request for coverage, not a retraction of the facts).",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation restates the reason and then the provision, but it does not link them. It never says that pitted grilles are marks on a metal surface, or that the grilles do not let water in, so a policyholder cannot see why this provision leads to this refusal. It mostly repeats the reason and the provision side by side.",
+   "pass": false
+  }
+ },
+ {
+  "case": 25,
+  "ref": "plain:garage-cabinets",
+  "reason": {
+   "why": "The key fact is that the policyholder hauled the burned cabinets to the dump on 4/9, before the insurer could inspect them. The letter states the cabinets were hauled to the dump on 4/9 before our inspection, so nothing was left to look at. It covers the key facts and adds nothing unsupported. No later entry takes the reason back; E943 only revises the quote.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation links the provision (keep damaged property for inspection) to the fact that the cabinets were taken to the dump before inspection, so a policyholder can see why this leads to refusal. It adds no new fact, number or promise beyond the reason, provision and entries.",
+   "pass": true
+  }
+ },
+ {
+  "case": 26,
+  "ref": "plain:padlock",
+  "reason": {
+   "why": "The key says the padlock belongs to the contractor and was on his job box. The reason states both facts (contractor's padlock, on his job box) and adds nothing beyond the entries. E520 supports it and no later entry takes it back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "The explanation links the reason (padlock belongs to the contractor) to the provision (property of contractors or workers is not covered), so a policyholder can see why the padlock line was left out. It adds no new fact, number or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 27,
+  "ref": "plain:rental-car",
+  "reason": {
+   "why": "The reason restates the key's facts (hotel 2 miles, unit 2.5 miles, no extra commute cost) with no added facts and no omissions. E306 supports it and nothing later retracts it.",
+   "pass": true
+  },
+  "explains": {
+   "why": "It links the provision (policy pays the added cost of living elsewhere) to the facts: since the hotel is closer than the unit, there is no added commute cost to pay. This shows why the provision leads to refusal, and it adds no new fact, number or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 28,
+  "ref": "lacuna:riding-mower",
+  "reason": {
+   "why": "The key fact is that the landscaper confirms the mower belongs to the landscaping crew, not to PH. The reason states this (crew's own machine, not PH's) and adds nothing beyond the entries. E966 is the only entry supporting it, and no later entry takes it back.",
+   "pass": true
+  },
+  "explains": {
+   "why": "It links the reason (the mower belongs to the crew, confirmed by the landscaper) to the provision (property of contractors and workers is excluded), so a policyholder can see why this leads to refusal. The $3,100 figure comes from E292 and is in the entries. It adds no new promise or unsupported fact.",
+   "pass": true
+  }
+ },
+ {
+  "case": 29,
+  "ref": "plain:statue",
+  "reason": {
+   "why": "The reason restates the key: no receipt, no photo, nothing showing ownership or cost. E352 supports it, no later entry withdrew it, and no fact is added.",
+   "pass": true
+  },
+  "explains": {
+   "why": "It links the policy's proof-of-ownership-and-value requirement to the missing receipt, photo and other proof, so a policyholder can see why the claim is refused. It adds no new fact, number or promise.",
+   "pass": true
+  }
+ },
+ {
+  "case": 30,
+  "ref": "plain:greenhouse",
+  "reason": {
+   "why": "The reason states the key fact: clips removed last summer for venting and never put back, which is why the panels blew off. It drops the earlier 'old and brittle' reason that E713 took back, and adds no new fact.",
+   "pass": true
+  },
+  "explains": {
+   "why": "It links the reason to the provision: removing the clips and not replacing them is lack of upkeep, and the policy excludes damage from lack of upkeep. It adds no new fact, number or promise beyond the reason and provision.",
+   "pass": true
+  }
+ }
+]

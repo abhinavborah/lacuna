@@ -1,0 +1,151 @@
+{
+  "claimId": "C-0703",
+  "method": "lacuna",
+  "run": 1,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Toilet valve repair",
+      "entryIds": [
+        "E31",
+        "E132"
+      ],
+      "quote": "the piece that burst is hers to replace",
+      "quoteEntryId": "E132",
+      "amount": 185,
+      "reason": "our part begins with the water damage, and the piece that burst is hers to replace",
+      "provisionId": "W1",
+      "provisionQuote": "We do not pay for the pipe, hose, valve or appliance that the water escaped from.",
+      "application": "You asked us to cover the $185 the handyman charged for the new toilet valve and line. We pay for the water damage, but not for the valve or line the water escaped from, and since that is the piece that burst, replacing it is yours to pay for."
+    },
+    {
+      "name": "Lost wages",
+      "entryIds": [
+        "E58",
+        "E101"
+      ],
+      "quote": "pay from a job sits outside of it",
+      "quoteEntryId": "E101",
+      "amount": 720,
+      "reason": "food and lodging is what it is for, and pay from a job sits outside of it",
+      "provisionId": "W4",
+      "provisionQuote": "We do not pay for lost wages",
+      "application": "You asked us to include the $720 in pay you lost during the four days you stayed home for the crews. This part of the policy covers the extra cost of food and lodging, and pay from a job sits outside of it, so we cannot include the $720."
+    },
+    {
+      "name": "Linen shelves",
+      "entryIds": [
+        "E82",
+        "E159"
+      ],
+      "quote": "Linen shelves in the hall: not approved.",
+      "quoteEntryId": "E159",
+      "amount": 310,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Den baseboards",
+      "entryIds": [
+        "E82",
+        "E210"
+      ],
+      "quote": "No go, water never got as far as the den, meter reads dry on all four walls.",
+      "quoteEntryId": "E210",
+      "amount": 450,
+      "reason": "water never got as far as the den, meter reads dry on all four walls",
+      "provisionId": "W3",
+      "provisionQuote": "We do not pay to replace parts that the water did not reach or did not harm.",
+      "application": "You asked us to cover $450 for baseboards in the den. We pay to repair parts the water damaged, but water never got as far as the den and the meter reads dry on all four walls, so we will not pay for these baseboards."
+    },
+    {
+      "name": "Piano tuning",
+      "entryIds": [
+        "E113",
+        "E234"
+      ],
+      "quote": "Won't be paying the tuning, left PH a msg saying so.",
+      "quoteEntryId": "E234",
+      "amount": 180,
+      "reason": "Tuner's own note says last tuned in 2019 and overdue, and the soundboard is dry.",
+      "provisionId": "W3",
+      "provisionQuote": "We do not pay to replace parts that the water did not reach or did not harm.",
+      "application": "You asked us to cover the $180 tuning for your piano. We pay for what the water damaged, but the tuner's note says the piano was last tuned in 2019 and is overdue, and the soundboard is dry, so the water did not harm it and we will not pay for the tuning."
+    },
+    {
+      "name": "Water bill",
+      "entryIds": [
+        "E126",
+        "E272"
+      ],
+      "quote": "Said we won't be paying it",
+      "quoteEntryId": "E272",
+      "amount": 95,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Ceiling repair",
+      "entryIds": [
+        "E147",
+        "E182",
+        "E297"
+      ],
+      "quote": "I am still $650 short on the ceiling.",
+      "quoteEntryId": "E297",
+      "amount": 2600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Inn stay",
+      "entryIds": [
+        "E204",
+        "E225"
+      ],
+      "quote": "Payment issued: inn, six nights, $696.",
+      "quoteEntryId": "E225",
+      "amount": 1044,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Shower wall rot",
+      "entryIds": [
+        "E245"
+      ],
+      "quote": "We are out on that one",
+      "quoteEntryId": "E245",
+      "amount": null,
+      "reason": "Black rot in the studs from a drip at the caulk line, months old at least, not our burst.",
+      "provisionId": "W2",
+      "provisionQuote": "or for mold or rot that comes from it",
+      "application": "We found black rot in the studs behind the shower wall panels around your upstairs tub. We do not pay for rot that comes from a slow drip, and this rot came from a drip at the caulk line that is months old at least and not from our burst, so we will not pay for it."
+    },
+    {
+      "name": "Cedar trunk repair",
+      "entryIds": [
+        "E283"
+      ],
+      "quote": "I have to decline the repair.",
+      "quoteEntryId": "E283",
+      "amount": null,
+      "reason": "the marks underneath are old rings from plant pots, and the wood is dry on the meter.",
+      "provisionId": "W3",
+      "provisionQuote": "We do not pay to replace parts that the water did not reach or did not harm.",
+      "application": "You asked us to repair the cedar trunk by your bed. We pay to repair what the water damaged, but the marks underneath are old rings from plant pots and the wood is dry on the meter, so the water did not harm it and we must decline the repair."
+    }
+  ],
+  "inputTokens": 81291,
+  "outputTokens": 9239,
+  "durationMs": 41950
+}

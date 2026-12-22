@@ -1,0 +1,154 @@
+{
+  "claimId": "C-0706",
+  "method": "lacuna",
+  "run": 1,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Florida Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Window covering",
+      "entryIds": [
+        "E54",
+        "E163",
+        "E545"
+      ],
+      "quote": "getting a house ready is the owner's own expense",
+      "quoteEntryId": "E163",
+      "amount": 620,
+      "reason": "Plywood receipt is dated 7 Oct, two days ahead of the storm. Rang PH, explained that getting a house ready is the owner's own expense.",
+      "provisionId": "10.7",
+      "provisionQuote": "Boards, sandbags and other work to prepare for a storm are a cost of owning the home.",
+      "application": "We cannot pay the $620 for the plywood and helpers to cover your windows. The policy leaves out boards and other work to prepare for a storm, and your receipt is dated 7 Oct, two days before the storm, so this was preparation and the $620 stays your own cost."
+    },
+    {
+      "name": "Generator rental",
+      "entryIds": [
+        "E92",
+        "E138"
+      ],
+      "quote": "Payment issued: generator rental, $540.",
+      "quoteEntryId": "E138",
+      "amount": 900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Front hall carpet",
+      "entryIds": [
+        "E151",
+        "E319"
+      ],
+      "quote": "Not payable, I said.",
+      "quoteEntryId": "E319",
+      "amount": 880,
+      "reason": "she told me herself that the hall window had been left open that night. Wind broke nothing there, rain just blew in.",
+      "provisionId": "10.2",
+      "provisionQuote": "only when the wind first breaks open a wall, a window or the top of the home",
+      "application": "We cannot pay the $880 for your soaked front hall carpet. Rain damage inside the home is paid only when wind first breaks open a wall, window or the top of the home, but the hall window was left open that night and wind broke nothing there, so the rain just blew in and this item is not payable."
+    },
+    {
+      "name": "Lanai ceiling fan",
+      "entryIds": [
+        "E151",
+        "E476"
+      ],
+      "quote": "it has been refused",
+      "quoteEntryId": "E476",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Irrigation well pump",
+      "entryIds": [
+        "E235",
+        "E256",
+        "E377"
+      ],
+      "quote": "I told PH we can't pay for it",
+      "quoteEntryId": "E377",
+      "amount": 1050,
+      "reason": "Motor is full of canal silt and the housing has a water line above it. So the canal killed it and not the wind",
+      "provisionId": "10.1",
+      "provisionQuote": "We do not pay for damage by flood, tide, canal or ground water",
+      "application": "We cannot pay the $1,050 for your irrigation well pump. Damage by canal water is left out, and the motor is full of canal silt with a water line above it on the housing, so the canal and not the wind destroyed it and this item is declined."
+    },
+    {
+      "name": "Vinyl fence",
+      "entryIds": [
+        "E243",
+        "E256",
+        "E525"
+      ],
+      "quote": "Told her we do not pay for fences.",
+      "quoteEntryId": "E525",
+      "amount": 3400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Food spoilage",
+      "entryIds": [
+        "E268"
+      ],
+      "quote": "the lost fish and venison is, I am afraid, something to raise with them and not with us",
+      "quoteEntryId": "E268",
+      "amount": null,
+      "reason": "Power company says the cut began at their substation four miles off.",
+      "provisionId": "10.6",
+      "provisionQuote": "when the cause of the cut is away from your lot",
+      "application": "We cannot pay for your lost fish and venison. A loss from a power cut is left out when the cause of the cut is away from your lot, and the power company says the cut began at its substation four miles off, so this is something to raise with the power company."
+    },
+    {
+      "name": "Driveway cover",
+      "entryIds": [
+        "E294",
+        "E509"
+      ],
+      "quote": "No payment on this.",
+      "quoteEntryId": "E509",
+      "amount": 1700,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Play tower",
+      "entryIds": [
+        "E331",
+        "E422"
+      ],
+      "quote": "this one is declined",
+      "quoteEntryId": "E422",
+      "amount": 690,
+      "reason": "It floated off when the canal came over the bank, neighbor filmed it. High water took it",
+      "provisionId": "10.1",
+      "provisionQuote": "We do not pay for damage by flood, tide, canal or ground water",
+      "application": "We cannot pay the $690 for the kids' play tower. Damage by canal water is left out, and the tower floated off when the canal came over the bank, so high water took it and this item is declined."
+    },
+    {
+      "name": "Motel stay",
+      "entryIds": [
+        "E360",
+        "E393"
+      ],
+      "quote": "Payment issued: motel, four nights, $498.",
+      "quoteEntryId": "E393",
+      "amount": 712,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "inputTokens": 140603,
+  "outputTokens": 10555,
+  "durationMs": 56555
+}

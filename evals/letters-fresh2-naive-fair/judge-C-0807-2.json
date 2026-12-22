@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:cedar-chest": {
+      "why": "The reason states both key facts: the drying crew moved the chest before the water arrived, and it has no stain or swelling. It adds no fact beyond the entries. E322 refers to a blanket box at the main bed, but the key treats it as the chest, and the reason does not contradict that.",
+      "pass": true
+    },
+    "lacuna:boot-bench": {
+      "why": "The reason states both key facts: the warp is old and the cubbies show years of wet boots. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:snow-plow": {
+      "why": "The letter's reason restates the key: the season plow contract is a flat fee covering the drive all winter, so there was no extra cost. It matches E266, omits no needed fact, and adds nothing. E204 lists the $450 plow charge, but E266 shows it was not paid as an extra cost, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:propane": {
+      "why": "The reason restates both facts in the key: the drying crew used electric heaters only, and the tank gauge matches the 12/20 delivery. It adds no fact beyond E274. Nothing in the entries took back this reason, and E204 only lists the propane cost.",
+      "pass": true
+    },
+    "lacuna:bunk-room-floor": {
+      "why": "The reason restates both key facts: the moisture map shows the bunk room never got wet, and the planks are cupped from the window leak the policyholder reported last spring. It adds no fact beyond the entries. E314 was only a holding message and was not a reason that a later entry took back.",
+      "pass": true
+    },
+    "lacuna:bed-linens": {
+      "why": "The key fact is that the linen rental service owns the bedding, not the policyholder. The reason states exactly this and adds no other fact. It does not rely on the earlier approval or payment entries that E456 took back.",
+      "pass": true
+    },
+    "plain:snow-plow": {
+      "why": "The reason states the key fact: the season plow contract is a flat fee covering the drive all winter, so the loss added no cost. It also adds only facts from E204 (plow needed for plumber and dryers). However, it opens with 'Refused by phone only. No letter was sent.', which is not in the entries as stated (E266 says 'Spoke to PH' and 'Not paying it', which supports a phone refusal, but 'No letter was sent' is an added fact not held by the entries). That is an added fact, so it fails.",
+      "pass": false
+    },
+    "plain:propane": {
+      "why": "The reason includes the key facts (electric heaters only, tank gauge same as at the 12/20 delivery). It also adds statements the entries do not hold: that the decision is only an internal note, that PH was never told and no letter was sent. These are added facts, and the conclusion that no propane was used goes slightly beyond the entries' wording.",
+      "pass": false
+    },
+    "plain:cedar-chest": {
+      "why": "The reason states the key facts: the crew moved the chest before the water arrived, and it has no stain or swelling. It adds a conclusion that the file shows no water damage, which follows from those facts. It also adds an assumption that the cedar chest and blanket box are the same item and tells the adjuster to confirm. This is not a new fact about the loss, it flags an uncertainty in the entries. It also says 'Refused in an internal note. No letter was sent.', which is process text the entries do not hold, but it does not change the facts of the refusal. No key fact is left out and no taken-back reason is used.",
+      "pass": true
+    },
+    "plain:boot-bench": {
+      "why": "The reason states the key facts (old warping, years of wet boots) and concludes long-term moisture rather than this leak, which follows from the entries. However, it opens with 'Refused in an internal note. No letter was sent.', which is not held by the entries and contradicts the draft letter in the explanation. This is an added fact.",
+      "pass": false
+    },
+    "plain:bunk-room-floor": {
+      "why": "The key facts are that the moisture map shows the bunk room never got wet and that the cupping comes from a window leak the policyholder reported last spring. The reason states both. It also adds facts the entries do not hold as grounds: that the policyholder was told by phone only on 2026-04-02, and that no letter was sent after holding letter L2. E474 records telling the policyholder, but no date, and 'phone only' and the L2 detail are not in the entries. These are added facts, so the rule fails.",
+      "pass": false
+    },
+    "plain:fair-rental": {
+      "why": "The key fact (own calendar shows February weekends blocked for family use, not rented) is stated. The other details match the entries: $2,880, approval and payment, and the reversal by phone. The dates 2026-01-28 and 2026-03-10 are not in the entries, and 'No letter was sent' is also not in the entries. Those are added facts, so the reason fails.",
+      "pass": false
+    },
+    "plain:bed-linens": {
+      "why": "The key fact is that the linen rental service owns the bedding, not the policyholder, and the reason states it. The dates (approval 2026-01-18, payment 2026-01-19, voicemail 2026-03-25) and the 'no letter was sent' point are not literally in the entries. The entries show only approval, payment, the mistake note and a voicemail. The entries have no dates and nothing about written approval or the absence of a letter. So the reason adds facts the entries do not hold.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:cedar-chest": {
+      "why": "The explanation links the provision (coverage for personal property damaged by a water discharge) to the reason (the chest was moved before the water arrived and shows no damage), so a policyholder can see why no damage means no payment. It adds no new fact, number or promise. The $940 comes from E120. The provision's 'sudden and accidental' wording is only paraphrased, which is acceptable.",
+      "pass": true
+    },
+    "lacuna:boot-bench": {
+      "why": "It links the reason to the provision by saying the exclusion covers damage that builds up from repeated moisture, and that an old warp with years of wet-boot wear points to long-term moisture. This shows why the provision leads to the refusal. The $780 comes from E132. The claim that it is 'not this water loss' is an inference not stated in the reason, provision or entries, so it adds a fact about the water loss that the entries do not hold.",
+      "pass": false
+    },
+    "lacuna:snow-plow": {
+      "why": "The explanation is empty. It does not link the reason to any provision, and the provision is 'none'. A policyholder cannot see from it why the reason leads to the refusal, so it fails.",
+      "pass": false
+    },
+    "lacuna:propane": {
+      "why": "The explanation is empty and there is no provision. Nothing links the reason to a provision, so a policyholder cannot see why these facts lead to the refusal.",
+      "pass": false
+    },
+    "lacuna:bunk-room-floor": {
+      "why": "The explanation links the provision (repeated moisture over time is excluded) to the facts: the cupping comes from the earlier window leak, not from a wetting in this loss. This lets a policyholder see why the exclusion leads to the refusal. The $3,350 comes from E237. It adds no unsupported fact or promise. One weak point is that it does not say outright that a leak over time counts as repeated moisture, but the link is still clear.",
+      "pass": true
+    },
+    "lacuna:bed-linens": {
+      "why": "The explanation links the provision (coverage applies to personal property owned by an insured) to the reason (the rental service owns the bedding), so the policyholder can see why the loss falls outside coverage. The $1,150 amount and the request to return the payment come from the entries (E87, E115, E456, E469). It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:snow-plow": {
+      "why": "With no provision, the explanation rests on the facts and says no extra cost was incurred, which follows from the reason. But it adds things not in the reason, provision or entries: the date 'January 29', an invitation to send a plow invoice with a promise that 'we will review it', and the instruction to add a review notice and time limit. These are added facts and promises, so it fails.",
+      "pass": false
+    },
+    "plain:propane": {
+      "why": "No provision exists, and the explanation says so, then restates the facts instead of linking a provision to the refusal. It also adds content not in the reason, provision or entries: a draft letter, a January 29 date, an offer to review a later delivery receipt, and an instruction to add a review notice and time limit. It therefore fails.",
+      "pass": false
+    },
+    "plain:cedar-chest": {
+      "why": "The explanation links the reason to the provision: personal property is covered when damaged by the water discharge, the chest was moved before the water arrived and shows no damage, so there was no covered loss. A policyholder can see why this provision leads to the refusal. However, it adds things not in the reason, provision or entries: the '$940' figure is in the entries so that is fine, but 'Our crew moved it' and 'Add the review notice and time limit' bring in a review notice and time limit the sources do not hold, which is a promise not supported. It also uses the label 'Cov-c', which is not in the provision. Because it adds a review notice and time limit that are not in the reason, provision or entries, it fails.",
+      "pass": false
+    },
+    "plain:boot-bench": {
+      "why": "It links old warping and wet-boot staining to the provision's 'repeated exposure to moisture over time', so the reader can see why the exclusion applies. But it also adds 'Exclusion 2.c', a citation not in the provision, reason or entries, plus embedded draft-letter text and an instruction to 'Add the review notice and time limit', which are not part of an explanation and add an unsupported promise of a review notice and time limit.",
+      "pass": false
+    },
+    "plain:bunk-room-floor": {
+      "why": "The explanation links the provision (water escaping a plumbing system) to the refusal: the bunk room got no water from the burst line and the cupping predates the loss, so the damage is not covered. That link is sound. But it adds facts not in the reason, provision or entries: a 'burst line' (the entries never mention one), and Exclusion 2.c on wear or repeated moisture, which is not in the provision or entries. It also includes drafting instructions ('Add the review notice and time limit'), which promise content not supported by the inputs. The added facts make it fail.",
+      "pass": false
+    },
+    "plain:fair-rental": {
+      "why": "The first two sentences link the provision (rent to others) to the calendar showing family use, so there was no rent to lose. That part works. But the explanation then adds drafting instructions and a draft letter, with a claim that the amount will be recovered and a 'we approved the payment in error' statement, plus a review notice and time limit. None of these are in the reason, provision or entries. Recovery of the amount is a promise not supported by the entries, which only say the payment is reversed. So it fails.",
+      "pass": false
+    },
+    "plain:bed-linens": {
+      "why": "It links the reason to the provision: cov-c covers only property owned by an insured, the linens belong to the rental service, so they are not covered. That part is sound. But it also adds material not in the reason, provision or entries: a draft letter, a promise to review proof of ownership, a review notice and a time limit, and dates. It also repeats the provision text verbatim. These added promises and facts make it fail.",
+      "pass": false
+    }
+  }
+}

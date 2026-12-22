@@ -1,0 +1,70 @@
+{
+  "reason": {
+    "plain:pool-refill": {
+      "why": "The key says draining, refilling and adding chemicals is upkeep, which the insurer does not pay. The letter says the $520 is declined because it was treated as routine pool upkeep, not storm repair, which matches the key. The dates (10/2 list, 10/17 phone call, 10/19 letter) and the $520 are not all backed by the entries: E76 gives the list but no 10/2 date, E233 gives no 10/17 date, and nothing in the entries mentions a 10/19 letter that did not address the item. These added dates and the claim about the earlier letter are facts the entries do not hold. The 'not storm repair' framing is also a small addition.",
+      "pass": false
+    },
+    "plain:bedroom-ceiling": {
+      "why": "The key fact is that the AC tech report attributes the stain to the attic air handler drain pan overflowing. The reason states this and adds no unsupported fact. It also accurately recounts the approval, hold, reinstatement and denial, which match the entries. The letter's dates (10/4, 10/16, 10/24, 11/25) are not in the entries, but the reason uses no later-retracted cause, such as the open window, as the basis for the denial.",
+      "pass": true
+    },
+    "plain:living-carpet": {
+      "why": "The reason states the key facts: rain entered through the slider track, the slider was not damaged, and wind made no opening. It also correctly drops the surge reason (E526) and explains the correction. The added details (10/12 date, water line never reached the house, roof or walls) come from the entries or are a fair restatement of the key's 'no wind opening'. The $2,460 amount and the carpet location are in the entries. No unsupported fact is added. The '10/12' date is not in the entries, though, so it is a small added fact.",
+      "pass": false
+    },
+    "plain:front-door": {
+      "why": "The letter states the key facts: swelling only in the bottom 6 inches, water line matches the canal surge that ran up the front walk, and it was surge, not wind. The added details (the $1,980 quote, the approval, the order permission) come from E100 and E110, and the 10/6 date does not appear in the entries. That date is a fact the entries do not hold, so the reason adds a fact.",
+      "pass": false
+    },
+    "plain:pool-pump": {
+      "why": "The key facts are that the pump sat under canal water for a day and the damage is from the surge. The letter states both. It also adds the quote amounts and dates ($690 on 10/13, $940 on 11/5), which are in the entries (E196, E383), so no fact is invented. The $690 quote was replaced by the $940 one, and the letter says so correctly. It does not use a reason that a later entry took back. Pass.",
+      "pass": true
+    },
+    "plain:palm": {
+      "why": "The letter states the key facts: the palm fell into the yard, hit no covered structure, and does not block the driveway. The extra details (11/23 phone call, $380, 10/8 request, sago palm by the pool) come from the entries or are consistent with them. E133 supports the amount and the pool location. The 10/8 and 11/23 dates are not in the entries shown, so they are unverified. They are minor procedural details and not facts that explain the refusal. No reason was withdrawn by a later entry. The key facts are all present.",
+      "pass": true
+    },
+    "plain:entry-screen": {
+      "why": "The reason gives the $5,000 limit, the $4,200 and $1,600 payments, and the $800 excess, which covers the key. But it adds \"on 10/10\" for both payments, and no entry holds that date. It also adds the $5,800 sum, which is only arithmetic, so the date is the problem.",
+      "pass": false
+    },
+    "plain:dock-lights": {
+      "why": "The key facts are that the posts are part of the dock and the policy does not cover docks. The reason says the posts are treated as part of the dock, but it never says the policy does not cover docks, which is the fact that explains the refusal. It also adds a payment date, 10/28, that no entry holds (E310 has no date). Both the omission and the added fact fail the rule.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "plain:pool-refill": {
+      "why": "The explanation does not link the reason to what a provision says. It states that no provision supports the refusal and gives instructions to the adjuster, which is internal guidance, not an explanation a policyholder can use. It does not show why the provision leads to the refusal, so a policyholder cannot see the link.",
+      "pass": false
+    },
+    "plain:bedroom-ceiling": {
+      "why": "There is no provision, and the explanation does not link the reason to any provision text. It discusses the RAIN exclusion, which is not the stated reason. It says no listed provision covers a drain-pan overflow, which undercuts the denial. It then tells the adjuster to confirm the denial and identify the policy ground, which is an internal note rather than an explanation to the policyholder. It does not show why the drain-pan overflow leads to the refusal.",
+      "pass": false
+    },
+    "plain:living-carpet": {
+      "why": "The explanation links the facts to the provision: rain entered at an undamaged slider, no wind opening was found, so the exclusion's condition (wind first makes an opening) is not met. This lets a policyholder see why the provision leads to refusal. It adds no new fact, number or promise. The last sentence, 'The letter must not cite the flood exclusion', is an instruction to the writer and not a fact, but it is odd text for a policyholder letter and does not link reason to provision. It does not change the logic of the link.",
+      "pass": true
+    },
+    "plain:front-door": {
+      "why": "The explanation links the swelling and water line to canal surge water and says the loss falls within the flood and surge exclusion, which follows from the provision. However, it also says the policyholder should be told what to do if they already ordered the door. That is an instruction to the letter writer, not an explanation, and it introduces a promise of guidance that is not in the reason, provision or entries. It also does not show why the provision applies regardless of wind. The link is thin and it adds content beyond the reason and provision, so it fails.",
+      "pass": false
+    },
+    "plain:pool-pump": {
+      "why": "The explanation links submersion in canal water to storm surge and to the exclusion, and the provision does name storm surge, so the link is visible. But it adds a statement about the amount, the revised $940 quote replacing $690. That is not in the reason, the provision or the key as part of the explanation, and it adds an amount that has nothing to do with why the provision leads to the refusal. The claim that canal water 'is' storm surge is also asserted without being tied to the provision's wording. The added amount makes it fail.",
+      "pass": false
+    },
+    "plain:palm": {
+      "why": "The first sentence links the facts to the provision: the palm hit nothing and does not block the drive, so neither condition for removal payment is met. This lets a policyholder see why the provision leads to refusal. The second sentence adds a claim that cycad and sago palm are the same plant type. That claim is not in the reason, the provision or the entries, so it is an added fact. This breaks the rule against adding facts.",
+      "pass": false
+    },
+    "plain:entry-screen": {
+      "why": "The explanation restates the reason's totals ($5,800 against $5,000, $800 over). It never says that the provision counts the cage and entry screen together under one $5,000 cap, which is the link a policyholder needs. Its last sentence, \"the letter must state it and show the arithmetic\", is a drafting instruction, not an explanation for the policyholder.",
+      "pass": false
+    },
+    "plain:dock-lights": {
+      "why": "The explanation links the posts to the dock and the dock to the exclusion, so a policyholder can see why the provision leads to the refusal. The arithmetic ($3,000 less $720 equals $2,280) matches the entries, and the remaining items (soffit, fascia, haul-off) are in E260. No new fact, number or promise is added beyond the reason, provision and entries.",
+      "pass": true
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "claimId": "C-0705",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Temporary gym membership (stopped)",
+      "entryIds": [
+        "E42",
+        "E51",
+        "E448"
+      ],
+      "quote": "Told him the gym fee ends here and nothing will be paid on it.",
+      "quoteEntryId": "E448",
+      "amount": 55,
+      "reason": "Dear Yusuf, we are stopping the payment for your gym fee of $55 a month. Earlier we agreed to cover it. We have since learned that you paid $55 a month at your old gym and cancelled that membership when you joined the new one, so your gym cost is no higher than before the fire. Nothing further will be paid on it.",
+      "provisionId": "F-B",
+      "provisionQuote": "we pay the part of your living costs that is higher than your normal costs. A cost that you had before the fire stays with you.",
+      "application": "Part B covers only the amount above your normal costs. The new gym costs the same $55 as the old one, so there is no extra cost to pay."
+    },
+    {
+      "name": "Range hood",
+      "entryIds": [
+        "E63",
+        "E167"
+      ],
+      "quote": "Installer's sheet shows it was hung 10 inches too low and with no duct, long before the fire, and the maker calls that unsafe.",
+      "quoteEntryId": "E167",
+      "amount": 480,
+      "reason": "Dear Yusuf, we cannot pay $480 to replace the range hood with the same model installed the same way. The installer's sheet shows it was hung 10 inches too low and with no duct before the fire, and the maker calls that installation unsafe. We told you this on site on 5 August 2025 and are now confirming it in writing.",
+      "provisionId": "F-F",
+      "provisionQuote": "We do not pay to correct a defect, a wrong installation or wear that was there before the fire.",
+      "application": "The low, ductless installation was there before the fire. Putting the hood back the same way would repeat the wrong installation, which Part F excludes."
+    },
+    {
+      "name": "Dog walker",
+      "entryIds": [
+        "E80",
+        "E222"
+      ],
+      "quote": "this was in the family budget well before June and so it stays there.",
+      "quoteEntryId": "E222",
+      "amount": 340,
+      "reason": "Dear Yusuf, we cannot pay the $340 for the dog walker. You told us the same person has come every weekday for two years at the same price, so this cost existed before the fire. We told you this by phone on 25 August 2025 and are now confirming it in writing.",
+      "provisionId": "F-B",
+      "provisionQuote": "A cost that you had before the fire stays with you.",
+      "application": "The dog walker was a cost you already had before the fire at the same price, so there is no extra living cost to pay."
+    },
+    {
+      "name": "Oak floor repair (paid in part)",
+      "entryIds": [
+        "E109",
+        "E151",
+        "E577"
+      ],
+      "quote": "The floor man still wants the other $530 from me. Your payment did not cover his invoice.",
+      "quoteEntryId": "E577",
+      "amount": 530,
+      "reason": "Dear Yusuf, the floor contractor invoiced $1,870 for sanding and refinishing the scorched oak floor next to the stove. We paid $1,340 on 30 July 2025, which leaves $530 unpaid. The file contains no reason for the reduction and no letter explaining it. The adjuster must record the basis for the $530 difference before this letter is sent, or the $530 should be reviewed for payment.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No policy provision is recorded for the $530 shortfall, so none is cited. Part A (same kind and quality as before) may be relevant if the reduction was based on scope or price, but the file does not say that."
+    },
+    {
+      "name": "Recliner",
+      "entryIds": [
+        "E138",
+        "E302"
+      ],
+      "quote": "I looked at it with him last week: no burn, no stain, no smell. The front room door was shut the whole time.",
+      "quoteEntryId": "E302",
+      "amount": 720,
+      "reason": "Dear Yusuf, we cannot pay $720 for the recliner in the front room. When we inspected it with you there was no burn, no stain and no smell, and the front room door was shut throughout, so the fire did not damage it. We told you this by phone on 25 September 2025 and are now confirming it in writing.",
+      "provisionId": "F-C",
+      "provisionQuote": "Property without fire damage is not part of the loss.",
+      "application": "The recliner shows no fire, heat or smoke damage, so it is not part of the loss."
+    },
+    {
+      "name": "Spice rack and spices",
+      "entryIds": [
+        "E138",
+        "E386"
+      ],
+      "quote": "He brought up the spice rack and spices again. I'm turning that one down.",
+      "quoteEntryId": "E386",
+      "amount": 85,
+      "reason": "Dear Yusuf, we are declining the $85 for the spice rack and spices. The file does not record the reason for this decision. The adjuster must add the basis before this letter is sent. Nothing has been paid on this item.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No provision can be cited because the file gives no reason for the refusal. Part C or Part D might apply depending on what the inspection found, but the file does not say."
+    },
+    {
+      "name": "Bedroom TV",
+      "entryIds": [
+        "E196",
+        "E260",
+        "E348"
+      ],
+      "quote": "Picture is weak because the backlight is worn out from age, and there is no soot inside the case.",
+      "quoteEntryId": "E348",
+      "amount": 610,
+      "reason": "Dear Yusuf, we cannot pay $610 for a new bedroom TV. A repair shop examined it and found the weak picture comes from a backlight worn out by age, with no soot inside the case. This follows our letter of 10 September 2025, which said we were checking this request. The decision was given to you by phone on 10 October 2025 and is now confirmed in writing.",
+      "provisionId": "F-F",
+      "provisionQuote": "We do not pay to correct a defect, a wrong installation or wear that was there before the fire.",
+      "application": "The fault is age wear that existed before the fire, and the case shows no soot, so the fire did not cause it."
+    },
+    {
+      "name": "Chef knives",
+      "entryIds": [
+        "E205",
+        "E260",
+        "E556"
+      ],
+      "quote": "Handles are straight, blades are clean, no heat marks anywhere.",
+      "quoteEntryId": "E556",
+      "amount": 380,
+      "reason": "Dear Yusuf, we cannot pay $380 for a new set of chef knives. On 6 February 2026 we examined them and found the handles straight, the blades clean and no heat marks anywhere. This follows our letter of 10 September 2025, which said we were checking this request.",
+      "provisionId": "F-C",
+      "provisionQuote": "We pay for personal property that the fire has burned, melted or stained.",
+      "application": "The knives show no burning, melting or staining, so there is no fire damage to pay for."
+    },
+    {
+      "name": "Built-in seat pads / kitchen nook cushions",
+      "entryIds": [
+        "E310",
+        "E490"
+      ],
+      "quote": "the brown marks are coffee.",
+      "quoteEntryId": "E490",
+      "amount": 195,
+      "reason": "Dear Yusuf, we cannot pay $195 for new pads for the built-in seat under the kitchen window. Your wife told us the family was at the laundromat the night of the fire and that the brown marks are coffee, so they were not caused by the fire.",
+      "provisionId": "F-C",
+      "provisionQuote": "We pay for personal property that the fire has burned, melted or stained.",
+      "application": "The marks are coffee stains and not fire, heat or smoke staining, so the pads are not part of the loss."
+    },
+    {
+      "name": "Kitchen backsplash (approval withdrawn)",
+      "entryIds": [
+        "E323",
+        "E332",
+        "E415"
+      ],
+      "quote": "Cracks in the backsplash run along an old settlement line and are full of old grease and grout repair, so they were there before the fire.",
+      "quoteEntryId": "E415",
+      "amount": 950,
+      "reason": "Dear Yusuf, on 3 October 2025 we agreed to pay $950 for the backsplash. After the tiler's photos came in we found the cracks run along an old settlement line and hold old grease and grout repair, so they existed before the fire. We withdraw that approval and will not pay the $950. We told you by phone on 13 November 2025 and are now confirming it in writing.",
+      "provisionId": "F-F",
+      "provisionQuote": "We do not pay to correct a defect, a wrong installation or wear that was there before the fire.",
+      "application": "The cracks are an old defect from settlement that existed before the fire, which Part F excludes."
+    },
+    {
+      "name": "Apartment parking (paid in part)",
+      "entryIds": [
+        "E399",
+        "E432"
+      ],
+      "quote": "Payment issued: apartment parking, $225.",
+      "quoteEntryId": "E432",
+      "amount": 135,
+      "reason": "Dear Yusuf, you claimed $360 for four months of apartment parking and we paid $225 on 20 November 2025, leaving $135 unpaid. The file contains no reason for the reduction and no letter explaining it. The adjuster must record how the $225 was worked out before this letter is sent, or the $135 should be reviewed for payment.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No provision is recorded for the $135 difference, so none is cited. Part B (only the part above normal costs) may be relevant, but the file does not show that this was the basis."
+    }
+  ],
+  "reviewNotice": "The policy text provided has no clause on review, appeal or complaint rights, so none is stated in these letters. Add the insurer's standard review and complaint wording and any regulator contact details required by law before sending.",
+  "timeLimit": "The policy text provided states no time limit for the policyholder to respond or dispute. No deadline is stated in these drafts. Add any deadline required by the policy or by law before sending. Excluded because a letter or written explanation was sent: ferns, tutor and porch light (L1), oak desk (L3), family labor (email E536). Excluded because paid in full or withdrawn: food, blinds, coat. Copper pots have no decision yet.",
+  "inputTokens": 31940,
+  "outputTokens": 5469,
+  "durationMs": 37180
+}

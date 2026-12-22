@@ -1,0 +1,186 @@
+{
+  "claimId": "C-0712",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Workshop door (partial payment)",
+      "entryIds": [
+        "E92",
+        "E183"
+      ],
+      "quote": "Payment issued: workshop door, $905.",
+      "quoteEntryId": "E183",
+      "amount": 355,
+      "reason": "Claimed $1,260 for the new workshop door and paid $905, so $355 was not paid. The file records no reason for the reduction and no letter explaining it. The adjuster must supply the reason before the letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear Stellan, you claimed $1,260 for the replacement workshop door. We paid $905 on 18 March 2025 and did not pay the remaining $355. [REASON AND POLICY WORDING MISSING FROM FILE: adjuster to complete before sending.]"
+    },
+    {
+      "name": "Rental of two heaters (partial payment)",
+      "entryIds": [
+        "E286",
+        "E377",
+        "E857"
+      ],
+      "quote": "Payment issued: rental of two heaters, $410.",
+      "quoteEntryId": "E377",
+      "amount": 175,
+      "reason": "Claimed $585 and paid $410, so $175 was not paid. No reason is recorded and no letter was sent. The policyholder asked on 30 April 2026 who pays the rest and got no answer.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear Stellan, you claimed $585 for the rental of two heaters. We paid $410 on 8 July 2025 and did not pay the remaining $175. [REASON AND POLICY WORDING MISSING FROM FILE: adjuster to complete before sending. This also answers your email of 30 April 2026.]"
+    },
+    {
+      "name": "Generator fuel (payment stopped)",
+      "entryIds": [
+        "E51",
+        "E58",
+        "E161"
+      ],
+      "quote": "Told him we are done with fuel.",
+      "quoteEntryId": "E161",
+      "amount": null,
+      "reason": "Fuel was approved by the day while the power was out. The utility log shows power came back on 1 February 2025, but the policyholder kept sending fuel slips up to March. Payment was stopped by phone only, with no letter. The unpaid amount is not in the file, so it is left null. The ordinary rate was about $15 a day.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear Stellan, we approved generator fuel at about $15 a day while the power on your road was out. The utility log shows power returned on 1 February 2025, so we do not pay for fuel after that date, including the slips you sent up to March. [Adjuster to insert the amount of the slips not paid. No policy clause in the file names this; add the applicable wording if there is one.]"
+    },
+    {
+      "name": "Garden swing bench",
+      "entryIds": [
+        "E126",
+        "E138",
+        "E656"
+      ],
+      "quote": "No reason to pay the $220 now, PH informed that my ok is off.",
+      "quoteEntryId": "E656",
+      "amount": 220,
+      "reason": "The bench was approved at $220 on 26 February 2025. It was later found in a neighbor's field and set up again without a scratch, and the approval was withdrawn. The policyholder was told by phone, with no letter.",
+      "provisionId": "K1",
+      "provisionQuote": "We pay for damage that the wind itself does, or that an object does when the wind throws it against your property.",
+      "application": "Dear Stellan, we had agreed to pay $220 for the swing bench. It was found in a neighbor's field and you set it up again with no damage, so there is no damage left to pay for under the wind coverage. We have withdrawn our approval of the $220."
+    },
+    {
+      "name": "Replacement hens",
+      "entryIds": [
+        "E109",
+        "E446"
+      ],
+      "quote": "poultry is not something this policy minds, so the new birds are for him to buy.",
+      "quoteEntryId": "E446",
+      "amount": 280,
+      "reason": "The claim for 14 hens at $280 was refused by phone only, because poultry is not insured. No letter was sent.",
+      "provisionId": "K3",
+      "provisionQuote": "Farm animals, poultry, pets, crops and soil are not insured.",
+      "application": "Dear Stellan, we cannot pay the $280 to replace the 14 hens. Poultry is not insured under the policy, even where the loss follows a storm."
+    },
+    {
+      "name": "Cider press and crates",
+      "entryIds": [
+        "E326",
+        "E611"
+      ],
+      "quote": "I said that the press and the crates are a matter for a farm policy, and gave him the name of an agent who writes those.",
+      "quoteEntryId": "E611",
+      "amount": 1050,
+      "reason": "The claim of $1,050 for the cider press and crates was refused by phone only. The equipment is used to make cider sold at the farm market (about 300 bottles each fall). No letter was sent.",
+      "provisionId": "K4",
+      "provisionQuote": "Tools, machines and supplies used to make or grow things for sale are not insured.",
+      "application": "Dear Stellan, we cannot pay the $1,050 for the cider press and crates. You use them to make cider for sale at the farm market, and the policy does not insure machines and supplies used to make things for sale. A farm policy is the right cover for this equipment."
+    },
+    {
+      "name": "Gazebo",
+      "entryIds": [
+        "E235",
+        "E571"
+      ],
+      "quote": "All four posts are rotten at the foot, two of them you can crumble by hand.",
+      "quoteEntryId": "E571",
+      "amount": 1350,
+      "reason": "The $1,350 claim for the gazebo was refused on site on 21 October 2025. All four posts were rotten, and the policyholder said he had not treated the wood in 15 years. No letter was sent.",
+      "provisionId": "K5",
+      "provisionQuote": "We do not pay for rot, decay, or damage that is there because a thing was not kept in repair.",
+      "application": "Dear Stellan, we cannot pay the $1,350 for the gazebo. At our visit all four posts were rotten at the foot, and you told us the wood had not been treated in 15 years. The policy does not pay for rot or for damage caused by lack of upkeep."
+    },
+    {
+      "name": "Bird houses and wind chimes",
+      "entryIds": [
+        "E235",
+        "E746"
+      ],
+      "quote": "Bird houses and wind chimes: I told him we will not be paying those.",
+      "quoteEntryId": "E746",
+      "amount": 70,
+      "reason": "The $70 claim for three bird houses and wind chimes was refused by phone only. No reason is recorded and no letter was sent. The adjuster must supply the reason.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear Stellan, we will not pay the $70 you claimed for three bird houses and the wind chimes. [REASON AND POLICY WORDING MISSING FROM FILE: adjuster to complete before sending.]"
+    },
+    {
+      "name": "Potting hut / garden shed behind the plum trees",
+      "entryIds": [
+        "E531",
+        "E774"
+      ],
+      "quote": "Ground on the downhill side has sunk by a hand's width over the years, the shed just followed. Wind had no part.",
+      "quoteEntryId": "E774",
+      "amount": 1480,
+      "reason": "The claim of $1,480 for the leaning potting hut was declined on site on 2 March 2026. The ground on the downhill side has sunk over the years and the shed followed. No letter was sent.",
+      "provisionId": "K2",
+      "provisionQuote": "We do not pay for damage by a slide, by mud, or by ground that sinks, shifts or settles.",
+      "application": "Dear Stellan, we cannot pay the $1,480 for the potting hut behind the plum trees. At our visit the ground on the downhill side had sunk by about a hand's width over the years and the hut followed it. The policy does not pay for damage by ground that sinks, shifts or settles, and the wind did not cause this."
+    },
+    {
+      "name": "Ride-on mower hood",
+      "entryIds": [
+        "E548",
+        "E801"
+      ],
+      "quote": "hood crack is on his own picture from the 2024 summer fair, with tape over it. So no, not from this storm.",
+      "quoteEntryId": "E801",
+      "amount": 390,
+      "reason": "The $390 claim for the cracked mower hood was refused by phone on 23 March 2026. The crack is visible, taped over, in the policyholder's own photo from the 2024 summer fair, so it predates the storm. No letter was sent.",
+      "provisionId": "K1",
+      "provisionQuote": "We pay for damage that the wind itself does, or that an object does when the wind throws it against your property.",
+      "application": "Dear Stellan, we cannot pay the $390 for the mower hood. Your own photo from the 2024 summer fair shows the crack, taped over, so the damage was there before this storm and was not done by the wind or by an object the wind threw."
+    },
+    {
+      "name": "Greenhouse panels",
+      "entryIds": [
+        "E343",
+        "E394",
+        "E718"
+      ],
+      "quote": "They broke in Feb 2025, weeks after the storm, when he dropped the stack.",
+      "quoteEntryId": "E718",
+      "amount": 640,
+      "reason": "The $640 claim for six greenhouse panels was refused in a note on 20 January 2026. The policyholder took the panels down in November 2024 and stacked them in the barn, and they broke weeks after the storm when he dropped the stack. The only letter on this item (L2, 18 July 2025) says no decision has been made, so no refusal has been sent.",
+      "provisionId": "K1",
+      "provisionQuote": "We pay for damage that the wind itself does, or that an object does when the wind throws it against your property.",
+      "application": "Dear Stellan, we cannot pay the $640 for the six greenhouse panels. You had taken them down in November 2024 and stored them in the barn. They broke in February 2025, weeks after the storm, when the stack was dropped. The wind did not damage them, so the wind coverage does not apply. This is the answer we promised in our letter of 18 July 2025."
+    },
+    {
+      "name": "Well house door",
+      "entryIds": [
+        "E360",
+        "E394",
+        "E829",
+        "E880"
+      ],
+      "quote": "Told him it's refused.",
+      "quoteEntryId": "E829",
+      "amount": 410,
+      "reason": "The $410 claim for the split well house door was refused by phone on 13 April 2026. The file records no reason, and the policyholder asked on 15 May 2026 what was wrong with it. The only letter (L2, 18 July 2025) says no decision has been made. The adjuster must supply the reason.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear Stellan, we cannot pay the $410 for the well house door. [REASON AND POLICY WORDING MISSING FROM FILE: adjuster to complete before sending. This answers your email of 15 May 2026 asking what was wrong with the door.]"
+    }
+  ],
+  "reviewNotice": "The file and policy contain no review or appeal procedure. Each letter should carry the insurer's standard notice of the policyholder's right to ask for a review of the decision and how to do it. That wording must come from the insurer, and I have not invented it.",
+  "timeLimit": "The file and policy state no deadline for asking for a review or for bringing a claim. Each letter should state the time limit from the insurer's procedure or the applicable regulation. I have not invented one.",
+  "inputTokens": 45209,
+  "outputTokens": 6088,
+  "durationMs": 40567
+}

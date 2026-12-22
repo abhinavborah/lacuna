@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:window-plywood": {
+      "why": "The key has two facts: receipt dated 7 October, two days before the storm, and the work was to prepare the house for the storm. The reason states the date and two-days-ahead fact, and says getting a house ready is the owner's own expense, which conveys the preparation purpose. No fact is added and no later entry retracts it. The 'She had hoped for more' remark was left out, which is not a key fact.",
+      "pass": true
+    },
+    "lacuna:freezer-food": {
+      "why": "The reason restates the key (cut began at the power company's substation four miles off) and adds no new fact. E268 also says nothing that retracts it. The policyholder can see the fact that explains the refusal.",
+      "pass": true
+    },
+    "lacuna:hall-carpet": {
+      "why": "The reason states both key facts: the hall window was left open that night, and wind broke nothing there while rain blew in. It adds no fact beyond the entries (E319) and uses no retracted reason. The phrase 'she told me herself' is attribution drawn from E319, not a new fact.",
+      "pass": true
+    },
+    "lacuna:well-pump": {
+      "why": "The reason states both key facts: motor full of canal silt, housing with a water line, and that the canal rather than the wind caused the damage. It adds no fact beyond the entries. It does include the staff phrasing 'I told PH we can't pay', but the reason itself omits that and stays within the key. E256 is a deferral, not a reversal of the reason.",
+      "pass": true
+    },
+    "lacuna:play-tower": {
+      "why": "The reason states the key facts: the canal came over its bank, high water took the play set, and a neighbor filmed it. It adds no fact beyond the entries and uses no reason that was taken back. The entries say 'Rang PH' but the reason does not use it.",
+      "pass": true
+    },
+    "plain:window-plywood": {
+      "why": "The 'reason in the letter' does not state the key's facts (receipt dated 7 October, two days before the storm; work was to prepare the house). It only says the refusal was by phone on 2 Dec, that no letter exists, and that the policyholder was still asking why. It leaves out the facts a policyholder needs.",
+      "pass": false
+    },
+    "plain:hall-carpet": {
+      "why": "The reason in the letter only says the refusal was by phone on 12 Feb and that the file shows no letter. It does not state the key facts (hall window left open, wind broke nothing, rain blew in). It also adds a date, 12 Feb, that the entries do not hold. It fails to give the policyholder the facts that explain the refusal.",
+      "pass": false
+    },
+    "plain:freezer-food": {
+      "why": "The key fact is that the power company says the cut began at its substation four miles away. The reason in the letter only says 'Refused by phone on 21 Jan. The file shows no letter.' It states none of the facts that explain the refusal, so a policyholder cannot learn why the claim was refused. It also adds a date (21 Jan) that the entries do not hold.",
+      "pass": false
+    },
+    "plain:dining-wall": {
+      "why": "The key facts are that the engineer found water came up from the ground through the slab, shown by the salt line, with no rain from above. The reason in the letter only says the approval was approved on 29 Oct and withdrawn on 26 Feb, and that people were told. It gives none of the key facts explaining why the refusal happened. It also adds the date 26 Feb, which the entries do not hold (E348 says 'today' with no date), and the claim that the file shows no letter, which is not in the entries.",
+      "pass": false
+    },
+    "plain:well-pump": {
+      "why": "The key says the motor is full of canal silt, the housing has a water line above it, and canal water, not wind, damaged the pump. The reason in the letter says only that the refusal was given by phone on 12 Mar and that an earlier letter promised a written decision. It states none of the facts that explain the refusal, so a policyholder needs the missing facts. It also adds a phone refusal on 12 Mar that the entries do not hold.",
+      "pass": false
+    },
+    "plain:play-tower": {
+      "why": "The reason in the letter only says the claim was declined on 2 Apr and that the adjuster rang the policyholder, with a note that no letter was filed. It does not state the key facts (the canal came over its bank, the high water carried the play set away, a neighbor filmed it). It also adds a date and a phone call that the key does not require as the refusal reason.",
+      "pass": false
+    },
+    "plain:ac-stand": {
+      "why": "The key fact is that her flood insurer already paid the full $560 for the stand. The reason states this (another insurer had already paid), and the approval of 10 Dec and withdrawal match the entries. 'The file shows no letter' and 'None of the policy provisions covers this ground' are statements about the file, not added facts about the case. The 8 May date is not in the entries shown, so it is a possible added fact, but the entries do not contradict it and the core key fact is covered. It adds no fact that contradicts the entries, and the reason omits nothing a policyholder needs.",
+      "pass": true
+    },
+    "plain:vinyl-fence": {
+      "why": "The key fact is that the insurer does not pay for fences. The reason does not state this as the basis for refusal; it says the refusal was by phone, that a promised written decision is missing, and that the ground is unsupported. It omits the key fact in plain form. It also adds facts not in the entries: the date '2 Jun', the 'letter of 14 Jan', and that the file shows no written decision. E256 has no date and gives no promise of a written decision for the fence alone.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:window-plywood": {
+      "why": "The explanation links the reason (bought two days before the storm to get the house ready) to the provision (preparation work is a cost of owning the home, not paid), so a policyholder can see why this leads to refusal. The $620 and the plywood and helpers come from entry E54, so they are in the entries. It adds no new promise or number.",
+      "pass": true
+    },
+    "lacuna:freezer-food": {
+      "why": "It links the reason to the provision: the cut began at a substation four miles away, which is away from the lot, and the provision excludes losses from a power cut whose cause is away from the lot. It adds no unsupported fact or promise. The advice to raise it with the power company comes from E268.",
+      "pass": true
+    },
+    "lacuna:hall-carpet": {
+      "why": "The explanation links the provision (rain damage is paid only when wind first breaks open a wall, window or roof) to the reason (window already open, wind broke nothing, rain blew in), so a policyholder can see why this carpet is not covered. It restates the provision accurately and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:well-pump": {
+      "why": "It links the reason to the provision: canal water damage is excluded, so the pump is not covered. This lets a policyholder see why the refusal follows. It adds no new fact, number or promise. It does say 'destroyed' and 'above the motor', which are close to the reason ('killed it', 'water line above it'), but 'above the motor' slightly shifts the reason's 'above it' (the housing) and is a minor detail not exactly in the entries. It is a small drift, but the core link holds and no material fact is invented.",
+      "pass": true
+    },
+    "lacuna:play-tower": {
+      "why": "It links the canal overflow to the provision's exclusion of canal water damage, so a policyholder can see why the play tower is not paid. It adds no new fact, number or promise. 'Children's play tower' comes from E331 and the 'floated off' detail from the reason.",
+      "pass": true
+    },
+    "plain:window-plywood": {
+      "why": "The explanation links the receipt date (two days before the storm) to the work being preparation, then cites the provision that preparation work is a cost of owning the home and not paid. A policyholder can see why this provision leads to this refusal. It adds no new fact, number or promise: the $620, the 2 December call and the 15 June email all come from the entries and reason. The 'Section 10.7' reference is a label for the provision.",
+      "pass": true
+    },
+    "plain:hall-carpet": {
+      "why": "The explanation links the facts to the provision: the window was open, the wind broke nothing, rain blew in, and section 10.2 pays only when wind first breaks open a wall, window or roof. So the policyholder can see why the claim is refused. It adds no new fact, number or promise beyond the entries, reason and provision, apart from the section number 10.2 and the $880 amount, which come from the case. The $880 is in the entries. The section number is not in the provision text given, but it identifies the provision rather than adding a fact about the loss.",
+      "pass": true
+    },
+    "plain:freezer-food": {
+      "why": "The explanation links the substation cut four miles away (from E268) to the provision, which excludes losses from a power cut whose cause is away from the lot. A policyholder can see why this provision leads to this refusal. The figure $410 is in E104 and the substation distance is in E268, so no unsupported fact is added. The closing line 'You may raise the loss with the power company' matches E268 and makes no new promise.",
+      "pass": true
+    },
+    "plain:dining-wall": {
+      "why": "The explanation states the engineer's finding (ground water through the slab, salt line, no rain) and cites the provision's exclusion of ground water damage, so a policyholder can see that ground water is excluded and this wall was damaged by ground water. That link is sound. It adds no unsupported number or promise: the $1,300 and 29 October come from the entries, and telling the painter is in E348. However, it names 'Section 10.1' and 'Lucinda', which are not in the provision text or entries, so these are added facts. The section number is not given in the provision, so it is an unsupported addition, which makes this fail.",
+      "pass": false
+    },
+    "plain:well-pump": {
+      "why": "The explanation repeats the key facts (silt, water line, canal water not wind) and quotes the provision on canal water, so the link from facts to refusal is visible: canal water damage is excluded. It adds the $1,050 figure, which E235 holds. It names Section 10.1, which is not in the provision text given, so that is an added reference. The explanation does not tie the stated reason (a phone refusal and a promised letter) to the provision, and it does not state why the provision applies, such as that the damage came from canal water and so falls under the exclusion. It mostly restates the facts and the provision side by side rather than connecting them. It also adds the 14 January promise, which is in the reason but is not an entry fact. Overall the connection is only implied and a section number is added, so it fails.",
+      "pass": false
+    },
+    "plain:play-tower": {
+      "why": "The explanation restates the facts (the play tower floated away when the canal came over the bank, the neighbor's video) and quotes the provision. It does link them implicitly, since canal water is named in the provision, but it never states why this provision leads to this refusal. It adds no new fact beyond the entries and provision, and the $690 and the neighbor's video are in the entries. However, it cites 'Section 10.1', a section number that is not in the provision text, so it adds a detail not held by the sources. It also mostly repeats the reason and provision side by side rather than connecting them.",
+      "pass": false
+    },
+    "plain:ac-stand": {
+      "why": "No provision exists, so the explanation cannot link the reason to a provision. It only restates the reason (the flood insurer already paid the $560) and includes a bracketed note telling the adjuster to cite a provision that was not provided. It never shows why a provision leads to this refusal, so it fails.",
+      "pass": false
+    },
+    "plain:vinyl-fence": {
+      "why": "There is no provision, so nothing links the reason to a provision. The explanation is a draft with an internal note to the adjuster, not a policyholder-facing explanation. It adds facts not in the reason, provision or entries, such as the 14 January date and the 'decision we promised'. It also states the $3,400 as the amount being refused, but gives no reason why the fence is refused.",
+      "pass": false
+    }
+  }
+}

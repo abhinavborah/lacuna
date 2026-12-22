@@ -1,0 +1,150 @@
+{
+  "reason": {
+    "lacuna:gazebo": {
+      "why": "The key has two facts: the policy start inspection from 3/2025 already notes the split shakes, and the damage is from the 2024 storm, before the policy period. The reason states both and adds nothing beyond the entries. No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:canopy": {
+      "why": "The key says the canopy fabric was sun rotted and split at the seams before the storm. The reason gives sun rot and split seams, and 'it was going anyway' conveys it was failing already. It adds no fact the entries lack, and no later entry takes it back. The 'before the storm' timing is carried by 'going anyway'.",
+      "pass": true
+    },
+    "lacuna:railing": {
+      "why": "The key facts are that the dings are only marks in the metal coating and the railing is sound and nothing leaks. The reason states both and adds no fact. It does not rely on the withdrawn 2024 storm reason.",
+      "pass": true
+    },
+    "lacuna:condenser": {
+      "why": "The key facts are that fins are pressed flat, the unit cools to spec, pressures are normal, and the damage is dents only. The reason states flat fins, cooling to spec, and normal pressures, which conveys the key facts without adding anything. No later entry retracts these facts.",
+      "pass": true
+    },
+    "lacuna:canoe": {
+      "why": "The key facts are dry rot from years of sitting outside, and the crack running along the rot. The reason states both (dry rot, crack along the rot, years of sitting out) and adds 'Not hail', which is supported by E818. No added facts and nothing taken back by later entries.",
+      "pass": true
+    },
+    "lacuna:garage-roof": {
+      "why": "The key's facts are the 3/2025 policy start inspection, hail hits on the garage roof, and the 2024 storm before the policy period. The reason states the inspection, the hail hits already present, and the 2024 storm. It adds no fact not in the entries. The 'before the policy period' point is carried by the provision and explanation, and the 2024 storm date makes it clear. Passes.",
+      "pass": true
+    },
+    "lacuna:deck-stain": {
+      "why": "The reason states the key facts: contractor photos show stain peeling bare in big patches, from age not hail. It adds nothing beyond the entries. It also does not rely on the retracted approval; it uses the later E668 reason.",
+      "pass": true
+    },
+    "lacuna:well-covers": {
+      "why": "The reason matches the key: plastic is brittle, yellow, cracked from age, not hail. It adds no fact beyond the entries and omits nothing from the key. E743 does not retract it.",
+      "pass": true
+    },
+    "lacuna:speakers": {
+      "why": "The key says the speakers still play and the hail only pitted the metal grilles. The letter's reason states both facts and adds nothing beyond the entries. E765 is a late entry that supports the refusal rather than taking it back, and no later entry retracts the reason.",
+      "pass": true
+    },
+    "plain:gazebo": {
+      "why": "The key facts are that the 3/2025 policy start inspection already notes the split shakes and that the damage is from the 2024 storm, before the policy period. The reason states both. The extra details (phone denial 6/10, 5/26 list with five items, L1 answering only items 1 to 3, no letter sent) come from the entries or case context and are not invented facts about the damage. No later entry takes back the reason.",
+      "pass": true
+    },
+    "plain:canopy": {
+      "why": "The key fact (fabric sun rotted and split at the seams before the storm) is stated. But the reason adds 'was not covered by L1, so no letter was sent', which is not a fact in the key or the entries shown (no L1 entry is present). It also adds the 5/26 list date and item number as reason content, though those are supported by E75 context only loosely. The unsupported L1/no-letter claim is an added fact.",
+      "pass": false
+    },
+    "plain:deck-stain": {
+      "why": "The key facts are that the contractor's photos show the stain peeling bare in big patches and that this is age, not hail. The reason says the peeling is age, not hail, and notes the approval was withdrawn. It leaves out the photos and the bare, big-patch peeling, which are the facts that explain the refusal and that a policyholder needs. It also adds facts the entries do not hold: the dates 5/29 and 7/30 for the withdrawal (E668 gives only 5/29), and the claim that no letter was sent so the policyholder may still be relying on the approval.",
+      "pass": false
+    },
+    "plain:railing": {
+      "why": "The key facts are that the dings are only marks in the metal coating and the railing is sound and nothing leaks. The reason states both (marks in the coating, railing sound). It also correctly notes the earlier storm reason was withdrawn. However, it adds the claim 'No letter was ever sent, so the letter must use the hail marks reason only and must not cite prior damage', which is not in the entries and is an instruction-like addition. It also names 'hail marks' as the reason, but the entries never say the dings are from hail, which is a fact the entries do not hold. So it adds facts.",
+      "pass": false
+    },
+    "plain:condenser": {
+      "why": "The key facts are present: fins pressed flat, unit cools to spec, pressures normal. But the reason adds facts not in the entries: 'no water entry' and 'cosmetic on a metal surface' are not held by any entry, and 'No letter was sent' is also unsupported. It also omits that the hail left dents only.",
+      "pass": false
+    },
+    "plain:canoe": {
+      "why": "The key facts (dry rot from years outside, crack along the rot) are stated. But the reason adds content not in the key: that the 16-footer looks like the same boat as the canoe claimed on 6/5, that the adjuster should confirm before sending, and that no letter was sent. Internal notes and an identity inference not supported as fact by the entries count as added content. It also says 'not hail', which the entries do support (E818).",
+      "pass": false
+    },
+    "plain:garage-roof": {
+      "why": "The reason states the key fact: the 3/2025 policy start inspection already noted hail hits on the garage roof from the 2024 storm, before the policy period. Figures ($16,100 total, $12,200 paid, $3,900 garage line) match the entries. 'No letter explained the shortfall' is supported by E375 only loosely, but it is not a new fact about the refusal's cause; it is a mild statement that could be read as an added claim not held in the entries. Entries do not say whether any letter was sent, so this is an added fact.",
+      "pass": false
+    },
+    "plain:well-covers": {
+      "why": "The key fact is that the plastic covers are brittle, yellow and cracked from age, not hail. The reason states this. It also adds the Ridgeway quotes ($360, then $520 because the size is discontinued), which are in the entries, but 'No letter was sent' is not held by any entry. That is an added fact, and the quote history is not needed to explain the refusal.",
+      "pass": false
+    },
+    "plain:speakers": {
+      "why": "The key facts are that the speakers still play and the hail only pitted the metal grilles; the reason states both. It also adds process details (phone refusal on 8/14, late entry on 8/21, 8/24 email, no letter sent) that come from or are consistent with the entries, though the 8/24 email and 'no letter was sent' are not in the entries shown. The 8/24 email is not in E765 or E788, and 'no letter was sent' is not stated either, so the reason adds facts the entries do not hold.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:gazebo": {
+      "why": "It links the reason to the provision: the shakes were noted at the March 2025 inspection and come from the 2024 storm, so the damage predates the policy period, and the provision excludes damage from before that period. The $3,300 figure is in E75, so it is not an added fact. It makes no new promise.",
+      "pass": true
+    },
+    "lacuna:canopy": {
+      "why": "It links the reason to the provision: sun rot and split seams count as sun damage and aging, which the provision excludes, so the loss is not from the storm and is not paid. The $240 comes from E75, so it is in the entries. 'Rather than from the storm' is an inference from the key's 'before the storm' and adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:railing": {
+      "why": "The provision excludes hail marks on metal surfaces that do not let water in. The explanation links the reason (marks in the coating, sound, no leak) to this provision, but it calls the dings 'hail marks'. The reason and entries never say the dings came from hail. The only storm cause in the entries (2024 storm) was withdrawn, and E150 and E724 name no hail. So it adds an unsupported fact needed to make the provision apply. The $1,480 figure is in E150 and is fine.",
+      "pass": false
+    },
+    "lacuna:condenser": {
+      "why": "It links the reason to the provision: flat fins with normal cooling mean dents on a metal surface that does not let water in, which the hail marks provision excludes. However, it adds the $4,200 replacement figure, which is in entry E188 and so is among the entries. It adds no new number or promise. It does more than repeat the reason or the provision, and it follows from them.",
+      "pass": true
+    },
+    "lacuna:canoe": {
+      "why": "It links the reason (crack along dry rot from years outside) to the provision (no coverage for dry rot or aging), so the policyholder can see why the refusal follows. The $1,600 comes from E199, an entry, so it is not an invented number. It makes no unsupported promise. The 'replace the canoe' framing is consistent with E199.",
+      "pass": true
+    },
+    "lacuna:garage-roof": {
+      "why": "The explanation links the reason to the provision: the inspection noted pre-existing hail damage from 2024, which is before the policy period, and the provision excludes damage from before the policy period, so the garage roof line is not paid. The $3,900 and invoice 2290 come from entry E293 and E375. It adds no new promise or fact. Passes.",
+      "pass": true
+    },
+    "lacuna:deck-stain": {
+      "why": "It links the photos' showing of age-related peeling to the wear and aging exclusion, so the reader sees why this leads to refusal. The statement that the earlier $1,100 approval no longer stands comes from E668 and the entries, and it adds no new fact or promise. It goes beyond merely repeating the reason or provision.",
+      "pass": true
+    },
+    "lacuna:well-covers": {
+      "why": "It links the age-cracked plastic to the aging exclusion, so the connection is visible. But it adds the $360 and $520 figures, which are not in the reason or provision (they come from entries, but the $520 is for a different, discontinued-size replacement and not a basis for the refusal). Stating the refusal covers a $520 payment adds a fact beyond the reason and provision, so it fails.",
+      "pass": false
+    },
+    "lacuna:speakers": {
+      "why": "It links the facts to the provision: the hail only pitted the metal grilles, and the provision excludes hail pits on metal surfaces that do not let water in, so the refusal follows. The $640 for the pair comes from E788, so it is in the entries. It adds no new fact or promise. One small gap is that it does not say the grilles are a surface that does not let water in, but it ties the pits to that kind of surface closely enough.",
+      "pass": true
+    },
+    "plain:gazebo": {
+      "why": "The explanation links the reason to the provision: the inspection at policy start recorded the split shakes, they trace to the 2024 storm before the policy period, and the Prior damage exclusion bars damage before the policy period. That shows why this provision leads to this refusal. However, it adds a fact not in the reason, provision or entries: the storm is called a 'hail storm', while the entries only say 'the 2024 storm'. It also adds a promise to review records showing the splits happened on 5/19/2026, and that date appears nowhere in the reason, provision or entries. These additions make it fail.",
+      "pass": false
+    },
+    "plain:canopy": {
+      "why": "It links the reason to the provision: sun-rotted, split fabric ties to the wear, aging and sun damage exclusion, so a policyholder can see why it is refused. However it adds a fact and a promise not in the reason, provision or entries: the date 5/19 as the storm date, and an offer to look again if photos are sent. It also says 'would have failed without the hail', and 'hail' is not in the reason, provision or entries shown. These additions make it fail.",
+      "pass": false
+    },
+    "plain:deck-stain": {
+      "why": "The explanation links the reason to the provision: it says the photos show the stain peeling to bare wood in large patches, caused by age and weathering, and then quotes the wear and age exclusion, so the policyholder can see why this leads to refusal. However, it adds things not in the reason, provision or entries: 'weathering' (the provision says wear and tear, aging, dry rot or sun damage), the statement that nothing has been paid on the item, an apology, and an invitation to send other evidence of hail damage, which is a promise or process not found in the sources.",
+      "pass": false
+    },
+    "plain:railing": {
+      "why": "The explanation links the sound metal and no water entry to the provision's wording, which is the right chain. But it states the dings are 'from the hail', which no entry holds (the entries only say marks in the coating). It also says 'We initially said the damage came from an earlier storm. That was wrong', which is supported by E724, but it then says 'The reason for the denial is the exclusion above' while asserting hail as the cause without support. The hail cause is an added fact the provision depends on, so the link is not grounded in the entries.",
+      "pass": false
+    },
+    "plain:condenser": {
+      "why": "The explanation quotes the provision and restates the contractor's findings, but never links them, i.e. it does not say that dents-only damage on a metal surface that does not let water in falls under the exclusion. It also adds a promise not found in the reason, provision or entries: that the insurer would consider the matter if the unit later fails and the technician's report is sent.",
+      "pass": false
+    },
+    "plain:canoe": {
+      "why": "The explanation links the dry rot finding to the exclusion naming dry rot and wear, so the policyholder can see why the loss is refused. It stays within the reason, provision and entries: Cedar Creek, boat by the garage, rot, crack along the rot, years of exposure, $1,600 and canoe replacement are all in the entries. The invitation to send hail evidence is not a promise of payment and the 5/19 hail date is a mild reference, but it is not in the supplied reason, provision or entries, so it adds a date not held there. That makes it a fail.",
+      "pass": false
+    },
+    "plain:garage-roof": {
+      "why": "The explanation links the inspection finding (hail hits from the 2024 storm noted at policy start) to the Prior damage exclusion, which excludes damage before the policy period, so the reader can see why the garage line was refused. The payment breakdown matches the entries (house roof $11,400, ridge vent $420, dumpster $380 = $12,200). However, it adds a payment date '6/24' and an invitation to send evidence of new '5/19/2026' damage with a promise to review. Neither the date of payment nor the 5/19/2026 date nor the review promise is in the reason, provision or entries, so it adds facts and a promise.",
+      "pass": false
+    },
+    "plain:well-covers": {
+      "why": "The explanation links the finding (brittle, yellowed, cracked from age, not hail) to the Wear and age exclusion that bars loss from wear, tear and aging, so a policyholder can see why this leads to refusal. The provision is quoted accurately. However, it adds a fact not in the reason, provision or entries: the '5/19 hail' date. It also invites evidence, which is a new promise or process not in the inputs. The '$520' quote is in the entries, but the hail date is not.",
+      "pass": false
+    },
+    "plain:speakers": {
+      "why": "The explanation links the reason to the provision: speakers work, only metal grilles pitted, and the provision excludes hail pits on metal surfaces that do not let water in. However, it adds a claim that 'we told you by phone on 8/14' as a settled notice, and a promise ('If a speaker stops working because of the hail, please tell us') that is not in the reason, provision or entries. It also does not say the grilles do not let water in. The added promise and invitation are not supported, so it fails.",
+      "pass": false
+    }
+  }
+}

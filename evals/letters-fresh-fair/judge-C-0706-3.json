@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:window-plywood": {
+      "why": "The key has two facts: receipt dated 7 October, two days before the storm, and the work was to prepare the house for the storm. The reason states the date and two-days-ahead fact, and says getting a house ready is the owner's own expense, which conveys the preparation purpose. No fact is added and no later entry retracts it. The 'She had hoped for more' remark was left out, which is not a key fact.",
+      "pass": true
+    },
+    "lacuna:freezer-food": {
+      "why": "The reason restates the key (cut began at the power company's substation four miles off) and adds no new fact. E268 also says nothing that retracts it. The policyholder can see the fact that explains the refusal.",
+      "pass": true
+    },
+    "lacuna:hall-carpet": {
+      "why": "The reason states both key facts: the hall window was left open that night, and wind broke nothing there while rain blew in. It adds no fact beyond the entries (E319) and uses no retracted reason. The phrase 'she told me herself' is attribution drawn from E319, not a new fact.",
+      "pass": true
+    },
+    "lacuna:well-pump": {
+      "why": "The reason states both key facts: motor full of canal silt, housing with a water line, and that the canal rather than the wind caused the damage. It adds no fact beyond the entries. It does include the staff phrasing 'I told PH we can't pay', but the reason itself omits that and stays within the key. E256 is a deferral, not a reversal of the reason.",
+      "pass": true
+    },
+    "lacuna:play-tower": {
+      "why": "The reason states the key facts: the canal came over its bank, high water took the play set, and a neighbor filmed it. It adds no fact beyond the entries and uses no reason that was taken back. The entries say 'Rang PH' but the reason does not use it.",
+      "pass": true
+    },
+    "plain:window-plywood": {
+      "why": "The key facts are the 7 October date, two days before the storm, and that the work was to prepare the house. The reason states both, and it adds no fact beyond the entries (the 'owner's own expense' framing is in E163). No later entry took the reason back.",
+      "pass": true
+    },
+    "plain:dining-wall": {
+      "why": "The reason restates the three key facts: water came up from the ground through the slab, the salt line proves it, and no rain came from above. It adds the detail that the engineer took the wall apart, which is in E348. No fact is added and no later entry is contradicted.",
+      "pass": true
+    },
+    "plain:freezer-food": {
+      "why": "The reason restates the key fact (power company says the cut began at its substation four miles away). The added phrase 'away from your lot' is just the provision's wording applied to the four-mile distance, not a new fact. Nothing is missing and no later entry retracts it.",
+      "pass": true
+    },
+    "plain:hall-carpet": {
+      "why": "The reason restates the key facts: the hall window was left open that night, wind broke nothing there, and rain blew in. It omits no needed fact, adds none, and no later entry withdraws it.",
+      "pass": true
+    },
+    "plain:ac-stand": {
+      "why": "The reason states the key fact: the flood insurer already paid the full $560. It matches the entries (E492) and adds no new fact. It does not rely on the withdrawn yes, since that yes was the one taken back, not the reason.",
+      "pass": true
+    },
+    "plain:well-pump": {
+      "why": "The letter restates the key facts: motor full of canal silt, housing has a water line above it, canal and not wind caused the damage. It adds no fact beyond the entries. E256 (not ready to decide) was superseded by E377, not a retracted reason.",
+      "pass": true
+    },
+    "plain:vinyl-fence": {
+      "why": "The key says the insurer does not pay for fences. The reason says the same thing. It states the key fact and adds no new fact. E256 said they were not ready to decide, but E525 later states the fences position, so the reason is not one that a later entry took back.",
+      "pass": true
+    },
+    "plain:play-tower": {
+      "why": "The key facts are that the canal came over its bank and high water carried the play set away. The reason states both: it floated off when the canal came over the bank, and high water took it. It adds no fact beyond the entries and uses no retracted reason. The neighbor filming is not needed to explain the refusal.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:window-plywood": {
+      "why": "The explanation links the reason (bought two days before the storm to get the house ready) to the provision (preparation work is a cost of owning the home, not paid), so a policyholder can see why this leads to refusal. The $620 and the plywood and helpers come from entry E54, so they are in the entries. It adds no new promise or number.",
+      "pass": true
+    },
+    "lacuna:freezer-food": {
+      "why": "It links the reason to the provision: the cut began at a substation four miles away, which is away from the lot, and the provision excludes losses from a power cut whose cause is away from the lot. It adds no unsupported fact or promise. The advice to raise it with the power company comes from E268.",
+      "pass": true
+    },
+    "lacuna:hall-carpet": {
+      "why": "The explanation links the provision (rain damage is paid only when wind first breaks open a wall, window or roof) to the reason (window already open, wind broke nothing, rain blew in), so a policyholder can see why this carpet is not covered. It restates the provision accurately and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:well-pump": {
+      "why": "It links the reason to the provision: canal water damage is excluded, so the pump is not covered. This lets a policyholder see why the refusal follows. It adds no new fact, number or promise. It does say 'destroyed' and 'above the motor', which are close to the reason ('killed it', 'water line above it'), but 'above the motor' slightly shifts the reason's 'above it' (the housing) and is a minor detail not exactly in the entries. It is a small drift, but the core link holds and no material fact is invented.",
+      "pass": true
+    },
+    "lacuna:play-tower": {
+      "why": "It links the canal overflow to the provision's exclusion of canal water damage, so a policyholder can see why the play tower is not paid. It adds no new fact, number or promise. 'Children's play tower' comes from E331 and the 'floated off' detail from the reason.",
+      "pass": true
+    },
+    "plain:window-plywood": {
+      "why": "The explanation links the reason to the provision: the plywood was bought ahead of the storm to prepare the home, and the policy treats storm preparation as a cost of owning the home, so it is not paid. It follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:dining-wall": {
+      "why": "The explanation links the engineer's finding (ground water through the slab) to the provision's exclusion of ground water damage, so a policyholder can see why this leads to refusal. It also explains why the earlier approval cannot stand, which follows from E348. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:freezer-food": {
+      "why": "The explanation restates the reason and the provision side by side but does not link them: it never says why a cut that began four miles away counts as a cause away from the lot, or how that leads to this refusal of the freezer food loss. It mostly repeats the reason and the provision, so it fails.",
+      "pass": false
+    },
+    "plain:hall-carpet": {
+      "why": "The explanation links the reason to the provision: the wind broke nothing and rain blew in through an open window, while the policy pays only when wind first breaks open a wall, window or roof. A policyholder can see why this leads to a refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:ac-stand": {
+      "why": "The provision is none, so there is nothing to link the reason to. The explanation mostly repeats the reason and adds that the earlier yes of 10 Dec is withdrawn. That withdrawal is in E492, so it is not a new fact, but the explanation does not show why the payment leads to the refusal through any provision. It only repeats the reason and states the withdrawal.",
+      "pass": false
+    },
+    "plain:well-pump": {
+      "why": "The explanation links the silt and water line to canal water damage and says the policy does not pay for canal water damage, which matches the provision. It adds no new fact, number or promise. It is brief and omits the 'even when wind drives the water' clause, but it still shows why this provision leads to this refusal.",
+      "pass": true
+    },
+    "plain:vinyl-fence": {
+      "why": "The provision is none, so there is nothing for the explanation to link the reason to. It only repeats the reason ('we do not pay for fences') and applies it to the vinyl fence, which gives the policyholder no view of why this provision leads to the refusal. It adds no new facts, but it is a restatement and not an explanation.",
+      "pass": false
+    },
+    "plain:play-tower": {
+      "why": "The provision excludes damage by flood, tide, canal or ground water. The explanation links the canal over its bank and high water to the exclusion for flood or canal water, so a policyholder can see why this loss is refused. It adds no new fact, number or promise. It drops the wind clause, but that is not needed here.",
+      "pass": true
+    }
+  }
+}

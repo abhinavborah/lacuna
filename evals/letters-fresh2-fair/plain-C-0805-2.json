@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0805",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Rental deposit",
+      "entryIds": [
+        "E64",
+        "E80",
+        "E86",
+        "E432",
+        "E449"
+      ],
+      "quote": "Taking the $2,400 back from the next ALE payment.",
+      "quoteEntryId": "E432",
+      "amount": 2400,
+      "reason": "The deposit is refundable to the policyholder at move-out, so it should not have been paid as a loss.",
+      "provisionId": "cov-d",
+      "provisionQuote": "the necessary increase in living costs",
+      "application": "The deposit comes back to you at move-out, so it is not treated as a necessary increase in living costs, and the $2,400 is being taken back from the next payment."
+    },
+    {
+      "name": "Bedroom carpet",
+      "entryIds": [
+        "E94",
+        "E234",
+        "E536"
+      ],
+      "quote": "The carpet stays put.",
+      "quoteEntryId": "E234",
+      "amount": 3900,
+      "reason": "The carpet was deodorized twice and the odor meter is back to baseline.",
+      "provisionId": "cov-a",
+      "provisionQuote": "direct physical loss by fire or lightning to the dwelling",
+      "application": "The carpet was deodorized twice and the odor reading is back to baseline, so we are not replacing it under the cover for direct physical loss by fire to the dwelling."
+    },
+    {
+      "name": "Chandelier",
+      "entryIds": [
+        "E111",
+        "E335",
+        "E499"
+      ],
+      "quote": "Told PH the chandelier is a no.",
+      "quoteEntryId": "E499",
+      "amount": 1450,
+      "reason": "Sunward cleaned the chandelier, it works and the glass is clear.",
+      "provisionId": "cov-a",
+      "provisionQuote": "direct physical loss by fire or lightning to the dwelling and to building fixtures attached to it",
+      "application": "The chandelier was cleaned, works and has clear glass, so we are not replacing it under the cover for direct physical loss by fire to building fixtures attached to the dwelling."
+    },
+    {
+      "name": "Walnut buffet",
+      "entryIds": [
+        "E124",
+        "E341"
+      ],
+      "quote": "Not paying the refinish.",
+      "quoteEntryId": "E341",
+      "amount": 2300,
+      "reason": "The veneer is lifting from old water rings, the fire never reached that wall and the piece cleaned up fine.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss by fire to personal property",
+      "application": "The lifting veneer comes from old water rings, the fire never reached that wall and the piece cleaned up fine, so we do not treat it as direct physical loss by fire to personal property."
+    },
+    {
+      "name": "Range hood",
+      "entryIds": [
+        "E158",
+        "E357"
+      ],
+      "quote": "leaving it out of the rebuild number",
+      "quoteEntryId": "E357",
+      "amount": 880,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Data recovery",
+      "entryIds": [
+        "E168",
+        "E173",
+        "E463",
+        "E478",
+        "E493"
+      ],
+      "quote": "Not paying the lab.",
+      "quoteEntryId": "E478",
+      "amount": 900,
+      "reason": "The drive is work issued, and the policyholder's employer IT recovered the data at no cost.",
+      "provisionId": "cov-c",
+      "provisionQuote": "personal property owned or used by an insured",
+      "application": "The drive is work issued and your employer's IT recovered the data at no cost, so we are not paying the lab invoice."
+    },
+    {
+      "name": "Wedding dress",
+      "entryIds": [
+        "E187",
+        "E335",
+        "E507"
+      ],
+      "quote": "Wedding dress: not paying.",
+      "quoteEntryId": "E507",
+      "amount": 1200,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Partial rewire",
+      "entryIds": [
+        "E203",
+        "E248",
+        "E569"
+      ],
+      "quote": "Rest of the house is the PH's call.",
+      "quoteEntryId": "E248",
+      "amount": 14200,
+      "reason": "We are funding only the kitchen and dining circuits that burned, $3,100 of the bid.",
+      "provisionId": "ordinance",
+      "provisionQuote": "We do not pay code upgrades to parts of the dwelling that the fire did not damage.",
+      "application": "We are funding only the kitchen and dining circuits that burned, $3,100 of the bid, and the code cover does not pay upgrades to parts of the dwelling that the fire did not damage."
+    },
+    {
+      "name": "Driving mileage",
+      "entryIds": [
+        "E210",
+        "E292"
+      ],
+      "quote": "Not paying it.",
+      "quoteEntryId": "E292",
+      "amount": 840,
+      "reason": "The rental is 3 miles closer to the policyholder's work than the home is.",
+      "provisionId": "cov-d",
+      "provisionQuote": "the necessary increase in living costs",
+      "application": "The rental is 3 miles closer to your work than your home is, so there is no necessary increase in living costs for the driving."
+    },
+    {
+      "name": "Holiday decorations",
+      "entryIds": [
+        "E210",
+        "E297"
+      ],
+      "quote": "Holiday decorations: Sunward walk-through found the garage untouched, boxes clean. Out.",
+      "quoteEntryId": "E297",
+      "amount": 650,
+      "reason": "The Sunward walk-through found the garage untouched and the boxes clean.",
+      "provisionId": "cov-c",
+      "provisionQuote": "direct physical loss by fire to personal property",
+      "application": "The walk-through found the garage untouched and the boxes clean, so we do not treat the decorations as direct physical loss by fire to personal property."
+    },
+    {
+      "name": "Kitchen cabinets balance",
+      "entryIds": [
+        "E217",
+        "E372",
+        "E524"
+      ],
+      "quote": "kitchen cabinets, $15,200",
+      "quoteEntryId": "E372",
+      "amount": 18750,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Pack-out balance",
+      "entryIds": [
+        "E253",
+        "E457"
+      ],
+      "quote": "pack-out and return, $4,100",
+      "quoteEntryId": "E457",
+      "amount": 4860,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to sue us on this claim. The policy text does not give the date: [date].",
+  "inputTokens": 33644,
+  "outputTokens": 4247,
+  "durationMs": 26815
+}

@@ -1,0 +1,175 @@
+{
+  "claimId": "C-0802",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Hammock on back deck ($190)",
+      "entryIds": [
+        "E56",
+        "E154"
+      ],
+      "quote": "Hammock: I'm leaving it out of the payment, full stop.",
+      "quoteEntryId": "E154",
+      "amount": 190,
+      "reason": "The file records a decision to exclude the hammock but gives no reason. No letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "DRAFT HOLD: the adjuster must state the reason before this letter goes out. Draft: 'Dear policyholder, we have reviewed your request of August 19 for $190 to replace the hammock on your back deck. We will not include it in our payment because [reason to be supplied by the adjuster, with the policy wording relied on].'"
+    },
+    {
+      "name": "Gas for driving to sister's ($160)",
+      "entryIds": [
+        "E95",
+        "E150"
+      ],
+      "quote": "Gas to the sister's, $160, is out. County lifted the smoke advisory 8/10 and the house was fit to live in. PH chose to stay away 9 days.",
+      "quoteEntryId": "E150",
+      "amount": 160,
+      "reason": "The house was fit to live in after the county lifted the smoke advisory on 8/10, so the extra cost was not caused by the home being unfit to live in. This was decided internally and never sent in a letter.",
+      "provisionId": "ale",
+      "provisionQuote": "When a covered loss makes your home unfit to live in, we pay any necessary and reasonable increase in living expenses you incur.",
+      "application": "Draft: 'Dear policyholder, we will not pay the $160 for gas to your sister's home. The county lifted the smoke advisory on August 10 and your home was fit to live in. Your policy says: \"When a covered loss makes your home unfit to live in, we pay any necessary and reasonable increase in living expenses you incur.\" Because the home was fit to live in, the cost of staying away after that date is not covered.'"
+    },
+    {
+      "name": "Duct cleaning ($680)",
+      "entryIds": [
+        "E95",
+        "E142"
+      ],
+      "quote": "Spoke to PH on the duct cleaning. Not covering it. HVAC was off the whole event per PH, and the filter test came back clean.",
+      "quoteEntryId": "E142",
+      "amount": 680,
+      "reason": "The HVAC was off for the whole event and the filter test was clean, so there was no smoke damage to the ducts. The policyholder was told only by phone, with no letter.",
+      "provisionId": "dwelling",
+      "provisionQuote": "We insure against direct physical loss to the dwelling caused by smoke, but not smoke from agricultural smudging or industrial operations.",
+      "application": "Draft: 'Dear policyholder, we will not pay the $680 for duct cleaning. As you told us, the HVAC system was off for the whole event, and the filter test came back clean. Your policy says: \"We insure against direct physical loss to the dwelling caused by smoke.\" We found no direct physical loss from smoke in the ducts.'"
+    },
+    {
+      "name": "Cat boarding payment reversed ($280)",
+      "entryIds": [
+        "E34",
+        "E38",
+        "E46",
+        "E171",
+        "E174"
+      ],
+      "quote": "Reversing the cat boarding payment. Kennel confirms the cats were booked for PH's trip before the fire. The 8/9 to 8/17 stay was already planned.",
+      "quoteEntryId": "E171",
+      "amount": 280,
+      "reason": "The $280 was approved and paid on 8/17-8/18, then stopped when the kennel confirmed the stay was booked before the fire. The cost was not an increase caused by the loss. The policyholder was told by phone only, with no letter, and a repayment request is pending.",
+      "provisionId": "ale",
+      "provisionQuote": "When a covered loss makes your home unfit to live in, we pay any necessary and reasonable increase in living expenses you incur.",
+      "application": "Draft: 'Dear policyholder, we approved and paid $280 for cat boarding from August 9 to 17. The kennel has since confirmed the stay was booked for your trip before the fire, so it was not an increase in living expenses caused by the loss. Your policy pays \"any necessary and reasonable increase in living expenses you incur\" when a covered loss makes your home unfit to live in. We made this payment in error and are reversing it. We ask you to repay the $280.' The adjuster should confirm the repayment wording before sending."
+    },
+    {
+      "name": "Brown leather recliner ($1,350)",
+      "entryIds": [
+        "E74",
+        "E186"
+      ],
+      "quote": "Brown leather lounge chair in the den went through the cleaner's ozone pass. Retest clean, odor gone. No replacement.",
+      "quoteEntryId": "E186",
+      "amount": 1350,
+      "reason": "The ozone treatment removed the odor and the retest was clean, so no loss remains. The policyholder's request was for a 'brown leather recliner'. The note says 'lounge chair in the den', which appears to be the same item and should be confirmed. No letter was sent.",
+      "provisionId": "contents",
+      "provisionQuote": "We insure personal property owned or used by an insured against direct physical loss caused by smoke.",
+      "application": "Draft: 'Dear policyholder, we will not pay $1,350 to replace the brown leather recliner. After the cleaner's ozone treatment the chair was retested, the odor was gone and the retest was clean. Your policy insures personal property \"against direct physical loss caused by smoke.\" With the odor removed, the chair has no remaining loss to pay for.'"
+    },
+    {
+      "name": "Paperback collection, about 300 books ($900)",
+      "entryIds": [
+        "E69",
+        "E194"
+      ],
+      "quote": "Sun room softcovers, about 300 of them: dropping from the contents list.",
+      "quoteEntryId": "E194",
+      "amount": 900,
+      "reason": "The items were removed from the contents list, but the file gives no reason. No letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "DRAFT HOLD: the adjuster must state the reason before this letter goes out. Draft: 'Dear policyholder, we have reviewed your request of August 21 for $900 to replace about 300 paperbacks from the sun porch. We have removed them from your contents claim because [reason to be supplied by the adjuster, with the policy wording relied on].'"
+    },
+    {
+      "name": "TV and stereo cleaning ($460)",
+      "entryIds": [
+        "E83",
+        "E91",
+        "E230",
+        "E233",
+        "E237"
+      ],
+      "quote": "Tech's own report: both units powered on fine and showed no residue inside. Cleaning was not needed. Not paying the electronics invoice after all.",
+      "quoteEntryId": "E233",
+      "amount": 460,
+      "reason": "Cleaning was approved by phone on 8/25, then the technician's own report showed no residue and no need for cleaning. The invoice was declined. The policyholder got only a voicemail on 10/3, with no letter.",
+      "provisionId": "contents",
+      "provisionQuote": "We insure personal property owned or used by an insured against direct physical loss caused by smoke.",
+      "application": "Draft: 'Dear policyholder, we told you on August 25 to go ahead with the TV and stereo cleaning. The technician's report shows both units powered on normally and had no residue inside, and that cleaning was not needed. Your policy insures personal property \"against direct physical loss caused by smoke.\" Because the report shows no smoke loss, we will not pay the $460 invoice from Bramble Electronics. We regret the earlier approval.' The adjuster should note that the approval was given first and decide how to handle the invoice."
+    },
+    {
+      "name": "Six quilts, textile conservator ($1,800)",
+      "entryIds": [
+        "E106",
+        "E164",
+        "E245"
+      ],
+      "quote": "Told PH the quilts won't be cleaned on the claim. They were sealed in the cedar chest the whole time. Specialist found no odor or residue on them.",
+      "quoteEntryId": "E245",
+      "amount": 1800,
+      "reason": "The quilts were sealed in a cedar chest and the specialist found no odor or residue, so there was no smoke loss. The policyholder was told by phone only. Letter L2 only acknowledged the request and promised an answer, which has not been sent in writing.",
+      "provisionId": "contents",
+      "provisionQuote": "We insure personal property owned or used by an insured against direct physical loss caused by smoke.",
+      "application": "Draft: 'Dear policyholder, following our letter of September 10, we will not pay the $1,800 for conservator cleaning of your late mother's six quilts. They were sealed in the cedar chest throughout, and our specialist found no odor or residue on them. Your policy insures personal property \"against direct physical loss caused by smoke.\" We found no smoke loss to the quilts.'"
+    },
+    {
+      "name": "Skylight tint film ($540)",
+      "entryIds": [
+        "E113",
+        "E164",
+        "E251"
+      ],
+      "quote": "Skylight film declined. Haze is on the outer face of the glass and the film is on the inside. Not smoke.",
+      "quoteEntryId": "E251",
+      "amount": 540,
+      "reason": "The haze is on the outer face of the glass and the film is on the inside, so the film was not damaged by smoke. L2 promised an answer, and none was sent.",
+      "provisionId": "dwelling",
+      "provisionQuote": "We insure against direct physical loss to the dwelling caused by smoke, but not smoke from agricultural smudging or industrial operations.",
+      "application": "Draft: 'Dear policyholder, following our letter of September 10, we will not pay the $540 to redo the tinted film on your skylights. The haze is on the outer face of the glass, while the film is on the inside, so the film itself was not damaged by smoke. Your policy insures \"against direct physical loss to the dwelling caused by smoke.\" We found no such loss to the film.'"
+    },
+    {
+      "name": "Hillcrest wall and ceiling washing, partial payment ($650 unpaid)",
+      "entryIds": [
+        "E116",
+        "E178",
+        "E254"
+      ],
+      "quote": "Payment to Hillcrest Restoration: wall and ceiling washing, $2,950.",
+      "quoteEntryId": "E178",
+      "amount": 650,
+      "reason": "Hillcrest invoiced $3,600 and $2,950 was paid, leaving $650 unpaid. The file gives no reason for the reduction. The policyholder reported on 10/20 that Hillcrest says it is still owed $650. No letter was sent.",
+      "provisionId": "dwelling",
+      "provisionQuote": "We insure against direct physical loss to the dwelling caused by smoke, but not smoke from agricultural smudging or industrial operations.",
+      "application": "DRAFT HOLD: the adjuster must state how the $2,950 was worked out, such as the square footage or the rate allowed. Draft: 'Dear policyholder, Hillcrest Restoration invoiced $3,600 for washing 2,400 sq ft of walls and ceilings. We paid $2,950 because [basis for the reduction to be supplied by the adjuster]. We will not pay the remaining $650. This answers your email of October 20.'"
+    },
+    {
+      "name": "Hillcrest drapery cleaning, partial payment ($180 unpaid)",
+      "entryIds": [
+        "E157",
+        "E222"
+      ],
+      "quote": "Payment to Hillcrest Restoration: drapery cleaning, $540.",
+      "quoteEntryId": "E222",
+      "amount": 180,
+      "reason": "Hillcrest invoiced $720 for 9 panels and $540 was paid, leaving $180 unpaid. The file gives no reason for the reduction. No letter was sent.",
+      "provisionId": "contents",
+      "provisionQuote": "We insure personal property owned or used by an insured against direct physical loss caused by smoke.",
+      "application": "DRAFT HOLD: the adjuster must state the basis for the reduction. It may be 7 of 9 panels, or a different rate, but the file does not say. Draft: 'Dear policyholder, Hillcrest Restoration invoiced $720 for cleaning 9 drapery panels. We paid $540 because [basis to be supplied by the adjuster]. We will not pay the remaining $180.' The provision cited is a placeholder, because the file does not say whether the drapes were treated as contents or as part of the dwelling."
+    }
+  ],
+  "reviewNotice": "The policy excerpt supplied contains no appeal, review or complaint wording, so none is quoted here. Before sending, the adjuster should add the insurer's standard notice of the policyholder's right to ask for a review or contact the state insurance department, plus any wording the state requires.",
+  "timeLimit": "The policy excerpt gives no deadline for the insurer to respond or for the policyholder to challenge a decision, so none is stated. Several decisions date back to September and October, so these letters are overdue. The adjuster should check the state's claim-handling deadlines and send them promptly.",
+  "inputTokens": 18145,
+  "outputTokens": 6030,
+  "durationMs": 40346
+}

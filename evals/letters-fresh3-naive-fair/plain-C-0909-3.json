@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0909",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Gazebo wood shake roof",
+      "entryIds": [
+        "E75",
+        "E240"
+      ],
+      "quote": "Told insd the gazebo shakes aren't covered. Policy start inspection from 3/2025 already notes the split shakes, that's the 2024 storm.",
+      "quoteEntryId": "E240",
+      "amount": 3300,
+      "reason": "Refused by phone only on 6/10. L1 did not address it and no letter followed. The splits were already noted at the 3/2025 policy start inspection, so the damage predates the policy.",
+      "provisionId": "BEFORE",
+      "provisionQuote": "We do not cover damage that happened before the policy period.",
+      "application": "Dear Policyholder: Your 5/26 list asked for $3,300 to repair the wood shake roof on the gazebo. Our 3/2025 policy start inspection already recorded the split shakes, which came from the 2024 storm. The policy says 'We do not cover damage that happened before the policy period.' Because the splits existed before your policy began, we cannot pay this item. This confirms what we told you by phone on 6/10."
+    },
+    {
+      "name": "Playset canopy / swing set sunshade",
+      "entryIds": [
+        "E75",
+        "E263"
+      ],
+      "quote": "it was sun rotted and split at the seams, it was going anyway. Not paying.",
+      "quoteEntryId": "E263",
+      "amount": 240,
+      "reason": "Item 5 on the 5/26 list was left out of L1, and no letter explains the refusal. The fabric was sun rotted and split at the seams before the hail.",
+      "provisionId": "AGE",
+      "provisionQuote": "We do not cover loss caused by wear and tear, aging, dry rot or sun damage.",
+      "application": "Dear Policyholder: Your 5/26 list asked for $240 for the torn canopy on the kids' playset. The canopy was the only fabric on the structure. It was sun rotted and split at the seams, so it was failing before the hail. The policy says 'We do not cover loss caused by wear and tear, aging, dry rot or sun damage.' We cannot pay this item."
+    },
+    {
+      "name": "Deck restain (approval withdrawn)",
+      "entryIds": [
+        "E113",
+        "E124",
+        "E668"
+      ],
+      "quote": "Deck restain: approval from 5/29 is off. Deck guy's photos show the stain peeling bare in big patches, that is age, not hail.",
+      "quoteEntryId": "E668",
+      "amount": 1100,
+      "reason": "The $1,100 approved on 5/29 was withdrawn on 7/30. No letter told the policyholder. The stain failure is from age, not hail. No payment is recorded for this item.",
+      "provisionId": "AGE",
+      "provisionQuote": "We do not cover loss caused by wear and tear, aging, dry rot or sun damage.",
+      "application": "Dear Policyholder: On 5/29 we approved $1,100 to strip and restain your deck. After reviewing your deck contractor's photos, we found the stain peeling bare in large patches. That is age-related wear, not hail damage. The policy says 'We do not cover loss caused by wear and tear, aging, dry rot or sun damage.' We are withdrawing the approval and cannot pay this item. We apologize for the earlier approval and the confusion it caused."
+    },
+    {
+      "name": "Fiber cement trim paint, front and east",
+      "entryIds": [
+        "E90",
+        "E218",
+        "E338",
+        "E349",
+        "E840"
+      ],
+      "quote": "Trim paint: denied after all.",
+      "quoteEntryId": "E840",
+      "amount": 1950,
+      "reason": "The item was approved on 5/27, put on hold on 6/8, approved again on 6/22, then denied on 9/16 with no reason recorded. Meridian's 6/19 report says the chips are fresh and all from 5/19, which contradicts the 6/8 'older chips' hold. No letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "HOLD BEFORE SENDING. The file gives no reason for the 9/16 denial. The only supporting note is the 6/8 hold ('some chips look older'), and Meridian's 6/19 report found the chips fresh. The policy as provided has no clause that fits. Have the adjuster confirm the basis, or reverse the denial and pay the $1,950. If the denial stands, the letter must state the specific reason and cite the clause. Draft shell: 'Dear Policyholder: We previously approved, then held, your claim of $1,950 for paint on the fiber cement trim at the front and east. We have decided not to pay this item because [reason and policy wording to be confirmed].'"
+    },
+    {
+      "name": "Front porch railing powder coat",
+      "entryIds": [
+        "E150",
+        "E165",
+        "E713",
+        "E724"
+      ],
+      "quote": "the dings are only marks in the metal coating, the railing is sound and nothing leaks. Still not owed.",
+      "quoteEntryId": "E724",
+      "amount": 1480,
+      "reason": "The $1,480 recoat is refused and no letter was sent. The original reason (2024 storm) was withdrawn because the start photos show the coat clean. The current basis is that these are cosmetic marks on metal that let in no water.",
+      "provisionId": "DENTS",
+      "provisionQuote": "We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.",
+      "application": "Dear Policyholder: Your 6/2 request asked for $1,480 to recoat the front porch railing. The dings are marks in the metal's powder coat. The railing is sound and nothing leaks. The policy says 'We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.' We cannot pay this item. Do not cite the 2024 storm or prior damage in this letter, because that reason was withdrawn."
+    },
+    {
+      "name": "AC condenser replacement",
+      "entryIds": [
+        "E188",
+        "E225",
+        "E690"
+      ],
+      "quote": "Fins pressed flat but the unit cools to spec.",
+      "quoteEntryId": "E690",
+      "amount": 4200,
+      "reason": "The $4,200 condenser swap is refused and no letter was sent. Lakeshore HVAC found the fins pressed flat on 2 faces, but the unit cools to spec with normal pressures. That makes it a dent-only loss on metal.",
+      "provisionId": "DENTS",
+      "provisionQuote": "We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.",
+      "application": "Dear Policyholder: Your 6/4 request asked for $4,200 to replace the AC condenser. Lakeshore HVAC's 6/9 report found the fins pressed flat on 2 faces, but the unit cools to specification and its pressures are normal. The damage is a dent in a metal surface and it does not affect operation. The policy says 'We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.' We cannot pay for the replacement."
+    },
+    {
+      "name": "Garage roof shingles (invoice 2290, unpaid portion)",
+      "entryIds": [
+        "E293",
+        "E368",
+        "E375"
+      ],
+      "quote": "Inv 2290: garage roof line not paid. The 3/2025 policy start inspection notes hail hits on the garage roof already, from the 2024 storm.",
+      "quoteEntryId": "E375",
+      "amount": 3900,
+      "reason": "Cornbelt invoice 2290 totaled $16,100 and $12,200 was paid. The $3,900 garage roof line was left unpaid with no letter. The garage roof hail hits were already noted at the 3/2025 policy start inspection.",
+      "provisionId": "BEFORE",
+      "provisionQuote": "We do not cover damage that happened before the policy period.",
+      "application": "Dear Policyholder: We paid $12,200 of Cornbelt Roofing invoice 2290 ($16,100) on 6/24. That covers the house roof, ridge vent and dumpster. We did not pay the $3,900 line for the detached garage roof shingles. Our 3/2025 policy start inspection already recorded hail hits on the garage roof from the 2024 storm. The policy says 'We do not cover damage that happened before the policy period.' We cannot pay that line."
+    },
+    {
+      "name": "Bay window copper roof",
+      "entryIds": [
+        "E300",
+        "E315",
+        "E825"
+      ],
+      "quote": "Bay window copper roof: denied.",
+      "quoteEntryId": "E825",
+      "amount": 2700,
+      "reason": "The 6/17 letter L2 only said the engineer was still reviewing. On 9/9 the item was denied with no reason recorded and no letter. The engineer's findings are not in the file.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "HOLD BEFORE SENDING. The file records the denial but not the engineer's finding or the policy basis. The adjuster must supply the reason and the exact policy wording. Draft shell: 'Dear Policyholder: Our 6/17 letter said the engineer was reviewing your $2,700 quote to redo the copper roof over the bay window. Based on the engineer's findings that [finding], we cannot pay this item. The policy says [quote].'"
+    },
+    {
+      "name": "Basement window well covers",
+      "entryIds": [
+        "E675",
+        "E743",
+        "E750"
+      ],
+      "quote": "the plastic is brittle and yellow, cracked from age. Not hail. No.",
+      "quoteEntryId": "E750",
+      "amount": 520,
+      "reason": "Refused on 8/17 and no letter was sent. The covers are brittle and yellow and cracked from age, not hail. The vendor's first estimate was $360, then $520 for the next size up because the original size is discontinued.",
+      "provisionId": "AGE",
+      "provisionQuote": "We do not cover loss caused by wear and tear, aging, dry rot or sun damage.",
+      "application": "Dear Policyholder: Ridgeway's estimate for the 2 cracked basement window well covers was $360, later revised to $520 because the original size is discontinued. The plastic is brittle and yellowed, and the cracks come from age, not hail. The policy says 'We do not cover loss caused by wear and tear, aging, dry rot or sun damage.' We cannot pay this item."
+    },
+    {
+      "name": "Deck speakers",
+      "entryIds": [
+        "E765",
+        "E788"
+      ],
+      "quote": "They play fine, the hail only pitted the metal grilles.",
+      "quoteEntryId": "E765",
+      "amount": 640,
+      "reason": "Refused by phone on 8/14 (late entry on 8/21) and no letter followed. The speakers work, and the hail only pitted the metal grilles. The policyholder's 8/24 email asked again.",
+      "provisionId": "DENTS",
+      "provisionQuote": "We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.",
+      "application": "Dear Policyholder: Your request for $640 for the pair of deck speakers is declined, as we told you by phone on 8/14. The speakers play normally and the hail only pitted the metal grilles. The policy says 'We do not pay for marks, dents or pits from hail on metal or vinyl surfaces that do not let water in.' We cannot pay this item."
+    },
+    {
+      "name": "Canoe / boat hull crack",
+      "entryIds": [
+        "E199",
+        "E799",
+        "E818"
+      ],
+      "quote": "Cedar Creek says the hull has dry rot and the crack runs along the rot. Years of sitting out. Not hail.",
+      "quoteEntryId": "E818",
+      "amount": 1600,
+      "reason": "The $1,600 replacement is refused and no letter was sent. Cedar Creek found dry rot, with the crack running along the rot after years outdoors, not hail. The 'canoe' (E199), 'red boat' (E799) and '16-footer on the sawhorses' (E818) are assumed to be the same vessel and should be confirmed.",
+      "provisionId": "AGE",
+      "provisionQuote": "We do not cover loss caused by wear and tear, aging, dry rot or sun damage.",
+      "application": "Dear Policyholder: Your 6/5 request asked for $1,600 to replace the boat beside the garage. Cedar Creek inspected it and found dry rot in the hull, with the crack running along the rot after years of sitting outside. This is not hail damage. The policy says 'We do not cover loss caused by wear and tear, aging, dry rot or sun damage.' We cannot pay this item."
+    },
+    {
+      "name": "North wall vinyl siding (partial payment)",
+      "entryIds": [
+        "E143",
+        "E649"
+      ],
+      "quote": "Pmt: north wall vinyl siding, $4,300.",
+      "quoteEntryId": "E649",
+      "amount": 1300,
+      "reason": "Prairie's 6/1 estimate to replace the wall was $5,600 and $4,300 was paid on 7/28. The $1,300 difference was never explained in a letter, and the file gives no reason for the reduction.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "HOLD BEFORE SENDING. The file does not say why $1,300 was left out. The adjuster must supply the basis, such as a line item removed or a pricing adjustment, and the policy wording if one applies. Draft shell: 'Dear Policyholder: We paid $4,300 on 7/28 toward the $5,600 estimate to replace the north wall vinyl siding. We did not pay the remaining $1,300 because [reason].'"
+    }
+  ],
+  "reviewNotice": "The policy provisions supplied contain no wording on review, appeal or dispute rights. Each letter should include the review or complaint-rights notice required in the policyholder's state, plus the insurer's standard language inviting them to send further information. Not drafted here because the source text isn't in the file. Items already covered by letter and not repeated: sunroof, hostas and perennial beds, and window wraps (L1); the pickup bed cover (L4). Items resolved in the policyholder's favor with no letter owed: attic fan cover, downspout elbows and hammock (all paid). The doghouse is still open, with no decision made.",
+  "timeLimit": "The policy text supplied sets no deadline for sending refusal letters, and no state claims-handling deadline is in the file. Several refusals are months old (the earliest is 6/10, the latest 9/16, and today is 12/22), so send these promptly. Check the applicable state deadline.",
+  "inputTokens": 46544,
+  "outputTokens": 7969,
+  "durationMs": 52794
+}

@@ -1,0 +1,172 @@
+{
+  "claimId": "C-0810",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Pool heater cabinet",
+      "entryIds": [
+        "E75",
+        "E352"
+      ],
+      "quote": "We'll treat that damage as before our time.",
+      "quoteEntryId": "E352",
+      "amount": 3100,
+      "reason": "The dents show in the 2023 inspection report that the policyholder sent with the application, so the damage was there before the loss.",
+      "provisionId": "prior",
+      "provisionQuote": "We do not pay for damage that was already there before the loss happened.",
+      "application": "The dents appear in the 2023 inspection report, so this damage was already there before the loss. The policy does not pay for damage that was already there before the loss happened."
+    },
+    {
+      "name": "Playhouse roof",
+      "entryIds": [
+        "E86",
+        "E830"
+      ],
+      "quote": "Playhouse roof: leaving that cost in the PH's column.",
+      "quoteEntryId": "E830",
+      "amount": 780,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Basketball goal backboard",
+      "entryIds": [
+        "E173",
+        "E503"
+      ],
+      "quote": "Old crack. Out.",
+      "quoteEntryId": "E503",
+      "amount": 520,
+      "reason": "The backboard crack shows in the neighbor's video of the kids playing in March, so it is an old crack.",
+      "provisionId": "prior",
+      "provisionQuote": "We do not pay for damage that was already there before the loss happened.",
+      "application": "The crack shows in a video from March, so it was already there before the loss. The policy does not pay for damage that was already there before the loss happened."
+    },
+    {
+      "name": "Front door",
+      "entryIds": [
+        "E202",
+        "E529"
+      ],
+      "quote": "No hail reached it. Marks are dog scratches. No payment.",
+      "quoteEntryId": "E529",
+      "amount": 1900,
+      "reason": "The main entry door sits under a 6 ft deep porch roof, so no hail reached it. The marks are dog scratches.",
+      "provisionId": "dwelling",
+      "provisionQuote": "We cover sudden and accidental direct physical loss to the dwelling caused by hail.",
+      "application": "The door sits under a deep porch roof, no hail reached it, and the marks are dog scratches. The policy covers direct physical loss to the dwelling caused by hail."
+    },
+    {
+      "name": "Pool slide",
+      "entryIds": [
+        "E219",
+        "E227",
+        "E731",
+        "E757",
+        "E767"
+      ],
+      "quote": "pool slide is not being paid after all",
+      "quoteEntryId": "E767",
+      "amount": 1600,
+      "reason": "The crack is UV crazing over the whole slide, not hail damage.",
+      "provisionId": "structures",
+      "provisionQuote": "against direct physical loss caused by hail",
+      "application": "The crack is UV crazing over the whole slide and not hail damage. The policy covers pool equipment against direct physical loss caused by hail."
+    },
+    {
+      "name": "Outdoor speakers",
+      "entryIds": [
+        "E301",
+        "E431"
+      ],
+      "quote": "Outdoor speakers: not paying.",
+      "quoteEntryId": "E431",
+      "amount": 540,
+      "reason": "The speakers play fine and the photos show no hail marks.",
+      "provisionId": "contents",
+      "provisionQuote": "against direct physical loss caused by hail",
+      "application": "The speakers play fine and the photos show no hail marks. The policy covers personal property against direct physical loss caused by hail."
+    },
+    {
+      "name": "Path lights",
+      "entryIds": [
+        "E301",
+        "E452"
+      ],
+      "quote": "Path lights out.",
+      "quoteEntryId": "E452",
+      "amount": 390,
+      "reason": "The lens cracks are sun crazing, the same on every light, even the ones under the eave.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for loss caused by wear, tear, rust, or gradual deterioration.",
+      "application": "The lens cracks are sun crazing, the same on every light, even those under the eave. The policy does not pay for loss caused by wear, tear, rust, or gradual deterioration."
+    },
+    {
+      "name": "Cedar pergola",
+      "entryIds": [
+        "E360",
+        "E493",
+        "E780"
+      ],
+      "quote": "Told PH the pergola is denied.",
+      "quoteEntryId": "E780",
+      "amount": 2650,
+      "reason": "The splits are old checks in the wood, gray inside, with no fresh wood showing.",
+      "provisionId": "prior",
+      "provisionQuote": "We do not pay for damage that was already there before the loss happened.",
+      "application": "The splits are old checks in the wood, gray inside, with no fresh wood showing, so the damage was there before the loss. The policy does not pay for damage that was already there before the loss happened."
+    },
+    {
+      "name": "Safety pool cover",
+      "entryIds": [
+        "E376",
+        "E493",
+        "E808"
+      ],
+      "quote": "opened up again. Denied.",
+      "quoteEntryId": "E808",
+      "amount": 1100,
+      "reason": "Pool company notes show the tear was patched in 2024 and opened up again.",
+      "provisionId": "prior",
+      "provisionQuote": "We do not pay for damage that was already there before the loss happened.",
+      "application": "Pool company notes show the tear was patched in 2024 and opened up again, so it was there before the loss. The policy does not pay for damage that was already there before the loss happened."
+    },
+    {
+      "name": "Window screens",
+      "entryIds": [
+        "E480",
+        "E682"
+      ],
+      "quote": "Payment to Cottonwood Roofing: window screens, $990.",
+      "quoteEntryId": "E682",
+      "amount": 1320,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Brick repair",
+      "entryIds": [
+        "E328",
+        "E626",
+        "E838"
+      ],
+      "quote": "Payment to Hollis Masonry: brick repair, $2,900.",
+      "quoteEntryId": "E626",
+      "amount": 3450,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Texas Department of Insurance for a review: [address] [telephone]",
+  "timeLimit": "There is a time limit to bring a lawsuit about this claim. The last date to sue is [date].",
+  "inputTokens": 48393,
+  "outputTokens": 3967,
+  "durationMs": 27837
+}

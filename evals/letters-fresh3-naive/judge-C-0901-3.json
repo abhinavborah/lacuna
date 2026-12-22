@@ -1,0 +1,150 @@
+{
+  "reason": {
+    "lacuna:truck": {
+      "why": "The letter's reason matches the key: the rental came furnished, so moving PH's own furniture was PH's choice and not a needed extra cost. E230 is the entry that holds this, and no later entry takes it back. It adds no new fact.",
+      "pass": true
+    },
+    "lacuna:laundromat": {
+      "why": "The key's fact is that the short term rental has an in-unit washer and dryer, so laundromat trips are not an extra living cost. The letter's reason states exactly that and adds no fact beyond the entries. E116 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:vanity": {
+      "why": "The key facts are that PH asked for a 60 in double in place of the 36 in single, and that like for like is the single, so the step up is PH's cost. The letter states the 36 in single is like for like and that the jump to the 60 in double is PH's own project and money. It adds no facts beyond the entries, and no later entry took the reason back. The letter leaves out that PH requested the double, but the phrase 'PH's own project' conveys that.",
+      "pass": true
+    },
+    "lacuna:console": {
+      "why": "The key facts are that the walnut console is on the tenant's lease inventory and belongs to the tenant, not PH. The reason states both of these and adds nothing beyond the entries (E275). No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:drywall": {
+      "why": "The key fact is that the policyholder's contractor tore out and discarded the drywall and insulation on 2/2, before the insurer could inspect. The letter's reason states this and adds nothing beyond the entries. It does not use the seepage reason that E262 took back.",
+      "pass": true
+    },
+    "lacuna:galvanized": {
+      "why": "The reason states the key facts: the galvanized branch is corroded through in two more spots away from the split, and it is old pipe, not burst damage. It adds no facts beyond E75. The extra wording about the line being left out on purpose is also in E75. No later entry takes the reason back; E72 only records a payment.",
+      "pass": true
+    },
+    "lacuna:pantry": {
+      "why": "The key facts are that the swelling is old, paint covers the swollen edge, and a 2019 picture shows the same bulge. The letter's reason states all three and adds no fact beyond the entries. E241 is the denial entry and nothing later took it back. The quotes in E105 and E237 are not used as a reason.",
+      "pass": true
+    },
+    "lacuna:armchair": {
+      "why": "The reason states both key facts: the pale band is sun fade, not water, and the fabric under the cushion is still the original color. It adds no outside facts. 'Dark green' comes from E205. No later entry takes back the reason.",
+      "pass": true
+    },
+    "lacuna:books": {
+      "why": "The key fact is that the policyholder never sent the list of titles with prices, which the insurer asked for twice. The reason states exactly this (no list came in despite 2 asks). It adds no fact beyond the entries, and no later entry took it back. It is terse but holds the key facts.",
+      "pass": true
+    },
+    "plain:galvanized": {
+      "why": "The key facts are that the branch line is old, corroded through in two more spots away from the split, and not damaged by the burst. The reason states the corrosion away from the split and old-pipe deterioration, not burst damage. It omits 'two' spots but this is minor. Amounts ($2,680, $720 = 285+340+95, line 3 left out) match E12, E72, E75. The 2/6 payment date and the 1/17 hose failure date are not in the entries shown, and the claim that 'No letter explained the partial payment' is also not in the entries. These are added facts not held by the entries.",
+      "pass": false
+    },
+    "plain:truck": {
+      "why": "The key fact (furnished rental, so moving own furniture was PH's choice, not a needed extra cost) is stated. But the reason adds facts not backed by the entries: that the policyholder asked again in writing on 3/11 and no letter followed, and that the refusal was given only by phone with E230 dated 4/3. The entries show E191 as a follow-up with no date and no mention of writing, and E230 has no 4/3 date. These are added facts, so it fails.",
+      "pass": false
+    },
+    "plain:laundromat": {
+      "why": "The key fact is the in-unit washer/dryer making laundromat trips not an extra living cost. The reason states it. But it also adds facts the entries do not hold: that the refusal was given only by phone on 2/16 and that L1 did not address the laundromat item. E116 has no date or mention of L1, so these are added facts.",
+      "pass": false
+    },
+    "plain:vanity": {
+      "why": "The key says the policy pays like for like (the 36 in single) and the step up to the 60 in double is the policyholder's cost. The letter's reason does state that like-for-like is the 36 in single. But it then says the upgrade difference 'was discussed by phone only and no L1 item covered it', which is not the key's reason and is not supported by the entries (E112 says the upgrade is PH's own project and money, not that it was uncovered by an L1 item). It also omits that the step up to the double is the policyholder's cost, and adds an unsupported 'L1 item' fact.",
+      "pass": false
+    },
+    "plain:drywall": {
+      "why": "The key fact is that the policyholder's contractor tore out and discarded the drywall and insulation on 2/2 before the insurer could inspect. The letter states this, drops the withdrawn seepage reason as a ground (it only mentions it as no longer relied on), and adds no new facts. The $2,140 and the plumber's report come from the entries.",
+      "pass": true
+    },
+    "plain:books": {
+      "why": "The key fact is that the policyholder never sent the list of titles with prices, which the insurer asked for twice. The reason states this, with the two request dates (2/9 and 3/1) and that nothing was received. The entries do not hold those dates, the closing date 4/14, or the claim of 'no letter'. These are added facts that the entries do not support, so the reason fails.",
+      "pass": false
+    },
+    "plain:console": {
+      "why": "The key facts are that the walnut console is on the tenant's lease inventory and belongs to the tenant, not PH. The reason states both. But it adds facts the entries do not hold: a date '5/12' for the note, a claim that the policyholder asked again on '5/4', and 'No letter was sent'. It also names the tenant as Remy, which E275 supports, but the dates and the no-letter claim are not in the entries.",
+      "pass": false
+    },
+    "plain:pantry": {
+      "why": "The reason states the key facts: the swelling predates the loss, shown by paint over the swollen edge and a 2019 photo. It also adds the vendor quote revision ($1,045 replacing $780), which is in E105/E237, so the quote figures are not invented. But it adds 'Denied on 4/8 with no letter', a fact that no entry holds. Because it adds a fact, it fails.",
+      "pass": false
+    },
+    "plain:armchair": {
+      "why": "The key facts are that the pale band is sun fade, not water, and the fabric under the cushion is still the original color. The reason states the sun fade and no water damage, but it never says the fabric under the cushion is still the original color, which supports the conclusion. It also adds facts the entries do not hold: that 'No letter was sent', and the 3/20 inspection date and 2/19 question date are not in the entries. The chair-identity reconciliation is acceptable, but the added facts make this fail.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:truck": {
+      "why": "It links the provision's 'necessary increase in living expenses' standard to the reason: because the rental was furnished, hauling furniture was a choice and not a needed cost. The truck, $460 and furniture details come from entry E30. It adds no new promise or fact beyond the entries, reason and provision.",
+      "pass": true
+    },
+    "lacuna:laundromat": {
+      "why": "The explanation ties the provision's test, a necessary increase in living expenses, to the in-unit washer/dryer: laundromat trips are not an extra cost, so the line is denied. This follows from the provision, so a policyholder can see why the refusal results. The $312 figure comes from E41, and it adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:vanity": {
+      "why": "The explanation ties the reason to the provision: like kind and quality means the 36 in single, and the 60 in double is a change in design, which the provision excludes as an increase in cost. This shows why the refusal follows from the provision. The $1,450 figure comes from E41 and is an entry fact, so it is not invented. 'Our figure stays at the single' comes from E112. No unsupported promise is added.",
+      "pass": true
+    },
+    "lacuna:console": {
+      "why": "It links the provision (property of unrelated tenants is excluded) to the reason (the table is on Remy's lease inventory), so a policyholder can see why the refusal follows. The $520 and the swollen and split legs come from E50. However, it calls Remy 'your tenant' and says the tenant is 'not related to you'. The entries do not say whether Remy is related to the policyholder, so that is an added fact the reason, provision and entries do not hold.",
+      "pass": false
+    },
+    "lacuna:drywall": {
+      "why": "The explanation ties the provision (policyholder must show the damaged property) to the facts (contractor discarded the materials before inspection, so there was nothing to examine), which shows why this leads to refusal of this line. The $2,140 amount comes from E62 and E66. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:galvanized": {
+      "why": "The explanation identifies line 3 as the $1,960 replacement of the 18 ft galvanized branch line (matches E12), cites the corrosion exclusion from the provision, and links it to the corroded pipe being old and not burst damage, so a policyholder can see why this line was left out. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:pantry": {
+      "why": "The explanation links the deterioration exclusion to the old swelling, so a policyholder can see why old swelling leads to a denial. The items named (slab, trim set, casing) come from E237, and the paint and 2019 picture come from the reason. It adds no new number or promise. The wording 'you asked us to pay for' is a mild framing that the entries support through the revised quote.",
+      "pass": true
+    },
+    "lacuna:armchair": {
+      "why": "It links the reason to the provision: the policy excludes fading, and the band is fade, not water, so nothing is owed. But it adds the $1,150 price, which comes from E166 and is in the entries, so that is fine. It does not add any promise or unsupported fact. It does more than repeat the provision, since it ties the under-cushion color to the conclusion that this is fade and not water damage.",
+      "pass": true
+    },
+    "lacuna:books": {
+      "why": "The provision requires the policyholder to give records and documents the insurer requests. The explanation ties this to the two requests for a title list with prices, notes none came in, and concludes the line was closed with nothing paid. This lets a policyholder see why the provision leads to this refusal. The details used ($900, bottom 2 shelves, hall bookcase, two asks) all come from the entries. It adds no new number or promise.",
+      "pass": true
+    },
+    "plain:galvanized": {
+      "why": "The explanation links the provision (wear, deterioration, rust, corrosion) to the finding that the pipe is corroded away from the split and so its condition comes from age, not the hose failure, so a policyholder can see why line 3 is declined. However it adds facts not in the reason, provision or entries: 'The plumber's findings show', attributing the finding to the plumber, and 'shutoff, hose and valve replacement, haul-away' is supported by E12. The $1,960 and 18 ft are in E12. The 1/17 date appears in the reason. The plumber attribution is not supported, since E75 is an internal note, not the plumber's findings. This is an added fact.",
+      "pass": false
+    },
+    "plain:truck": {
+      "why": "It quotes the provision's 'necessary increase in living expenses' language and links it to the furnished rental, so moving own furniture was not a necessary increase. That follows from the provision and the reason. However, it adds a statement not in the reason, provision or entries: 'Your other additional living expense benefits are unchanged.' That is an added promise, so it fails.",
+      "pass": false
+    },
+    "plain:laundromat": {
+      "why": "It links the provision to the refusal: Coverage D pays only a necessary increase in living expenses, and the in-unit machines mean laundromat trips were not an added cost of maintaining the normal standard of living. However, it adds a fact, 'stacked' washer/dryer, and a promise to review other laundry costs if the in-unit machines could not meet them. Neither is in the reason, provision or entries.",
+      "pass": false
+    },
+    "plain:vanity": {
+      "why": "The explanation links the request for the $1,450 difference to the policy's exclusion of increases in cost due to a change in style, grade or design, and the move from a 36 in single to a 60 in double is plainly a change in design. It states the like-kind single stays in the figure. It adds no new facts, numbers or promises beyond the entries (the $1,450 is in E41). A policyholder can see why the provision leads to declining the difference.",
+      "pass": true
+    },
+    "plain:drywall": {
+      "why": "The letter quotes the provision and says the contractor discarded the materials before inspection, so the insurer had no chance to see the damaged property. This links the duty to show damaged property to the refusal. It adds no unsupported fact, number or promise. The $2,140, the 2/2 date and the plumber's report all come from the entries.",
+      "pass": true
+    },
+    "plain:books": {
+      "why": "The explanation links the missing list to the provision's duty to give requested records and documents, so the policyholder can see why the lack of a list leads to refusal: the insurer cannot value the $900 estimate. The $900 figure is in E87. However, it adds a promise, 'If you send the list, tell us and we will reconsider the item', which is not in the reason, provision or entries. E250 says the line is closed with nothing paid, and no entry promises reconsideration. It also repeats the dates that the entries do not hold. So it fails for the added promise.",
+      "pass": false
+    },
+    "plain:console": {
+      "why": "The explanation links the reason (item is on the tenant's lease inventory, so it is the tenant's property) to the provision (no coverage for property of tenants not related to you), so a policyholder can see why the refusal follows. But it adds a fact that is not in the reason, provision or entries: that a road bike was declined in a 2/17 letter. It also says 'his' property, which is not stated, and adds the $520 decline framing as consistent with entries, which is fine. The road bike reference is an unsupported added fact.",
+      "pass": false
+    },
+    "plain:pantry": {
+      "why": "There is no provision, so the explanation cannot link the reason to what a provision says. It restates the reason (painted over, 2019 photo, existed before the loss) and admits no clause is supplied. It adds the '1/17 leak' date, which is not in the reason, provision or entries, and it floats EXC-WEAR, which the file does not support. It fails.",
+      "pass": false
+    },
+    "plain:armchair": {
+      "why": "The explanation restates the reason (sun fade, no water damage) and quotes the provision, then declines. It never links the two, for example by saying fading is excluded so a sun-faded chair is not covered. It also adds the 'contents vendor' pricing, which the sheet does not attribute to a vendor, and the 3/20 inspection date, which is not in the entries. It describes the fabric as 'original dark green', which is supported by E205. Because the link between the provision and the refusal is left implicit and unsupported facts are added, it fails.",
+      "pass": false
+    }
+  }
+}

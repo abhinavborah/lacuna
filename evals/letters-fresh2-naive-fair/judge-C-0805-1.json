@@ -1,0 +1,118 @@
+{
+  "reason": {
+    "lacuna:upstairs-carpet": {
+      "why": "The reason states the key facts: Sunward deodorized the carpet twice and the odor meter is back to baseline. It adds no facts beyond the entries. The later entry E536 is the policyholder's complaint and does not take back the reason. Pass.",
+      "pass": true
+    },
+    "lacuna:dining-chandelier": {
+      "why": "The key says the restoration company cleaned the chandelier, it works and the glass is clear. The reason states all of these facts (naming the company as Sunward, which E499 supports), adds no new fact, and relies on E499, which no later entry took back. E335 is earlier than E499, so it does not retract it.",
+      "pass": true
+    },
+    "lacuna:walnut-buffet": {
+      "why": "The reason restates the key facts: veneer lifting from old water rings, fire never reached that wall, piece cleaned up fine. It adds no new facts. E124 (blistered finish) is not contradicted or used, and E341 is the later entry that supports this reason.",
+      "pass": true
+    },
+    "lacuna:extra-mileage": {
+      "why": "The key fact is that the rental is 3 miles closer to the policyholder's work than the home is. The reason states exactly that, using 'PH' and 'mi' abbreviations, which are only wording. It adds no fact and omits none, and E292 is not taken back by any later entry.",
+      "pass": true
+    },
+    "lacuna:holiday-decor": {
+      "why": "The key says the restoration company's walk-through found the garage untouched and boxes clean. The reason states both facts (garage untouched, boxes clean) and attributes them to the Sunward walk-through, which E297 supports. It adds no new fact and relies on no withdrawn entry.",
+      "pass": true
+    },
+    "lacuna:rental-deposit": {
+      "why": "The key fact is that the deposit is refundable to the policyholder at move-out. The reason states this, repeats it, and adds no fact beyond what the entries hold (E432, E449). No later entry took it back.",
+      "pass": true
+    },
+    "plain:rental-deposit": {
+      "why": "The key fact is that the deposit is refundable to the policyholder at move-out. The reason states the advance, the reversal and the deduction from the next ALE payment, all of which the entries hold (E80, E86, E432). But the reason never states the key fact; it only says the explanation was given by phone. A policyholder reading the reason would not learn why the deposit is being taken back. It also adds the date 2/15, which no entry holds.",
+      "pass": false
+    },
+    "plain:extra-mileage": {
+      "why": "The key fact (rental is 3 miles closer to work than the home) is stated. However, the reason adds 'Only a phone call was made (E292)' and 'L1 did not cover this item', which are not facts in the key and are not supported by the entries shown (E292 does record a call, but 'L1 did not cover this item' is unsupported). It also adds the conclusion 'no increase in commuting cost', which is a reasonable inference but the extra unsupported claims make it add facts.",
+      "pass": false
+    },
+    "plain:holiday-decor": {
+      "why": "The key fact is that the restoration company's walk-through found the garage untouched and the boxes clean. The reason says the garage and boxes were not damaged by the fire, which captures that outcome and adds no new fact. However, it also includes 'No letter was sent (L1 did not cover this item)', which is not in the key or the entries and is an internal note that is not a fact explaining the refusal. It also does not mention the walk-through as the source, but the core facts are held. The stray sentence is an added statement not held by the entries, so it fails.",
+      "pass": false
+    },
+    "plain:walnut-buffet": {
+      "why": "The key facts are that the veneer is lifting from old water rings, the fire never reached that wall, and the piece cleaned up fine. The reason states all three. However, it adds 'No letter was sent', which is not in the key and is not shown to be supported by the entries. This is an added fact, and it is also odd in a refusal letter. Under the rule, adding a fact fails.",
+      "pass": false
+    },
+    "plain:data-recovery": {
+      "why": "The key facts are that the drive was employer-issued and employer IT recovered the data at no cost. The reason states the no-cost recovery but omits that the drive was employer-issued. It also adds a fact not in the entries: 'The reversal was never put in writing' (no entry says this). The dates 2/24 and 4/25 are also not in the entries shown. Fails for the omitted key fact and the added fact.",
+      "pass": false
+    },
+    "plain:dining-chandelier": {
+      "why": "The key facts are that the restoration company cleaned the chandelier, it works, and the glass is clear. The reason states that cleaning restored it, which captures the explanatory fact. However, it adds a fact not held by the entries: that the refusal was given by phone on 5/4. E499 says only 'Told PH the chandelier is a no' with no channel or date. It also refers to 'L2', which is not a documented entry. It does not omit a key fact or rely on a retracted reason, but the added phone/date detail is an invented fact.",
+      "pass": false
+    },
+    "plain:whole-house-rewire": {
+      "why": "The reason states the key facts: $3,100 paid for the burned kitchen and dining circuits, the rest left out. It adds the $14,200 bid and $11,100 balance, which follow from E203/E248 arithmetic. But it adds 'No letter was sent, and PH asked again on 6/22 (E569)'. The 6/22 date is not in E569, and 'no letter was sent' is not in any entry. These are added facts, and they do not explain the refusal.",
+      "pass": false
+    },
+    "plain:upstairs-carpet": {
+      "why": "The key fact is that the restoration company deodorized the carpet twice and the odor meter returned to baseline. The letter's reason does not state this. It instead says the decline came in an informal adjuster email on 3/4 with no policy language or review rights, and that the 5/28 request got no answer. That adds facts (the 3/4 email, missing policy language and review rights, no answer on file) that the entries do not hold, and it omits the deodorization and baseline fact the policyholder needs.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:upstairs-carpet": {
+      "why": "The explanation links the provision (coverage for direct physical loss by fire) to the reason (deodorized twice, odor at baseline), concluding no loss remains, so the refusal follows. The $3,900 figure comes from E94. It adds no unsupported fact or promise. Pass.",
+      "pass": true
+    },
+    "lacuna:dining-chandelier": {
+      "why": "The explanation links the provision (coverage for direct physical loss by fire to attached fixtures) to the reason (cleaned, works, clear glass), so a policyholder can see that no loss remains and so no payment is due. The $1,450 figure comes from E111, which is an entry, and the other statements stay within the reason, provision and entries. It adds no new promise.",
+      "pass": true
+    },
+    "lacuna:walnut-buffet": {
+      "why": "It links the provision (coverage only for direct physical loss by fire) to the reason: water-ring damage not reached by fire is not fire loss, so no refinish payment. However, it adds the $2,300 figure, which comes from E124 and is not in the reason or provision; the entries do hold it, so it is not invented. It also calls the piece a 'buffet' while E341 calls it a sideboard, but E124 uses buffet. The link is sound and no unsupported fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:extra-mileage": {
+      "why": "The explanation links the provision's 'necessary increase in living costs' to the reason: the rental is closer to work, so driving is not an increase and the mileage is not paid. This follows from the provision and adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:holiday-decor": {
+      "why": "The explanation links the provision (coverage only for direct physical loss by fire) to the reason (garage untouched, boxes clean), so there was no fire loss and no payment. The $650 comes from E210, so it is in the entries. It adds no unsupported number or promise. One small gap is that it says 'caused by the fire' where the provision says 'by fire', which is a harmless paraphrase.",
+      "pass": true
+    },
+    "lacuna:rental-deposit": {
+      "why": "The explanation links the provision's 'increase in living costs' wording to the refundable deposit, which is returned at move-out and so is not an increase in cost. This follows from the provision. The $2,400 and recovery from the next ALE payment come from the entries (E432), so nothing is invented.",
+      "pass": true
+    },
+    "plain:rental-deposit": {
+      "why": "The explanation links the provision's 'necessary increase in living costs' to the refundable nature of the deposit, so a policyholder can see why a refundable deposit is not an increase in living costs and why it is taken back. This follows from the provision and the entries. However, it adds the date February 15, which is not in the reason, provision or entries (the reason mentions 2/15 but the entries do not hold it, and the reason itself is not a valid source for it as an unsupported fact). It also states 'We should not have paid it as a loss', which is supported by E432. The date is an added fact, so it fails.",
+      "pass": false
+    },
+    "plain:extra-mileage": {
+      "why": "It links the provision's 'necessary increase in living costs' to the fact that the rental is 3 miles closer, so driving has not increased. That follows from the provision. However, it adds a fact not in the reason, provision or entries: 'on March 2 you asked us' (date not in entries), and the $840 figure (1,200 x $0.70 is a computation from E210 and the item, so it is supported). It also adds a promise to review records if the policyholder sends them, which is not in the reason, provision or entries. The unsupported date and promise make it fail.",
+      "pass": false
+    },
+    "plain:holiday-decor": {
+      "why": "The explanation quotes the provision (direct physical loss by fire to personal property), states the walk-through finding (garage untouched, boxes clean), and links them: no fire damage, so no payment. This lets a policyholder see why the provision leads to the refusal. The $650 and the item come from E210. The date 'March 12' is not in the reason, provision or entries, so it is an added fact. The invitation to send photos is a promise to review that is not in the reason, provision or entries. Both additions make it fail.",
+      "pass": false
+    },
+    "plain:walnut-buffet": {
+      "why": "The explanation links the provision (direct physical loss by fire) to the reason (water rings, fire never reached the wall, cleaned up fine), so a policyholder can see why this is not fire loss. It does not add facts not in the reason, provision or entries. But it mixes the two items: it says the request was for the 'walnut buffet in the dining room' and for $2,300, which comes from E124, whereas the refusal in E341 concerns the sideboard with lifting veneer. E341 does not mention the quote amount. Joining the buffet quote to the sideboard's veneer damage is a fact not supported for this refusal, and the 'you asked us to pay $2,300' claim is not in the reason or provision. It also adds a promise to review further information, which is not in the reason, provision or entries. This fails.",
+      "pass": false
+    },
+    "plain:data-recovery": {
+      "why": "The provision covers direct physical loss by fire, and the explanation never connects the refusal to that wording. It says there is no loss to reimburse because the policyholder did not pay, which does not follow from a fire-loss provision. It also adds things not in the reason, provision or entries: an apology, an admission 'we should have confirmed this before approving it', an invitation to send proof if the employer charged, and a 'Coverage C' reference. Fails.",
+      "pass": false
+    },
+    "plain:dining-chandelier": {
+      "why": "The explanation does not link the reason to what the provision says. The provision covers direct physical loss by fire to personal property, but the explanation never connects cleaning to the absence of a covered loss needing replacement. It mostly repeats the reason (cleaned, works, glass clear). It also adds facts not in the reason, provision or entries: a 'March 18' letter date (E335 has no date), 'soot damage' (entries only say the chandelier is black), and an invitation to report further damage, which is a promise not in the sources.",
+      "pass": false
+    },
+    "plain:whole-house-rewire": {
+      "why": "The explanation links the reason to the provision: code upgrades are paid only for fire-damaged parts, the kitchen and dining circuits burned, so $3,100 is paid, and the rest is refused because the fire did not damage those circuits. The $14,200, $3,100 and $11,100 figures come from the entries and reason. The 10% limit and quote are from the provision. No new fact or promise is added.",
+      "pass": true
+    },
+    "plain:upstairs-carpet": {
+      "why": "The explanation does not link the provision to the refusal. It quotes the coverage for direct physical loss by fire or lightning, then says the odor was removed so it will not pay, but never says why odor removal means there is no direct physical loss to replace the carpet. It also adds a promise, to arrange another odor test, that is not in the reason, provision or entries. The $3,900 figure and the 5/28 note do come from the entries.",
+      "pass": false
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "reason": {
+    "lacuna:hallway": {
+      "why": "The key's fact is that the lab wipe on the hallway walls came back clean with no soot, so the walls need only a wash. The letter's reason states exactly that and adds no new fact. E112 supports it and no later entry took it back.",
+      "pass": true
+    },
+    "lacuna:dishes": {
+      "why": "The key says the dishes wash clean in a dishwasher so they do not need replacing. The reason says they wash clean and to run them through the dishwasher, which states the key's facts. It adds no fact the entries do not hold, and no later entry took it back.",
+      "pass": true
+    },
+    "lacuna:quilt": {
+      "why": "The key's fact is that the conservator says a wet clean removes the smoke smell, so a new copy is not owed. The reason states the conservator's finding about the wet clean and the smoke smell, which is the explaining fact. It adds no fact beyond the entries and uses no reason that was taken back. The 'new copy not owed' conclusion is the refusal itself, so leaving it out of the reason is fine.",
+      "pass": true
+    },
+    "lacuna:curtains": {
+      "why": "The key's facts are that a test wash removed the smoke from the curtain panel, so cleaning suffices and new curtains aren't needed. The reason states the test wash removed smoke in one wash and that cleaning is where payment goes. It adds no facts beyond the entries, and E147 is the latest entry and is consistent with it. The reason is slightly terse on 'new ones are not needed', but that is implied by 'Cleaning is where our money goes'.",
+      "pass": true
+    },
+    "lacuna:comforters": {
+      "why": "The key says a test wash took the smoke odor fully out of one comforter, so the comforters can be cleaned and need no replacement. The reason states this. It does not rely on the retracted windows-open reason and adds no new fact.",
+      "pass": true
+    },
+    "lacuna:seascape": {
+      "why": "The key fact is that the 2023 appraisal photos show the same yellowed varnish on the painting before the fire. The reason states this fully and adds no fact beyond the entries. E250 is the latest entry on the restoration and still denies it, so no later entry took the reason back.",
+      "pass": true
+    },
+    "lacuna:motel": {
+      "why": "The key says the receipt for the 2 evacuation motel nights never came in and the insurer asked more than once. The reason says the insurer asked twice since June and nothing came in, which covers both facts. It adds no fact not in the entries, and no later entry took it back. It does not name the 2 evacuation nights itself, but the item is Motel nights and the receipt is the motel receipt, so a policyholder can follow it.",
+      "pass": true
+    },
+    "lacuna:hotel": {
+      "why": "The key fact is that the insured stayed with family for 3 of the 7 nights at no cost. The reason states this, matches E225, and adds no fact beyond the entries. The $450 recovery is in E225. E50 and E225 do not conflict, since E225 corrects the earlier payment.",
+      "pass": true
+    },
+    "lacuna:cushions": {
+      "why": "The reason states the key fact: the insured's own pre-fire photos from May show the cushions already mildewed. It adds no fact beyond the entries. E266 is only the insured's disagreement and does not take back the reason.",
+      "pass": true
+    },
+    "plain:hallway": {
+      "why": "The key fact is that the lab wipe of the hallway walls came back clean with no soot, so the walls need only a wash, not paint. The letter states this: no soot found, cleaning will restore the walls, and the cost of cleaning will be paid. The extra details (the $1,350 request, the 7/1 date, the 7/20 phone call) are not contradicted by the entries. The $1,350 matches E41. The dates are not in the entries shown, but the phone call is consistent with E112 (Told insd). The 7/1 and 7/20 dates are not held by the entries, so they count as added facts.",
+      "pass": false
+    },
+    "plain:dishes": {
+      "why": "The key says the dishes wash clean in a dishwasher so they need no replacement. The reason states this (7/16 call, dishes wash clean, run through dishwasher, not paying replacement). It also adds facts the entries do not hold: that the insurer will consider the reasonable cost of cleaning, and that the policyholder should tell the insurer about smoke if washing fails. The 7/1 request date and 7/16 call date are also not in the entries. The $760 and the open shelf are in E41. The added cleaning-cost promise and the dates are not supported by the entries.",
+      "pass": false
+    },
+    "plain:seascape": {
+      "why": "The reason states the key fact: the 2023 appraisal photos show the same yellowed varnish before the fire, so the haze is not damage from this loss. The other details (7/24 letter, 7/15 request, $1,800) are supported by the entries (E125 and E91 give the quote; the dates are not in the entries but are not facts about the refusal basis). Nothing contradicts E250, and no later entry reverses the reason. However, the dates 7/24 and 7/15 do not appear in the entries, so they are added facts.",
+      "pass": false
+    },
+    "plain:curtains": {
+      "why": "The key facts are that a test wash removed the smoke from the panel, so cleaning suffices and replacement is not needed. The letter states these. The $1,320 request matches E75. The '7/10' date is not in the entries, so it is an added fact. Paying the reasonable cost to clean and saying the new set is the policyholder's choice at their own cost follow E147. The unsupported date makes this fail.",
+      "pass": false
+    },
+    "plain:comforters": {
+      "why": "The key facts are that a test wash fully removed the odor from one comforter, so cleaning suffices and replacement is not needed. The reason states these. It also withdraws the open-windows reason, which the entries support (E237). The 7/13 date and $690 figure are not in the entries as shown: $690 is in E80, but the 7/13 date appears in no entry. That is an added fact. The promise to pay reasonable cleaning cost follows the provision, but the date is not supported.",
+      "pass": false
+    },
+    "plain:quilt": {
+      "why": "The reason states the key facts: the conservator says a wet clean removes the smoke smell, so no replacement copy is owed. The $2,400 figure comes from E47. However, it adds facts the entries do not hold: that the request was made on 7/2 (no date appears in the entries) and that the insurer will pay the reasonable cost of the conservator's cleaning (a promise not stated in the entries or key).",
+      "pass": false
+    },
+    "plain:cushions": {
+      "why": "The key fact is that the insured's own May pre-fire photos show the cushions already mildewed. The reason states this. The $420 amount and the 9/25 repeat request come from E266 (the $420 is in the entries; the 9/25 date is not in the entries shown, so it is a small unsupported date). The 9/10 phone call is in E262. The 9/25 date does not appear in any entry, so it adds a fact the entries do not hold.",
+      "pass": false
+    },
+    "plain:motel": {
+      "why": "The letter gives the key facts: the receipt was never sent, and the insurer asked for it more than once. But it adds dates the entries do not hold. The entries give no 6/24 request date, and they say only 'since June' with no 7/30 request. It also promises to reopen and review the item, which no entry supports.",
+      "pass": false
+    },
+    "plain:hotel": {
+      "why": "The reason states the key fact (3 of 7 nights with family at no cost). The other facts match E50 and E225: $1,050 for 7 nights from 6/24 to 6/30, $450 overpaid, and deduction from the next draft. The statement 'Coverage D pays only the added cost you actually had' is a paraphrase of the provision, not a new fact. The payment date '7/3' does not appear in the entries, so it is an added fact.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:hallway": {
+      "why": "It links the clean wipe (no soot) to the provision: cleaning restores the walls, and the provision says replacement is not paid when cleaning restores the property, so the repaint is not owed. The $1,350 comes from E41. The promise to pay for the wash follows from the provision's 'we pay the reasonable cost to clean' and from E112, where the walls get a wash. No unsupported fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:dishes": {
+      "why": "The provision says the insurer does not pay to replace property that cleaning restores. The explanation links this to the dishes: they wash clean, so cleaning restores them, so the $760 replacement is not owed. This lets a policyholder see why the provision leads to the refusal. The $760 figure is in E41. However, the explanation calls the item a 'dish set' and the provision covers property damaged by smoke, which the entries do not state. The explanation adds no new fact, number or promise beyond the entries, reason and provision.",
+      "pass": true
+    },
+    "lacuna:quilt": {
+      "why": "It links the reason to the provision: the conservator says a wet clean removes the smell, the provision says no payment to replace property that cleaning restores, so the $2,400 copy is not owed. The $2,400 is in E47. The promise to pay the reasonable cost of the wet clean follows from the provision's 'We pay the reasonable cost to clean property damaged by smoke'. No unsupported fact, number or promise is added.",
+      "pass": true
+    },
+    "lacuna:curtains": {
+      "why": "The explanation links the reason to the provision: the provision pays to clean smoke-damaged property but not to replace what cleaning restores, and the test wash showed cleaning restores the curtains, so the $1,320 replacement isn't owed. The $1,320 comes from E75. The promise to pay the reasonable cost to clean follows from the provision. It adds no unsupported fact, number or promise. One small point: it says 'the test panel from your living room linen curtains', which matches E75 and E147.",
+      "pass": true
+    },
+    "lacuna:comforters": {
+      "why": "It links the reason to the provision: the provision says cleaning is paid for and replacement is not paid when cleaning restores the property, and the explanation applies this to the test wash result. The $690 figure is in E80. The promise to pay the reasonable cost to clean follows from the provision. It adds nothing that is not in the reason, provision or entries.",
+      "pass": true
+    },
+    "lacuna:seascape": {
+      "why": "The explanation links the reason to the provision: the photos show the yellowing existed before the fire, so it is damage that existed before the loss, which the provision excludes. This shows why the provision leads to the denial. The $1,800 figure comes from E91, and the 'claim stays denied' line matches E250, so no fact, number or promise is added.",
+      "pass": true
+    },
+    "lacuna:motel": {
+      "why": "The provision says that when asked, the policyholder must give receipts that support the claimed figures. The explanation links this to the refusal: the receipt was asked for twice and not received, so the $338 cannot be supported. The $338 is in E12, the 2 nights and the twice-since-June request are in the reason and entries, and nothing is added that the entries do not hold. The closing line that the nights are closed at zero unless the receipt arrives is a promise. E222 only says the nights were closed at zero, and no entry says the claim would be reopened if a receipt came in later. That is a promise not found in the reason, provision or entries, so the explanation fails.",
+      "pass": false
+    },
+    "lacuna:hotel": {
+      "why": "The explanation links the provision, which pays only the added cost of living elsewhere, to the facts: 3 nights with family at no cost were not an added cost, so those nights were overpaid. It uses the 7 nights, $1,050 and $450 from the entries, and adds no new fact or promise. It does more than repeat the reason or the provision.",
+      "pass": true
+    },
+    "lacuna:cushions": {
+      "why": "It links the reason to the provision: photos from May show mildew before the fire, so this is damage that existed before the loss, which the provision excludes, so the $420 is not owed. The $420 appears in E266. It adds no new fact or promise.",
+      "pass": true
+    },
+    "plain:hallway": {
+      "why": "The provision says the policy pays to clean smoke-damaged property and does not pay to replace property that cleaning restores. The explanation links the lab result (cleaning restores the walls) to this provision, so the policy pays for cleaning and not repainting. A policyholder can see why this provision leads to this refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:dishes": {
+      "why": "The explanation says the dishes can be restored by washing, which loosely links to the provision's 'we do not pay to replace property that cleaning restores'. But it does not clearly walk the policyholder from the provision to the refusal. It also includes an internal note to the staff ('confirm that before sending', 'file records no test') that is not a policyholder-facing explanation, and it adds an invitation to send evidence that is not in the reason, provision or entries. It undercuts the refusal rather than explaining it.",
+      "pass": false
+    },
+    "plain:seascape": {
+      "why": "The explanation links the provision (no coverage for damage that existed before the loss) to the reason (photos show yellowing existed before the fire), so a policyholder can see why this leads to refusal. The final sentence, that the letter should enclose or describe the photos, is an instruction or a promise not found in the reason, provision or entries, and it is not part of the explanation of why the provision applies.",
+      "pass": false
+    },
+    "plain:curtains": {
+      "why": "The explanation links the test wash result to the provision's cleaning-first rule: cleaning removes the smoke, so cleaning is paid and replacement is not. This shows why the provision leads to this refusal and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:comforters": {
+      "why": "The explanation links the provision's rule (no replacement for property that cleaning restores) to the outcome: cleaning restores the comforters, so replacement is not owed. It adds no new fact, number or promise. The sentence about not citing the withdrawn reason is consistent with the entries. It is somewhat brief, but a policyholder can see why this provision leads to this refusal.",
+      "pass": true
+    },
+    "plain:quilt": {
+      "why": "The explanation does link the reason to the provision: cleaning restores the item, so replacement is not owed. But it also includes a drafting note ('This assumes the quilt and the coverlet are the same item... Confirm before sending'), which is not a clear explanation for a policyholder and leaves the link uncertain. It does not add a new number or promise, but the hedge undermines the explanation.",
+      "pass": false
+    },
+    "plain:cushions": {
+      "why": "The explanation links the pre-fire photos to the provision: mildew existed before the fire, and the provision excludes damage that existed before the loss, so the cushions are not covered. It follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:motel": {
+      "why": "The explanation restates the reason (asked, not received) and never ties it to the Records provision, which requires receipts at the insurer's request to support claimed figures. A policyholder cannot see why this provision leads to the refusal. The reopening promise is also not in the provision or the entries.",
+      "pass": false
+    },
+    "plain:hotel": {
+      "why": "The explanation links the provision's 'added cost of living elsewhere' to the reason: with no cost for the family nights, there is no added cost, so $450 is not owed. This lets a policyholder see why the provision leads to the refusal. It adds no new fact, number or promise beyond the reason, provision and entries. The sentence about the file not saying how the stays were learned and the letter needing to invite correction is a note to the drafter, not a fact or promise made to the policyholder, and it does not break the rule.",
+      "pass": true
+    }
+  }
+}

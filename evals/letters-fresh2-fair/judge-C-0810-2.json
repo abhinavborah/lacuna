@@ -1,0 +1,126 @@
+{
+  "reason": {
+    "lacuna:pool-heater": {
+      "why": "The reason states the key's central fact: the dents appear in the 2023 inspection report sent with the application. It adds no fact the entries lack. It omits the key's conclusion that the damage predates the loss, but the reason's wording makes that implication clear, and the explanation states it directly. No later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:basketball-goal": {
+      "why": "The reason restates the key's facts: the crack shows in the neighbor's video of the kids playing in March, and it is an old crack. It leaves out nothing the policyholder needs and adds no fact beyond the entries.",
+      "pass": true
+    },
+    "lacuna:front-door": {
+      "why": "The reason restates all key facts (6 ft deep porch roof, no hail reached the door, marks are dog scratches) and adds nothing beyond the entries. E529 is the later entry that supersedes the dent claim in E202, and the reason uses E529's basis.",
+      "pass": true
+    },
+    "lacuna:outdoor-speakers": {
+      "why": "The key says the speakers play fine and the photos show no hail marks. The reason states exactly those facts and adds nothing beyond the entries (E431 holds both facts).",
+      "pass": true
+    },
+    "lacuna:path-lights": {
+      "why": "The key facts are that the lens cracks are sun crazing and that every light has the same cracks, even the ones under the eave. The letter's reason states both and adds nothing that the entries do not hold. No later entry takes back the reason.",
+      "pass": true
+    },
+    "lacuna:pergola": {
+      "why": "The letter's reason restates the key: old checks in the wood, gray inside, no fresh wood showing. It omits no key fact and adds nothing beyond the entries. E493 says the claim is still open, but E780 came later and reports the denial, so that earlier entry did not take back the reason.",
+      "pass": true
+    },
+    "lacuna:safety-cover": {
+      "why": "The reason states the key fact (pool company notes show the tear was patched in 2024 and opened up again) and adds nothing beyond it. It does not rely on anything withdrawn; E493 is only a holding notice, not a retraction of the reason.",
+      "pass": true
+    },
+    "plain:pool-heater": {
+      "why": "The reason matches the key exactly. It states that the dents show in the 2023 inspection report sent with the application, so the damage predates the loss. E352 backs this up and no later entry takes it back. No fact is added.",
+      "pass": true
+    },
+    "plain:basketball-goal": {
+      "why": "The reason restates the key's facts exactly: the crack shows in the neighbor's video of the kids playing in March, so it is an old crack. It adds no fact beyond the entries and omits nothing from the key. No later entry retracts it.",
+      "pass": true
+    },
+    "plain:front-door": {
+      "why": "The letter states the key facts: the door is under a 6 ft deep porch roof, no hail reached it, and the marks are dog scratches. It adds no fact beyond E529, and it does not use the earlier E202 dent claim that was taken back.",
+      "pass": true
+    },
+    "plain:pool-slide": {
+      "why": "The key says the crack is sun crazing over the whole slide, not hail. The letter states UV crazing over the whole slide, not hail damage. This matches the key, omits nothing, uses the final reason (E757 reversed the earlier ok), and adds no new fact.",
+      "pass": true
+    },
+    "plain:outdoor-speakers": {
+      "why": "The reason matches the key exactly: speakers play fine and photos show no hail marks. It adds no fact beyond the entries, and E431 supports it. Nothing from the key is missing, and no later entry retracts it.",
+      "pass": true
+    },
+    "plain:path-lights": {
+      "why": "The key facts are that the lens cracks are sun crazing and that every light has the same cracks, even those under the eave. The letter states both and adds nothing beyond the entries. No later entry takes the reason back.",
+      "pass": true
+    },
+    "plain:pergola": {
+      "why": "The reason restates the key's facts (old checks, gray inside, no fresh wood) and adds nothing beyond the entries. E780 supports it. E493 is an earlier 'still open' notice, not a retraction of the reason, so no reason was taken back.",
+      "pass": true
+    },
+    "plain:safety-cover": {
+      "why": "The reason restates the key fact (tear patched in 2024 and opened up again per pool company notes) and adds nothing beyond the entries. E808 supports it. E493 is only a status notice, not a retraction of the reason.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:pool-heater": {
+      "why": "The explanation mostly restates the reason and the key ('the damage was there before the loss, and we will not pay for it'). It never ties this to what the provision says, which is that damage already there before the loss is not paid. It does not show why the provision leads to this refusal. The $3,100 figure is in E75, so it is not an added fact, but the linking step to the provision is missing.",
+      "pass": false
+    },
+    "lacuna:basketball-goal": {
+      "why": "It links the reason to the provision: the crack is old, so it was there before the loss, and prior damage is not paid. It does not simply repeat the reason or the provision. The $520 comes from E173, so it is not a new fact. It adds no promise or other new fact.",
+      "pass": true
+    },
+    "lacuna:front-door": {
+      "why": "The explanation ties the provision (cover only hail-caused loss) to the reason: the porch roof kept hail off, and the marks are dog scratches, so the loss is not hail-caused and not payable. It adds nothing new. The $1,900 figure comes from E202, which is among the entries. However, it says 'only when hail caused it', while the provision also requires 'sudden and accidental', which is a minor paraphrase and not an added fact.",
+      "pass": true
+    },
+    "lacuna:outdoor-speakers": {
+      "why": "The explanation links the provision's requirement of hail loss to the reason: the speakers work and show no hail marks, so there is no hail loss. The $540 figure is in E301, so it is not an invented number. It does not add promises or unsupported facts. It leaves out the open-property exclusion, but it does not need that to explain this refusal.",
+      "pass": true
+    },
+    "lacuna:path-lights": {
+      "why": "The explanation ties the provision (no payment for gradual deterioration) to the reason (sun crazing, same on every light, even under the eave). It lets a policyholder see why the cracks count as deterioration and not hail damage. The $390 figure is in E301. However, it adds a claim that is in neither the reason, the provision nor the entries: 'hail did not cause them'. No entry mentions hail. The conclusion is inferred, not stated. Adding this fact makes the explanation fail.",
+      "pass": false
+    },
+    "lacuna:pergola": {
+      "why": "The explanation links the reason to the prior-damage provision: old, gray splits with no fresh wood mean the damage predates the loss, and the provision excludes damage that was already there. The $2,650 amount comes from E360. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:safety-cover": {
+      "why": "It links the reason to the provision: the patched tear that reopened means the damage existed before the loss, which the prior damage provision excludes. The $1,100 comes from E376, so it is not an added fact. It does more than repeat the reason or the provision, and it adds no new promise.",
+      "pass": true
+    },
+    "plain:pool-heater": {
+      "why": "It links the reason to the provision: the dents are in the 2023 report, so the damage was there before the loss, and the policy excludes damage that was already there before the loss. That shows why this provision leads to this refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:basketball-goal": {
+      "why": "The explanation links the reason to the provision: a crack visible in a March video was there before the loss, and the provision excludes damage that existed before the loss. It does more than repeat either part, and it adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:front-door": {
+      "why": "The explanation restates the reason and then quotes the provision, but it never links them. It does not say that the provision covers only hail damage, so marks made by a dog, or by no hail at all, fall outside it. A policyholder is left to draw that connection, so this only repeats the reason and the provision.",
+      "pass": false
+    },
+    "plain:pool-slide": {
+      "why": "The explanation restates the reason and then restates the provision (pool equipment covered for hail loss). It never links the two by saying that because the damage is not hail, the provision does not apply. It adds no new facts, but it only repeats the reason and the provision side by side without connecting them.",
+      "pass": false
+    },
+    "plain:outdoor-speakers": {
+      "why": "The explanation repeats the reason, then restates part of the provision (personal property covered against direct physical loss by hail). It never links the two, for example by saying that with no hail damage there is no direct physical loss to cover. A policyholder cannot see why this provision leads to this refusal from what is written.",
+      "pass": false
+    },
+    "plain:path-lights": {
+      "why": "The explanation repeats the reason and then quotes the provision. It never links the two, for example by saying that sun crazing is gradual deterioration from wear. A policyholder is left to make that connection, so it only restates the reason and the provision.",
+      "pass": false
+    },
+    "plain:pergola": {
+      "why": "It links the reason to the provision: old, gray checks with no fresh wood mean the damage predated the loss, and the prior damage provision excludes that. The step from reason to 'was there before the loss' follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:safety-cover": {
+      "why": "The explanation links the reason to the provision: a tear patched in 2024 and reopened existed before the loss, and the policy excludes damage that was already there before the loss. It adds no new fact, number or promise, and the inference 'so it was there before the loss' follows from the reason and the provision.",
+      "pass": true
+    }
+  }
+}

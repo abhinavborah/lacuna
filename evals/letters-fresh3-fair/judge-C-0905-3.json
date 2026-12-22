@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:console": {
+      "why": "The key facts are that the nephew stayed 2/20 to 2/28, has the console, and is a person PH let stay. The reason states all of these. The extra detail that PH's sister confirmed comes from entry E210, so it adds no fact the entries do not hold. No later entry took the reason back.",
+      "pass": true
+    },
+    "lacuna:watch": {
+      "why": "The key fact is that the $1,500 limit for jewelry and watches was used up by the ring payment. The reason states this (the jewelry bucket is used up by the ring), adds no fact not in the entries, and nothing is retracted. The 'PH's side of the ledger' wording is informal but acceptable.",
+      "pass": true
+    },
+    "lacuna:laptop": {
+      "why": "The key says the employer's IT confirms the computer belongs to the employer and was issued to PH for work. The reason states both facts (it is theirs, issued to PH for work) and adds nothing beyond the entries. No later entry takes back this reason.",
+      "pass": true
+    },
+    "lacuna:jacket": {
+      "why": "The reason restates the key facts: the sister says the nephew wore the item out when he left on 2/28, and a person the policyholder let stay took it. It adds no fact beyond the entries. Entry E500 calls the item an aviator coat and E510 a bomber, but the reason says only 'it', so no new fact is added.",
+      "pass": true
+    },
+    "lacuna:drone": {
+      "why": "The reason matches the key: the serial PH sent belongs to a different model than the one listed, so there is no proof PH owned the drone. E546 supports it, no later entry retracts it, and no fact is added.",
+      "pass": true
+    },
+    "lacuna:espresso": {
+      "why": "The key facts are: not on the police list or its supplement, no receipt, no picture of it in the house. The reason states all of them and adds nothing. Entries E226 and E483 are quotes, not reversals of the reason, and the reason does not use them. 'PD list' is just an abbreviation for the police list.",
+      "pass": true
+    },
+    "lacuna:gift-cards": {
+      "why": "The key's fact is that the $200 limit for money and gift cards was already used by the cash payment. The reason states this (the $200 money limit already went to the cash). It adds no fact beyond the entries and the key, and no later entry takes it back. It is brief but covers the fact a policyholder needs.",
+      "pass": true
+    },
+    "lacuna:handbag": {
+      "why": "The key says the policyholder never sent the receipt or card statement after two asks. The reason says 'still nothing to show the purchase after 2 asks', which conveys the same fact without adding anything. It is terse and does not name the receipt or card statement, but it is taken from entry E560 and the missing item is clear from context.",
+      "pass": true
+    },
+    "plain:console": {
+      "why": "The reason states the key facts: the nephew, the stay dates 2/20 to 2/28, and that a person PH let stay took the console. It adds no fact beyond the entries and uses no retracted reason.",
+      "pass": true
+    },
+    "plain:watch": {
+      "why": "The key fact is that the $1,500 limit for jewelry and watches was used up by the ring payment. The reason says the $1,500 jewelry limit was used up by the payment for the diamond ring. It names the limit and the cause. 'Diamond ring' matches E46 ('grandmother's diamond ring'). No fact is added and nothing was taken back. It does not say the limit also covers watches, but the item is the watch and the provision/explanation covers that, so a policyholder is not left without a needed fact.",
+      "pass": true
+    },
+    "plain:laptop": {
+      "why": "The reason restates the key's facts: the employer's IT confirms the computer belongs to the employer and was issued to PH for work. Nothing is left out, no later-retracted reason is used, and no fact is added.",
+      "pass": true
+    },
+    "plain:handbag": {
+      "why": "The key says PH never sent the receipt or card statement after two asks. The reason says that after two requests nothing was given to show the purchase. This covers the key facts (two asks, no proof of purchase) and adds nothing new. It is a little more general than 'receipt or card statement', but that is acceptable wording.",
+      "pass": true
+    },
+    "plain:jacket": {
+      "why": "The key facts are that the sister says the nephew wore the coat out of the house on 2/28, and that a person PH let stay took it. The letter states both. It changes 'and' to 'so', which makes the second fact a conclusion drawn from the first, but the facts are the same and no new fact is added. No later entry took back the reason.",
+      "pass": true
+    },
+    "plain:drone": {
+      "why": "The letter restates the key fact: the serial number belongs to a different model than the drone listed, so there is no proof of ownership. It adds no fact beyond the entries, and no later entry withdrew this reason.",
+      "pass": true
+    },
+    "plain:espresso": {
+      "why": "The reason states both key facts: the machine is not on the police list or supplement, and there is no receipt and no picture of it in the house. It adds no fact beyond the key. The quotes in E226 and E483 are not used, and no later entry took back the reason.",
+      "pass": true
+    },
+    "plain:gift-cards": {
+      "why": "The key says the $200 limit for money and gift cards was already used by the cash payment. The letter's reason says the $200 money limit was already used by the cash payment. It drops the gift cards from the limit, but a policyholder can still see the limit was used up, and it adds no fact. The entry (E526) is consistent with the key and nothing was taken back. The omission is minor, since the item is named as gift cards and the explanation covers the link.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:console": {
+      "why": "The explanation links the provision (theft by a person you let stay is excluded) to the facts (the nephew stayed at the home and has the console), so a policyholder can see why this leads to a refusal. It adds no fact, number or promise beyond the reason, provision and entries. However, it says 'your nephew' and 'your sister', which match the entries, and the dates and sister confirmation come from the reason. It does more than repeat the reason or the provision.",
+      "pass": true
+    },
+    "lacuna:watch": {
+      "why": "It links the provision (a $1,500 total cap for theft of jewelry, watches, gems and furs) to the refusal: the cap covers jewelry and watches together, the ring used up the whole amount, so nothing remains for the watch. It adds no new numbers or promises. 'Grandmother's ring' comes from the entries, and 'No further payment will be made' follows from the exhausted limit.",
+      "pass": true
+    },
+    "lacuna:laptop": {
+      "why": "The explanation links the provision (no cover for property owned by the employer or furnished for work) to the reason (employer's IT confirms the computer is theirs and was issued for work), so a policyholder can see why the refusal follows. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:jacket": {
+      "why": "The explanation links the provision (theft by a person you let stay is excluded) to the facts (the nephew wore the jacket out on 2/28), so a policyholder can see why this leads to a refusal. It adds no number or promise beyond the reason and provision. It says 'your nephew' and 'your sister', which fits the entries, since PH's sister and the nephew are named there.",
+      "pass": true
+    },
+    "lacuna:drone": {
+      "why": "It links the provision (proof of ownership, such as serial numbers, is required for theft) to the reason (the serial belongs to a different model, so it does not show ownership), so a policyholder can see why the refusal follows. It adds no new fact, number or promise; 'the claim is declined' restates the decision in E546.",
+      "pass": true
+    },
+    "lacuna:espresso": {
+      "why": "It links the reason to the provision: the policy requires proof of ownership, and the listed gaps (not on list or supplement, no receipt, no picture) show no such proof. It adds no new fact, number or promise. It does restate the reason, but it also connects it to the proof-of-ownership requirement, so a policyholder can see why this leads to the refusal. One small gap: it says 'your property list' while the key says 'police list', but this is a minor wording difference and not a new fact.",
+      "pass": true
+    },
+    "lacuna:gift-cards": {
+      "why": "The explanation links the provision (a $200 total for money and gift cards) to the refusal: the cap covers both together, the cash used it up, so nothing is left for the gift cards. The $150 figure comes from the entry, and the cash payment comes from the reason. No new fact, number or promise is added. 'No further payment will be made' follows from the exhausted cap.",
+      "pass": true
+    },
+    "lacuna:handbag": {
+      "why": "The explanation links the provision (proof of ownership required when asked) to the refusal: we asked twice for the receipt or card statement and have nothing showing the purchase. Everything it says comes from the reason, the provision and the entries. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:console": {
+      "why": "The explanation restates the provision and the reason but does not really link them. It says the policy excludes theft by a person you let stay and that the nephew stayed at the house, then jumps to the conclusion that he took the console. It never says that a stay with the policyholder's permission makes the nephew fall within the exclusion, so that this theft is not covered. It is mostly a repeat of the provision and the reason, so it does not show why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:watch": {
+      "why": "The explanation links the provision to the refusal: the policy caps total theft payment for jewelry and watches at $1,500, the ring payment already used that amount, so nothing is left for the watch. This goes beyond repeating the reason by stating that the cap covers watches and is a combined total. It adds no new number or promise; $1,500 and the ring payment are in the provision, reason and entries.",
+      "pass": true
+    },
+    "plain:laptop": {
+      "why": "It links the provision (no cover for property owned by the employer or furnished for work) to the confirmed facts (the computer is the employer's and was issued for work), so the policyholder can see why the claim is refused. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:handbag": {
+      "why": "The explanation links the provision (proof of ownership such as receipts or bank records when we ask) to the facts (two requests for a receipt or card statement, none received). It shows why the provision leads to a refusal. It adds no new fact, number or promise. 'Card statement' is in the entries and reason, and 'bank records' is in the provision.",
+      "pass": true
+    },
+    "plain:jacket": {
+      "why": "The explanation links the provision (no cover for theft by a person you let stay) to the refusal (the nephew who stayed took the coat). But it adds that the nephew 'stayed at the house' and names him as 'your nephew', which the reason does not state. The reason says only that a person PH let stay took it. The entries do support the nephew and the stay, so these are not invented. The link from provision to refusal is clear and no number or promise is added.",
+      "pass": true
+    },
+    "plain:drone": {
+      "why": "The provision requires proof of ownership for theft and names serial numbers as an example. The explanation links this to the refusal: the serial sent matches a different model, so it does not show ownership of this drone. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:espresso": {
+      "why": "It links the provision (proof of ownership such as receipts or photos) to the missing receipt and picture, so a policyholder can see why the refusal follows. It adds no new fact, number or promise. It leaves out the police list point, but that is not required for linking the reason to the provision.",
+      "pass": true
+    },
+    "plain:gift-cards": {
+      "why": "The explanation links the reason to the provision. It says the policy caps the total for money and gift cards at $200, that the cash payment already used that amount, and so nothing is left for the gift cards. This follows from the provision and the reason. It adds no new fact, number or promise. The provision also lists bank notes and coins, but leaving them out does not change the link.",
+      "pass": true
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "claimId": "C-0906",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Patio furniture",
+      "entryIds": [
+        "E60",
+        "E183"
+      ],
+      "quote": "Told PH the patio furniture isn't covered.",
+      "quoteEntryId": "E183",
+      "amount": 1600,
+      "reason": "The fire department moved the furniture to the lawn, but it was left there in the rain for 3 weeks afterward, and the rot is from that.",
+      "provisionId": "NEGLECT",
+      "provisionQuote": "your failure to use all reasonable means to save and preserve property at and after the time of a loss",
+      "application": "The furniture was left in the rain for 3 weeks after the fire department moved it, and the rot came from that. The neglect exclusion covers a failure to use reasonable means to preserve property after a loss."
+    },
+    {
+      "name": "Garage workbench",
+      "entryIds": [
+        "E60",
+        "E500"
+      ],
+      "quote": "the garage workbench is a no",
+      "quoteEntryId": "E500",
+      "amount": 900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dining chandelier",
+      "entryIds": [
+        "E83",
+        "E96",
+        "E476"
+      ],
+      "quote": "Reversing the chandelier approval.",
+      "quoteEntryId": "E476",
+      "amount": 1150,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Induction range",
+      "entryIds": [
+        "E100",
+        "E176"
+      ],
+      "quote": "We settle at coil money and the $2,100 gap is PH's to fill.",
+      "quoteEntryId": "E176",
+      "amount": 2100,
+      "reason": "The old range was a basic 4 burner coil, and the induction range with the warming drawer is a whole other class of stove.",
+      "provisionId": "LIKE-KIND",
+      "provisionQuote": "We pay to repair or replace with like kind and quality. We do not pay for upgrades.",
+      "application": "Your old range was a basic 4 burner coil, and the induction range with a warming drawer is a different class of stove. The policy pays for like kind and quality and does not pay for upgrades, so the $2,100 difference is not covered."
+    },
+    {
+      "name": "Oak hutch",
+      "entryIds": [
+        "E110",
+        "E496"
+      ],
+      "quote": "The warping is from rain, not the fire. Not paying.",
+      "quoteEntryId": "E496",
+      "amount": 1900,
+      "reason": "The fire department moved the cabinet to the lawn, but it was left out with the doors open for 3 weeks, and the warping is from rain, not the fire.",
+      "provisionId": "NEGLECT",
+      "provisionQuote": "your failure to use all reasonable means to save and preserve property at and after the time of a loss",
+      "application": "The cabinet was left out with its doors open for 3 weeks after the fire department moved it, and the warping came from the rain. The neglect exclusion covers a failure to use reasonable means to preserve property after a loss."
+    },
+    {
+      "name": "Triple pane window",
+      "entryIds": [
+        "E133",
+        "E146",
+        "E446"
+      ],
+      "quote": "the triple pane step up is an upgrade over the old double pane, not owed.",
+      "quoteEntryId": "E446",
+      "amount": 640,
+      "reason": "The triple pane step up is an upgrade over the old double pane window.",
+      "provisionId": "LIKE-KIND",
+      "provisionQuote": "We do not pay for upgrades.",
+      "application": "Your old window was double pane, and triple pane is an upgrade over it. The policy does not pay for upgrades, so the $640 difference is not covered."
+    },
+    {
+      "name": "Electrical panel upgrade",
+      "entryIds": [
+        "E150",
+        "E196",
+        "E200"
+      ],
+      "quote": "new panel line not paid",
+      "quoteEntryId": "E200",
+      "amount": 3200,
+      "reason": "The panel was not touched by the fire, and code only applies to the part that burned.",
+      "provisionId": "CODE",
+      "provisionQuote": "only for the part of the home the fire damaged",
+      "application": "The fire did not touch the panel. The policy pays the added cost of meeting building codes only for the part of the home the fire damaged, so the new panel is not covered."
+    },
+    {
+      "name": "Cookbook collection",
+      "entryIds": [
+        "E160",
+        "E226",
+        "E510",
+        "E526"
+      ],
+      "quote": "Declined.",
+      "quoteEntryId": "E510",
+      "amount": 1800,
+      "reason": "We received only a total, with no list of titles or prices.",
+      "provisionId": "INVENTORY",
+      "provisionQuote": "showing the quantity, description and amount of loss, with bills and receipts that support it",
+      "application": "We received only a total for the cookbooks, with no list of titles or prices. The policy requires an inventory showing the quantity, description and amount of loss."
+    },
+    {
+      "name": "Sewing machine",
+      "entryIds": [
+        "E396",
+        "E433",
+        "E546",
+        "E550"
+      ],
+      "quote": "Not owed.",
+      "quoteEntryId": "E550",
+      "amount": 2950,
+      "reason": "The motor failed from age, and the repair shop found no fire or soot in it.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The repair shop found that the motor failed from age and that there was no fire or soot in it."
+    },
+    {
+      "name": "Den built-in bookshelves",
+      "entryIds": [
+        "E383",
+        "E483",
+        "E533"
+      ],
+      "quote": "Den built-ins: no.",
+      "quoteEntryId": "E533",
+      "amount": 3150,
+      "reason": "The Emberstone scope shows no fire or smoke in the den at all.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The Emberstone scope shows no fire or smoke in the den at all."
+    },
+    {
+      "name": "Upstairs smoke cleaning",
+      "entryIds": [
+        "E76",
+        "E426"
+      ],
+      "quote": "Pmt: Emberstone Restoration, upstairs smoke cleaning, $2,700.",
+      "quoteEntryId": "E426",
+      "amount": 3460,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 33480,
+  "outputTokens": 3808,
+  "durationMs": 25493
+}

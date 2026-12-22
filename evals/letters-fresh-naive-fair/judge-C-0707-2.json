@@ -1,0 +1,102 @@
+{
+  "reason": {
+    "lacuna:water-heater": {
+      "why": "The reason states the key fact, that the tank is what failed. It adds no fact the entries lack, and no later entry takes it back. E190 repeats the same point.",
+      "pass": true
+    },
+    "lacuna:studio-rent": {
+      "why": "The reason states both key facts: the last tenant left in July with no one signing after, and no rent was coming in on the day of the loss. It adds no new facts beyond the entries. It copies E369 wording, including 'Explained to PH', but that is not an added fact.",
+      "pass": true
+    },
+    "lacuna:hall-mirror": {
+      "why": "The key fact is that the crack is from the 2022 move. The reason states this through the son's remark and the policyholder's recollection, and adds no fact beyond the entries. It leaves nothing out that a policyholder needs.",
+      "pass": true
+    },
+    "lacuna:guest-bed": {
+      "why": "The reason states the key facts: 8 inch risers, half inch of water in the room, and the frame and mattress dry with no mark. It adds no fact beyond the entries. E248 (still reviewing) is not a reason that was taken back; E425 follows it and gives the result. The 'PH was told in the room' note is not used.",
+      "pass": true
+    },
+    "lacuna:loveseat": {
+      "why": "The reason restates both key facts: the store's slip shows delivery on 25 August, four days after the leak, and the leak could not have damaged the item. It adds no new fact beyond the entries and key, and no later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:floor-robot": {
+      "why": "The key's fact is that the vacuum works and cleaned the whole room with no trouble while the adjuster watched. The reason states this (PH switched it on and it did the whole room with no trouble). It adds no fact beyond the entries, and no later entry took it back.",
+      "pass": true
+    },
+    "plain:hall-mirror": {
+      "why": "The key fact is that the crack is from the 2022 move. The reason states this, attributing it to PH and PH's son recalling it, which E288 supports. However, it adds 'The refusal was given only by phone.' E288 says 'told her', which does not establish that the refusal was given only by phone, so this is an added fact not held by the entries.",
+      "pass": false
+    },
+    "plain:water-heater": {
+      "why": "The key fact is that the tank is what failed. The reason says the water heater is the appliance that failed, which matches the key and the entries (E190 says the tank gave out). However, it adds 'Only PH was told, by phone,' which is a fact about how notice was given that is not part of the key. E190 does show PH was told in a conversation, but 'by phone' is not stated in the entries, so this is an added fact. It also does not name the tank specifically.",
+      "pass": false
+    },
+    "plain:studio-rent": {
+      "why": "The key facts are that the last tenant left in July, nobody signed after that, and no rent was coming in on the loss day. The reason says no part of the home was rented out on the loss day, so no lost rent is due. It adds no fact not in the entries, but it omits the key fact that the last tenant left in July and nobody signed afterward. That fact helps the policyholder see why nothing was rented. It also adds 'This was explained only by phone', which the entries support only loosely (E369 says it was explained to PH) and which is not part of the reason. The omission of the July fact is the main problem.",
+      "pass": false
+    },
+    "plain:guest-bed": {
+      "why": "The reason includes all key facts: 8 inch risers, half inch of water, frame and mattress dry with no mark. It adds no unsupported facts. The note that L2 said only that the review was not finished matches E248 and does not rely on a later-withdrawn reason. The 'inspection found' framing matches E425 ('Saw it').",
+      "pass": true
+    },
+    "plain:floor-robot": {
+      "why": "The key says the vacuum works and cleaned the whole room while the adjuster watched. The reason states this (tested at the visit, worked fully, no damage). But it adds 'The refusal was given only by phone,' a fact that is not in the key and not in the entries (E381 and E497 say nothing about how the refusal was communicated). That is an added fact.",
+      "pass": false
+    },
+    "plain:cork-floor": {
+      "why": "The key facts are that the water under the cork came from the garden sprinkler line along that wall and that heater water never crossed the hall. The reason states the sprinkler source and that it was not from the heater failure, which conveys both facts. It adds the withdrawal date of 9 March 2026, which no entry holds: E457 gives no date, only the 12 Sept approval date. That is an added fact. The 'PH was told only by phone' detail is a loose paraphrase of 'rang PH' and adds 'only', which the entries do not state.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:water-heater": {
+      "why": "The explanation ties the reason to the provision: the tank failing makes the heater the appliance that failed, and the provision leaves out that appliance. A policyholder can see why this leads to the refusal. The $1,380 comes from E37, and the statement that the rest of the water damage is covered comes from E190. So nothing is added beyond the entries.",
+      "pass": true
+    },
+    "lacuna:studio-rent": {
+      "why": "The explanation links the provision (lost rent is paid only for a part of the home rented out on the day of the loss) to the facts (studio unrented since July, no rent coming in that day), so the policyholder can see why the refusal follows. The $1,600 for two months comes from E129, so it is in the entries and not an added fact. No new promise is made.",
+      "pass": true
+    },
+    "lacuna:hall-mirror": {
+      "why": "The explanation links the provision (water suddenly escaping damages property) to the refusal: the crack predates any water event and comes from the 2022 move, so water did not cause it. It adds only the $140, which E154 and E288 hold, and makes no new promise.",
+      "pass": true
+    },
+    "lacuna:guest-bed": {
+      "why": "The explanation links the provision (pays for property damaged by escaping water) to the reason (bed on risers, dry, unmarked, shallow water), so the policyholder can see that no water damage means no payment. The $830 comes from E203. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:loveseat": {
+      "why": "It links the provision (water escaping must have damaged the property) to the refusal: the loveseat arrived after the leak, so the water could not have stained it. However, it adds '$745 for a replacement' as the amount we will not pay. The $745 appears in E337 as the price of the same model, so it is in the entries and not an invented number. The explanation does not add a promise or an unsupported fact, and it follows from the provision.",
+      "pass": true
+    },
+    "lacuna:floor-robot": {
+      "why": "The explanation links the provision (repair or replace property damaged by water) to the reason: the vacuum worked, so it has no damage to repair or replace. That makes the refusal follow from the provision. It adds no new fact, and the $299 comes from E381. It makes no unsupported promise.",
+      "pass": true
+    },
+    "plain:hall-mirror": {
+      "why": "The explanation links the provision (damage from sudden water escape) to the refusal: the crack predates the leak, so the mirror was not damaged by this loss. That follows from the provision and the reason. However, it adds facts not in the reason, provision or entries: the date 'on 10 December' for when they spoke, and that the leak is the cause of the loss in the mirror context. The specific date is not in the entries, so it is an added fact.",
+      "pass": false
+    },
+    "plain:water-heater": {
+      "why": "The explanation links the reason to the provision: the tank is the appliance that failed, and the policy excludes the failed appliance and its parts, so the $1,380 invoice is not paid. The statement that the resulting water damage remains covered is supported by E190 ('The rest of the water damage is with us'). The $1,380 figure comes from E37. The bracketed placeholder for the review notice and time limit adds no concrete fact or promise. It does connect the provision to the refusal rather than just repeating it.",
+      "pass": true
+    },
+    "plain:studio-rent": {
+      "why": "The explanation links the provision (lost rent is payable when part of the home was rented out on the loss day) to the facts (last tenant left in July, no new tenancy by the loss date), so the policyholder can see why the refusal follows. It restates the $1,600 from E129 and adds no promise. 'Nobody had signed a new tenancy by the loss date' is a fair reading of the entries. The bracketed placeholder about a review notice and time limit is a drafting note, not a fact, number or promise in the letter.",
+      "pass": true
+    },
+    "plain:guest-bed": {
+      "why": "It links the provision to the refusal: the cover applies to property damaged by escaping water, and the bed was not damaged by it, so no payment. This follows from the provision text. However, it adds a visit date, '19 February', that no entry holds, and includes a draft placeholder about a review notice and time limit not in the reason, provision or entries. Unsupported added fact, so it fails.",
+      "pass": false
+    },
+    "plain:floor-robot": {
+      "why": "The explanation links the reason (vacuum works, not damaged) to the provision (cover applies to property damaged by escaping water), so a policyholder can see why no damage means no payment. However it adds facts and a promise not in the reason, provision or entries: the visit date of 30 March, and the offer that if a fault develops it will be considered, which is a promise not supported by the provision. It also leaves a placeholder note in the text.",
+      "pass": false
+    },
+    "plain:cork-floor": {
+      "why": "The explanation links the finding (water from the garden sprinkler line) to the provision (garden watering is left out), so a policyholder can see why the refusal follows. However, it adds content not found in the reason, provision or entries: an apology for the earlier approval and the confusion it caused, which is a new statement not grounded in the case, and the claim that the heater water 'did not reach the study' (entries say it never crossed the hall, a close paraphrase). The apology is an added commitment/statement, and the bracketed placeholder is unfinished text. Because of the added apology and the unfinished placeholder, it does not stay within the given material.",
+      "pass": false
+    }
+  }
+}

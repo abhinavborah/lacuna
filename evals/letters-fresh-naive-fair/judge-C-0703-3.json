@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:toilet-valve": {
+      "why": "The letter's reason restates the key: the insurer's part begins with the water damage, and the piece that burst (valve and line) is the policyholder's to replace. It adds no new fact and no later entry retracted it. E132 supports the wording, including that the cost falls on her.",
+      "pass": true
+    },
+    "lacuna:lost-pay": {
+      "why": "The letter's reason repeats the key: the living cost cover is for food and lodging, and job pay sits outside it. E101 supports this and nothing was taken back. No fact is added and none is left out.",
+      "pass": true
+    },
+    "lacuna:den-baseboards": {
+      "why": "The reason states both facts from the key: the water did not reach the den, and the meter reads dry on all four walls. It adds no fact beyond the entries, and E210 does not retract it.",
+      "pass": true
+    },
+    "lacuna:piano-tuning": {
+      "why": "The reason restates exactly the two facts in the key: last tuned in 2019 and overdue, and the soundboard is dry. It adds no new fact. It is copied from E234 and leaves out the later 'won't be paying' line, which is fine. No entry takes the reason back. A policyholder gets the facts that explain the refusal.",
+      "pass": true
+    },
+    "lacuna:hope-chest": {
+      "why": "The reason restates both facts in the key (old plant pot rings, wood dry on the meter) and adds no new fact. It leaves out nothing a policyholder needs, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:tub-surround": {
+      "why": "The reason states the key's facts: rot in the studs from a drip at the caulk line, at least months old, and not caused by the burst line. It adds no fact the entries do not hold. It copies the adjuster's note wording, including 'our burst', but that is a faithful restatement.",
+      "pass": true
+    },
+    "plain:lower-cabinets": {
+      "why": "The reason states the key facts (only the toe kick was wet, it has dried, boxes and doors are sound) and ties them to the withdrawn approval. It adds no fact not in the entries. The approval reversal matches E188.",
+      "pass": true
+    },
+    "plain:lost-pay": {
+      "why": "The key says living cost cover is for food and lodging and pay from a job is not part of it. The reason states exactly that: extra food and lodging only, lost pay from work not covered. It adds no fact beyond the key and uses no reason that a later entry took back. E101 confirms the same point as E58's request.",
+      "pass": true
+    },
+    "plain:piano-tuning": {
+      "why": "The key facts are last tuned in 2019, tuning overdue, and a dry soundboard. The letter states all three. It adds the line that the need for tuning is not shown to come from the water, which follows from those facts and adds no new fact. E141 (the holding letter) is not a reason that was taken back, and the letter does not rely on it.",
+      "pass": true
+    },
+    "plain:toilet-valve": {
+      "why": "The key facts are that the valve and line are the piece that burst and that the insurer's part begins with the water damage. The reason says the valve and line are the parts the water escaped from, and that the policy pays for the water damage, not the failed part. This conveys both facts. It adds no fact the entries do not hold, and no later entry took back the reason.",
+      "pass": true
+    },
+    "plain:meals-out": {
+      "why": "The reason covers the key facts: power was restored, the cooktop was tested, and the extension was refused. But it gives the end date '29 Sep', and none of the entries holds that date. That is an added fact.",
+      "pass": false
+    },
+    "plain:den-baseboards": {
+      "why": "The reason restates both key facts: the water did not reach the den and the meter reads dry on all four walls. It adds no fact beyond the entries, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:tub-surround": {
+      "why": "The reason states both key facts: rot in the studs from a drip at the caulk line that is at least months old, and that the burst line did not cause it. It adds only the location 'behind the shower wall panels', which E245 holds. No added fact and no taken-back reason.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:toilet-valve": {
+      "why": "It links the provision (no payment for the valve/line the water escaped from) to the refusal: the valve and line are the burst piece, so the water damage is covered but the replacement is not. The $185 comes from E31, so it is not an added figure. It adds no new promise.",
+      "pass": true
+    },
+    "lacuna:lost-pay": {
+      "why": "The explanation links the provision to the refusal: living cost pays extra food and lodging, job pay is outside it, so the $720 for four days cannot be added. The $720 and four days come from E58. The provision's exclusion of lost wages backs the link. No new fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:den-baseboards": {
+      "why": "It links the provision (pays for parts the water damaged) to the reason (water never reached the den, meter dry), so a policyholder can see why the baseboards are refused. The $450 comes from E82 item c, so it is in the entries. No new fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:piano-tuning": {
+      "why": "The explanation ties the provision (pay only for what the water damaged) to the facts (overdue tuning, dry soundboard), so the policyholder can see the tuning is not water damage. But it adds a fact: it says the $180 tuning 'stays with you'. The $180 is in E113, so that figure is fine. The weak point is that it never states that the tuning need comes from age and neglect rather than from the water, or that the dry soundboard means the water did not reach it. It mostly restates the reason after the provision and leaves the link to the reader. Because the link is not drawn, it does not make clear why this provision leads to this refusal.",
+      "pass": false
+    },
+    "lacuna:hope-chest": {
+      "why": "The explanation links the provision (we pay to repair what the water damaged) to the reason (old plant pot rings, dry wood), so a policyholder can see that the marks are not water damage. However, it adds a detail that is not in the reason, provision or entries: that the chest is 'your grandmother's'. E119 does say this, so it is grounded. The $400 figure is also from E119. Nothing is promised or invented, so it follows from the provision and adds no unsupported fact.",
+      "pass": true
+    },
+    "lacuna:tub-surround": {
+      "why": "The explanation links the provision (slow drip damage and resulting rot are not covered) to the reason (rot from a months-old drip at the caulk line), so the policyholder can see why this leads to the refusal. The $1,350 figure comes from E153, so it is in the entries. It adds no new fact or promise.",
+      "pass": true
+    },
+    "plain:lower-cabinets": {
+      "why": "The explanation links the provision (pays to repair damaged parts, not to replace parts the water did not reach or harm) to the facts (only the toe kick wet, boxes and doors unharmed), so the refusal of full replacement follows. However, it adds the date '5 Nov' and the name 'Ines', which are not in the reason, provision or entries, and includes an unresolved adjuster note about offering a toe kick repair, which hints at a possible promise not supported by the entries. The unsupported date is an added fact, so it fails.",
+      "pass": false
+    },
+    "plain:lost-pay": {
+      "why": "The explanation links the reason to the provision: the provision covers extra food and lodging while the home cannot be used and says lost wages are not paid, so the $720 is refused. The $720 and the four days come from E58. However, it cites 'Section 3.4', a section number that is not in the reason, the provision text or the entries, so it adds a fact that is not supported. It also largely restates the provision rather than explaining it further.",
+      "pass": false
+    },
+    "plain:piano-tuning": {
+      "why": "The letter links the provision to the refusal: Section 2.1 pays to repair what the water damaged, and the tuner's note leads to the finding that the water did not damage the piano. This lets a policyholder see why the provision leads to this refusal. The $180 comes from E113 and the 16 Oct holding letter replacement refers to E141, so these are in the entries. However, the date '16 Oct' is not in the entries (E141 gives no date), so it is an added fact not found in the reason, provision or entries.",
+      "pass": false
+    },
+    "plain:toilet-valve": {
+      "why": "The explanation links the reason to the provision. It says the valve and line are the parts the water escaped from, and that the section covers the damage from the escape of water but not the valve or pipe itself. A policyholder can see why this leads to the refusal. The $185 comes from E31, and Section 1.2 is a reference to the provision. It adds no new fact or promise.",
+      "pass": true
+    },
+    "plain:meals-out": {
+      "why": "The link is sound: the provision pays only while the kitchen cannot be used, and the kitchen is back in use. But the explanation adds facts that the reason, provision and entries do not hold: the start date '11 Sep', the end date '29 Sep', and the 'Section 3.4' reference.",
+      "pass": false
+    },
+    "plain:den-baseboards": {
+      "why": "The explanation links the dry meter readings to the provision. Dry walls mean the water did not reach the den, and Section 2.1 does not pay to replace parts the water did not reach. This shows why the provision leads to the refusal. The $450 comes from E82 and the section number is a label for the provision, so neither is a new fact or promise.",
+      "pass": true
+    },
+    "plain:tub-surround": {
+      "why": "It links the reason to the provision: the rot comes from a drip over months, and the slow leak provision excludes damage and rot from water that drips over weeks or months. But it adds facts not in the reason, provision or entries: the date '3 Dec' and the section number 'Section 1.5'. The $1,350 and the tub surround come from E153, so they are fine. The added date and section number make this fail.",
+      "pass": false
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "claimId": "C-0903",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Hallway repaint",
+      "entryIds": [
+        "E41",
+        "E54",
+        "E112"
+      ],
+      "quote": "Told insd the hallway repaint isn't owed. Lab wipe on the hallway walls came back clean, no soot, so the walls get a wash and that's it.",
+      "quoteEntryId": "E112",
+      "amount": 1350,
+      "reason": "Dear Policyholder, you asked us on 7/1 to pay $1,350 to repaint the hallway. We are not paying for the repaint. A lab wipe of the hallway walls found no soot, so cleaning will restore the walls. We will pay the reasonable cost to clean the walls. This letter confirms what we told you by phone on 7/20.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay the reasonable cost to clean property damaged by smoke. We do not pay to replace property that cleaning restores.",
+      "application": "The lab result shows cleaning restores the walls, so the policy pays for cleaning, not repainting."
+    },
+    {
+      "name": "Kitchen open-shelf bisque stoneware dish set",
+      "entryIds": [
+        "E41",
+        "E97"
+      ],
+      "quote": "Told insd they wash clean, just run them through the dishwasher. We're not replacing them.",
+      "quoteEntryId": "E97",
+      "amount": 760,
+      "reason": "Dear Policyholder, you asked us on 7/1 to pay $760 to replace the dish set from the open kitchen shelf. We are not paying for replacement. We told you by phone on 7/16 that the dishes wash clean. Please run them through the dishwasher. We will consider the reasonable cost of cleaning them. If washing does not remove the smoke, tell us and send details.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "Our position is that the dishes can be restored by washing. The file records no test showing this, so confirm that before sending, and note the policyholder may send evidence otherwise."
+    },
+    {
+      "name": "Seascape oil painting restoration",
+      "entryIds": [
+        "E91",
+        "E125",
+        "E250"
+      ],
+      "quote": "Seascape restoration: denied. The 2023 appraisal photos show the same yellowed varnish before the fire.",
+      "quoteEntryId": "E250",
+      "amount": 1800,
+      "reason": "Dear Policyholder, on 7/24 we said we would write to you about the seascape painting. You asked us on 7/15 to pay $1,800 for restoration of the yellow haze. We deny this part of the claim. The 2023 appraisal photos show the same yellowed varnish before the fire, so the haze is not damage from this loss.",
+      "provisionId": "PRIOR",
+      "provisionQuote": "We do not cover damage that existed before the loss.",
+      "application": "The pre-fire appraisal photos show the yellowing already existed, so the restoration cost is not covered. The letter should enclose or describe those photos."
+    },
+    {
+      "name": "Living room linen curtains replacement",
+      "entryIds": [
+        "E75",
+        "E147"
+      ],
+      "quote": "Lupine got the smoke out of the test panel in one wash. Cleaning is where our money goes on these; the new set insd picked out is insd's call.",
+      "quoteEntryId": "E147",
+      "amount": 1320,
+      "reason": "Dear Policyholder, you asked us on 7/10 to pay $1,320 for a new set of curtains. We are not paying for replacement. A test panel from the curtains came clean in one wash. We will pay the reasonable cost to clean them. Choosing a new set is your decision, at your own cost.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "The test wash showed cleaning removes the smoke, so we pay for cleaning, not replacement."
+    },
+    {
+      "name": "Down comforters (2)",
+      "entryIds": [
+        "E80",
+        "E87",
+        "E237"
+      ],
+      "quote": "But Lupine test wash took the odor fully out of one comforter, so they clean, no replacement owed.",
+      "quoteEntryId": "E237",
+      "amount": 690,
+      "reason": "Dear Policyholder, you asked us on 7/13 to pay $690 to replace both down comforters. We are not paying for replacement. A test wash fully removed the smoke odor from one comforter. We will pay the reasonable cost to clean them. We also withdraw our earlier statement that the bedroom windows were left open. The vendor report says all windows were shut, and that is not a reason for this decision.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "Cleaning restores the comforters, so replacement is not owed. Do not cite the withdrawn open-windows reason."
+    },
+    {
+      "name": "Wedding quilt / hand-stitched coverlet (guest bed)",
+      "entryIds": [
+        "E47",
+        "E200",
+        "E255"
+      ],
+      "quote": "Hand-stitched coverlet from the guest bed: conservator says a wet clean removes the smoke smell. A new copy isn't owed.",
+      "quoteEntryId": "E255",
+      "amount": 2400,
+      "reason": "Dear Policyholder, you asked us on 7/2 to pay $2,400 for a copy of your wedding quilt. We are not paying for a replacement. The textile conservator says a wet clean removes the smoke smell. We will pay the reasonable cost of the conservator's cleaning.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "The conservator's opinion shows cleaning restores the item, so the cost of a new copy is not owed. This assumes the quilt and the coverlet are the same item, as E200 and E255 suggest. Confirm before sending."
+    },
+    {
+      "name": "Patio cushions",
+      "entryIds": [
+        "E262",
+        "E266"
+      ],
+      "quote": "On 9/10 I told insd on the phone the patio cushions are out: insd's own pre-fire photos from May show them already mildewed.",
+      "quoteEntryId": "E262",
+      "amount": 420,
+      "reason": "Dear Policyholder, you asked us to pay $420 for the patio cushions and repeated the request on 9/25. We deny it. On 9/10 we told you by phone that your own photos from May, before the fire, show the cushions already mildewed. Their condition is not damage from this loss.",
+      "provisionId": "PRIOR",
+      "provisionQuote": "We do not cover damage that existed before the loss.",
+      "application": "The pre-fire photos show the mildew existed before the fire, so the cushions are not covered."
+    },
+    {
+      "name": "Motel, 2 evacuation nights (6/20 to 6/22)",
+      "entryIds": [
+        "E12",
+        "E16",
+        "E141",
+        "E222"
+      ],
+      "quote": "Asked insd twice since June for the motel receipt. Nothing came in. Motel nights closed at zero.",
+      "quoteEntryId": "E222",
+      "amount": 338,
+      "reason": "Dear Policyholder, on 6/24 you asked us to pay $338 for two motel nights during the evacuation. We agreed to pay once we received the receipt. We asked for it in June and again on 7/30 and have not received it. We have closed this item at zero. If you send the receipt, we will reopen it and review it.",
+      "provisionId": "RECORDS",
+      "provisionQuote": "At our request you must give us bills, receipts and related documents that support the figures you claim.",
+      "application": "We asked for the receipt and did not get it, so we cannot pay the $338. The item can reopen once the receipt arrives."
+    },
+    {
+      "name": "ALE hotel payment reduced by $450 (3 nights with family)",
+      "entryIds": [
+        "E50",
+        "E225"
+      ],
+      "quote": "ALE overpaid. Insd stayed with family 3 of the 7 nights, no cost to them for those 3. Recovering $450 from the next ALE draft.",
+      "quoteEntryId": "E225",
+      "amount": 450,
+      "reason": "Dear Policyholder, on 7/3 we paid $1,050 for 7 hotel nights from 6/24 to 6/30. We have since learned you stayed with family for 3 of those nights at no cost to you. Coverage D pays only the added cost you actually had, so we overpaid by $450 for those 3 nights. We will deduct $450 from your next additional living expense payment.",
+      "provisionId": "ALE",
+      "provisionQuote": "We pay the reasonable added cost of living elsewhere while smoke from a covered fire makes the home unfit to live in.",
+      "application": "There was no added cost for the nights with family, so the $450 is not owed and will be recovered. The file does not say how the family stays were learned, and the letter should invite the policyholder to correct us."
+    },
+    {
+      "name": "Attic insulation approval pulled",
+      "entryIds": [
+        "E55",
+        "E62",
+        "E241"
+      ],
+      "quote": "Pulling the attic insulation approval.",
+      "quoteEntryId": "E241",
+      "amount": 2600,
+      "reason": "Dear Policyholder, on 7/7 we told you by text that we approved $2,600 to remove the attic insulation. On 9/2 we withdrew that approval. [The file records no reason. The adjuster must supply the reason and the policy provision before this letter is sent.]",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "E241 gives no reason and no policy basis, so none can be cited. The stop was not explained to the policyholder."
+    },
+    {
+      "name": "Main house duct cleaning approval withdrawn",
+      "entryIds": [
+        "E37",
+        "E72",
+        "E100",
+        "E105",
+        "E247"
+      ],
+      "quote": "Duct cleaning: off.",
+      "quoteEntryId": "E247",
+      "amount": 1480,
+      "reason": "Dear Policyholder, on 6/29 we approved the $1,480 duct cleaning. After lab confirmation of soot in the ducts we reconfirmed it on 7/18. On 9/8 we turned it off. [The file records no reason. The adjuster must supply the reason and the policy provision before this letter is sent.]",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "E247 gives no reason and no policy basis, so none can be cited. This conflicts with the lab-confirmed soot in E100 and E105, so check whether this stop is correct."
+    },
+    {
+      "name": "Lupine Cleaners invoice paid in part ($780 of $1,140)",
+      "entryIds": [
+        "E66",
+        "E137"
+      ],
+      "quote": "Pmt: Lupine Cleaners, cottage garments, $780.",
+      "quoteEntryId": "E137",
+      "amount": 360,
+      "reason": "Dear Policyholder, Lupine Cleaners billed $1,140 for cleaning 61 garments and 9 coats. We paid $780 on 7/29 and did not pay $360. [The file records no reason for the $360 difference. The adjuster must supply it, or pay the balance, before this letter is sent.]",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file shows a partial payment with no explanation, so no provision can be cited. The CLEAN provision covers the reasonable cost of cleaning, so the shortfall may be owed unless the adjuster finds a documented basis."
+    }
+  ],
+  "reviewNotice": "Each letter should tell the policyholder that they may send us more documents, photos or information and ask us to review the decision again. It should give the adjuster's direct line and the claim number. The policy text supplied sets no formal appeal process, so the company should add any process required by its procedures.",
+  "timeLimit": "The policy text provided states no deadline for the policyholder to ask for review or dispute these decisions. The letters should not state one unless the full policy or applicable regulation sets it. The decisions are already months old (the earliest is 7/20), so these letters should go out immediately. Check any state requirement on how soon a denial must be explained in writing.",
+  "inputTokens": 18450,
+  "outputTokens": 5809,
+  "durationMs": 39873
+}

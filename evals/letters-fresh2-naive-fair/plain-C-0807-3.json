@@ -1,0 +1,176 @@
+{
+  "claimId": "C-0807",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Ski lockers (built-in, mudroom)",
+      "entryIds": [
+        "E78",
+        "E308",
+        "E529"
+      ],
+      "quote": "Ski lockers: closing that line out at zero.",
+      "quoteEntryId": "E308",
+      "amount": 2600,
+      "reason": "The line was closed at zero on 2026-02-11 with no reason recorded. The policyholder asked again on 2026-05-20 and got no answer. The adjuster must supply the actual reason before this letter goes out. The file gives none, and built-in lockers that swelled from a plumbing leak may fall under Coverage A.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Not drafted. No provision can be cited until the adjuster records the basis for the denial. If none exists, this item should be re-evaluated rather than refused."
+    },
+    {
+      "name": "Hearth stone",
+      "entryIds": [
+        "E232",
+        "E314",
+        "E484"
+      ],
+      "quote": "Hearth stone: no.",
+      "quoteEntryId": "E484",
+      "amount": 1050,
+      "reason": "The decision on 2026-04-10 has no reason recorded. The only letter sent (L2, 2026-02-13) said the insurer was waiting on the inspector's notes and gave no decision. The adjuster must supply the reason before this letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Not drafted. No provision can be cited because the file does not say why the claim was refused."
+    },
+    {
+      "name": "Mudroom pine bench with boot cubbies",
+      "entryIds": [
+        "E132",
+        "E338"
+      ],
+      "quote": "Mudroom boot seat, pine with cubbies under: warp is old. Cubbies show years of wet boots. Out.",
+      "quoteEntryId": "E338",
+      "amount": 780,
+      "reason": "The warping is old and comes from years of wet boots, not from this leak. The policyholder was never told.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for wear and tear, deterioration, or damage from repeated exposure to moisture over time.",
+      "application": "The adjuster found the warp is old and the cubbies show years of wet boots. That is damage from repeated exposure to moisture over time, so the $780 is not covered."
+    },
+    {
+      "name": "Bunk room vinyl plank floor",
+      "entryIds": [
+        "E237",
+        "E314",
+        "E474"
+      ],
+      "quote": "Told PH the bunk room floor is out. Moisture map shows the bunk room never got wet. The planks are cupped from the window leak PH told us about last spring.",
+      "quoteEntryId": "E474",
+      "amount": 3350,
+      "reason": "The moisture map shows the bunk room never got wet in this loss. The cupping comes from an earlier window leak. The policyholder was told only by phone on 2026-04-02, and the only letter (L2) was a holding letter.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for wear and tear, deterioration, or damage from repeated exposure to moisture over time.",
+      "application": "No water from the plumbing escape reached the bunk room, so the plumbing loss did not cause the cupping. It came from an earlier window leak, which is deterioration from moisture over time. The $3,350 is not covered."
+    },
+    {
+      "name": "Cedar chest / blanket box at foot of the main bed",
+      "entryIds": [
+        "E120",
+        "E322"
+      ],
+      "quote": "Blanket box at the end of the main bed: drying crew moved it before the water got there. No stain, no swelling. Not paying.",
+      "quoteEntryId": "E322",
+      "amount": 940,
+      "reason": "The drying crew moved the chest before the water reached it, and it shows no stain or swelling. The adjuster's note does not name the cedar chest. I matched it to the blanket box by location (foot of the bed vs. end of the main bed), so please confirm they are the same item. The policyholder was never told.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned by an insured against sudden and accidental discharge of water from a plumbing system.",
+      "application": "Coverage C pays for personal property damaged by the water discharge. This item was moved out of the way and has no water damage, so there is no loss to pay for $940."
+    },
+    {
+      "name": "Plow service",
+      "entryIds": [
+        "E204",
+        "E266"
+      ],
+      "quote": "Spoke to PH re plow service. Not paying it. PH's season plow contract is a flat fee and covers the drive all winter. No extra cost.",
+      "quoteEntryId": "E266",
+      "amount": 450,
+      "reason": "The policyholder pays a flat seasonal fee that covers the drive all winter, so the plumber and dryer access cost nothing extra. The denial was given by phone only, with no letter.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No policy provision is cited. No additional expense was incurred because of the loss, so there is nothing to reimburse. The adjuster should decide whether to cite a provision."
+    },
+    {
+      "name": "Propane for heating during drying",
+      "entryIds": [
+        "E204",
+        "E274"
+      ],
+      "quote": "Propane $520 out. Drying crew ran electric heaters only, and the tank gauge reads the same as the 12/20 delivery.",
+      "quoteEntryId": "E274",
+      "amount": 520,
+      "reason": "The drying crew used electric heaters only, and the tank gauge is unchanged since the 12/20 delivery, so no propane was used for the loss. The decision is only an internal note, and the policyholder was never told.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No policy provision is cited. The file shows no propane was used, so no cost was incurred and nothing is owed. The adjuster should decide whether to cite a provision."
+    },
+    {
+      "name": "Fair rental value, February weekends (payment reversed)",
+      "entryIds": [
+        "E177",
+        "E191",
+        "E196",
+        "E411",
+        "E427"
+      ],
+      "quote": "Reversing the Feb fair rental payment. PH's own calendar shows those weekends blocked for family use, not rented.",
+      "quoteEntryId": "E411",
+      "amount": 2880,
+      "reason": "The $2,880 was approved by phone on 2026-01-27 and paid on 2026-01-28. It was reversed on 2026-03-09 because the policyholder's own calendar shows the weekends blocked for family use, not rented. The policyholder was told only by phone on 2026-03-10, with no letter.",
+      "provisionId": "rental",
+      "provisionQuote": "If a covered loss makes a part of the residence premises that you rent to others unfit to live in, we pay its fair rental value, less expenses that stop.",
+      "application": "Fair rental value is owed only for part of the premises that the policyholder rents to others. The calendar shows those three weekends were held for family use, not rented, so the payment does not apply and we are taking it back."
+    },
+    {
+      "name": "Bed linens and duvets (approval reversed, repayment requested)",
+      "entryIds": [
+        "E87",
+        "E104",
+        "E115",
+        "E456",
+        "E469"
+      ],
+      "quote": "Linen payment was a mistake. The linen rental service owns the bedding, not PH. Asking PH to return the $1,150.",
+      "quoteEntryId": "E456",
+      "amount": 1150,
+      "reason": "The $1,150 was approved on 2026-01-18 and paid on 2026-01-19. The insurer later found the bedding belongs to a linen rental service, not the policyholder. A voicemail on 2026-03-25 asked for repayment, but no letter explains it.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned by an insured against sudden and accidental discharge of water from a plumbing system.",
+      "application": "Coverage C applies only to property owned by an insured. The bedding is owned by the linen rental service, so it is not covered and the $1,150 paid was an error. We ask that it be returned."
+    },
+    {
+      "name": "Lower level drywall and insulation, underpayment",
+      "entryIds": [
+        "E279",
+        "E440",
+        "E501"
+      ],
+      "quote": "Pinecrest says $1,450 is unpaid on the drywall.",
+      "quoteEntryId": "E501",
+      "amount": 1450,
+      "reason": "Pinecrest invoiced $9,850 and the insurer paid $8,400 on 2026-03-16, leaving $1,450 unpaid. The file records no explanation for the shortfall, and the policyholder had to raise it on 2026-04-21. The adjuster must supply the reason, such as a pricing adjustment or a scope disagreement, before this letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Not drafted. The file shows no basis for the $1,450 difference, and none can be cited. Coverage A and the tear-out provision cover this work, so the reduction needs an explanation or should be paid."
+    },
+    {
+      "name": "Water extraction, apparent short payment",
+      "entryIds": [
+        "E162",
+        "E350"
+      ],
+      "quote": "Alpine Dry Out: water extraction and drying setup, $3,275.",
+      "quoteEntryId": "E162",
+      "amount": 675,
+      "reason": "The invoice is $3,275 and the payment on 2026-02-20 was $2,600, leaving $675 unpaid with no explanation. The invoice is from \"Alpine Dry Out\" and the payment went to \"Alpine Dry Out\". The names are redacted, so I assumed they are the same vendor, and the adjuster should confirm. The invoice also covers drying setup, which the payment label does not mention.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Not drafted. If the two are the same vendor, the adjuster must give the reason for paying $675 less than invoiced. No provision can be cited from the file."
+    }
+  ],
+  "reviewNotice": "The policy text provided has no appeal, review or complaint provision, so none is cited here. Each letter should include the insurer's standard review or reconsideration notice, plus any state-required notice such as the department of insurance contact, taken from the full policy or company template.",
+  "timeLimit": "The policy text provided states no time limit for the policyholder to respond, request review or sue. Before sending, the adjuster should take any such deadline from the full policy and from state law, and any state deadline for written denials, and add it to each letter. Several denials date back to February through April, so the delay in sending these letters should be checked against those state rules.",
+  "inputTokens": 31616,
+  "outputTokens": 5893,
+  "durationMs": 41356
+}

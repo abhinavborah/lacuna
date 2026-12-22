@@ -1,0 +1,70 @@
+{
+  "reason": {
+    "plain:pool-refill": {
+      "why": "The key says the refusal is because draining, refilling and adding chemicals is upkeep, which the insurer does not pay. The letter's reason does not state this. It only says the refusal was by phone on 10/17, that letter L1 did not list it, and that no letter was sent. It leaves out the upkeep fact a policyholder needs, and it adds dates and letter facts the key does not hold.",
+      "pass": false
+    },
+    "plain:bedroom-ceiling": {
+      "why": "The key says the AC tech report attributes the stain to the attic air handler drain pan overflowing. The reason never states that; it only gives the approval and denial dates and says no letter went to PH. It leaves out the key fact a policyholder needs. It also adds dates (10/4, 10/24, 11/25) that the entries do not hold.",
+      "pass": false
+    },
+    "plain:living-carpet": {
+      "why": "The key facts are that rain came in through the sliding door track, the slider was not damaged, and wind made no opening there. The reason in the letter lists refusal dates, says the surge reason was withdrawn, and mentions a 12/3 call and that no letter was sent. It never states the rain-through-the-slider-track facts, so a policyholder cannot see why the refusal stands. It also leaves out that the slider was undamaged and that wind made no opening. The withdrawal of surge is accurate and does not rely on a retracted reason, but the key facts are missing.",
+      "pass": false
+    },
+    "plain:front-door": {
+      "why": "The key says the swelling is only in the bottom 6 inches, the water line matches the canal surge up the front walk, and it is not wind. The letter's reason instead recounts the approval history (OK'd 10/6, rescinded 11/16, no letter sent). It leaves out the key facts that explain the refusal and adds dates and a 'no letter was sent' claim not in the entries.",
+      "pass": false
+    },
+    "plain:dock-lights": {
+      "why": "The key says the posts are part of the dock and the policy does not cover docks. The letter's reason only states the invoice total, the payment and the omitted $720, and says there was no explanation. It leaves out the key fact that the posts are part of the dock and docks are not covered. The numbers match the entries, but the reason does not give the cause of the refusal.",
+      "pass": false
+    },
+    "plain:pool-pump": {
+      "why": "The key facts are that the pump sat under canal water for a day and the damage is from the surge. The reason states neither. It only says the refusal was on 11/28 with no letter and cites the $940 quote replacing $690. That quote is an entry detail that doesn't explain the refusal, and the 'no letter' and 11/28 date are not supported by the entries. So it omits the needed facts and adds unsupported ones.",
+      "pass": false
+    },
+    "plain:palm": {
+      "why": "The key says the palm fell into the yard, hit no structure and does not block the driveway. The letter's reason only states that the policyholder asked for $380 on 10/8 and that the refusal was given by phone on 11/23 with no letter. It leaves out the facts that explain the refusal. The dates and the phone refusal are also not backed by the entries shown.",
+      "pass": false
+    },
+    "plain:entry-screen": {
+      "why": "The reason gives the key facts: $4,200 and $1,600 paid, $5,800 total, $5,000 cap, $800 over. It also adds facts the entries do not hold: that the adjuster decided on 12/1 and that there was no letter to PH. The entries give no 12/1 date and say nothing about a letter. These additions make it fail.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "plain:pool-refill": {
+      "why": "The provision is 'none', so there is nothing to link the reason to. The explanation says no provision covers the refusal and gives instructions to the adjuster. It does not show why a provision leads to this refusal. It also adds a draft with a date (10/2) and an amount that are not in the reason or provision, and it refers to six provisions that are not shown.",
+      "pass": false
+    },
+    "plain:bedroom-ceiling": {
+      "why": "The provision is 'none', so there is nothing to link the reason to. The explanation says no provision covers a drain pan overflow, which is accurate, but it does not show why a provision leads to the refusal. It turns into an internal note about a conflict with the engineer's report and drafts a letter with a placeholder for policy wording. It also adds a date (10/23 email) and a claim that the 10/24 approval relied on that email, neither of which is in the entries.",
+      "pass": false
+    },
+    "plain:living-carpet": {
+      "why": "The explanation links the facts to the provision: water entered at the slider track, the slider was undamaged, and no wind-created opening was found in the roof or walls, so the interior rain provision applies. A policyholder can see why this leads to refusal. It adds no new facts, numbers or promises. The sentences about not mentioning surge and saying the surge reason no longer applies are drafting instructions that follow from the E526 entry, not invented facts. One small gap is that it says 'no wind-created opening was found in the roof or walls' while the entries only say no wind opening at the slider, which is a slight widening, but it still tracks the provision's wording and the key.",
+      "pass": true
+    },
+    "plain:front-door": {
+      "why": "The explanation links the bottom-6-inch swelling and canal-surge water line to the flood and surge exclusion, so a policyholder can see why this provision leads to refusal. It then adds instructions to apologise, acknowledge the approval, and check whether PH ordered the door in reliance. These are drafting notes and an implied handling step not found in the reason, provision or entries, so they add content beyond what is supported.",
+      "pass": false
+    },
+    "plain:dock-lights": {
+      "why": "The explanation links the posts to the dock and the dock to the policy's exclusion, so a policyholder can see why the provision leads to the refusal. The figures ($3,000, $720, $2,280) all match the entries. However, it ends with a stray instruction, 'The letter should show the arithmetic', which is drafting guidance and not an explanation. It adds no new fact, number or promise, so the link holds.",
+      "pass": true
+    },
+    "plain:pool-pump": {
+      "why": "The first part links the facts to the provision: the pump sat under canal water for a day, so the loss was caused by storm surge, which the flood and surge exclusion covers. That part is fine. But the explanation also adds an instruction about stating the amount as $940, the revised Reef quote of 11/5. The 11/5 date is not in the reason, provision or entries, and the amount has nothing to do with why the provision leads to refusal. This adds an unsupported fact, so it fails.",
+      "pass": false
+    },
+    "plain:palm": {
+      "why": "The explanation ties the provision to the refusal: removal is paid only if the tree hits a covered structure or blocks a driveway, and this palm did neither, so there is no payment. A policyholder can see why this provision leads to this refusal. It adds no new fact, number or promise. The line 'The letter should state both facts' is an instruction aimed at the letter writer, not a fact, and does not change the logic.",
+      "pass": true
+    },
+    "plain:entry-screen": {
+      "why": "The explanation links the two payments, the $5,800 total and the $5,000 limit to the $800 deduction, which follows from the provision. But it ends with an instruction to the letter writer to apologise and give payment dates and amounts. That is not an explanation, promises an apology the reason and provision do not support, and refers to dates that are not in the entries. This fails the rule against adding a promise or fact.",
+      "pass": false
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "claimId": "C-0901",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Laundry closet drywall and insulation",
+      "entryIds": [
+        "E62",
+        "E66",
+        "E262"
+      ],
+      "quote": "Plumber's report is in: the hose split clean, a one time event. Dropping the seepage reason on the closet drywall. Still can't pay it. PH's contractor tore out and dumped the drywall and insulation on 2/2, before our inspection, so there is nothing left for us to look at.",
+      "quoteEntryId": "E262",
+      "amount": 2140,
+      "reason": "Denied 2/5 as long-term seepage. That reason was withdrawn on 4/20 and replaced with this one: the contractor removed and discarded the materials before we could inspect them. No letter was sent for either reason. The letter must give only the current reason and must not cite the seepage exclusion.",
+      "provisionId": "DUTIES",
+      "provisionQuote": "You must show us the damaged property as often as we reasonably require, and give us records and documents we request.",
+      "application": "The drywall and insulation were torn out and dumped on 2/2, before our inspection, so we could not see the damaged property. We therefore cannot pay the $2,140 contractor bill. The letter should also say the earlier seepage reason is withdrawn."
+    },
+    {
+      "name": "Plumbing invoice 2207, line 3 (18 ft galvanized branch line), paid in part",
+      "entryIds": [
+        "E12",
+        "E72",
+        "E75"
+      ],
+      "quote": "Inv 2207 line 3 left out on purpose. The galvanized branch is corroded through in 2 more spots well away from the split. Old pipe, not burst damage.",
+      "quoteEntryId": "E75",
+      "amount": 1960,
+      "reason": "Invoice total $2,680. Lines 1, 2 and 4 ($285 + $340 + $95 = $720) were paid on 2/6. Line 3 ($1,960) was left unpaid on purpose because the pipe is corroded, and no letter explains this.",
+      "provisionId": "EXC-WEAR",
+      "provisionQuote": "We do not cover loss caused by wear and tear, marring, fading, deterioration, rust or corrosion.",
+      "application": "The galvanized branch line is corroded through in two more places well away from the split, so the problem is old pipe and not burst damage. The hose and valve repair, shutoff and disposal were paid ($720). The $1,960 for replacing the branch line is declined as corrosion."
+    },
+    {
+      "name": "Laundromat costs",
+      "entryIds": [
+        "E41",
+        "E116"
+      ],
+      "quote": "Rental has an in-unit washer/dryer, so laundromat trips are not an extra cost we owe. Told PH that line is denied. PH unhappy.",
+      "quoteEntryId": "E116",
+      "amount": 312,
+      "reason": "Denied by phone on 2/16 only. No letter was sent.",
+      "provisionId": "LOSS-USE",
+      "provisionQuote": "we cover any necessary increase in living expenses incurred by you so that your household can maintain its normal standard of living.",
+      "application": "The furnished rental has an in-unit stacked washer/dryer. Laundromat costs are therefore not a necessary increase in living expenses, so the $312 is declined."
+    },
+    {
+      "name": "Vanity upgrade difference (60 in double over 36 in single)",
+      "entryIds": [
+        "E41",
+        "E112"
+      ],
+      "quote": "Like for like is the 36 in single that was there before. The jump to the 60 in double is PH's own project and PH's money, our figure stays at the single.",
+      "quoteEntryId": "E112",
+      "amount": 1450,
+      "reason": "The vanity was paid only at the like-for-like single. The $1,450 difference for the larger double vanity was refused on a phone call and not in a letter.",
+      "provisionId": "SETTLE",
+      "provisionQuote": "We do not pay for any increase in cost due to a change in style, grade or design.",
+      "application": "The vanity that was damaged is a 36 in single. We pay to replace it with the same kind. The $1,450 extra cost of the 60 in double is an upgrade and is declined."
+    },
+    {
+      "name": "Box truck rental",
+      "entryIds": [
+        "E30",
+        "E191",
+        "E230"
+      ],
+      "quote": "On 3/14 I called PH back and said the box truck is not something we pick up: the rental came furnished, so hauling PH's own furniture over there was PH's choice and not a needed extra cost.",
+      "quoteEntryId": "E230",
+      "amount": 460,
+      "reason": "Refused by phone on 3/14 and logged late on 4/3. No letter was sent.",
+      "provisionId": "LOSS-USE",
+      "provisionQuote": "we cover any necessary increase in living expenses incurred by you so that your household can maintain its normal standard of living.",
+      "application": "The rental is furnished, so moving your own furniture there was a choice and not a necessary increase in living expenses. The $460 truck rental is declined."
+    },
+    {
+      "name": "Upright piano regulation",
+      "entryIds": [
+        "E80",
+        "E147",
+        "E255"
+      ],
+      "quote": "Called PH about the piano. Told PH the regulation won't be covered. PH said ok.",
+      "quoteEntryId": "E255",
+      "amount": 640,
+      "reason": "Letter L2 on 2/25 said the item was still under review and that a separate letter would follow. It was refused by phone on 4/15 and no letter was sent. The file records no reason and no policy provision.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file gives no basis for the refusal, so none can be cited. The adjuster must record the reason and the provision before this letter is sent. The letter must state that the $640 regulation is declined and give that reason."
+    },
+    {
+      "name": "Hardcover books",
+      "entryIds": [
+        "E87",
+        "E162",
+        "E250"
+      ],
+      "quote": "Hardcovers: no list of titles ever came in despite 2 asks. Closing that line, nothing paid.",
+      "quoteEntryId": "E250",
+      "amount": 900,
+      "reason": "The line was closed with nothing paid because the requested list was never provided. No letter was sent.",
+      "provisionId": "DUTIES",
+      "provisionQuote": "You must show us the damaged property as often as we reasonably require, and give us records and documents we request.",
+      "application": "We asked on 2/9 and again on 3/1 for a list of titles and the cost of each. We never received it, so the $900 cannot be paid. The letter should say we will reconsider if the list arrives."
+    },
+    {
+      "name": "Electrician visit, lower unit kitchen ceiling circuit",
+      "entryIds": [
+        "E47",
+        "E155",
+        "E172"
+      ],
+      "quote": "Taking back my 1/29 OK on the electrician visit. Do not pay Sparrowhawk for the circuit check.",
+      "quoteEntryId": "E172",
+      "amount": 410,
+      "reason": "The 1/29 approval was withdrawn on 3/3 and the Sparrowhawk invoice was left unpaid. No letter was sent, and the file gives no reason for the withdrawal.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file records no reason or provision for the withdrawal. The adjuster must supply the reason before the letter is sent. The letter must state that the earlier approval is withdrawn, that the $410 will not be paid, and why."
+    },
+    {
+      "name": "Pantry door slab, trim and casing",
+      "entryIds": [
+        "E105",
+        "E237",
+        "E241"
+      ],
+      "quote": "Pantry door: no. The swelling on the bottom rail is old. There is paint over the swollen edge and a 2019 picture PH sent shows the same bulge.",
+      "quoteEntryId": "E241",
+      "amount": 1045,
+      "reason": "Declined on 4/8 because the damage pre-dates the loss. No letter was sent. The amount is the revised Larkspur quote, which replaced the $780 quote.",
+      "provisionId": "EXC-WEAR",
+      "provisionQuote": "We do not cover loss caused by wear and tear, marring, fading, deterioration, rust or corrosion.",
+      "application": "The swelling on the bottom rail is old: it is painted over and a 2019 photo shows the same bulge. It is existing deterioration and was not caused by the 1/17 water. The $1,045 is declined. The adjuster should confirm this provision fits before sending."
+    },
+    {
+      "name": "Walnut hall table",
+      "entryIds": [
+        "E50",
+        "E272",
+        "E275"
+      ],
+      "quote": "The walnut entry console at the foot of the stairs is on the tenant's lease inventory. It's Remy's, not PH's. Not part of PH's contents.",
+      "quoteEntryId": "E275",
+      "amount": 520,
+      "reason": "The table belongs to the tenant, not the policyholder. PH asked about it again on 5/4. No letter was sent.",
+      "provisionId": "NOTCOV",
+      "provisionQuote": "We do not cover property of roomers, boarders and other tenants who are not related to you.",
+      "application": "The walnut console is on the tenant's lease inventory and belongs to the tenant. Property of tenants who are not related to you is not covered, so the $520 is declined."
+    },
+    {
+      "name": "Velvet armchair / reading seat by the front window",
+      "entryIds": [
+        "E130",
+        "E166",
+        "E205"
+      ],
+      "quote": "Saw the wingback by the front window, the only seat in that corner. The pale band on the arms and the seat is sun fade, not water. Under the cushion the fabric is still the original dark green. Nothing owed on it.",
+      "quoteEntryId": "E205",
+      "amount": 1150,
+      "reason": "Nothing was paid because the damage is sun fade and not water. The policyholder's 2/19 question went unanswered and no letter was sent. The amount is the Fernhill replacement figure.",
+      "provisionId": "EXC-WEAR",
+      "provisionQuote": "We do not cover loss caused by wear and tear, marring, fading, deterioration, rust or corrosion.",
+      "application": "On inspection the pale band on the arms and seat is sun fade, and the fabric under the cushion is still the original dark green. The fading did not come from the leak, so the $1,150 replacement is declined."
+    },
+    {
+      "name": "Lower unit kitchen ceiling texture and paint, paid in part",
+      "entryIds": [
+        "E55",
+        "E187",
+        "E266"
+      ],
+      "quote": "Larkspur says there is a $320 gap on the kitchen ceiling job. Can you check?",
+      "quoteEntryId": "E266",
+      "amount": 320,
+      "reason": "Larkspur estimated $1,180 and $860 was paid on 3/10, leaving $320 unpaid. The file records no reason for the reduction, and the policyholder's 4/22 question has no answer. No letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file does not say why $320 was not paid. The adjuster must find the reason and the provision before this letter is sent. The letter should explain the $860 paid against the $1,180 estimate and the $320 difference, and answer the 4/22 email."
+    }
+  ],
+  "reviewNotice": "Each letter should tell the policyholder that they may send more information or documents, or ask for the decision to be reviewed again, and should give the adjuster's contact details. The file contains no company or state review procedure, so the exact wording must be checked against company rules before sending.",
+  "timeLimit": "The file and policy state no deadline for sending refusal letters or for the policyholder to respond. These refusals date from 2/5 to 5/12 and no letters have gone out, so they may already be late under state claim-handling rules. Check the applicable state deadline and any required appeal or suit-limitation wording before sending.",
+  "inputTokens": 19094,
+  "outputTokens": 5608,
+  "durationMs": 38377
+}

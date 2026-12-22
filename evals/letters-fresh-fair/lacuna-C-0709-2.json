@@ -1,0 +1,154 @@
+{
+  "claimId": "C-0709",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Security deposit",
+      "entryIds": [
+        "E102",
+        "E170"
+      ],
+      "quote": "we have nothing to make good",
+      "quoteEntryId": "E170",
+      "amount": 1900,
+      "reason": "He gets that money back from the landlord the day he leaves, so he isn't losing anything there",
+      "provisionId": "7(d)",
+      "provisionQuote": "We do not pay deposits that you get back",
+      "application": "We are not paying the $1,900 security deposit for the temporary flat. The policy leaves out deposits that you get back, and the landlord returns this money to you the day you leave, so you lose nothing and we have nothing to make good."
+    },
+    {
+      "name": "Moving costs",
+      "entryIds": [
+        "E153",
+        "E233",
+        "E840"
+      ],
+      "quote": "The movers' bill is still open by $265. Did you forget it?",
+      "quoteEntryId": "E840",
+      "amount": 1125,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Couch",
+      "entryIds": [
+        "E216",
+        "E757"
+      ],
+      "quote": "Not paying it.",
+      "quoteEntryId": "E757",
+      "amount": 1150,
+      "reason": "He bought it and will take it home with him, so that is his own furniture.",
+      "provisionId": "7(d)",
+      "provisionQuote": "furniture that you keep",
+      "application": "We are not paying the $1,150 for the couch in the temporary flat. The policy leaves out furniture that you keep, and you bought the couch and will take it home with you, so it is your own furniture and we will not pay for it."
+    },
+    {
+      "name": "Wine bottles",
+      "entryIds": [
+        "E216",
+        "E442"
+      ],
+      "quote": "Said we will not pay for the twelve bottles.",
+      "quoteEntryId": "E442",
+      "amount": 310,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dough mixer",
+      "entryIds": [
+        "E335",
+        "E498"
+      ],
+      "quote": "the bakery side of his life needs a policy of its own, and that this mixer belongs over there",
+      "quoteEntryId": "E498",
+      "amount": 2200,
+      "reason": "PH bakes with it for two cafes and bills them each week.",
+      "provisionId": "7(c)",
+      "provisionQuote": "equipment that is used to earn money",
+      "application": "We are not paying the $2,200 for the dough mixer. The policy leaves out equipment that is used to earn money, and you bake with this mixer for two cafes and bill them each week, so it falls on the business side and we will not pay for it."
+    },
+    {
+      "name": "Dining table",
+      "entryIds": [
+        "E352",
+        "E628"
+      ],
+      "quote": "Told PH we won't buy a new one.",
+      "quoteEntryId": "E628",
+      "amount": 1480,
+      "reason": "They sanded and oiled it as part of the cleaning job, top is even, no mark left.",
+      "provisionId": "7(a)",
+      "provisionQuote": "We repair or replace your property that was harmed by the fire",
+      "application": "The policy pays to repair or replace property the fire harmed, and your dining table was repaired when the contents shop sanded and oiled it as part of the cleaning job. The top is now even with no mark left, so nothing remains to replace and we will not buy a new table at $1,480."
+    },
+    {
+      "name": "Harbor print",
+      "entryIds": [
+        "E386",
+        "E785",
+        "E868"
+      ],
+      "quote": "gave PH a no on the phone",
+      "quoteEntryId": "E785",
+      "amount": 220,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Balcony glass door",
+      "entryIds": [
+        "E459",
+        "E730"
+      ],
+      "quote": "So it isn't ours, declined",
+      "quoteEntryId": "E730",
+      "amount": 1600,
+      "reason": "Bylaws page 9: balcony doors are for the association to keep up, frame and glass. So it isn't ours",
+      "provisionId": "7(b)",
+      "provisionQuote": "any part of the building that the owners association has the duty to maintain",
+      "application": "We are not paying the $1,600 for the balcony glass door. The policy leaves out parts of the building that the owners association must maintain, and page 9 of the bylaws makes the association responsible for balcony doors, frame and glass, so this repair is not ours and the claim is declined."
+    },
+    {
+      "name": "Temporary rent",
+      "entryIds": [
+        "E532",
+        "E588"
+      ],
+      "quote": "Payment issued: temporary flat, September, $2,750.",
+      "quoteEntryId": "E588",
+      "amount": 3400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Butcher block",
+      "entryIds": [
+        "E549",
+        "E813"
+      ],
+      "quote": "I am not going to pay for a new one.",
+      "quoteEntryId": "E813",
+      "amount": 275,
+      "reason": "The black rings are from hot pans, they are already in the pictures of your 2023 sale listing for it.",
+      "provisionId": "7(a)",
+      "provisionQuote": "harmed by the fire",
+      "application": "The policy pays for property that was harmed by the fire, and the black rings on your butcher block come from hot pans and are already visible in the pictures of your 2023 sale listing for it. Because the marks were there before the fire, we will not pay the $275 for a new one."
+    }
+  ],
+  "inputTokens": 212717,
+  "outputTokens": 11001,
+  "durationMs": 69419
+}

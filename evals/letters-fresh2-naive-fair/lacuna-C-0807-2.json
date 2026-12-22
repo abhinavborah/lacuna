@@ -1,0 +1,1905 @@
+{
+  "claimId": "C-0807",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Plumber bill",
+      "entryIds": [
+        "E73",
+        "E221"
+      ],
+      "quote": "The pipe repair stays on your side of the ledger.",
+      "quoteEntryId": "E221",
+      "amount": 1280,
+      "reason": "",
+      "provisionId": "tearout",
+      "provisionQuote": "We do not pay to repair the system itself.",
+      "application": ""
+    },
+    {
+      "name": "Ski lockers",
+      "entryIds": [
+        "E78",
+        "E308",
+        "E529"
+      ],
+      "quote": "closing that line out at zero",
+      "quoteEntryId": "E308",
+      "amount": 2600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Cedar chest",
+      "entryIds": [
+        "E120",
+        "E322"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E322",
+      "amount": 940,
+      "reason": "drying crew moved it before the water got there. No stain, no swelling.",
+      "provisionId": "cov-c",
+      "provisionQuote": "sudden and accidental discharge of water from a plumbing system",
+      "application": "We cannot pay the $940 for your cedar chest, because this coverage applies to personal property damaged by a discharge of water. The drying crew moved the chest before the water got there and it shows no stain or swelling, so the water did not damage it. We are therefore not paying this item."
+    },
+    {
+      "name": "Mudroom bench",
+      "entryIds": [
+        "E132",
+        "E338"
+      ],
+      "quote": "Out.",
+      "quoteEntryId": "E338",
+      "amount": 780,
+      "reason": "warp is old. Cubbies show years of wet boots.",
+      "provisionId": "wear",
+      "provisionQuote": "damage from repeated exposure to moisture over time",
+      "application": "We cannot pay the $780 for your mudroom bench, because this exclusion leaves out damage that builds up from repeated moisture. The warp is old and the cubbies show years of wet boots, which points to long-term moisture and not to this water loss. We are therefore not paying this item."
+    },
+    {
+      "name": "Water extraction",
+      "entryIds": [
+        "E162",
+        "E350"
+      ],
+      "quote": "water extraction, $2,600",
+      "quoteEntryId": "E350",
+      "amount": 3275,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Plow service",
+      "entryIds": [
+        "E204",
+        "E266"
+      ],
+      "quote": "Not paying it.",
+      "quoteEntryId": "E266",
+      "amount": 450,
+      "reason": "PH's season plow contract is a flat fee and covers the drive all winter. No extra cost.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Propane",
+      "entryIds": [
+        "E204",
+        "E274"
+      ],
+      "quote": "Propane $520 out.",
+      "quoteEntryId": "E274",
+      "amount": 520,
+      "reason": "Drying crew ran electric heaters only, and the tank gauge reads the same as the 12/20 delivery.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hearth stone",
+      "entryIds": [
+        "E232",
+        "E314",
+        "E484"
+      ],
+      "quote": "Hearth stone: no.",
+      "quoteEntryId": "E484",
+      "amount": 1050,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Bunk room floor",
+      "entryIds": [
+        "E237",
+        "E314",
+        "E474"
+      ],
+      "quote": "Told PH the bunk room floor is out.",
+      "quoteEntryId": "E474",
+      "amount": 3350,
+      "reason": "Moisture map shows the bunk room never got wet. The planks are cupped from the window leak PH told us about last spring.",
+      "provisionId": "wear",
+      "provisionQuote": "damage from repeated exposure to moisture over time",
+      "application": "We cannot pay the $3,350 for your bunk room floor, because this exclusion leaves out damage that comes from repeated moisture over time. The moisture map shows the bunk room never got wet in this loss, and the cupped planks come from the window leak you told us about last spring. We are therefore not paying this item."
+    },
+    {
+      "name": "Lower level drywall",
+      "entryIds": [
+        "E279",
+        "E440",
+        "E501"
+      ],
+      "quote": "$1,450 is unpaid on the drywall",
+      "quoteEntryId": "E501",
+      "amount": 9850,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Lost rent",
+      "entryIds": [
+        "E177",
+        "E191",
+        "E196",
+        "E411",
+        "E427"
+      ],
+      "quote": "we are taking back the $2,880 rental payment",
+      "quoteEntryId": "E427",
+      "amount": 2880,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Linens and duvets",
+      "entryIds": [
+        "E87",
+        "E104",
+        "E115",
+        "E456"
+      ],
+      "quote": "Linen payment was a mistake.",
+      "quoteEntryId": "E456",
+      "amount": 1150,
+      "reason": "The linen rental service owns the bedding, not PH.",
+      "provisionId": "cov-c",
+      "provisionQuote": "personal property owned by an insured",
+      "application": "We cannot pay the $1,150 for the bed linens and duvets, because this coverage applies only to personal property that an insured owns. The linen rental service owns the bedding, not you, so the loss falls outside the coverage. We are therefore asking you to return the $1,150 we paid."
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Water shut-off",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E29",
+            "date": "2026-01-12",
+            "quote": "Utility charged $125 for the after-hours water shut-off. Bill attached.",
+            "item": "water shut-off charge",
+            "reason": null,
+            "sent": {
+              "item": "water shut-off charge",
+              "quote": "Utility charged $125 for the after-hours water shut-off. Bill attached."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E36",
+            "date": "2026-01-13",
+            "quote": "Payment to PH: utility water shut-off, $125.",
+            "item": "water shut-off",
+            "reason": null,
+            "sent": {
+              "item": "water shut-off",
+              "quote": "Payment to PH: utility water shut-off, $125."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Plumber bill",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E73",
+            "date": "2026-01-15",
+            "quote": "Plumber's bill to replace the burst copper line is $1,280.",
+            "item": "plumber bill",
+            "reason": null,
+            "sent": {
+              "item": "plumber bill",
+              "quote": "Plumber's bill to replace the burst copper line is $1,280."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E221",
+            "date": "2026-01-30",
+            "quote": "The pipe repair stays on your side of the ledger.",
+            "item": "copper pipe repair",
+            "reason": null,
+            "sent": {
+              "item": "copper pipe repair",
+              "quote": "The pipe repair stays on your side of the ledger."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Plumber visit",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E64",
+            "date": "2026-01-14",
+            "quote": "Could the visit be after 2 pm?",
+            "item": "plumber visit",
+            "reason": null,
+            "sent": {
+              "item": "plumber visit",
+              "quote": "Could the visit be after 2 pm?"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Ski lockers",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E78",
+            "date": "2026-01-16",
+            "quote": "The built-in ski lockers in the mudroom swelled. $2,600 to rebuild them.",
+            "item": "ski lockers",
+            "reason": null,
+            "sent": {
+              "item": "ski lockers",
+              "quote": "The built-in ski lockers in the mudroom swelled. $2,600 to rebuild them."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E78",
+            "date": "2026-01-16",
+            "quote": "$2,600 to rebuild them",
+            "item": "ski lockers",
+            "reason": null,
+            "sent": {
+              "item": "ski lockers",
+              "quote": "$2,600 to rebuild them"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E308",
+            "date": "2026-02-11",
+            "quote": "closing that line out at zero",
+            "item": "ski lockers",
+            "reason": null,
+            "sent": {
+              "item": "ski lockers",
+              "quote": "closing that line out at zero"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E529",
+            "date": "2026-05-20",
+            "quote": "Have you decided on the ski lockers?",
+            "item": "ski lockers",
+            "reason": null,
+            "sent": {
+              "item": "ski lockers",
+              "quote": "Have you decided on the ski lockers?"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Linens and duvets",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E87",
+            "date": "2026-01-17",
+            "quote": "All the bed linens and duvets on the lower level got wet. $1,150.",
+            "item": "linens and duvets",
+            "reason": null,
+            "sent": {
+              "item": "linens and duvets",
+              "quote": "All the bed linens and duvets on the lower level got wet. $1,150."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E104",
+            "date": "2026-01-18",
+            "quote": "Linens and duvets approved, $1,150.",
+            "item": "linens and duvets",
+            "reason": null,
+            "sent": {
+              "item": "linens and duvets",
+              "quote": "Linens and duvets approved, $1,150."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E115",
+            "date": "2026-01-19",
+            "quote": "Payment to PH: bed linens and duvets, $1,150.",
+            "item": "linens and duvets",
+            "reason": null,
+            "sent": {
+              "item": "linens and duvets",
+              "quote": "Payment to PH: bed linens and duvets, $1,150."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E456",
+            "date": "2026-03-24",
+            "quote": "Linen payment was a mistake.",
+            "item": "linen payment",
+            "reason": "The linen rental service owns the bedding, not PH.",
+            "sent": {
+              "item": "linen payment",
+              "quote": "Linen payment was a mistake."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Cedar chest",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E120",
+            "date": "2026-01-20",
+            "quote": "Cedar chest at the foot of the queen bed got soaked. $940.",
+            "item": "cedar chest",
+            "reason": null,
+            "sent": {
+              "item": "cedar chest",
+              "quote": "Cedar chest at the foot of the queen bed got soaked. $940."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E322",
+            "date": "2026-02-16",
+            "quote": "Not paying.",
+            "item": "blanket box",
+            "reason": "drying crew moved it before the water got there. No stain, no swelling.",
+            "sent": {
+              "item": "blanket box",
+              "quote": "Not paying."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Mudroom bench",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E132",
+            "date": "2026-01-21",
+            "quote": "The pine bench with the boot cubbies in the mudroom is warped. $780.",
+            "item": "mudroom bench",
+            "reason": null,
+            "sent": {
+              "item": "mudroom bench",
+              "quote": "The pine bench with the boot cubbies in the mudroom is warped. $780."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E338",
+            "date": "2026-02-18",
+            "quote": "Out.",
+            "item": "mudroom boot seat",
+            "reason": "warp is old. Cubbies show years of wet boots.",
+            "sent": {
+              "item": "mudroom boot seat",
+              "quote": "Out."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Dishwasher",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E148",
+            "date": "2026-01-22",
+            "quote": "Dishwasher won't start since the leak. $720 for a new one.",
+            "item": "dishwasher",
+            "reason": null,
+            "sent": {
+              "item": "dishwasher",
+              "quote": "Dishwasher won't start since the leak. $720 for a new one."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E156",
+            "date": "2026-01-23",
+            "quote": "Not including.",
+            "item": "dishwasher",
+            "reason": "kitchen is upstairs, no water there per the moisture map",
+            "sent": {
+              "item": "dishwasher",
+              "quote": "Not including."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E355",
+            "date": "2026-02-23",
+            "quote": "water got into the dishwasher's floor pan from the wall line below",
+            "item": "dishwasher",
+            "reason": null,
+            "sent": {
+              "item": "dishwasher",
+              "quote": "water got into the dishwasher's floor pan from the wall line below"
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E366",
+            "date": "2026-02-25",
+            "quote": "Paying the dishwasher, $720.",
+            "item": "dishwasher",
+            "reason": null,
+            "sent": {
+              "item": "dishwasher",
+              "quote": "Paying the dishwasher, $720."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E383",
+            "date": "2026-02-26",
+            "quote": "Payment to PH: dishwasher, $720.",
+            "item": "dishwasher",
+            "reason": null,
+            "sent": {
+              "item": "dishwasher",
+              "quote": "Payment to PH: dishwasher, $720."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Water extraction",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E162",
+            "date": "2026-01-24",
+            "quote": "water extraction and drying setup, $3,275",
+            "item": "water extraction",
+            "reason": null,
+            "sent": {
+              "item": "water extraction",
+              "quote": "water extraction and drying setup, $3,275"
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E350",
+            "date": "2026-02-20",
+            "quote": "water extraction, $2,600",
+            "item": "water extraction",
+            "reason": null,
+            "sent": {
+              "item": "water extraction",
+              "quote": "water extraction, $2,600"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Lost rent",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E177",
+            "date": "2026-01-26",
+            "quote": "Lost rent is $2,880.",
+            "item": "lost rent",
+            "reason": null,
+            "sent": {
+              "item": "lost rent",
+              "quote": "Lost rent is $2,880."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E191",
+            "date": "2026-01-27",
+            "quote": "fair rental value for the Feb weekends is ok, $2,880",
+            "item": "lost rent",
+            "reason": null,
+            "sent": {
+              "item": "lost rent",
+              "quote": "fair rental value for the Feb weekends is ok, $2,880"
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E196",
+            "date": "2026-01-28",
+            "quote": "Payment to PH: fair rental value, February, $2,880.",
+            "item": "lost rent",
+            "reason": null,
+            "sent": {
+              "item": "lost rent",
+              "quote": "Payment to PH: fair rental value, February, $2,880."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E411",
+            "date": "2026-03-09",
+            "quote": "Reversing the Feb fair rental payment.",
+            "item": "fair rental payment",
+            "reason": "PH's own calendar shows those weekends blocked for family use, not rented.",
+            "sent": {
+              "item": "fair rental payment",
+              "quote": "Reversing the Feb fair rental payment."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E427",
+            "date": "2026-03-10",
+            "quote": "we are taking back the $2,880 rental payment",
+            "item": "fair rental payment",
+            "reason": null,
+            "sent": {
+              "item": "fair rental payment",
+              "quote": "we are taking back the $2,880 rental payment"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Guest refunds",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Refunds I gave guests for 3 January bookings, $3,400.",
+            "item": "guest refunds",
+            "reason": null,
+            "sent": {
+              "item": "guest refunds",
+              "quote": "Refunds I gave guests for 3 January bookings, $3,400."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Refunds I gave guests for 3 January bookings, $3,400",
+            "item": "guest refunds",
+            "reason": null,
+            "sent": {
+              "item": "guest refunds",
+              "quote": "Refunds I gave guests for 3 January bookings, $3,400"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E249",
+            "quote": "We will not pay these three items.",
+            "reason": "the booking site shows the guests cancelled those 3 bookings themselves because of the road closure from January 3 to 6, before the leak"
+          }
+        ]
+      },
+      {
+        "name": "Ski jacket",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "A guest's ski jacket that was in the closet, $260.",
+            "item": "ski jacket",
+            "reason": null,
+            "sent": {
+              "item": "ski jacket",
+              "quote": "A guest's ski jacket that was in the closet, $260."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "A guest's ski jacket that was in the closet, $260",
+            "item": "guest ski jacket",
+            "reason": null,
+            "sent": {
+              "item": "guest ski jacket",
+              "quote": "A guest's ski jacket that was in the closet, $260"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E249",
+            "quote": "We will not pay these three items.",
+            "reason": "the jacket belongs to a guest"
+          }
+        ]
+      },
+      {
+        "name": "Well pump",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "New well pump, $2,150.",
+            "item": "well pump",
+            "reason": null,
+            "sent": {
+              "item": "well pump",
+              "quote": "New well pump, $2,150."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "New well pump, $2,150",
+            "item": "well pump",
+            "reason": null,
+            "sent": {
+              "item": "well pump",
+              "quote": "New well pump, $2,150"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E249",
+            "quote": "We will not pay these three items.",
+            "reason": "the pump house had no heat and the pump froze there"
+          }
+        ]
+      },
+      {
+        "name": "Plow service",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Plow service to get the plumber and the dryers in, $450.",
+            "item": "plow service",
+            "reason": null,
+            "sent": {
+              "item": "plow service",
+              "quote": "Plow service to get the plumber and the dryers in, $450."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Plow service to get the plumber and the dryers in, $450",
+            "item": "plow service",
+            "reason": null,
+            "sent": {
+              "item": "plow service",
+              "quote": "Plow service to get the plumber and the dryers in, $450"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E266",
+            "date": "2026-02-06",
+            "quote": "Not paying it.",
+            "item": "plow service",
+            "reason": "PH's season plow contract is a flat fee and covers the drive all winter. No extra cost.",
+            "sent": {
+              "item": "plow service",
+              "quote": "Not paying it."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Propane",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Propane to heat the place while it dried, $520.",
+            "item": "propane",
+            "reason": null,
+            "sent": {
+              "item": "propane",
+              "quote": "Propane to heat the place while it dried, $520."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Propane to heat the place while it dried, $520",
+            "item": "propane heating",
+            "reason": null,
+            "sent": {
+              "item": "propane heating",
+              "quote": "Propane to heat the place while it dried, $520"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E274",
+            "date": "2026-02-07",
+            "quote": "Propane $520 out.",
+            "item": "propane",
+            "reason": "Drying crew ran electric heaters only, and the tank gauge reads the same as the 12/20 delivery.",
+            "sent": {
+              "item": "propane",
+              "quote": "Propane $520 out."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Wall opening and repair",
+        "events": [
+          {
+            "kind": "approval",
+            "entryId": "E221",
+            "date": "2026-01-30",
+            "quote": "the policy pays to open the wall to reach the pipe and to put the wall back",
+            "item": "wall opening and repair",
+            "reason": null,
+            "sent": {
+              "item": "wall opening and repair",
+              "quote": "the policy pays to open the wall to reach the pipe and to put the wall back"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Hearth stone",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E232",
+            "date": "2026-02-02",
+            "quote": "The hearth stone in front of the wood stove cracked. $1,050.",
+            "item": "hearth stone",
+            "reason": null,
+            "sent": {
+              "item": "hearth stone",
+              "quote": "The hearth stone in front of the wood stove cracked. $1,050."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E314",
+            "date": "2026-02-13",
+            "quote": "we have your requests for the hearth stone and the bunk room floor",
+            "item": "hearth stone",
+            "reason": null,
+            "sent": {
+              "item": "hearth stone",
+              "quote": "we have your requests for the hearth stone and the bunk room floor"
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E314",
+            "date": "2026-02-13",
+            "quote": "We are waiting on our inspector's notes and will send you an answer",
+            "item": "hearth stone",
+            "reason": null,
+            "sent": {
+              "item": "hearth stone",
+              "quote": "We are waiting on our inspector's notes and will send you an answer"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E484",
+            "date": "2026-04-10",
+            "quote": "Hearth stone: no.",
+            "item": "hearth stone",
+            "reason": null,
+            "sent": {
+              "item": "hearth stone",
+              "quote": "Hearth stone: no."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Bunk room floor",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E237",
+            "date": "2026-02-03",
+            "quote": "Bunk room vinyl plank floor is cupped. $3,350.",
+            "item": "bunk room floor",
+            "reason": null,
+            "sent": {
+              "item": "bunk room floor",
+              "quote": "Bunk room vinyl plank floor is cupped. $3,350."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E314",
+            "date": "2026-02-13",
+            "quote": "we have your requests for the hearth stone and the bunk room floor",
+            "item": "bunk room floor",
+            "reason": null,
+            "sent": {
+              "item": "bunk room floor",
+              "quote": "we have your requests for the hearth stone and the bunk room floor"
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E314",
+            "date": "2026-02-13",
+            "quote": "We are waiting on our inspector's notes and will send you an answer",
+            "item": "bunk room floor",
+            "reason": null,
+            "sent": {
+              "item": "bunk room floor",
+              "quote": "We are waiting on our inspector's notes and will send you an answer"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E474",
+            "date": "2026-04-02",
+            "quote": "Told PH the bunk room floor is out.",
+            "item": "bunk room floor",
+            "reason": "Moisture map shows the bunk room never got wet. The planks are cupped from the window leak PH told us about last spring.",
+            "sent": {
+              "item": "bunk room floor",
+              "quote": "Told PH the bunk room floor is out."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Lower level drywall",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E279",
+            "date": "2026-02-09",
+            "quote": "Pinecrest Builders: lower level drywall and insulation, $9,850.",
+            "item": "lower level drywall",
+            "reason": null,
+            "sent": {
+              "item": "lower level drywall",
+              "quote": "Pinecrest Builders: lower level drywall and insulation, $9,850."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E279",
+            "date": "2026-02-09",
+            "quote": "lower level drywall and insulation, $9,850",
+            "item": "drywall and insulation",
+            "reason": null,
+            "sent": {
+              "item": "drywall and insulation",
+              "quote": "lower level drywall and insulation, $9,850"
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E440",
+            "date": "2026-03-16",
+            "quote": "Payment to Pinecrest Builders: lower level drywall and insulation, $8,400.",
+            "item": "lower level drywall",
+            "reason": null,
+            "sent": {
+              "item": "lower level drywall",
+              "quote": "Payment to [NAME_9]: lower level drywall and insulation, $8,400."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E501",
+            "date": "2026-04-21",
+            "quote": "Pinecrest says $1,450 is unpaid on the drywall.",
+            "item": "drywall",
+            "reason": null,
+            "sent": {
+              "item": "drywall",
+              "quote": "Pinecrest says $1,450 is unpaid on the drywall."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E501",
+            "date": "2026-04-21",
+            "quote": "$1,450 is unpaid on the drywall",
+            "item": "drywall",
+            "reason": null,
+            "sent": {
+              "item": "drywall",
+              "quote": "$1,450 is unpaid on the drywall"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Estimate v2",
+        "events": [
+          {
+            "kind": "pending",
+            "entryId": "E260",
+            "date": "2026-02-05",
+            "quote": "Estimate v2 came back from the desk. Under my review.",
+            "item": "estimate v2",
+            "reason": null,
+            "sent": {
+              "item": "estimate v2",
+              "quote": "Estimate v2 came back from the desk. Under my review."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Deck boards",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-02-10",
+            "quote": "Deck boards on the north side are split, $1,700.",
+            "item": "deck boards",
+            "reason": null,
+            "sent": {
+              "item": "deck boards",
+              "quote": "Deck boards on the north side are split, $1,700."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E392",
+            "date": "2026-03-02",
+            "quote": "we will not pay for the north deck boards",
+            "item": "north deck boards",
+            "reason": "They are gray, split and soft from years of snow lying on them. Your policy says: \"We do not pay for wear and tear, deterioration, or damage from repeated exposure to moisture over time.\"",
+            "sent": {
+              "item": "north deck boards",
+              "quote": "we will not pay for the north deck boards"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E392",
+            "quote": "we will not pay for the north deck boards",
+            "reason": "They are gray, split and soft from years of snow lying on them."
+          }
+        ]
+      },
+      {
+        "name": "Snowshoes",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E397",
+            "date": "2026-03-04",
+            "quote": "Two pairs of snowshoes by the door got wet, $300.",
+            "item": "snowshoes",
+            "reason": null,
+            "sent": {
+              "item": "snowshoes",
+              "quote": "Two pairs of snowshoes by the door got wet, $300."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Wifi router",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E511",
+            "date": "2026-05-05",
+            "quote": "The wifi router on the lower level is dead. $230.",
+            "item": "wifi router",
+            "reason": null,
+            "sent": {
+              "item": "wifi router",
+              "quote": "The wifi router on the lower level is dead. $230."
+            }
+          }
+        ],
+        "links": []
+      }
+    ],
+    "items": [
+      {
+        "id": "plumber-bill",
+        "name": "Plumber bill",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by email, 30 Jan",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E73",
+            "date": "2026-01-15",
+            "quote": "Plumber's bill to replace the burst copper line is $1,280."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E221",
+            "date": "2026-01-30",
+            "quote": "The pipe repair stays on your side of the ledger."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1280,
+        "amountPaid": null,
+        "amountOpen": 1280,
+        "days": 162,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "ski-lockers",
+        "name": "Ski lockers",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 11 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E78",
+            "date": "2026-01-16",
+            "quote": "The built-in ski lockers in the mudroom swelled. $2,600 to rebuild them."
+          },
+          {
+            "kind": "request",
+            "entryId": "E78",
+            "date": "2026-01-16",
+            "quote": "$2,600 to rebuild them"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E308",
+            "date": "2026-02-11",
+            "quote": "closing that line out at zero"
+          },
+          {
+            "kind": "request",
+            "entryId": "E529",
+            "date": "2026-05-20",
+            "quote": "Have you decided on the ski lockers?"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2600,
+        "amountPaid": null,
+        "amountOpen": 2600,
+        "days": 161,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "cedar-chest",
+        "name": "Cedar chest",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 16 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E120",
+            "date": "2026-01-20",
+            "quote": "Cedar chest at the foot of the queen bed got soaked. $940."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E322",
+            "date": "2026-02-16",
+            "quote": "Not paying."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 940,
+        "amountPaid": null,
+        "amountOpen": 940,
+        "days": 157,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "drying crew moved it before the water got there. No stain, no swelling.",
+          "entryId": "E322"
+        }
+      },
+      {
+        "id": "mudroom-bench",
+        "name": "Mudroom bench",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 18 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E132",
+            "date": "2026-01-21",
+            "quote": "The pine bench with the boot cubbies in the mudroom is warped. $780."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E338",
+            "date": "2026-02-18",
+            "quote": "Out."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 780,
+        "amountPaid": null,
+        "amountOpen": 780,
+        "days": 156,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "warp is old. Cubbies show years of wet boots.",
+          "entryId": "E338"
+        }
+      },
+      {
+        "id": "water-extraction",
+        "name": "Water extraction",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $2,600 of $3,275",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E162",
+            "date": "2026-01-24",
+            "quote": "water extraction and drying setup, $3,275"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E350",
+            "date": "2026-02-20",
+            "quote": "water extraction, $2,600"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3275,
+        "amountPaid": 2600,
+        "amountOpen": 675,
+        "days": 153,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "plow-service",
+        "name": "Plow service",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 6 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Plow service to get the plumber and the dryers in, $450."
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Plow service to get the plumber and the dryers in, $450"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E266",
+            "date": "2026-02-06",
+            "quote": "Not paying it."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 450,
+        "amountPaid": null,
+        "amountOpen": 450,
+        "days": 148,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "PH's season plow contract is a flat fee and covers the drive all winter. No extra cost.",
+          "entryId": "E266"
+        }
+      },
+      {
+        "id": "propane",
+        "name": "Propane",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 7 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Propane to heat the place while it dried, $520."
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Propane to heat the place while it dried, $520"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E274",
+            "date": "2026-02-07",
+            "quote": "Propane $520 out."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 520,
+        "amountPaid": null,
+        "amountOpen": 520,
+        "days": 148,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Drying crew ran electric heaters only, and the tank gauge reads the same as the 12/20 delivery.",
+          "entryId": "E274"
+        }
+      },
+      {
+        "id": "hearth-stone",
+        "name": "Hearth stone",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 10 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E232",
+            "date": "2026-02-02",
+            "quote": "The hearth stone in front of the wood stove cracked. $1,050."
+          },
+          {
+            "kind": "request",
+            "entryId": "E314",
+            "date": "2026-02-13",
+            "quote": "we have your requests for the hearth stone and the bunk room floor"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E314",
+            "date": "2026-02-13",
+            "quote": "We are waiting on our inspector's notes and will send you an answer"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E484",
+            "date": "2026-04-10",
+            "quote": "Hearth stone: no."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1050,
+        "amountPaid": null,
+        "amountOpen": 1050,
+        "days": 144,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "bunk-room-floor",
+        "name": "Bunk room floor",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 2 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E237",
+            "date": "2026-02-03",
+            "quote": "Bunk room vinyl plank floor is cupped. $3,350."
+          },
+          {
+            "kind": "request",
+            "entryId": "E314",
+            "date": "2026-02-13",
+            "quote": "we have your requests for the hearth stone and the bunk room floor"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E314",
+            "date": "2026-02-13",
+            "quote": "We are waiting on our inspector's notes and will send you an answer"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E474",
+            "date": "2026-04-02",
+            "quote": "Told PH the bunk room floor is out."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3350,
+        "amountPaid": null,
+        "amountOpen": 3350,
+        "days": 143,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "Moisture map shows the bunk room never got wet. The planks are cupped from the window leak PH told us about last spring.",
+          "entryId": "E474"
+        }
+      },
+      {
+        "id": "lower-level-drywall",
+        "name": "Lower level drywall",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $8,400 of $9,850",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E279",
+            "date": "2026-02-09",
+            "quote": "Pinecrest Builders: lower level drywall and insulation, $9,850."
+          },
+          {
+            "kind": "request",
+            "entryId": "E279",
+            "date": "2026-02-09",
+            "quote": "lower level drywall and insulation, $9,850"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E440",
+            "date": "2026-03-16",
+            "quote": "Payment to Pinecrest Builders: lower level drywall and insulation, $8,400."
+          },
+          {
+            "kind": "request",
+            "entryId": "E501",
+            "date": "2026-04-21",
+            "quote": "Pinecrest says $1,450 is unpaid on the drywall."
+          },
+          {
+            "kind": "request",
+            "entryId": "E501",
+            "date": "2026-04-21",
+            "quote": "$1,450 is unpaid on the drywall"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 9850,
+        "amountPaid": 8400,
+        "amountOpen": 1450,
+        "days": 137,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "lost-rent",
+        "name": "Lost rent",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 10 Mar, after it was paid",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E177",
+            "date": "2026-01-26",
+            "quote": "Lost rent is $2,880."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E191",
+            "date": "2026-01-27",
+            "quote": "fair rental value for the Feb weekends is ok, $2,880"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E196",
+            "date": "2026-01-28",
+            "quote": "Payment to PH: fair rental value, February, $2,880."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E411",
+            "date": "2026-03-09",
+            "quote": "Reversing the Feb fair rental payment."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E427",
+            "date": "2026-03-10",
+            "quote": "we are taking back the $2,880 rental payment"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2880,
+        "amountPaid": 2880,
+        "amountOpen": 0,
+        "days": 108,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "linens-and-duvets",
+        "name": "Linens and duvets",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 24 Mar, after it was paid",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E87",
+            "date": "2026-01-17",
+            "quote": "All the bed linens and duvets on the lower level got wet. $1,150."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E104",
+            "date": "2026-01-18",
+            "quote": "Linens and duvets approved, $1,150."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E115",
+            "date": "2026-01-19",
+            "quote": "Payment to PH: bed linens and duvets, $1,150."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E456",
+            "date": "2026-03-24",
+            "quote": "Linen payment was a mistake."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1150,
+        "amountPaid": 1150,
+        "amountOpen": 0,
+        "days": 94,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "The linen rental service owns the bedding, not PH.",
+          "entryId": "E456"
+        }
+      },
+      {
+        "id": "plumber-visit",
+        "name": "Plumber visit",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 14 Jan",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E64",
+            "date": "2026-01-14",
+            "quote": "Could the visit be after 2 pm?"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 163,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "estimate-v2",
+        "name": "Estimate v2",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 5 Feb",
+        "events": [
+          {
+            "kind": "pending",
+            "entryId": "E260",
+            "date": "2026-02-05",
+            "quote": "Estimate v2 came back from the desk. Under my review."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 141,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "snowshoes",
+        "name": "Snowshoes",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 4 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E397",
+            "date": "2026-03-04",
+            "quote": "Two pairs of snowshoes by the door got wet, $300."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 300,
+        "amountPaid": null,
+        "amountOpen": 300,
+        "days": 114,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "wifi-router",
+        "name": "Wifi router",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 5 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E511",
+            "date": "2026-05-05",
+            "quote": "The wifi router on the lower level is dead. $230."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 230,
+        "amountPaid": null,
+        "amountOpen": 230,
+        "days": 52,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "guest-refunds",
+        "name": "Guest refunds",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 5 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Refunds I gave guests for 3 January bookings, $3,400."
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "Refunds I gave guests for 3 January bookings, $3,400"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E249",
+            "quote": "We will not pay these three items.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 3400,
+        "amountPaid": null,
+        "amountOpen": 3400,
+        "days": 148,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the booking site shows the guests cancelled those 3 bookings themselves because of the road closure from January 3 to 6, before the leak",
+          "entryId": "E249"
+        }
+      },
+      {
+        "id": "ski-jacket",
+        "name": "Ski jacket",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 5 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "A guest's ski jacket that was in the closet, $260."
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "A guest's ski jacket that was in the closet, $260"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E249",
+            "quote": "We will not pay these three items.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 260,
+        "amountPaid": null,
+        "amountOpen": 260,
+        "days": 148,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the jacket belongs to a guest",
+          "entryId": "E249"
+        }
+      },
+      {
+        "id": "well-pump",
+        "name": "Well pump",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 5 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "New well pump, $2,150."
+          },
+          {
+            "kind": "request",
+            "entryId": "E204",
+            "date": "2026-01-29",
+            "quote": "New well pump, $2,150"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E249",
+            "quote": "We will not pay these three items.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 2150,
+        "amountPaid": null,
+        "amountOpen": 2150,
+        "days": 148,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the pump house had no heat and the pump froze there",
+          "entryId": "E249"
+        }
+      },
+      {
+        "id": "deck-boards",
+        "name": "Deck boards",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L3, 2 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-02-10",
+            "quote": "Deck boards on the north side are split, $1,700."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E392",
+            "date": "2026-03-02",
+            "quote": "we will not pay for the north deck boards"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E392",
+            "quote": "we will not pay for the north deck boards",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1700,
+        "amountPaid": null,
+        "amountOpen": 1700,
+        "days": 136,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "They are gray, split and soft from years of snow lying on them.",
+          "entryId": "E392"
+        }
+      },
+      {
+        "id": "water-shut-off",
+        "name": "Water shut-off",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 13 Jan",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E29",
+            "date": "2026-01-12",
+            "quote": "Utility charged $125 for the after-hours water shut-off. Bill attached."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E36",
+            "date": "2026-01-13",
+            "quote": "Payment to PH: utility water shut-off, $125."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 125,
+        "amountPaid": 125,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "dishwasher",
+        "name": "Dishwasher",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 26 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E148",
+            "date": "2026-01-22",
+            "quote": "Dishwasher won't start since the leak. $720 for a new one."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E156",
+            "date": "2026-01-23",
+            "quote": "Not including."
+          },
+          {
+            "kind": "request",
+            "entryId": "E355",
+            "date": "2026-02-23",
+            "quote": "water got into the dishwasher's floor pan from the wall line below"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E366",
+            "date": "2026-02-25",
+            "quote": "Paying the dishwasher, $720."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E383",
+            "date": "2026-02-26",
+            "quote": "Payment to PH: dishwasher, $720."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 720,
+        "amountPaid": 720,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "wall-opening-and-repair",
+        "name": "Wall opening and repair",
+        "tray": "closed",
+        "whatHappened": "Approved, 30 Jan",
+        "events": [
+          {
+            "kind": "approval",
+            "entryId": "E221",
+            "date": "2026-01-30",
+            "quote": "the policy pays to open the wall to reach the pipe and to put the wall back"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 141765,
+  "outputTokens": 8353,
+  "durationMs": 47709
+}

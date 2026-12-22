@@ -1,0 +1,154 @@
+{
+  "claimId": "C-0711",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Winter coats",
+      "entryIds": [
+        "E101",
+        "E172",
+        "E879"
+      ],
+      "quote": "$825 from you",
+      "quoteEntryId": "E879",
+      "amount": 1150,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Security bars and lights",
+      "entryIds": [
+        "E154",
+        "E278"
+      ],
+      "quote": "this is where our part ends",
+      "quoteEntryId": "E278",
+      "amount": 890,
+      "reason": "There was nothing like that on the house before January. Said to Mirela that we put a home back to how it was, and that this is where our part ends.",
+      "provisionId": "V3",
+      "provisionQuote": "to make the home safer than it was",
+      "application": "You had bars put on the ground floor and walk-by lights installed for $890, and we do not pay for work that makes the home safer than it was. Since there was nothing like that on the house before January, these are additions and not repairs, so we will not pay for them."
+    },
+    {
+      "name": "Silver candlesticks",
+      "entryIds": [
+        "E220",
+        "E461"
+      ],
+      "quote": "I said no, they were never taken.",
+      "quoteEntryId": "E461",
+      "amount": 470,
+      "reason": "they were never taken",
+      "provisionId": "V1",
+      "provisionQuote": "A thing that is mislaid, or that turns up again, was not taken by a thief.",
+      "application": "You listed the silver candlesticks at $470, but both were found behind the sideboard last week. A thing that turns up again was not taken by a thief, so we will not pay for them."
+    },
+    {
+      "name": "Baby monitor",
+      "entryIds": [
+        "E220",
+        "E832"
+      ],
+      "quote": "Said we don't do baby gear.",
+      "quoteEntryId": "E832",
+      "amount": null,
+      "reason": "we don't do baby gear",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Espresso machine",
+      "entryIds": [
+        "E319",
+        "E632"
+      ],
+      "quote": "PH told that we do not pay.",
+      "quoteEntryId": "E632",
+      "amount": 530,
+      "reason": "Her own text to the repair man of April 2024 says it is dead and that she will throw it out, and she never had it fixed.",
+      "provisionId": "V4",
+      "provisionQuote": "We do not pay for things that were already broken or no longer in use on the day of the theft.",
+      "application": "You reported the espresso machine at $530, but your own text to the repair man in April 2024 says it was dead and that you would throw it out, and it was never fixed. We do not pay for things that were already broken or no longer in use on the day of the theft, so we will not pay for it."
+    },
+    {
+      "name": "Skis and boots",
+      "entryIds": [
+        "E337",
+        "E809",
+        "E897"
+      ],
+      "quote": "Skis and boots: told PH that's a no.",
+      "quoteEntryId": "E809",
+      "amount": 720,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Lost wages",
+      "entryIds": [
+        "E373",
+        "E556"
+      ],
+      "quote": "her policy is there for things and for the house and not for hours",
+      "quoteEntryId": "E556",
+      "amount": 510,
+      "reason": "her policy is there for things and for the house and not for hours",
+      "provisionId": "V6",
+      "provisionQuote": "We do not pay for your time, days off, travel or upset.",
+      "application": "You asked for $510 for the three vacation days you used on lists, police and phone calls. We do not pay for your time or days off, so we will not pay for those days."
+    },
+    {
+      "name": "Blue carry-on",
+      "entryIds": [
+        "E438",
+        "E757"
+      ],
+      "quote": "Told PH there is no payment for it.",
+      "quoteEntryId": "E757",
+      "amount": 230,
+      "reason": "Repair ticket says it was dropped off on 9 Jan and picked up on 2 Feb, so on the day of the burglary it was at the luggage shop.",
+      "provisionId": "V5",
+      "provisionQuote": "left with a shop or another person, are not covered while they are away from the home",
+      "application": "You reported the blue carry-on at $230, but the repair ticket shows you dropped it off at the luggage shop on 9 Jan and picked it up on 2 Feb. It was at the shop on the day of the burglary, so it was not covered then and we will not pay for it."
+    },
+    {
+      "name": "Red kitchen set",
+      "entryIds": [
+        "E515",
+        "E591"
+      ],
+      "quote": "Payment issued: toaster, blender and kettle, $215.",
+      "quoteEntryId": "E591",
+      "amount": 340,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Cameo pin",
+      "entryIds": [
+        "E609",
+        "E855"
+      ],
+      "quote": "I will not pay for it.",
+      "quoteEntryId": "E855",
+      "amount": 350,
+      "reason": "You are wearing it in the wedding photo you sent me, and that wedding was on 1 March, six weeks after the burglary.",
+      "provisionId": "V1",
+      "provisionQuote": "A thing that is mislaid, or that turns up again, was not taken by a thief.",
+      "application": "You reported the cameo pin as missing at $350, but you are wearing it in the wedding photo from 1 March, six weeks after the burglary. A thing that turns up again was not taken by a thief, so we will not pay for it."
+    }
+  ],
+  "inputTokens": 228146,
+  "outputTokens": 11097,
+  "durationMs": 59608
+}

@@ -1,0 +1,179 @@
+{
+  "claimId": "C-0907",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Radiator cover in parlor (approval reversed)",
+      "entryIds": [
+        "E75",
+        "E90",
+        "E724"
+      ],
+      "quote": "Radiator cover: OK from 2/3 is reversed.",
+      "quoteEntryId": "E724",
+      "amount": 560,
+      "reason": "The $560 approval given by phone on 2/3 was withdrawn on 4/15. The file records no reason for the reversal and no letter was sent. The adjuster must state the reason and the policy provision before this letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No provision or reason is recorded in the file, so none is cited here. Do not send until the adjuster supplies the basis for reversing the approval."
+    },
+    {
+      "name": "Persian rug cleaning (approval withdrawn)",
+      "entryIds": [
+        "E143",
+        "E150",
+        "E263",
+        "E315",
+        "E338",
+        "E863"
+      ],
+      "quote": "Persian rug: after washing, the old pet stain at the end shows through. Rug cleaner says that is what bled. Denied.",
+      "quoteEntryId": "E863",
+      "amount": 620,
+      "reason": "The $620 cleaning was approved twice, on 2/7 and again on 2/25, but denied on 5/27. After washing, the color bleed turned out to come from an old pet stain, not from the leak water. The earlier 2/24 cleaner note called the bleed fresh and leak-related, so the letter should explain the change.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The file cites no policy provision for this denial. The stated basis is that the bleed came from a pre-existing pet stain, not from the covered water loss. The adjuster should add the applicable provision, if there is one, before sending."
+    },
+    {
+      "name": "Parlor parquet, dining room portion",
+      "entryIds": [
+        "E165",
+        "E668"
+      ],
+      "quote": "Parquet. Dining room boards are dry and sound. Our scope stops at the parlor threshold where the water went.",
+      "quoteEntryId": "E668",
+      "amount": 3700,
+      "reason": "The dining room boards are dry and undamaged. The dining room section was requested only so the floor would match the parlor. The parlor parquet is not refused here.",
+      "provisionId": "MATCH",
+      "provisionQuote": "When we replace damaged material we do not pay to replace undamaged material in other rooms to make it match. This also applies to undamaged walls or surfaces in the same room.",
+      "application": "The dining room is another room and its boards are undamaged, so the $3,700 is declined as a matching cost."
+    },
+    {
+      "name": "GA kitchen cabinets",
+      "entryIds": [
+        "E75",
+        "E293",
+        "E750"
+      ],
+      "quote": "GA was vacant with the heat off and the lines not drained, so still not covered.",
+      "quoteEntryId": "E750",
+      "amount": 4100,
+      "reason": "The cabinets swelled from the GA kitchen supply line that froze and split. The GA was vacant, the heat was off and the lines were not drained. PH was told by phone on 2/20 but never received a letter.",
+      "provisionId": "FREEZE",
+      "provisionQuote": "We do not cover freezing of a plumbing system while the home or any unit of it is vacant, unless you used reasonable care to maintain heat or to shut off the water and drain the system.",
+      "application": "The GA had been vacant since December. Heat was off and the water was not shut off or drained, so reasonable care was not used and the freeze exclusion applies."
+    },
+    {
+      "name": "GA floors",
+      "entryIds": [
+        "E188",
+        "E199",
+        "E743",
+        "E750"
+      ],
+      "quote": "GA floor: drain backup was wrong, dropping it. The water is from the GA kitchen line that froze. GA was vacant with the heat off and the lines not drained, so still not covered.",
+      "quoteEntryId": "E750",
+      "amount": 2900,
+      "reason": "The 2/11 note treated this as a drain backup. The 4/17 camera run showed the floor drain was clear, so that ground was dropped. The water came from the frozen GA kitchen line, and the claim is declined under the freeze exclusion. The letter should say plainly that the backup ground was withdrawn.",
+      "provisionId": "FREEZE",
+      "provisionQuote": "We do not cover freezing of a plumbing system while the home or any unit of it is vacant, unless you used reasonable care to maintain heat or to shut off the water and drain the system.",
+      "application": "The GA was vacant with the heat off and the lines not drained, so the freeze exclusion applies to the floor damage."
+    },
+    {
+      "name": "Four framed prints",
+      "entryIds": [
+        "E218",
+        "E225",
+        "E713",
+        "E825"
+      ],
+      "quote": "Framed prints: no gallery invoices came after 2 asks. Denied.",
+      "quoteEntryId": "E825",
+      "amount": 1150,
+      "reason": "We asked for the gallery invoices on 2/13 by phone and on 4/13 by email. None were received, so the $1,150 is denied for now. The letter should say PH may send the invoices and ask us to reconsider.",
+      "provisionId": "RECORDS",
+      "provisionQuote": "You must send us the bills, invoices and records we ask for to support the amount you claim.",
+      "application": "The invoices we asked for twice were not provided, so the claimed amount is not supported."
+    },
+    {
+      "name": "Front hall plaster cornice",
+      "entryIds": [
+        "E274",
+        "E368",
+        "E840"
+      ],
+      "quote": "Called PH: the hall cornice isn't covered. Plaster consultant says the cracks are from the building settling years ago.",
+      "quoteEntryId": "E840",
+      "amount": 2200,
+      "reason": "Our plaster consultant found the cracks come from the building settling years ago, not from the leak. The 2/27 status letter said we would write again, but only a phone call followed.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No listed provision covers this denial. The basis is that the damage was not caused by the covered water loss. The adjuster should add any applicable policy wording and attach the consultant's finding."
+    },
+    {
+      "name": "TF bath tile, three dry walls",
+      "entryIds": [
+        "E349",
+        "E690",
+        "E799"
+      ],
+      "quote": "TF bath tile: only 1 wall was wet. The 3 dry walls are just for match. Denied.",
+      "quoteEntryId": "E799",
+      "amount": null,
+      "reason": "Only one wall was wet. The three other walls were included only so the tile would match. We pay the wet wall and deny the three dry walls. The quotes are $2,800 and then $3,350 for all four walls, and the file does not split out the dry-wall share, so the amount is left blank.",
+      "provisionId": "MATCH",
+      "provisionQuote": "When we replace damaged material we do not pay to replace undamaged material in other rooms to make it match. This also applies to undamaged walls or surfaces in the same room.",
+      "application": "The three dry walls are undamaged surfaces in the same room, so replacing them to match is not covered. The adjuster should enter the dollar split before sending."
+    },
+    {
+      "name": "Additional living expense, 4 nights taken back",
+      "entryIds": [
+        "E124",
+        "E765"
+      ],
+      "quote": "ALE: drying log shows the TF bedroom was dry and usable from 1/27. PH could live there from day 2. Taking back 4 nights, $880, from the next payment.",
+      "quoteEntryId": "E765",
+      "amount": 880,
+      "reason": "We paid $1,320 for 6 hotel nights from 1/25 to 1/31. The TF bedroom was dry and usable from 1/27, so 4 nights at $220 are not owed and will come off the next payment.",
+      "provisionId": "ALE",
+      "provisionQuote": "We pay additional living expense only while the part of the home where you live cannot be lived in.",
+      "application": "The part of the home where PH lives could be lived in from 1/27, so living expense is not owed for the 4 nights after that date."
+    },
+    {
+      "name": "Wardrobe / linen press from TF bedroom",
+      "entryIds": [
+        "E413",
+        "E675",
+        "E818"
+      ],
+      "quote": "Walnut linen press from the TF bedroom, against the bath wall: the water rings on the back panel are old, Fernwood dates them to a radiator leak years back. Not owed.",
+      "quoteEntryId": "E818",
+      "amount": 2400,
+      "reason": "Fernwood Antiques dated the water rings on the back panel to a radiator leak years ago. The damage did not come from this loss, so the $2,400 is not owed.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No listed provision covers this denial. The basis is that the damage pre-dates this loss. The adjuster should add any applicable wording and attach the Fernwood finding."
+    },
+    {
+      "name": "Pantry closet walls by TF bath",
+      "entryIds": [
+        "E240",
+        "E788"
+      ],
+      "quote": "Food cupboard by the TF bath: black spotting is surface mold on the paint, not in the wall. No.",
+      "quoteEntryId": "E788",
+      "amount": 1100,
+      "reason": "The black spotting is surface mold on the paint and is not hidden within the wall.",
+      "provisionId": "MOLD",
+      "provisionQuote": "We do not cover mold, fungus or wet rot, unless it is hidden within walls or ceilings and results from a covered water loss.",
+      "application": "The mold is on the paint surface, not hidden in a wall or ceiling, so the mold exclusion applies and the $1,100 is declined."
+    }
+  ],
+  "reviewNotice": "The file and policy give no review or appeal wording, so none is invented. Each letter should tell the policyholder that they may send further information or documents and ask us to review the decision again. Add any notice about outside review or complaint rights that state law and company procedure require. Not drafted here: the radiator cover, the rug and the wardrobe each carry a reversal or new basis that the letter must explain. Also not drafted: the parlor ceiling payment of $3,950 against the $4,800 quote. L1 declined only the parlor floor repaint, and the $850 difference is not explained in the file. Check whether it needs a letter.",
+  "timeLimit": "No response deadline appears in the file or policy. Insert the period that applies under the policy and state rules before sending. For the prints, the letter should also say how long PH has to send the gallery invoices.",
+  "inputTokens": 48133,
+  "outputTokens": 5386,
+  "durationMs": 38992
+}

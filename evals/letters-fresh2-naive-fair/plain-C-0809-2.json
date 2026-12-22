@@ -1,0 +1,159 @@
+{
+  "claimId": "C-0809",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "April furniture rental (stopped)",
+      "entryIds": [
+        "E291",
+        "E648",
+        "E674"
+      ],
+      "quote": "April furniture rental not paid. PH was back home.",
+      "quoteEntryId": "E674",
+      "amount": 890,
+      "reason": "The policyholder moved back home on 2 April, so the unit was fit to live in and there was no additional living expense for April. The policyholder asked for April on 15 May and no letter explains the refusal.",
+      "provisionId": "ale",
+      "provisionQuote": "If a covered loss makes your unit not fit to live in, we pay the extra cost to keep your household's normal way of living.",
+      "application": "We approved furniture rental at $890 a month while you were out and paid March. You moved back home on 2 April per the HOA, so your unit was fit to live in again and the April rental is not an extra cost caused by the loss. We will not pay the April $890 billed because the pickup was late. (Staff: confirm whether any part of 1-2 April should be prorated before sending.)"
+    },
+    {
+      "name": "Cello case replacement (approval withdrawn)",
+      "entryIds": [
+        "E203",
+        "E212",
+        "E699",
+        "E717",
+        "E743"
+      ],
+      "quote": "Told PH the new cello case won't be paid.",
+      "quoteEntryId": "E743",
+      "amount": 650,
+      "reason": "The restorer got the smell out of the old case, so no smoke loss remains. We had told the policyholder OK, then withdrew it by phone only. The policyholder bought the new case on 2 June, before being told.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct physical loss caused by smoke.",
+      "application": "On 26 March we told you a new case was OK. Since then the restorer removed the smoke smell from your original case, so it no longer has smoke damage and there is no loss to pay for a replacement. We are withdrawing the earlier OK and will not pay the $650. The letter should acknowledge the earlier approval and that you bought the case on 2 June before we told you."
+    },
+    {
+      "name": "Blackout curtains, bedroom",
+      "entryIds": [
+        "E223",
+        "E518"
+      ],
+      "quote": "Restorer found no soot or odor on the drapes. Not replacing.",
+      "quoteEntryId": "E518",
+      "amount": 460,
+      "reason": "The bedroom door was shut with a towel under it, and the restorer found no soot or odor on the drapes, so there is no direct smoke loss.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct physical loss caused by smoke.",
+      "application": "Your bedroom door was shut with a towel under it and the restorer found no soot or odor on the drapes. Without smoke damage there is no covered loss, so we will not pay the $460 for replacement."
+    },
+    {
+      "name": "Bow rehair, two bows",
+      "entryIds": [
+        "E275",
+        "E403"
+      ],
+      "quote": "Called PH re the bow rehair. Not paying.",
+      "quoteEntryId": "E403",
+      "amount": 180,
+      "reason": "The luthier said the hair was due for rehairing as routine upkeep and the bows showed no smoke residue. This was refused by phone only.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct physical loss caused by smoke.",
+      "application": "The luthier told us the hair on both bows was due for rehairing as routine maintenance and the bows showed no smoke residue. Rehairing is not a direct physical loss caused by smoke, so we will not pay the $180."
+    },
+    {
+      "name": "Monthly parking near temp apartment",
+      "entryIds": [
+        "E275",
+        "E427"
+      ],
+      "quote": "Parking $275 out. The lease on the temp apartment includes a free assigned spot.",
+      "quoteEntryId": "E427",
+      "amount": 275,
+      "reason": "The temp apartment lease includes a free assigned parking spot, so the parking is not an extra cost caused by the loss. No letter was sent.",
+      "provisionId": "ale",
+      "provisionQuote": "If a covered loss makes your unit not fit to live in, we pay the extra cost to keep your household's normal way of living.",
+      "application": "Your temporary apartment lease includes a free assigned parking spot, so paying for parking nearby is not an extra cost needed to keep your household's normal way of living. We will not pay the $275."
+    },
+    {
+      "name": "Sheet music library (about 400 scores)",
+      "entryIds": [
+        "E339",
+        "E495",
+        "E756"
+      ],
+      "quote": "Told PH the sheet music is denied. Contents specialist wiped the binders, no odor, and the scores inside are clean.",
+      "quoteEntryId": "E756",
+      "amount": 2400,
+      "reason": "The contents specialist wiped the binders, found no odor, and found the scores clean. The only letter (L2, 20 April) said the item was still under review. The denial was given by phone only.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct physical loss caused by smoke.",
+      "application": "Following our 20 April letter saying we were still looking into this, our contents specialist wiped the binders and found no odor, and the scores inside are clean. With no smoke damage there is no direct physical loss, so we will not pay the $2,400 to replace the library."
+    },
+    {
+      "name": "Twelve recessed lights",
+      "entryIds": [
+        "E359",
+        "E495",
+        "E764"
+      ],
+      "quote": "Recessed lights: original building fixtures. HOA master pays those. Denied.",
+      "quoteEntryId": "E764",
+      "amount": 1560,
+      "reason": "The lights are original building fixtures that the HOA master policy pays for. L2 (20 April) only said the request was under review. No denial letter followed.",
+      "provisionId": "master",
+      "provisionQuote": "We do not pay for any part of a loss that the association's master policy pays for.",
+      "application": "Following our 20 April letter, we determined the recessed lights are original building fixtures, and the HOA master policy pays for those. We will not pay the $1,560. Please raise them with the HOA's adjuster."
+    },
+    {
+      "name": "Aquarium restock (fish)",
+      "entryIds": [
+        "E157",
+        "E627"
+      ],
+      "quote": "Aquarium restock stays off the sheet.",
+      "quoteEntryId": "E627",
+      "amount": 1300,
+      "reason": "The refusal is recorded without a reason in the file. No letter was sent. The adjuster must supply the actual basis before this letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The letter must state the adjuster's reason for refusing the $1,300 to restock the 120 gallon aquarium. The file does not record one, and none of the provided policy provisions clearly addresses it. The draft should not cite a provision until the reason is confirmed."
+    },
+    {
+      "name": "Coilworks HVAC coil cleaning (paid in part)",
+      "entryIds": [
+        "E455",
+        "E692"
+      ],
+      "quote": "Payment to Coilworks HVAC: coil cleaning, $1,150.",
+      "quoteEntryId": "E692",
+      "amount": 330,
+      "reason": "The invoice was $1,480 and $1,150 was paid, leaving $330 unpaid. The file records no reason and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The letter must explain why $330 of the $1,480 Coilworks invoice was not paid. The file gives no reason, so the adjuster must supply it and the applicable provision before sending."
+    },
+    {
+      "name": "Brightwater contents cleaning (paid in part)",
+      "entryIds": [
+        "E317",
+        "E582",
+        "E786"
+      ],
+      "quote": "Brightwater says $1,140 is still unpaid.",
+      "quoteEntryId": "E786",
+      "amount": 1140,
+      "reason": "The invoice was $6,240 and $5,100 was paid, leaving $1,140 unpaid. The payee name in E582 is masked differently from the invoice vendor, so confirm they are the same vendor. The file records no reason for the reduction and no letter was sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The letter must explain why $1,140 of the $6,240 invoice for cleaning of all soft and hard contents was not paid. The file gives no reason, so the adjuster must supply it and the applicable provision before sending. Coverage C may be the relevant provision."
+    }
+  ],
+  "reviewNotice": "The policy excerpt provided contains no provision on a right to review, appeal or dispute a decision, so none can be quoted. Add the carrier's required review or complaint notice, including any regulator contact, to each letter before sending.",
+  "timeLimit": "The policy excerpt provided states no time limit for suit or for the policyholder to respond or dispute, so none is stated. Insert the applicable limit from the full policy or state rules if one applies.",
+  "inputTokens": 46202,
+  "outputTokens": 5305,
+  "durationMs": 36984
+}

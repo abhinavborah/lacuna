@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0911",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Bronze garden statue",
+      "entryIds": [
+        "E100",
+        "E352"
+      ],
+      "quote": "PH has no receipt, no photo of it, nothing showing PH owned it or what it cost. Told PH we can't pay it.",
+      "quoteEntryId": "E352",
+      "amount": 2200,
+      "reason": "Refused by phone on 6/23. No letter followed. PH gave no proof of ownership or value.",
+      "provisionId": "OWNED",
+      "provisionQuote": "You must give us proof that you owned the property and of its value, when we ask.",
+      "application": "Dear Policyholder, you listed a bronze garden statue from the side yard at $2,200. We could not pay it because we have no receipt, photo or other record showing that you owned it or what it cost. Your policy says: 'You must give us proof that you owned the property and of its value, when we ask.' Because that proof has not been provided, we are unable to pay this item. If you can send a receipt, photo, appraisal or other record of ownership and value, we will look at the item again."
+    },
+    {
+      "name": "Antique mantel clock",
+      "entryIds": [
+        "E252",
+        "E266",
+        "E1092",
+        "E1100"
+      ],
+      "quote": "Mantel clock: no appraisal came since we asked on 6/17. Denied.",
+      "quoteEntryId": "E1092",
+      "amount": 2600,
+      "reason": "Denied on 9/14 because the appraisal requested on 6/17 never arrived. PH replied on 9/15 that it cannot be found. No letter was sent.",
+      "provisionId": "OWNED",
+      "provisionQuote": "You must give us proof that you owned the property and of its value, when we ask.",
+      "application": "Dear Policyholder, you reported the antique mantel clock from the den at $2,600. On 6/17 we told you we would pay it once we had the old appraisal. We have not received it, and on 9/15 you told us you cannot find it. Your policy says: 'You must give us proof that you owned the property and of its value, when we ask.' Without proof of ownership and value, we are unable to pay this item. If you locate the appraisal, or can send other proof such as a purchase record, photos showing the clock in your home, or a new appraisal, we will reconsider."
+    },
+    {
+      "name": "Golf clubs and bag",
+      "entryIds": [
+        "E152",
+        "E166",
+        "E300",
+        "E420",
+        "E452",
+        "E1120"
+      ],
+      "quote": "Golf clubs: no.",
+      "quoteEntryId": "E1120",
+      "amount": 1900,
+      "reason": "The file shows approval on 6/10, a hold on 6/19, approval back on 7/1, then 'no' on 9/29. No reason or payment is recorded, and no letter was sent. The adjuster must supply the ground before this letter can be sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear Policyholder, you reported golf clubs and a bag taken from the garage, $1,900. We have decided not to pay this item. [The file records no reason for this decision, and no policy provision is cited. The adjuster must insert the specific reason and the exact policy wording before sending. Do not send this letter as it stands.]"
+    },
+    {
+      "name": "Doorbell camera",
+      "entryIds": [
+        "E192",
+        "E200",
+        "E920"
+      ],
+      "quote": "Doorbell camera: pulling the approval. Foreman says the camera on the wall was the contractor's temp camera, PH's own is still in the box.",
+      "quoteEntryId": "E920",
+      "amount": 260,
+      "reason": "Approval of $260 on 6/12 was withdrawn on 8/10 because the camera belonged to the contractor. No payment is recorded and no letter was sent.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "Dear Policyholder, on 6/12 we noted approval of the smart doorbell camera at $260. We have since learned that the camera that was pulled off the wall was your contractor's temporary camera, and that your own camera is still in its box. Your policy says: 'We do not cover property of contractors or workers, including their tools.' We are therefore withdrawing our approval and will not pay this item. If you believe the camera was yours, please send us proof of purchase."
+    },
+    {
+      "name": "New range and fridge (payment reversal)",
+      "entryIds": [
+        "E120",
+        "E952",
+        "E1152"
+      ],
+      "quote": "Theft of construction supplies before the house is done isn't covered. Taking the $4,600 back from the next payment.",
+      "quoteEntryId": "E952",
+      "amount": 4600,
+      "reason": "The $4,600 paid on 6/8 is being recovered from the next payment because the appliances were uninstalled remodel stock. No letter was sent. The remodel finished 11/15, after the 5/29-5/30 theft. The adjuster should confirm that the policy wording is measured at the date of loss before sending.",
+      "provisionId": "BUILD",
+      "provisionQuote": "We do not cover theft of materials and supplies for use in the construction of a dwelling until the dwelling is finished and occupied.",
+      "application": "Dear Policyholder, on 6/8 we paid $4,600 for the new range and fridge taken from your garage. We have since confirmed that they had not been installed and were remodel stock stored in the garage when they were stolen. Your policy says: 'We do not cover theft of materials and supplies for use in the construction of a dwelling until the dwelling is finished and occupied.' Your home was still under remodel when the theft occurred, so this payment should not have been made. We will deduct $4,600 from your next payment. Please contact us if you wish to discuss this."
+    },
+    {
+      "name": "Copper wire spools (3)",
+      "entryIds": [
+        "E100",
+        "E900"
+      ],
+      "quote": "Building stock for a house mid build, which the theft section hands to the builder's risk policy.",
+      "quoteEntryId": "E900",
+      "amount": 1750,
+      "reason": "Refused on 8/7. The adjuster walked PH through it orally and no letter was sent. The copper was remodel stock.",
+      "provisionId": "BUILD",
+      "provisionQuote": "We do not cover theft of materials and supplies for use in the construction of a dwelling until the dwelling is finished and occupied.",
+      "application": "Dear Policyholder, you reported 3 spools of copper wire for the remodel, $1,750. This is building material for a home that was still under construction when it was stolen. Your policy says: 'We do not cover theft of materials and supplies for use in the construction of a dwelling until the dwelling is finished and occupied.' We are therefore unable to pay this item under your policy. As we discussed by phone, such materials may be covered by a builder's risk policy, and you may want to ask your contractor or that insurer."
+    },
+    {
+      "name": "Riding mower / lawn tractor",
+      "entryIds": [
+        "E292",
+        "E966"
+      ],
+      "quote": "Lawn tractor from the side yard: the landscaper confirms it's the crew's own machine. Not PH's.",
+      "quoteEntryId": "E966",
+      "amount": 3100,
+      "reason": "Refused on 8/17 because the machine belongs to the landscaping crew. There is no payment and no letter.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "Dear Policyholder, you reported a riding mower taken from the side yard at $3,100. The landscaper has confirmed that the lawn tractor in the side yard is the crew's own machine, not yours. Your policy says: 'We do not cover property of contractors or workers, including their tools.' We are therefore unable to pay this item. If you have proof that you own a separate riding mower that was stolen, such as a receipt or photos, please send it to us and we will review it."
+    },
+    {
+      "name": "Pressure washer",
+      "entryIds": [
+        "E1000",
+        "E1020"
+      ],
+      "quote": "On 8/21 I told PH by phone the pressure washer is out, it's the painter's machine, the painter confirmed.",
+      "quoteEntryId": "E1020",
+      "amount": 560,
+      "reason": "Refused by phone on 8/21 and logged late on 8/28. The machine belongs to the painter. No letter was sent.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "Dear Policyholder, you claimed a pressure washer from the garage, $560. The painter has confirmed that the pressure washer is his own machine. Your policy says: 'We do not cover property of contractors or workers, including their tools.' We are therefore unable to pay this item, as we told you by phone on 8/21. If you have proof that this machine is yours, please send it and we will review it."
+    },
+    {
+      "name": "Telescope on tripod",
+      "entryIds": [
+        "E320",
+        "E1052",
+        "E1066"
+      ],
+      "quote": "PH says it was taken from PH's SUV at the dark sky site on 5/30, SUV left unlocked, no forced entry. Not covered.",
+      "quoteEntryId": "E1052",
+      "amount": 1450,
+      "reason": "Refused on 9/3 because it was stolen from an unlocked SUV with no forced entry. PH asked on 9/8 why it was refused, and no letter was sent.",
+      "provisionId": "VEHICLE",
+      "provisionQuote": "We do not cover theft from an unattended motor vehicle unless there are visible marks of forced entry.",
+      "application": "Dear Policyholder, you asked why your white telescope on the tripod, $1,450 with the mount, was refused. You told us it was taken from your SUV at the dark sky site on 5/30, and that the SUV was left unlocked with no forced entry. Your policy says: 'We do not cover theft from an unattended motor vehicle unless there are visible marks of forced entry.' Because the vehicle was unattended and shows no marks of forced entry, we are unable to pay this item. If you have information showing visible forced entry to the SUV, please send it and we will review the decision."
+    },
+    {
+      "name": "Rowing machine",
+      "entryIds": [
+        "E466",
+        "E492",
+        "E992"
+      ],
+      "quote": "Told PH the rowing machine is a no.",
+      "quoteEntryId": "E992",
+      "amount": 1700,
+      "reason": "Refused by phone on 8/20 with no reason recorded. PH sent a receipt on 7/3. L2 on 7/2 only said it was under review, and no decision letter followed. The adjuster must supply the ground before sending.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear Policyholder, on 7/2 we told you the rowing machine ($1,700, receipt received 7/3) was under review and that we would send you a decision. We have decided not to pay this item. [The file records no reason for this decision, and no policy provision is cited. The adjuster must insert the specific reason and the exact policy wording before sending. Do not send this letter as it stands.]"
+    },
+    {
+      "name": "Contractor's padlock (Larkfield invoice 4471, partial payment)",
+      "entryIds": [
+        "E400",
+        "E500",
+        "E520"
+      ],
+      "quote": "Inv 4471: padlock line left out, it's the contractor's padlock on his job box.",
+      "quoteEntryId": "E520",
+      "amount": 85,
+      "reason": "Invoice 4471 totaled $705 and $620 was paid on 7/6. The $85 padlock line was left out because the padlock belongs to the contractor. No letter was sent.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "Dear Policyholder, we paid $620 of Larkfield Lock and Door invoice 4471 ($705 in total). We did not pay the $85 charge to replace the broken padlock on the job box, because that padlock belongs to your contractor. Your policy says: 'We do not cover property of contractors or workers, including their tools.' The rekeying of your exterior locks ($340) and the new garage keypad ($280) were paid in full."
+    },
+    {
+      "name": "Garage side door repair (Larkfield, partial payment)",
+      "entryIds": [
+        "E220",
+        "E892"
+      ],
+      "quote": "Pmt: Larkfield Lock and Door, garage side door, $980.",
+      "quoteEntryId": "E892",
+      "amount": 260,
+      "reason": "Larkfield quoted $1,240 for the pried door, frame, strike plate and new lock. Only $980 was paid on 8/5. The $260 difference has no explanation in the file and no letter was sent. The adjuster must supply the reason, such as a deductible or a pricing adjustment.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear Policyholder, Larkfield Lock and Door quoted $1,240 to repair your pried garage side door, frame, strike plate and new lock. We paid $980 on 8/5, leaving $260 unpaid. [The file records no reason for the $260 difference and cites no policy provision. The adjuster must insert the reason, such as a deductible or an adjustment to the estimate, with the exact policy wording before sending. Do not send this letter as it stands.]"
+    }
+  ],
+  "reviewNotice": "The policy and the file contain no appeal, complaint or review procedure, so none is stated. Each letter should include the company's standard notice of the right to ask for a review, with the correct contact details and any regulator wording required for the state. Insert it before sending.",
+  "timeLimit": "The policy excerpts and the file give no time limit for responding or for asking for a review, so none is stated. Do not put in a deadline unless the full policy or state rules supply one.",
+  "inputTokens": 55672,
+  "outputTokens": 7224,
+  "durationMs": 47050
+}

@@ -1,0 +1,175 @@
+{
+  "claimId": "C-0812",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Wine in basement cellar",
+      "entryIds": [
+        "E308",
+        "E405"
+      ],
+      "quote": "Called PH. Wine is not covered here. Cellar temp log shows 58 degrees the whole time, the basement never got heat.",
+      "quoteEntryId": "E405",
+      "amount": 3600,
+      "reason": "The cellar temperature log shows 58 degrees throughout, so the basement was never heated and the wine did not spoil from fire or lightning heat. This was only told to the policyholder by phone (E405); no letter was sent.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct physical loss caused by fire or lightning.",
+      "application": "Dear policyholder, this letter confirms our call of July 3 about the wine in your basement cellar ($3,600), which you listed on June 23. Your policy covers personal property against \"direct physical loss caused by fire or lightning.\" The cellar temperature log shows 58 degrees the whole time, which means the basement never got heat from the fire. We found no direct physical loss to the wine caused by the fire or lightning, so we will not pay this item."
+    },
+    {
+      "name": "Mother's hearing aids",
+      "entryIds": [
+        "E308",
+        "E428"
+      ],
+      "quote": "Hearing aids $2,800 out. PH's own text from 6/14 says Mom wore them out of the house and still has them.",
+      "quoteEntryId": "E428",
+      "amount": 2800,
+      "reason": "The policyholder's own text of June 14 says the hearing aids were worn out of the house and are still in the owner's possession, so there is no loss. The file shows no letter and no call to the policyholder about this item. The 6/14 text itself is not in the file extract and should be checked before sending.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct physical loss caused by fire or lightning.",
+      "application": "Dear policyholder, this letter answers the hearing aids ($2,800) on your list of June 23. Your policy covers personal property against \"direct physical loss caused by fire or lightning.\" Your own message of June 14 says your mother wore the hearing aids out of the house and still has them. Because they were not lost or damaged, there is no direct physical loss, and we will not pay this item. If the hearing aids have since been lost or damaged by the fire, please tell us and send what you have."
+    },
+    {
+      "name": "Tall case (grandfather) clock restoration",
+      "entryIds": [
+        "E233",
+        "E525"
+      ],
+      "quote": "Tall case clock in the entry: clock repairer says the movement just needed oiling, overdue 10 plus years. Soot wiped off. Not paying the restore.",
+      "quoteEntryId": "E525",
+      "amount": 2400,
+      "reason": "The clock repairer found the movement only needed oiling that was overdue by more than 10 years, and the soot wiped off. The stopped clock was caused by lack of upkeep, and no lasting fire damage remains. This was only recorded in an internal note (E525); no letter was sent.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for wear and tear, deterioration or lack of upkeep.",
+      "application": "Dear policyholder, this letter answers the $2,400 restoration you asked for on the grandfather clock in the front hall. A clock repairer found that the movement only needed oiling, which was overdue by more than 10 years, and the soot wiped off. Your policy says: \"We do not pay for wear and tear, deterioration or lack of upkeep.\" The clock stopped because of lack of upkeep, and no fire damage remains after the soot was cleaned. We will not pay the restoration cost."
+    },
+    {
+      "name": "Victorian chaise (fainting couch)",
+      "entryIds": [
+        "E258",
+        "E533"
+      ],
+      "quote": "Victorian chaise in the front parlor: upholsterer says the seat tear is old dry rot in the silk. Nothing from water or soot. Out.",
+      "quoteEntryId": "E533",
+      "amount": 1950,
+      "reason": "The upholsterer found the tear was old dry rot in the silk and found no water or soot damage. This was only recorded in an internal note (E533); no letter was sent.",
+      "provisionId": "wear",
+      "provisionQuote": "We do not pay for wear and tear, deterioration or lack of upkeep.",
+      "application": "Dear policyholder, this letter answers the $1,950 you asked for on the fainting couch in the parlor. An upholsterer inspected it and found that the tear in the seat is old dry rot in the silk, with no damage from water or soot. Your policy says: \"We do not pay for wear and tear, deterioration or lack of upkeep.\" Because the damage came from deterioration and not from the fire, we will not pay this item."
+    },
+    {
+      "name": "Hand knotted parlor rug",
+      "entryIds": [
+        "E354",
+        "E503",
+        "E792"
+      ],
+      "quote": "Told PH the parlor rug is denied. Rug cleaner washed and dried it, colors held, no damage left.",
+      "quoteEntryId": "E792",
+      "amount": 6200,
+      "reason": "A rug cleaner washed and dried the rug, the colors held, and no damage is left. The only letter on file (L2, E503) says the claim is under review and gives no decision. The denial was given by phone only (E792).",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct physical loss caused by fire or lightning.",
+      "application": "Dear policyholder, our letter of July 13 said we were reviewing your claim for the parlor rug ($6,200). This letter gives our decision, which we also told you by phone on October 2. The rug was soaked when the firefighters put out the fire, and a rug cleaner washed and dried it. The colors held and no damage is left. Your policy covers personal property against \"direct physical loss caused by fire or lightning.\" Because cleaning returned the rug to its prior condition, no loss remains to pay, and we will not pay this item."
+    },
+    {
+      "name": "Oak banister charring",
+      "entryIds": [
+        "E382",
+        "E503",
+        "E800"
+      ],
+      "quote": "Banister: carpenter sanded out the scorch, done under the main estimate already. Denied as a separate item.",
+      "quoteEntryId": "E800",
+      "amount": 3300,
+      "reason": "The carpenter sanded out the scorch, and that work is already paid under the main dwelling estimate, so a separate $3,300 is refused as duplicate. The only letter on file (L2, E503) says the claim is under review and gives no decision. No denial letter was sent.",
+      "provisionId": "cov-a",
+      "provisionQuote": "We cover direct physical loss to the dwelling caused by fire or lightning, including water used to put out the fire.",
+      "application": "Dear policyholder, our letter of July 13 said we were reviewing your claim for the oak banister ($3,300). This letter gives our decision. Your policy covers direct physical loss to the dwelling caused by fire or lightning, and the scorch at the top of the banister is covered. A carpenter sanded out the scorch, and that repair is already included in the main dwelling estimate. We will not pay the $3,300 as a separate item because it would pay for the same repair twice."
+    },
+    {
+      "name": "Steamer trunk (grandfather's)",
+      "entryIds": [
+        "E186",
+        "E663"
+      ],
+      "quote": "Steamer trunk: I'll be skipping it on the contents sheet.",
+      "quoteEntryId": "E663",
+      "amount": 900,
+      "reason": "The trunk was left off the contents payment sheet and no letter was sent. The file records no reason, and the policyholder reports it scorched in the attic, which would fall under Coverage C. The adjuster must supply and document the basis before a letter goes out. A decision to pay is also possible.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, this letter concerns the steamer trunk ($900) you listed on June 14. We have not included it in the contents payment. [ADJUSTER TO COMPLETE: the file gives no reason, and no policy provision is cited. State the specific basis and the policy wording relied on, or reverse the decision and pay the item. Do not send this letter without a documented reason.]"
+    },
+    {
+      "name": "Moving truck reimbursement reversed",
+      "entryIds": [
+        "E112",
+        "E131",
+        "E138",
+        "E700",
+        "E723"
+      ],
+      "quote": "Moving truck: the truck belongs to PH's brother-in-law's company and PH paid nothing for it. Asking PH to return the $640.",
+      "quoteEntryId": "E700",
+      "amount": 640,
+      "reason": "The $640 was approved and paid on June 10 and 11, then the file shows the policyholder paid nothing for the truck, so the payment is being taken back. The policyholder was told only by phone on August 26 (E723). No letter was sent.",
+      "provisionId": "ale",
+      "provisionQuote": "we pay the increase in living expenses that you actually incur to keep up your household's normal standard of living.",
+      "application": "Dear policyholder, this letter confirms our call of August 26 about the $640 we paid for the moving truck on June 11. Your policy pays \"the increase in living expenses that you actually incur.\" The truck belongs to your brother-in-law's company, and you paid nothing for it. Because you did not incur this expense, it is not payable, and we ask that you return the $640. If we are wrong about what you paid, please send proof of payment and we will review it."
+    },
+    {
+      "name": "Replacement power lift chair",
+      "entryIds": [
+        "E199",
+        "E208",
+        "E731",
+        "E746",
+        "E774"
+      ],
+      "quote": "VM to PH: the new lift chair won't be paid.",
+      "quoteEntryId": "E774",
+      "amount": 1450,
+      "reason": "The chair was approved for replacement on June 16 and the policyholder bought a new one for $1,450 (E731). The approval was reversed after a cleaner dried and tested the old chair: the motor works and the fabric is fine (E746). The policyholder was told only by voicemail (E774). No letter was sent.",
+      "provisionId": "cov-c",
+      "provisionQuote": "We cover personal property owned or used by an insured against direct physical loss caused by fire or lightning.",
+      "application": "Dear policyholder, this letter confirms our voicemail of September 15 about the new lift chair ($1,450). On June 16 we told you to go ahead and replace your mother's chair. A cleaner has since dried and tested the original chair. The motor works and the fabric is fine. Your policy covers personal property against \"direct physical loss caused by fire or lightning,\" and no loss remains on the original chair. We are withdrawing our earlier approval and will not pay for the new chair. We know you relied on our June 16 message when you bought it, and if you want us to reconsider because of that, please tell us."
+    },
+    {
+      "name": "Oakhill Builders, attic framing and roof deck (short pay)",
+      "entryIds": [
+        "E328",
+        "E602",
+        "E821"
+      ],
+      "quote": "Payment to Oakhill Builders: attic framing and roof deck, $33,000.",
+      "quoteEntryId": "E602",
+      "amount": 5400,
+      "reason": "Oakhill invoiced $38,400 and $33,000 was paid, leaving $5,400 unpaid. The policyholder reports Oakhill says that amount is still due (E821). The file records no reason for the reduction and no letter. Whether this payee is Oakhill is inferred from the amounts and from the redacted payee name.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, this letter explains why we paid $33,000 of the $38,400 Oakhill Builders invoiced for the attic framing and roof deck rebuild, leaving $5,400 unpaid. [ADJUSTER TO COMPLETE: the file gives no reason for the reduction. State which items were not allowed and why, and quote the policy wording relied on, or pay the balance. Do not send this letter without a documented reason.]"
+    },
+    {
+      "name": "Oakhill Builders, prime and seal all walls (short pay)",
+      "entryIds": [
+        "E464",
+        "E674"
+      ],
+      "quote": "Payment to Oakhill Builders: prime and seal, $4,750.",
+      "quoteEntryId": "E674",
+      "amount": 850,
+      "reason": "Oakhill invoiced $5,600 and $4,750 was paid, leaving $850 unpaid. The file records no reason for the reduction and no letter. As above, the payee is inferred to be Oakhill from the amounts.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Dear policyholder, this letter explains why we paid $4,750 of the $5,600 Oakhill Builders invoiced to prime and seal all walls, leaving $850 unpaid. [ADJUSTER TO COMPLETE: the file gives no reason for the reduction. State the basis and the policy wording relied on, or pay the balance. Do not send this letter without a documented reason.]"
+    }
+  ],
+  "reviewNotice": "The policy text supplied has no appeal, review, or complaint wording, so none is included. Before any letter goes out, add the company's required notice of the policyholder's right to ask for a review of the decision and of any right to contact the state insurance department, as the policy and state law require.",
+  "timeLimit": "The policy text supplied states no deadline for suing or for asking for review, so none is stated. Insert any suit-limitation period or review deadline from the full policy or state rules before sending. Do not guess a date.",
+  "inputTokens": 46945,
+  "outputTokens": 6151,
+  "durationMs": 40824
+}

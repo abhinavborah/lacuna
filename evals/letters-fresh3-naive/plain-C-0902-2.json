@@ -1,0 +1,178 @@
+{
+  "claimId": "C-0902",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Weathervane on workshop cupola (OK withdrawn, $390 bill unpaid)",
+      "entryIds": [
+        "E12",
+        "E16",
+        "E87",
+        "E162",
+        "E222"
+      ],
+      "quote": "Told PH the weathervane OK from 4/16 is pulled. We won't pay the $390 bill.",
+      "quoteEntryId": "E222",
+      "amount": 390,
+      "reason": "We approved this repair by phone on 4/16 and you had the metal shop do the work. On 6/15 we withdrew that approval by phone and will not pay the $390 bill. The file records no reason for the reversal, so one must be confirmed before the letter goes out.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No provision is recorded for the reversal. The weathervane sits on the workshop, which may bear on the BUSINESS exclusion, but the file does not say so. The adjuster must supply the basis. The letter should also address that the policyholder relied on the 4/16 approval."
+    },
+    {
+      "name": "Garage door, 4 steel panels",
+      "entryIds": [
+        "E30",
+        "E75"
+      ],
+      "quote": "Dimples on the steel only. Door runs, seals at the floor, panels block all light. Under the form that is a looks issue and it stays as it is on our side.",
+      "quoteEntryId": "E75",
+      "amount": 2350,
+      "reason": "The hail left dimples on the steel panels. The door still runs, seals at the floor and blocks light. This is cosmetic damage only, so we are not paying to replace the panels.",
+      "provisionId": "COSMETIC",
+      "provisionQuote": "We do not pay for hail damage to metal roofing, metal siding or metal doors that changes only the look of the surface and does not let water in or shorten its service life.",
+      "application": "The steel garage door is a metal door. The damage changes only its look, and the door does not let water in or lose service life."
+    },
+    {
+      "name": "Pool solar cover",
+      "entryIds": [
+        "E12",
+        "E80"
+      ],
+      "quote": "It was already split along all the seams from sun, PH's own pre-storm pics show the splits. Told PH we won't be paying for it.",
+      "quoteEntryId": "E80",
+      "amount": 480,
+      "reason": "Your own photos taken before the storm show the cover already split along all the seams from sun damage. The hail did not cause that damage.",
+      "provisionId": "WEAR",
+      "provisionQuote": "We do not cover loss caused by wear and tear, deterioration, rot, or damage from sun.",
+      "application": "The splits were caused by sun and existed before the storm, so they fall under the sun-damage exclusion."
+    },
+    {
+      "name": "Solar water heating panel (approval reversed, then denied)",
+      "entryIds": [
+        "E22",
+        "E25",
+        "E66",
+        "E105",
+        "E112",
+        "E280"
+      ],
+      "quote": "Solar water heating panel: denied.",
+      "quoteEntryId": "E280",
+      "amount": 3200,
+      "reason": "On 7/21 the panel was denied. The file gives no reason. The earlier lease-ownership question was resolved in your favor on 5/12, and the approval was reinstated at that point. A reason must be confirmed before the letter is sent.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No provision or reason is recorded for the denial. The only stated concern, lease ownership, was cleared on 5/12. The letter cannot cite a basis until the adjuster supplies one. The file also shows an approval that was reinstated, so the denial may be an error that needs checking."
+    },
+    {
+      "name": "Workshop window AC unit",
+      "entryIds": [
+        "E72",
+        "E125",
+        "E250"
+      ],
+      "quote": "Workshop window AC: not owed. It cools the shop where PH does paid welding work. It serves the business.",
+      "quoteEntryId": "E250",
+      "amount": 720,
+      "reason": "Our 5/18 letter said this item was under review. The unit cools the workshop where you do paid welding work. It serves the business, so we are not paying for it.",
+      "provisionId": "BUSINESS",
+      "provisionQuote": "We do not cover property used mainly for a business.",
+      "application": "The unit serves the workshop used for paid welding work, so it is business property."
+    },
+    {
+      "name": "Window screens (14 screens, paid in part)",
+      "entryIds": [
+        "E47",
+        "E200"
+      ],
+      "quote": "Payment: window screens, $655.",
+      "quoteEntryId": "E200",
+      "amount": 285,
+      "reason": "You asked for $940 and we paid $655, leaving $285 unpaid. The file does not say how the $655 was calculated.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "No provision or calculation is recorded for the $285 reduction. The adjuster must supply the basis (for example a price difference or a count of screens) before the letter is sent."
+    },
+    {
+      "name": "Bluebonnet Painting invoice 88, copper finial line",
+      "entryIds": [
+        "E155",
+        "E172",
+        "E175"
+      ],
+      "quote": "Inv 88: finial line not paid. PH's own photos from February show the finial already bent over.",
+      "quoteEntryId": "E175",
+      "amount": 380,
+      "reason": "We paid the other three lines of the invoice, $1,370 of the $1,750. We did not pay the $380 finial line. Your own photos from February show the finial already bent over before the storm.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Pre-existing damage is the stated basis. None of the listed provisions names prior damage directly. WEAR (deterioration) is the closest, but it is not a clean fit. Confirm the provision before sending."
+    },
+    {
+      "name": "Back patio pergola / cedar lattice frame",
+      "entryIds": [
+        "E116",
+        "E137",
+        "E166"
+      ],
+      "quote": "posts rotted at the base years ago, the slats were already dropping. Hail only knocked loose what was falling. Nothing due on it.",
+      "quoteEntryId": "E166",
+      "amount": 1650,
+      "reason": "The posts had rotted at the base years ago and the slats were already falling. The hail only knocked loose parts that were already coming down, so we are not paying the $1,650 rebuild.",
+      "provisionId": "WEAR",
+      "provisionQuote": "We do not cover loss caused by wear and tear, deterioration, rot, or damage from sun.",
+      "application": "The loss came from long-term rot and deterioration of the posts and slats, not from hail."
+    },
+    {
+      "name": "Carport polycarbonate roof and purlins",
+      "entryIds": [
+        "E141",
+        "E247",
+        "E266"
+      ],
+      "quote": "Carport: denied. Survey PH sent for the mailbox shows the carport slab sits on the neighbor's lot past the line.",
+      "quoteEntryId": "E266",
+      "amount": 1925,
+      "reason": "The survey you sent shows the carport slab sits on the neighbor's lot, past your lot line. We are not paying the revised $1,925 quote.",
+      "provisionId": "OFF-PREMISES",
+      "provisionQuote": "We do not cover structures that are not on the residence premises.",
+      "application": "The carport is not on the residence premises according to the survey."
+    },
+    {
+      "name": "Hot tub cover",
+      "entryIds": [
+        "E62",
+        "E255",
+        "E262"
+      ],
+      "quote": "Spa lid: split at the fold is old, the foam is waterlogged and the vinyl is sun rotted. Not hail. No.",
+      "quoteEntryId": "E262",
+      "amount": 610,
+      "reason": "The split at the fold is old, the foam is waterlogged and the vinyl is rotted by sun. The hail did not cause this damage.",
+      "provisionId": "WEAR",
+      "provisionQuote": "We do not cover loss caused by wear and tear, deterioration, rot, or damage from sun.",
+      "application": "The cover's condition comes from age, sun rot and waterlogging, not from the storm."
+    },
+    {
+      "name": "Trampoline mat",
+      "entryIds": [
+        "E275",
+        "E287"
+      ],
+      "quote": "the tear is a long split along the spring line from years of use.",
+      "quoteEntryId": "E287",
+      "amount": 260,
+      "reason": "The tear is a long split along the spring line from years of use. It is wear and tear, not hail damage. We told you this by phone on 7/27, but no letter was sent.",
+      "provisionId": "WEAR",
+      "provisionQuote": "We do not cover loss caused by wear and tear, deterioration, rot, or damage from sun.",
+      "application": "A split along the spring line from years of use is wear and tear."
+    }
+  ],
+  "reviewNotice": "The policy text supplied contains no appeal or review procedure, so none can be quoted. Each letter should invite the policyholder to send any additional information or photos for reconsideration, and should include any notice of review or complaint rights that state law and company procedure require. Items with no recorded reason (weathervane, solar panel, screens) need the adjuster to confirm the basis first. The finial line needs its provision confirmed. Also note: the $880 den skylight recovery (E272) is a duplicate-payment offset, not a coverage refusal, so it is not listed. The policyholder should still be told about it in writing.",
+  "timeLimit": "The policy excerpt gives no deadline for the policyholder to respond or seek review, and none is stated here. Do not invent one. Check the full policy and the applicable state claim-handling rules for the required response period before sending. These refusals are already overdue: several were decided months ago and told only by phone or not at all.",
+  "inputTokens": 18439,
+  "outputTokens": 5341,
+  "durationMs": 36879
+}

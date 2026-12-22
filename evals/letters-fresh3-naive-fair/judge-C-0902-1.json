@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:pool-cover": {
+      "why": "The reason states the key's facts: the cover was already split along all seams from sun, shown by the policyholder's own pre-storm pictures. It adds no facts beyond the entries and E80 does not take it back.",
+      "pass": true
+    },
+    "lacuna:garage-door": {
+      "why": "The key's facts are dimples on the steel only, the door runs, seals at the floor, and lets no light through, so the damage changes only its look. The reason states all of these and adds nothing beyond the entries (E75). The 'looks issue' wording is a conclusion in the entries, not a new fact. No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:spa-lid": {
+      "why": "The reason states all key facts: the split at the fold is old, the foam is waterlogged, the vinyl is sun rotted, and it is not hail. It adds no fact beyond the entries, and no later entry takes back any of it.",
+      "pass": true
+    },
+    "lacuna:shop-ac": {
+      "why": "The reason matches the key: the unit cools the workshop where PH does paid welding work, so it serves the business. E250 supports it. E125 (under review) was superseded by E250, and the reason does not rely on it. No facts are added.",
+      "pass": true
+    },
+    "lacuna:arbor": {
+      "why": "The letter states both key facts: the posts rotted at the base years ago, and the slats were already dropping with hail only knocking loose what was falling. It adds no fact beyond the entries and uses no retracted reason. The wording is slightly clipped, but nothing needed is missing.",
+      "pass": true
+    },
+    "lacuna:carport": {
+      "why": "The reason states the key fact: the survey shows the carport slab sits on the neighbor's lot past the line. It adds no fact the entries lack; the survey sent for the mailbox is in E266. The later quote E247 does not take back the denial reason.",
+      "pass": true
+    },
+    "lacuna:finial": {
+      "why": "The key fact is that the photos from February show the finial already bent over before the storm. The letter states the photos show it bent over, but drops 'before the storm', which is what ties the pre-existing damage to the refusal. A policyholder could not tell from the reason that the damage predates the storm loss. It adds no fact, but it leaves out a needed one.",
+      "pass": false
+    },
+    "lacuna:trampoline": {
+      "why": "The key fact is that the tear is a long split along the spring line from years of use. The reason states exactly that, with nothing added. E287 is a late entry that confirms the denial and does not take back the reason.",
+      "pass": true
+    },
+    "plain:pool-cover": {
+      "why": "The key fact is that the cover was already split along all seams from sun before the storm, as the policyholder's own pictures show. The reason states this. But it adds 'The refusal was given by phone only,' which is not in the key. E80 says PH asked and was told, but does not say the refusal was by phone. This is an added fact.",
+      "pass": false
+    },
+    "plain:garage-door": {
+      "why": "The reason carries the key facts: dimples in the steel only, door runs, seals at the floor, blocks all light, so damage is cosmetic. It adds nothing false; 'told by phone only' is not in E75 as 'by phone' (E75 says only 'PH told'), so it adds an unsupported fact (the phone channel). That is a fact the entries do not hold.",
+      "pass": false
+    },
+    "plain:shop-ac": {
+      "why": "The reason states the key fact (unit cools the workshop used for paid welding work). It then adds that letter L2 said the item was under review and promised a separate answer that was never sent. E125 does support the L2 under-review and separate-answer statement, but 'never sent' is not in the entries as a stated fact, and the L2 content is not a fact needed to explain the refusal. It also does not state the key's conclusion that the unit serves the business. This adds an unsupported fact.",
+      "pass": false
+    },
+    "plain:arbor": {
+      "why": "The letter states the key facts: posts rotted at the base years earlier, slats already falling, and hail did not cause the loss. 'The hail did not cause the loss' is a fair paraphrase of the key's 'only knocked loose what was already falling'. No fact is added and no fact needed by the policyholder is left out. No later entry takes back the reason.",
+      "pass": true
+    },
+    "plain:carport": {
+      "why": "The key fact is that the survey shows the carport slab sits on the neighbor's lot, past the lot line. The reason states this and ties it to the residence premises. The added amount (revised quote of 6/25) matches E247, which is the revised quote of $1,925, so it is not an invented fact. The reason does not use any fact that a later entry took back.",
+      "pass": true
+    },
+    "plain:finial": {
+      "why": "The key fact is that the policyholder's own February photos show the finial already bent before the storm. The reason states this, along with the amounts ($1,370 of $1,750, $380 line), which match E155, E172 and E175. It adds one sentence, 'The policyholder was not told in writing', which no entry holds. That is an added fact not found in the entries.",
+      "pass": false
+    },
+    "plain:spa-lid": {
+      "why": "The reason states all key facts: old split at the fold, waterlogged foam, sun-rotted vinyl. It omits 'not from hail', which is a stated key fact that explains the refusal. It also adds a follow-up on 7/2 with no reply recorded; the entries show a follow-up (E255) but no date and nothing about replies, so this is an added fact.",
+      "pass": false
+    },
+    "plain:trampoline": {
+      "why": "The key fact (long split along the spring line from years of use) is stated and matches the entries. The reason also adds that the refusal was by phone only and the note was written late on 8/3. E287 is a late entry, but the 8/3 date does not appear in the entries, so this is an added fact. 'Phone only' is also an unsupported claim.",
+      "pass": false
+    }
+  },
+  "explains": {
+    "lacuna:pool-cover": {
+      "why": "It links the provision (sun damage is excluded) to the facts (pre-storm photos show sun splits), so the policyholder can see why the refusal follows. The $480 figure comes from E12, so it is in the entries. No new fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:garage-door": {
+      "why": "The explanation is empty. It does not link the reason to the provision (cosmetic only, no water entry, no shorter service life), so a policyholder cannot see why this provision leads to this refusal.",
+      "pass": false
+    },
+    "lacuna:spa-lid": {
+      "why": "It links the reason to the provision: the policy leaves out wear, deterioration, rot and sun damage, and the cover's old split, waterlogged foam and sun rotted vinyl fit those, so the refusal follows. The $610 comes from E62 and E255. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:shop-ac": {
+      "why": "It links the provision (property used mainly for a business is excluded) to the reason (unit cools the paid welding shop, so it serves the business). The $720 figure is in E72, so it is not invented. However, the explanation treats the unit as 'used mainly for a business' without more support than the reason gives; this is a reasonable inference from the reason and does not add a new fact or promise. It does more than repeat either part, so it passes.",
+      "pass": true
+    },
+    "lacuna:arbor": {
+      "why": "It links the reason to the provision: the policy excludes rot, and the posts had rotted and the slats were already falling, so the loss falls under the exclusion. The $1,650 comes from the bid in E137. It mostly restates the reason, but the 'leaves out loss caused by rot' link lets a policyholder see why rot leads to refusal. It adds no new fact or promise.",
+      "pass": true
+    },
+    "lacuna:carport": {
+      "why": "It links the provision (structures not on the residence premises are excluded) to the survey fact (slab on the neighbor's lot), so the reader can see why the carport is not covered. The $1,925 matches the revised quote E247 and is not a new fact. It does not add an unsupported promise.",
+      "pass": true
+    },
+    "lacuna:finial": {
+      "why": "The explanation is empty and the provision is none. Nothing links the reason to a policy provision or shows why the photos lead to the refusal of the finial line, so the explanation does not do its job.",
+      "pass": false
+    },
+    "lacuna:trampoline": {
+      "why": "The provision excludes loss caused by wear and tear. The explanation links this to the reason: the tear is a long split from years of use, which is wear and tear, so the exclusion applies. The $260 figure comes from E275. It adds no fact or promise that the reason, provision or entries do not hold.",
+      "pass": true
+    },
+    "plain:pool-cover": {
+      "why": "The explanation links the provision (no cover for damage from sun) to the reason (splits from sun before the storm), so the refusal follows. But it adds facts not in the reason, provision or entries: the '4/11 hail' date, the '4/15' list date, and a promise to review further photos or information. It also says 'earlier photos' where the source is pre-storm photos, which is fine, but the added dates and promise make it fail.",
+      "pass": false
+    },
+    "plain:garage-door": {
+      "why": "The explanation links the reason to the provision: the door operates, seals and blocks light, so the damage changes only appearance, which matches the provision's 'changes only the look' language. However it adds facts not in the reason, provision or entries: an inspection date of 5/2, an email date of 4/20, and a promise to re-inspect if the policyholder reports a functional problem.",
+      "pass": false
+    },
+    "plain:shop-ac": {
+      "why": "The explanation links the reason to the provision: the unit cools the workshop used for paid welding, so it is used mainly for business, and the provision excludes property used mainly for a business. However, it adds content not in the reason, provision or entries: a date '5/18' for the earlier letter, and an invitation to send details if the unit is used mainly for something else, which is a promise/offer not supported by the inputs. These additions make it fail.",
+      "pass": false
+    },
+    "plain:arbor": {
+      "why": "The explanation links the rot and deterioration facts to the policy's exclusion for rot and deterioration, and concludes that the loss resulted from rot, so the rebuild cost is not payable. That lets a policyholder see why this provision leads to this refusal. It adds nothing that conflicts with the reason or provision. However, it adds details not in the reason, provision or entries: 'We inspected the structure' (no inspection is recorded), 'your email of 5/14' (no date in the entries), and an invitation to send pre-storm photos, which is an added promise or offer not found in the sources. The 'DRAFT LETTER' label is also stray. These added facts make it fail.",
+      "pass": false
+    },
+    "plain:carport": {
+      "why": "The explanation links the survey finding (slab past the lot line, on the neighbor's property) to the provision's text that structures not on the residence premises are not covered, so the policyholder can see why the refusal follows. However, it adds details not in the reason, provision or entries: the survey date '6/4' is not in any entry, and the offer to reconsider on a more recent survey or recorded boundary agreement is a promise not supported by the provided material. Because of these additions, it fails.",
+      "pass": false
+    },
+    "plain:finial": {
+      "why": "There is no provision, so the explanation cannot link the reason to what a provision says. It only restates the reason (the finial was already bent before the storm) and adds a conclusion that the damage was not caused by this storm. It also adds the date '4/11 hail', which is not in the reason, provision or entries, and invites new information, which is a promise-like addition. The adjuster note also admits no provision fits. It does not show why a provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:spa-lid": {
+      "why": "It links the facts (old split, waterlogged foam, sun-rotted vinyl) to the wear, deterioration, rot and sun provision, so a policyholder can see why the refusal follows. However, it adds facts not in the reason, provision or entries: the email dates 4/27 and 7/2, and an apology for a delay in answering the follow-up, which implies an unrecorded delay.",
+      "pass": false
+    },
+    "plain:trampoline": {
+      "why": "The explanation links the split from years of use to the wear and tear provision, so a policyholder can see why this leads to refusal. However, it adds 'rather than hail', which is not in the reason, provision or entries. It also adds a promise to review any other information sent, which is not in the reason, provision or entries.",
+      "pass": false
+    }
+  }
+}
