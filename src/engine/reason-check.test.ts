@@ -91,15 +91,21 @@ describe("reasonCheck", () => {
     expect(prompts[0]).not.toContain('<item id="closed">');
     expect(prompts[0]).not.toContain("Ann Lee");
     expect(prompts[0]).toMatch(/E3 \| 2025-01-10 \| near \| \[NAME_\d+\] called about the shed\./);
-    // E9 is four entries after the stop, so it is not shown for the storage unit.
+    // E9 is four entries after the stop, but it names the storage unit after the approval, so it is shown as named. E10 is not shown.
     const block = prompts[0].split('<item id="storage">')[1].split("</item>")[0];
     expect(block).toContain("E8 |");
-    expect(block).not.toContain("E9 |");
+    expect(block).toContain("E9 | 2025-01-20 | named | Storage unit costs");
+    expect(block).not.toContain("E10 |");
   });
 
   it("keeps a span from a neighbour entry and drops a note to staff", async () => {
     const [s] = await check([{ itemId: "storage", add: [{ entryId: "E4", text: "house is fit to live in, so the family can move back" }], notes: ["Read the money clause aloud to PH."] }]).out;
     expect(s.reason).toEqual({ text: "house is fit to live in, so the family can move back. Contents are back in the house.", entryId: "E5" });
+  });
+
+  it("keeps a span from a later entry that names the item, far from the stop", async () => {
+    const [s] = await check([{ itemId: "storage", add: [{ entryId: "E9", text: "Storage unit costs are not covered after the move back." }], notes: [] }], [storage]).out;
+    expect(s.reason).toEqual({ text: "Contents are back in the house. Read the money clause aloud to PH. Storage unit costs are not covered after the move back.", entryId: "E9" });
   });
 
   it("drops a span before the last approval, one not in the entry, and one from an entry not shown", async () => {
@@ -109,7 +115,7 @@ describe("reasonCheck", () => {
         add: [
           { entryId: "E1", text: "the house is a mess" },
           { entryId: "E4", text: "house is safe to live in" },
-          { entryId: "E9", text: "Storage unit costs are not covered after the move back." },
+          { entryId: "E16", text: "vendor found lint fire in the vent" },
           { entryId: "E99", text: "x" },
         ],
         notes: ["read the money clause", "not in the reason"],
