@@ -1,5 +1,5 @@
 import { build, item, type Meta } from "@/data/build";
-import { adjMail, call, invoice, lay, letter, note, pay, phCall, phMail, sys, vMail, type LetterKey } from "./kit";
+import { call, invoice, lay, letter, note, pay, phCall, phMail, sys, vMail, type LetterKey } from "./kit";
 
 // Hail, IL. Two story colonial with vinyl siding and a detached garage. Policy started 3/2025; a 2024 storm hit the area before that.
 const P = [
