@@ -23,3 +23,8 @@ Engine v2 fixes the sort rule that lost set 1. Engine v3 adds two parts, designe
 
 ## Report
 Published as it is. If v3 does not beat the plain prompt, the pack says so, and the plain prompt stays the reader in the plan.
+
+## Addendum before the first run (2026-12-22, 14:25)
+- Engine v3 is the code at commit ca3c225 (main after the set 3 merge). It holds the reason check, the whole-file reader, and the fixes from the set 2 loss analysis and published papers (merged as engfix3). The fixes were checked on set 2 only by a replay of saved groups with no model call; a model run on set 2 failed on a usage limit and was not repeated, for lack of time.
+- Changes to this plan, for time (deadline 17:00): v2 is not run on set 3, so the Holm correction falls away and the one test is v3 against the plain prompt. No blind labeller: the labels are the writer's, checked by its own read-through (commit d2d8472) and 411 data tests. This is a limit and the report says so.
+- Set 3 has 144 needs_letter items, as planned. Nothing in the engine changes after this commit for this test.
