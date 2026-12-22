@@ -1,0 +1,172 @@
+{
+  "claimId": "C-0803",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Greenhouse panels",
+      "entryIds": [
+        "E32",
+        "E117"
+      ],
+      "quote": "The panels went because the base let go.",
+      "quoteEntryId": "E117",
+      "amount": 1240,
+      "reason": "The sill plate of the greenhouse had rotted through before the storm, and the panels went because the base let go.",
+      "provisionId": "excl-rot",
+      "provisionQuote": "We do not pay for loss caused by rot, decay, insects or vermin.",
+      "application": "The greenhouse sill plate had rotted through before the storm, and the panels failed because of that. The policy does not pay for loss caused by rot or decay."
+    },
+    {
+      "name": "Heron statue",
+      "entryIds": [
+        "E39",
+        "E178"
+      ],
+      "quote": "The heron statue is staying off my worksheet.",
+      "quoteEntryId": "E178",
+      "amount": 310,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Copper rooster",
+      "entryIds": [
+        "E47",
+        "E164"
+      ],
+      "quote": "Nothing to replace, not paying the $680.",
+      "quoteEntryId": "E164",
+      "amount": 680,
+      "reason": "The copper weathervane turned up intact in the neighbor's field and you have it back, so there is nothing to replace.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The weathervane was found intact in the neighbor's field and has been returned to you, so there is nothing to replace and we will not pay the $680."
+    },
+    {
+      "name": "Entry sidelight window",
+      "entryIds": [
+        "E69",
+        "E188"
+      ],
+      "quote": "Old crack. Out.",
+      "quoteEntryId": "E188",
+      "amount": 560,
+      "reason": "The crack runs under the old glazing putty and has paint over it, so it is an old crack.",
+      "provisionId": "cov-a",
+      "provisionQuote": "sudden and accidental direct physical loss",
+      "application": "The crack runs under the old glazing putty and has paint over it, so it is an old crack. The policy covers sudden and accidental direct physical loss caused by windstorm."
+    },
+    {
+      "name": "Chimney cap",
+      "entryIds": [
+        "E72",
+        "E77",
+        "E235",
+        "E240",
+        "E243"
+      ],
+      "quote": "Will not pay the $240 invoice.",
+      "quoteEntryId": "E240",
+      "amount": 240,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Gutter guards",
+      "entryIds": [
+        "E86",
+        "E136"
+      ],
+      "quote": "That is an upgrade, we won't pay it.",
+      "quoteEntryId": "E136",
+      "amount": 420,
+      "reason": "There were no gutter guards on the house before the storm, so they would be an upgrade.",
+      "provisionId": "cov-a",
+      "provisionQuote": "sudden and accidental direct physical loss",
+      "application": "There were no gutter guards on the house before the storm, so there was no loss of existing property and adding them would be an upgrade. The policy covers sudden and accidental direct physical loss to your dwelling."
+    },
+    {
+      "name": "Firewood",
+      "entryIds": [
+        "E86",
+        "E140"
+      ],
+      "quote": "Firewood $520 out.",
+      "quoteEntryId": "E140",
+      "amount": 520,
+      "reason": "The firewood was stacked in the open by the barn with no cover.",
+      "provisionId": "cov-c",
+      "provisionQuote": "Property in the open, other than outdoor furniture, is not covered for windstorm.",
+      "application": "The firewood was stacked in the open by the barn with no cover. The policy does not cover property in the open, other than outdoor furniture, for windstorm."
+    },
+    {
+      "name": "Satellite dish",
+      "entryIds": [
+        "E101",
+        "E158",
+        "E258"
+      ],
+      "quote": "Told PH the satellite dish is denied.",
+      "quoteEntryId": "E258",
+      "amount": 375,
+      "reason": "The fascia board the dish was screwed to was rotted and pulled loose.",
+      "provisionId": "excl-rot",
+      "provisionQuote": "We do not pay for loss caused by rot, decay, insects or vermin.",
+      "application": "The fascia board the dish was screwed to was rotted and pulled loose. The policy does not pay for loss caused by rot or decay."
+    },
+    {
+      "name": "Heat pump",
+      "entryIds": [
+        "E125",
+        "E158",
+        "E250"
+      ],
+      "quote": "Old. Not paying.",
+      "quoteEntryId": "E250",
+      "amount": 4300,
+      "reason": "The HVAC technician found the unit runs fine with only dented fins, and the dents have rust in them, so they are old.",
+      "provisionId": "cov-a",
+      "provisionQuote": "sudden and accidental direct physical loss",
+      "application": "The technician found the unit runs fine and the dents have rust in them, so they are old. The policy covers sudden and accidental direct physical loss caused by windstorm."
+    },
+    {
+      "name": "West wall siding",
+      "entryIds": [
+        "E114",
+        "E203",
+        "E262"
+      ],
+      "quote": "Payment to Larch Carpentry: west wall siding, $4,700.",
+      "quoteEntryId": "E203",
+      "amount": 5480,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Upstairs windows",
+      "entryIds": [
+        "E155",
+        "E226"
+      ],
+      "quote": "Payment to Larch Carpentry: upstairs windows, $1,500.",
+      "quoteEntryId": "E226",
+      "amount": 1960,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Oregon Department of Insurance for a review: [address] [telephone]",
+  "timeLimit": "There is a time limit to bring a lawsuit on this claim. The last date to sue is [date].",
+  "inputTokens": 19057,
+  "outputTokens": 3547,
+  "durationMs": 22208
+}

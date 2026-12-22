@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:wool-throws": {
+      "why": "The reason states the key's facts: the throws came back from the cleaner and after one wash cycle the odor test was clean. It adds no fact beyond the entries (E129 holds the same wording). No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:duct-cleaning": {
+      "why": "The key has two facts: the HVAC was off during the whole event per the policyholder, and the filter test came back clean. The reason states both and adds no fact not in the entries. E142 supports both. The wording 'per PH' is attribution only.",
+      "pass": true
+    },
+    "lacuna:gas-to-sisters": {
+      "why": "The reason restates both key facts: the county lifted the smoke advisory on 8/10 with the house fit to live in, and the policyholder chose to stay away 9 days. It adds no fact beyond the entries. E150 gives the refusal and does not take back an earlier reason. Abbreviations (PH, 8/10) are only wording.",
+      "pass": true
+    },
+    "lacuna:quilts": {
+      "why": "The letter's reason restates both facts in the key: the quilts were sealed in the cedar chest the whole time, and the specialist found no odor or residue. It adds no fact beyond the entries, and no later entry takes the reason back. E245 supports it directly.",
+      "pass": true
+    },
+    "lacuna:skylight-film": {
+      "why": "The reason states the key facts: haze is on the outer face of the glass, film is on the inside, and smoke did not cause it. It adds no fact beyond the entries. E251 is the final decision and no later entry withdrew it.",
+      "pass": true
+    },
+    "plain:cat-boarding": {
+      "why": "The reason restates the key's facts: the kennel confirmed the cats were booked for the policyholder's trip before the fire, and the August 9 to 17 stay was already planned. It uses the final reason (E171), not the earlier approval that was taken back, and adds no new fact.",
+      "pass": true
+    },
+    "plain:wool-throws": {
+      "why": "The reason restates the key: the throws came back from the cleaner, and after one wash cycle the odor test was clean. It leaves out no fact a policyholder needs. It adds no fact beyond E129. E53 reported odor, but E129 supersedes it, and the reason does not rely on E53.",
+      "pass": true
+    },
+    "plain:leather-recliner": {
+      "why": "The reason restates the key: the chair went through the ozone pass, the retest was clean, and the odor was gone. It leaves out no key fact, relies on no withdrawn reason (E74's odor claim was superseded by E186, which the reason reflects), and adds no new fact.",
+      "pass": true
+    },
+    "plain:electronics-cleaning": {
+      "why": "The reason restates the key's facts: the technician's own report, both units powered on fine, no residue inside, cleaning not needed. It adds no new fact. It does not rely on any reason that a later entry withdrew; E233 is the later entry and the reason matches it, not the earlier approval in E91.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "The letter states both facts in the key (HVAC off the whole event per the policyholder, clean filter test) and attributes the HVAC fact to the policyholder. E142 holds both facts, E95 only lists the duct cleaning cost and does not take back the reason, and nothing is added.",
+      "pass": true
+    },
+    "plain:gas-to-sisters": {
+      "why": "The reason restates the two facts in the key: the county lifted the smoke advisory on 8/10 and the house was fit to live in, and the policyholder chose to stay away for 9 days. Both match E150. It adds no fact the entries do not hold and drops nothing the policyholder needs. No later entry takes it back.",
+      "pass": true
+    },
+    "plain:quilts": {
+      "why": "The reason restates the key's facts: quilts sealed in the cedar chest the whole time, and the specialist found no odor or residue. E245 supports both. It adds no new fact and omits nothing needed. E164 only says the request is under review, so no entry took the reason back.",
+      "pass": true
+    },
+    "plain:skylight-film": {
+      "why": "The reason states both key facts (haze on the outer face of the glass, film on the inside) and the conclusion that it is not smoke. It adds no fact beyond the entries, and no later entry withdrew it.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:wool-throws": {
+      "why": "It links the provision (coverage for personal property physically damaged by smoke) to the reason (odor-free after one wash cycle), so a policyholder can see that no smoke loss remains. The $570 figure is in E53 and so is held by the entries. It adds no new promise or unsupported fact.",
+      "pass": true
+    },
+    "lacuna:duct-cleaning": {
+      "why": "It links the reason to the provision: the provision covers direct physical smoke loss, so ducts would be covered if smoke reached them, and the HVAC being off plus a clean filter test indicates no smoke reached them. This lets a policyholder see why the provision leads to refusal. The $680 comes from E95. Saying the ducts would be included if smoke reached them is an inference from the provision's coverage of the dwelling, not a new fact or promise. However, it does not mention the exclusion for agricultural or industrial smoke, which is irrelevant here.",
+      "pass": true
+    },
+    "lacuna:gas-to-sisters": {
+      "why": "It links the reason to the provision: extra living costs are paid only while the home is unfit to live in, the advisory was lifted and the house was fit, so the gas for staying away is not covered. The $160 and the 9 days come from the entries and reason. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:quilts": {
+      "why": "The provision covers personal property against direct physical loss caused by smoke. The explanation links this to the reason: smoke-damaged property is paid for, and the quilts showed no smoke damage, so there is no covered loss. This lets a policyholder see why the provision leads to the refusal. The $1,800 figure comes from E106, so it is in the entries. However, the explanation says 'We pay to clean personal property that smoke has physically damaged', which is a promise about cleaning payment that the provision does not state. The provision says only that personal property is insured against direct physical loss caused by smoke, and it says nothing about paying to clean. This adds a commitment not found in the provision, the reason or the entries.",
+      "pass": false
+    },
+    "lacuna:skylight-film": {
+      "why": "It links the provision (smoke-caused direct physical loss is covered) to the reason (haze on the outer face, film inside, so not smoke), showing why this leads to refusal. The $540 comes from E113, so it is in the entries. It adds no new promise or unsupported fact.",
+      "pass": true
+    },
+    "plain:cat-boarding": {
+      "why": "It links the reason to the provision: the provision pays a necessary and reasonable increase in living expenses caused by the loss, and a stay that was already planned before the fire is not an increase caused by it. This follows from the provision and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:wool-throws": {
+      "why": "The explanation links the clean odor test to the provision's requirement of direct physical loss caused by smoke, so a policyholder can see why no replacement follows. It adds no new fact, number or promise beyond the reason and provision. The phrase 'the file shows' is a mild framing but not a new fact.",
+      "pass": true
+    },
+    "plain:leather-recliner": {
+      "why": "The explanation links the reason to the provision: the provision covers direct physical loss caused by smoke, and since the retest was clean and the odor gone, no remaining smoke loss exists, so the claim is refused. It follows from the provision and adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:electronics-cleaning": {
+      "why": "It links the reason to the provision: the provision covers direct physical loss caused by smoke, and with no residue found the file shows no such loss requiring cleaning. This follows from the provision and the reason. It adds no new number or promise. The only inference is that no residue means no direct physical loss, which is reasonable from the entries.",
+      "pass": true
+    },
+    "plain:duct-cleaning": {
+      "why": "It links the reason to the provision's requirement of direct physical loss caused by smoke: with the HVAC off and a clean filter test, the file shows no smoke loss in the ducts. This follows from the provision and adds no new fact, number or promise. It drops the 'per the policyholder' attribution, but that is not an added fact.",
+      "pass": true
+    },
+    "plain:gas-to-sisters": {
+      "why": "The explanation links the provision's condition (home unfit to live in) to the reason (house fit after the advisory was lifted on 8/10), so a policyholder can see why the coverage does not apply to the gas. It adds no new fact, number or promise. It does not mention the 9-day choice to stay away, but the link from provision to refusal stands without it.",
+      "pass": true
+    },
+    "plain:quilts": {
+      "why": "The explanation links the reason to the provision: the provision covers direct physical loss caused by smoke, and no odor or residue means no such loss to the quilts. This shows why the provision leads to the refusal. It adds no fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:skylight-film": {
+      "why": "The explanation ties the facts to the provision's requirement of direct physical loss caused by smoke, so a policyholder can see why haze that is not from smoke falls outside coverage. It adds no new fact, number or promise. It does restate the reason, but the link to the provision's 'caused by smoke' wording is present and follows from it.",
+      "pass": true
+    }
+  }
+}

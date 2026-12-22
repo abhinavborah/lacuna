@@ -1,0 +1,172 @@
+{
+  "claimId": "C-0803",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Greenhouse panels",
+      "entryIds": [
+        "E32",
+        "E117"
+      ],
+      "quote": "This one sits with the PH.",
+      "quoteEntryId": "E117",
+      "amount": 1240,
+      "reason": "The sill plate was rotted through before the storm, and the panels went because the base let go.",
+      "provisionId": "excl-rot",
+      "provisionQuote": "We do not pay for loss caused by rot, decay, insects or vermin.",
+      "application": "The greenhouse sill plate had rotted through before the storm, and the panels were lost because the base gave way. The policy does not pay for loss caused by rot or decay."
+    },
+    {
+      "name": "Heron statue",
+      "entryIds": [
+        "E39",
+        "E178"
+      ],
+      "quote": "The heron statue is staying off my worksheet.",
+      "quoteEntryId": "E178",
+      "amount": 310,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Copper weathervane",
+      "entryIds": [
+        "E47",
+        "E164"
+      ],
+      "quote": "Nothing to replace, not paying the $680.",
+      "quoteEntryId": "E164",
+      "amount": 680,
+      "reason": "The weathervane turned up intact in the neighbor's field and the policyholder has it back, so there is nothing to replace.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The weathervane was found intact in the neighbor's field and has been returned to you, so there is nothing to replace."
+    },
+    {
+      "name": "Entry window",
+      "entryIds": [
+        "E69",
+        "E188"
+      ],
+      "quote": "Old crack. Out.",
+      "quoteEntryId": "E188",
+      "amount": 560,
+      "reason": "The crack runs under the old glazing putty and has paint over it, so it is an old crack.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The crack in the window beside the front door runs under the old glazing putty and has paint over it, which shows it is an old crack."
+    },
+    {
+      "name": "Chimney cap",
+      "entryIds": [
+        "E72",
+        "E77",
+        "E235",
+        "E240",
+        "E243"
+      ],
+      "quote": "Will not pay the $240 invoice.",
+      "quoteEntryId": "E240",
+      "amount": 240,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Siding balance",
+      "entryIds": [
+        "E114",
+        "E203",
+        "E262"
+      ],
+      "quote": "Payment to Larch Carpentry: west wall siding, $4,700.",
+      "quoteEntryId": "E203",
+      "amount": 5480,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Upstairs windows shortfall",
+      "entryIds": [
+        "E155",
+        "E226"
+      ],
+      "quote": "Payment to Larch Carpentry: upstairs windows, $1,500.",
+      "quoteEntryId": "E226",
+      "amount": 1960,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Gutter guards",
+      "entryIds": [
+        "E86",
+        "E136"
+      ],
+      "quote": "That is an upgrade, we won't pay it.",
+      "quoteEntryId": "E136",
+      "amount": 420,
+      "reason": "There were no gutter guards on the house before the storm, so this would be an upgrade.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "There were no gutter guards on the house before the storm, so replacing them would be an upgrade rather than a repair of storm damage."
+    },
+    {
+      "name": "Firewood",
+      "entryIds": [
+        "E86",
+        "E140"
+      ],
+      "quote": "Firewood $520 out.",
+      "quoteEntryId": "E140",
+      "amount": 520,
+      "reason": "The firewood was stacked in the open by the barn with no cover.",
+      "provisionId": "cov-c",
+      "provisionQuote": "Property in the open, other than outdoor furniture, is not covered for windstorm.",
+      "application": "The firewood was stacked in the open by the barn with no cover. The policy does not cover property in the open, other than outdoor furniture, for windstorm."
+    },
+    {
+      "name": "Satellite dish",
+      "entryIds": [
+        "E101",
+        "E158",
+        "E258"
+      ],
+      "quote": "Told PH the satellite dish is denied.",
+      "quoteEntryId": "E258",
+      "amount": 375,
+      "reason": "The fascia board the dish was screwed to was rotted and pulled loose.",
+      "provisionId": "excl-rot",
+      "provisionQuote": "We do not pay for loss caused by rot, decay, insects or vermin.",
+      "application": "The fascia board that held the dish was rotted and pulled loose. The policy does not pay for loss caused by rot or decay."
+    },
+    {
+      "name": "Heat pump",
+      "entryIds": [
+        "E125",
+        "E158",
+        "E250"
+      ],
+      "quote": "Old. Not paying.",
+      "quoteEntryId": "E250",
+      "amount": 4300,
+      "reason": "The HVAC technician found the unit runs fine with only dented fins, and the dents have rust in them, so the damage is old.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The HVAC technician found that the unit runs fine and only the fins are dented, and the rust in the dents shows the damage is old."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Oregon Department of Insurance for a review: [address] [telephone]",
+  "timeLimit": "There is a time limit to bring a lawsuit on this claim. The last date to sue is [date].",
+  "inputTokens": 19057,
+  "outputTokens": 3479,
+  "durationMs": 22359
+}

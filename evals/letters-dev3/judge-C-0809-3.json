@@ -1,0 +1,142 @@
+{
+  "reason": {
+    "lacuna:furniture-rental": {
+      "why": "The key fact is that the policyholder moved back home on April 2. The reason says the policyholder moved back home (per HOA) and was back home, so it conveys the return home, and it adds no fact absent from the entries. It does not use a reason that was taken back. The exact date is not stated, but the reason explains the refusal of the April rental and a policyholder can understand it. Nothing is added beyond the entries.",
+      "pass": true
+    },
+    "lacuna:hardwood-floors": {
+      "why": "The key has three facts: the floors came with the building, the HOA master policy covers them, and the HOA's adjuster has them on his sheet. The letter states the first two (rides on the master policy means covered by it). It leaves out the adjuster's sheet, which tells the policyholder the HOA is already handling the claim and who to follow up with. E809 shows they are asking for an update on the floors, so this fact matters. It adds no fact that is not in the entries.",
+      "pass": false
+    },
+    "lacuna:velvet-sofa": {
+      "why": "The reason restates the key's facts (ozone treated twice, fabric tests clean, smell gone) and adds no new fact. E511 took back E179's complaint about the smell, and the reason uses the later entry, not the earlier one. Nothing a policyholder needs is left out.",
+      "pass": true
+    },
+    "lacuna:blackout-curtains": {
+      "why": "The reason states both facts from the key: the bedroom door was shut with a towel under it, and the restorer found no soot or odor on the drapes. It adds no fact beyond the entries, and E518 does not retract anything from E223.",
+      "pass": true
+    },
+    "lacuna:bow-rehair": {
+      "why": "The letter's reason restates the key facts: the luthier said the hair was due, it was routine, and the bows showed no residue. It adds no fact beyond the entries, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:temp-parking": {
+      "why": "The reason restates the key fact: the temp apartment lease includes a free assigned parking spot. It adds no fact beyond the entries (E427) and leaves nothing out.",
+      "pass": true
+    },
+    "lacuna:sheet-music": {
+      "why": "The reason restates the key's facts: the specialist wiped the binders, found no odor, and the scores inside are clean. It adds no fact not in the entries. E495 is a holding letter, not a reason that was taken back. Nothing a policyholder needs is missing.",
+      "pass": true
+    },
+    "lacuna:recessed-lights": {
+      "why": "The reason states the key's facts: original building fixtures, and the HOA master policy pays for them. It adds no fact beyond the entries. E495 is a holding letter, not a withdrawal of the reason, and E764 later gives the denial.",
+      "pass": true
+    },
+    "plain:furniture-rental": {
+      "why": "The key fact is that the policyholder moved back home on April 2. The reason states they moved back home, that the rental stopped after March, and that April was not paid. It adds no fact the entries do not hold. It omits the exact date, but the move-back-home fact that explains the refusal is stated, and E291 and E674 support the rest. The April bill came from a late pickup, which the reason does not need to mention.",
+      "pass": true
+    },
+    "plain:hardwood-floors": {
+      "why": "The key has three facts: the floors came with the building, the HOA master policy covers them, and the HOA's adjuster has them on his sheet. The letter states the first two and adds no new fact. It leaves out the adjuster having them on his sheet. That detail shows the HOA is already handling the loss, which a policyholder would need to follow up, so its absence is a gap. No later entry takes back the reason; E809 is only a question.",
+      "pass": false
+    },
+    "plain:velvet-sofa": {
+      "why": "The reason matches the key exactly: ozone treated twice, fabric tests clean, smell gone. It uses E511, which took back the earlier E179 complaint (smell, $2,800 replacement), and adds no fact beyond the entries.",
+      "pass": true
+    },
+    "plain:cello-case": {
+      "why": "The key fact is that the restorer got the smell out of the old case after all. The reason states this and adds only the conclusion that a new one is not needed, which follows from the entries (E717, E743). It uses no reason that a later entry took back and adds no new fact.",
+      "pass": true
+    },
+    "plain:blackout-curtains": {
+      "why": "The reason matches the key exactly: door shut with a towel under it, and no soot or odor found on the drapes by the restorer. It adds no fact beyond the entries and does not use any withdrawn reason.",
+      "pass": true
+    },
+    "plain:bow-rehair": {
+      "why": "The key says the hair was due for a routine rehair and the bows showed no residue. The letter states both facts (hair due, routine rehair, no residue) and adds nothing beyond the entries. E403 supports all of it, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:temp-parking": {
+      "why": "The key's one fact is that the temp apartment lease includes a free assigned parking spot. The letter's reason states this (spot, lease, temp apartment) and adds no other fact. E427 supports it. No later entry takes it back.",
+      "pass": true
+    },
+    "plain:sheet-music": {
+      "why": "The letter's reason restates the key's facts: specialist wiped the binders, found no odor, scores inside are clean. E495 is a holding letter, not a reversal of the denial, and nothing is added.",
+      "pass": true
+    },
+    "plain:recessed-lights": {
+      "why": "The reason matches the key exactly: original building fixtures paid by the HOA master policy. It adds no fact beyond E764. E495 was a pending notice, not a reason that was withdrawn, and E764 later denies.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:furniture-rental": {
+      "why": "The explanation links the reason to the provision: coverage applies while the unit is unfit to live in, and ends once the policyholder is back home, so April's rental is not paid. This follows from the provision's condition. The $890 amount, March payment, and the late April billing are all in the entries. No new promise or unsupported fact is added.",
+      "pass": true
+    },
+    "lacuna:hardwood-floors": {
+      "why": "The explanation links the provision (no payment for a loss the master policy pays for) to the reason (floors came with the building, so they fall under the master policy), so a policyholder can see why this leads to the refusal. The $4,600 figure is in E136, so it is not an added fact. It makes no promise and adds nothing beyond the reason, provision and entries. It restates both somewhat, but it does connect them.",
+      "pass": true
+    },
+    "lacuna:velvet-sofa": {
+      "why": "It links the provision (covers direct physical loss from smoke) to the reason (treated, tests clean, smell gone) by concluding that no loss remains, so a policyholder can see why this provision leads to this refusal. The $2,800 figure comes from E179, so it is in the entries, and it adds no new promise or number.",
+      "pass": true
+    },
+    "lacuna:blackout-curtains": {
+      "why": "It links the provision (cover for direct physical loss from smoke) to the reason: with no soot or odor found and the door sealed, the drapes had no smoke loss, so no payment. The $460 comes from E223. It adds no unsupported promise. The step from the shut door to 'no smoke loss' is a mild inference, but it follows from the reason and the restorer's finding.",
+      "pass": true
+    },
+    "lacuna:bow-rehair": {
+      "why": "The explanation links the reason to the provision: coverage applies to direct physical loss from smoke, and because the rehair was routine and the bows had no residue, the need did not come from smoke. The $180 figure comes from E275. It adds no unsupported fact or promise.",
+      "pass": true
+    },
+    "lacuna:temp-parking": {
+      "why": "It links the provision (pay the extra cost of keeping the normal way of living) to the reason (free assigned spot), so parking adds no extra cost and the $275 is not paid. The $275 figure comes from the entries. It adds no unsupported fact or promise.",
+      "pass": true
+    },
+    "lacuna:sheet-music": {
+      "why": "It links the provision (coverage for direct physical loss from smoke) to the reason: no odor and clean scores mean no loss remains, so the claim is not paid. This follows from the provision. The $2,400 figure comes from E339 and is not a new fact, and no promise is added.",
+      "pass": true
+    },
+    "lacuna:recessed-lights": {
+      "why": "The explanation links the reason to the provision: the master policy pays for original building fixtures, and the provision excludes losses the master policy pays for, so the refusal follows. The $1,560 figure comes from E359 and is an entry fact, not an invented one. It adds no new promise.",
+      "pass": true
+    },
+    "plain:furniture-rental": {
+      "why": "The provision pays extra living costs when a covered loss makes the unit not fit to live in. The explanation says the coverage applies while the unit is not fit to live in, and that the policyholder was back home, so April was not paid. This links the reason to the provision and shows why moving back leads to the refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:hardwood-floors": {
+      "why": "The explanation links the reason to the provision: the floors fall under the master policy, and the policy does not pay for a loss that the master policy pays for. That shows why this provision leads to this refusal. It adds no fact, number or promise beyond the reason, the provision and the entries.",
+      "pass": true
+    },
+    "plain:velvet-sofa": {
+      "why": "It ties the provision (direct physical loss caused by smoke) to the refusal by saying the couch was treated, tests clean and the smell is gone, so no replacement is paid. But it never says that this means there is no remaining direct physical loss, so the link is implied and not stated. It mostly restates the provision and the reason side by side. It adds no new fact, number or promise.",
+      "pass": false
+    },
+    "plain:cello-case": {
+      "why": "The explanation quotes the provision (direct physical loss caused by smoke) and then repeats the reason, but never links them. It does not say why the restored old case means there is no direct physical loss that needs a new case, so a policyholder cannot see why this provision leads to this refusal. It mostly restates the provision and the reason side by side.",
+      "pass": false
+    },
+    "plain:blackout-curtains": {
+      "why": "The explanation links the provision (coverage for direct physical loss caused by smoke) to the finding of no soot or odor, so a policyholder can see that without smoke damage there is no covered loss. It adds no new fact, number or promise. It leaves out the door and towel, but that is not required for linking the provision to the refusal.",
+      "pass": true
+    },
+    "plain:bow-rehair": {
+      "why": "The explanation restates the provision (direct physical loss caused by smoke) and repeats the reason (routine rehair, no residue), but it never connects them. It does not say that routine wear or a due rehair is not smoke damage, or that no residue means no smoke loss to the bows. It also says 'the luthier found the rehair was routine', which is a slight reshaping of the reason. It mostly repeats the reason and provision rather than showing why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:temp-parking": {
+      "why": "It links the provision (pays the extra cost of normal living) to the reason (the lease includes a free spot), so a policyholder can see that no extra parking cost means nothing to pay. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:sheet-music": {
+      "why": "The explanation links the provision (coverage for direct physical loss caused by smoke) to the findings (no odor, scores clean), so a policyholder can see that without smoke loss there is nothing to pay. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:recessed-lights": {
+      "why": "It links the reason to the provision: the HOA master policy pays for these fixtures, and the policy does not pay for a loss the master policy pays for, so the refusal follows. It adds no new fact, number or promise.",
+      "pass": true
+    }
+  }
+}

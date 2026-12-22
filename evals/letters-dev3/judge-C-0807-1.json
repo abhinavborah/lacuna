@@ -1,0 +1,110 @@
+{
+  "reason": {
+    "lacuna:cedar-chest": {
+      "why": "The letter's reason states both key facts: the drying crew moved the chest before the water arrived, and there is no stain or swelling. It adds no fact beyond the entries (E322 supports both) and does not use any withdrawn reason.",
+      "pass": true
+    },
+    "lacuna:boot-bench": {
+      "why": "The letter's reason restates both facts in the key (the warp is old, the cubbies show years of wet boots). It adds no fact beyond the entries and relies on no reason that was taken back.",
+      "pass": true
+    },
+    "lacuna:snow-plow": {
+      "why": "The letter's reason restates the key: the season plow contract is a flat fee covering the drive all winter, so there was no extra cost. It matches E266, omits no needed fact, and adds nothing. E204 lists the $450 plow charge, but E266 shows it was not paid as an extra cost, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:propane": {
+      "why": "The reason restates both facts in the key: the drying crew used electric heaters only, and the tank gauge matches the 12/20 delivery. It adds no fact beyond E274. Nothing in the entries took back this reason, and E204 only lists the propane cost.",
+      "pass": true
+    },
+    "lacuna:bunk-room-floor": {
+      "why": "The reason restates the key's two facts: the moisture map shows the bunk room never got wet, and the planks are cupped from the window leak reported last spring. It adds no fact beyond the entries. E314 is only a holding note and nothing took the reason back. The wording is shorthand ('PH') but the facts match the key.",
+      "pass": true
+    },
+    "plain:pipe-repair": {
+      "why": "The letter's reason restates the key: the policy pays to open the wall and restore it, but does not pay for the pipe repair itself. It leaves out no fact from the key, uses no reason that was later taken back (E221 is the correcting entry and the letter follows it), and adds no new fact.",
+      "pass": true
+    },
+    "plain:bed-linens": {
+      "why": "The key states that the linen rental service owns the bedding, not the policyholder. The reason matches this exactly, leaves out no needed fact, relies on the later entries (E456) rather than the withdrawn approval, and adds no new fact.",
+      "pass": true
+    },
+    "plain:fair-rental": {
+      "why": "The key fact is that the policyholder's own calendar shows the February weekends were blocked for family use, not rented. The reason states this directly and adds no fact beyond the entries. It does not rely on any reason that was later taken back.",
+      "pass": true
+    },
+    "plain:cedar-chest": {
+      "why": "The reason states both key facts: the drying crew moved the chest before the water got there, and it has no stain or swelling. It adds no fact beyond the entries and does not use a reason that a later entry took back (E322 is the later entry and supports it).",
+      "pass": true
+    },
+    "plain:boot-bench": {
+      "why": "The reason matches the key exactly: the warp is old and the cubbies show years of wet boots. It adds no fact beyond the entries (E338), and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:snow-plow": {
+      "why": "The key says the season plow contract is a flat fee covering the drive all winter, so the loss added no cost. The letter's reason states these same facts (flat fee, covers the drive all winter, no extra cost) and adds nothing beyond E266. No needed fact is omitted and no taken-back reason is used.",
+      "pass": true
+    },
+    "plain:propane": {
+      "why": "The reason restates both key facts: the drying crew used electric heaters only, and the tank gauge matches the 12/20 delivery reading. It adds no fact beyond the entries, and no later entry takes it back. '12/20' is the same date as December 20.",
+      "pass": true
+    },
+    "plain:bunk-room-floor": {
+      "why": "The letter's reason restates both key facts: the moisture map shows the bunk room never got wet, and the planks are cupped from the window leak the policyholder reported last spring. It adds no fact beyond the entries. E314 is only a holding notice and is not a reason that was taken back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:cedar-chest": {
+      "why": "The explanation links the provision (coverage for property damaged by sudden and accidental plumbing water discharge) to the reason: the chest was moved before the water arrived and shows no stain or swelling, so there is no water damage to pay for. This lets a policyholder see why the provision leads to refusal. The $940 comes from E120, so it is an entry fact. It adds no new promise.",
+      "pass": true
+    },
+    "lacuna:boot-bench": {
+      "why": "The explanation links the provision (damage that builds up from moisture over time) to the reason (old warp, years of wet boots), so a policyholder can see why this provision leads to the refusal. The $780 comes from E132, so it is not a new fact. It adds no promise. 'Many months or years' is a paraphrase of 'over time' and is consistent with 'old' and 'years'.",
+      "pass": true
+    },
+    "lacuna:snow-plow": {
+      "why": "The explanation is empty. It does not link the reason to any provision, and the provision is 'none'. A policyholder cannot see from it why the reason leads to the refusal, so it fails.",
+      "pass": false
+    },
+    "lacuna:propane": {
+      "why": "The explanation is empty and there is no provision. Nothing links the reason to a provision, so a policyholder cannot see why these facts lead to the refusal.",
+      "pass": false
+    },
+    "lacuna:bunk-room-floor": {
+      "why": "The explanation ties the reason to the provision: damage from moisture over time, not a single sudden event, is excluded, and the old window leak fits that. But it adds a fact not in the reason, provision or entries: the claim that the room 'never got wet in this loss' framing is fine, yet the $3,350 figure, while in E237, is allowed. The real problem is the logic: the reason says the room never got wet, and the provision excludes repeated moisture over time, so the link is unclear. The text never says the window leak was repeated or long-running, so the step from one past leak to 'moisture over time' is not supported by the entries. It leans on the provision's wording without showing that the facts meet it.",
+      "pass": false
+    },
+    "plain:pipe-repair": {
+      "why": "The explanation links the provision to the refusal. The provision pays to tear out and replace the part of the building needed to reach the system and excludes repair of the system itself. The explanation then places the plumber's bill for replacing the copper line in the excluded category, so a policyholder can see why it is refused. The bill amount and copper line come from E73. It adds no fact, number or promise beyond the reason, provision or entries.",
+      "pass": true
+    },
+    "plain:bed-linens": {
+      "why": "The explanation links the provision (coverage applies to personal property owned by an insured) to the reason (the rental service owns the bedding, not the policyholder), so a policyholder can see why the ownership fact leads to the refusal. It adds no new fact, number or promise; the statement that the payment is being taken back is supported by E456 and E469.",
+      "pass": true
+    },
+    "plain:fair-rental": {
+      "why": "The provision pays fair rental value for a part of the premises rented to others. The explanation links this to the reason: the calendar shows the weekends were blocked for family use and not rented, so the provision does not apply and the payment is taken back. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:cedar-chest": {
+      "why": "There is no provision, so there is nothing to link the reason to. The explanation only restates the reason and adds 'so we are not paying for it', which matches E322 but does not connect the reason to what any provision says. It adds no new fact, but it does not explain why this leads to a refusal beyond repeating the reason.",
+      "pass": false
+    },
+    "plain:boot-bench": {
+      "why": "It restates the reason and then restates the provision, but does not link them. It never says that years of wet boots amount to repeated exposure to moisture over time, so a policyholder is not shown why this provision leads to this refusal.",
+      "pass": false
+    },
+    "plain:snow-plow": {
+      "why": "The provision is 'none', so there is no provision text to link the reason to. The explanation mostly repeats the reason (flat fee, covers the drive all winter, no extra cost) and does not connect it to anything a provision says. It adds no new fact, number or promise, but it only restates the reason, which fails the rule.",
+      "pass": false
+    },
+    "plain:propane": {
+      "why": "There is no provision, so there is nothing to link the reason to. The explanation repeats the reason and adds only 'so we are not paying this item'. It does not show why these facts lead to a refusal, for example that no propane was used for heating, so the $520 was not incurred. It does not follow from a provision and only restates the reason.",
+      "pass": false
+    },
+    "plain:bunk-room-floor": {
+      "why": "The explanation links the reason to the provision: the policy covers water escaping from a plumbing system, the room never got wet from this leak, and the cupping came from an earlier window leak. A policyholder can see why this provision does not lead to coverage. It adds no new fact, number or promise. It does call the window leak 'earlier', which follows from 'last spring' in the entries.",
+      "pass": true
+    }
+  }
+}
