@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState, useSyncExternalStore } from "react";
 import { ClipboardPaste, Compass, FlaskConical, Inbox, PanelLeftClose, ScrollText } from "lucide-react";
 import { SidebarGroup, SidebarGroupContent, SidebarGroupLabel, SidebarMenu, SidebarMenuBadge, SidebarMenuButton, SidebarMenuItem, useSidebar } from "@/components/ui/sidebar";
+import { ThemeIcon, ThemeSwitch } from "@/components/theme-switch";
 import type { SideSummary } from "./summary";
 
 const count = (n: number) => n.toLocaleString("en-US");
@@ -92,6 +93,14 @@ export function SideFooter({ onTour }: { onTour: () => void }) {
         Synthetic claims.
       </p>
       <SidebarMenu className="gap-0.5">
+        <SidebarMenuItem>
+          <ThemeSwitch trigger={
+            <SidebarMenuButton tooltip="Theme">
+              <ThemeIcon strokeWidth={1.6} />
+              <span className="group-data-[collapsible=icon]:hidden">Theme</span>
+            </SidebarMenuButton>
+          } />
+        </SidebarMenuItem>
         <SidebarMenuItem>
           <SidebarMenuButton id="take-tour" tooltip="Take the tour" onClick={() => { setOpenMobile(false); try { localStorage.setItem("lacuna-tour", "1"); } catch {} setTaken(true); onTour(); }}>
             <Compass strokeWidth={1.6} />

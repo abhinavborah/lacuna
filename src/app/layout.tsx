@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Instrument_Sans, Newsreader } from "next/font/google";
 import { ReactLenis } from "lenis/react";
+import { ThemeProvider } from "next-themes";
 import { PageScrollbar } from "@/components/page-scrollbar";
 import seal from "@/assets/seal.webp";
 import "lenis/dist/lenis.css";
@@ -17,11 +18,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${sans.variable} ${serif.variable} antialiased`}>
+    <html lang="en" className={`${sans.variable} ${serif.variable} antialiased`} suppressHydrationWarning>
       <body>
-        <ReactLenis root options={{ allowNestedScroll: true, anchors: true }} />
-        {children}
-        <PageScrollbar />
+        <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+          <ReactLenis root options={{ allowNestedScroll: true, anchors: true }} />
+          {children}
+          <PageScrollbar />
+        </ThemeProvider>
       </body>
     </html>
   );

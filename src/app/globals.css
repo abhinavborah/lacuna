@@ -109,7 +109,82 @@
   --fill-primary: linear-gradient(180deg, #383b43 0%, #1d1f24 100%);
   --shadow-control: inset 0 1px 0 rgb(255 255 255 / 0.18), 0 1px 2px rgb(23 24 28 / 0.28);
   --shadow-sheet: 0 1px 2px rgb(23 24 28 / 0.06), 0 8px 24px -12px rgb(23 24 28 / 0.18);
+  --highlight: #f3dccb;
+  --selection: #eadfc6;
+  --trail-dot: #b9b5ab;
+  /* The paintings and the paper textures. Dark mode sets these so the classes below stay one rule each. */
+  --frame-ember: #f5dcc3;
+  --frame-haze: #cfdadd;
+  --frame-top: #f8f5ef;
+  --frame-bottom: #ebe9e3;
+  --wash-ember: #f6d9bd;
+  --wash-haze: #dbe4e6;
+  --paper-top: #fffefb;
+  --paper-bottom: #faf6ee;
 }
+
+/*
+ * Dark mode: a room lit by a candle in a ter Borch interior. Umber paper, parchment ink, the seal red kept warm.
+ * Every text colour below is AA (4.5:1) on --background, --card, --muted and --popover. The ring is above 3:1. Borders keep the light theme's soft contrast.
+ */
+.dark {
+  --ink: #0b0a08;
+  --background: #171510;
+  --foreground: #ece5d6;
+  --card: #1f1c16;
+  --card-foreground: #ece5d6;
+  --popover: #23201a;
+  --popover-foreground: #ece5d6;
+  --primary: #ece5d6;
+  --primary-foreground: #1b1915;
+  --link: #a9bfdb;
+  --secondary: #2a2620;
+  --secondary-foreground: #ece5d6;
+  --muted: #1c1a15;
+  --muted-foreground: #aaa293;
+  --accent: #2c281f;
+  --accent-foreground: #ece5d6;
+  --destructive: #ec8a72;
+  --border: #36322a;
+  --input: #4a453b;
+  --ring: #a8a193;
+  --sand: #262219;
+  --mint: #1d2820;
+  --mint-ink: #9fc6a8;
+  --amber: #35211a;
+  --amber-ink: #ee9f84;
+  --stamp: #b5806e;
+  --chart-1: #ece5d6;
+  --chart-2: #ee9f84;
+  --chart-3: #8f8a80;
+  --chart-4: #4a453b;
+  --chart-5: #ec8a72;
+  --sidebar: #12110d;
+  --sidebar-foreground: #b4ad9f;
+  --sidebar-primary: #ece5d6;
+  --sidebar-primary-foreground: #1b1915;
+  --sidebar-accent: rgb(236 229 214 / 0.07);
+  --sidebar-accent-foreground: #ece5d6;
+  --sidebar-border: #2b2822;
+  --sidebar-ring: #a8a193;
+  --fill-primary: linear-gradient(180deg, #f4eee2 0%, #dcd4c3 100%);
+  --shadow-control: inset 0 1px 0 rgb(255 255 255 / 0.35), 0 1px 2px rgb(0 0 0 / 0.5);
+  --shadow-sheet: 0 1px 2px rgb(0 0 0 / 0.35), 0 8px 24px -12px rgb(0 0 0 / 0.6);
+  --highlight: #5a3526;
+  --selection: #4d3b26;
+  --trail-dot: #6a645a;
+  --frame-ember: #3a2418;
+  --frame-haze: #1c2527;
+  --frame-top: #1a1813;
+  --frame-bottom: #13120e;
+  --wash-ember: #3b2619;
+  --wash-haze: #1d2628;
+  --paper-top: #2a261f;
+  --paper-bottom: #24211a;
+  color-scheme: dark;
+}
+/* The paintings and the seal sit a little lower in the dark, so they do not glare. */
+.dark img { filter: brightness(0.82) saturate(0.92); }
 
 @layer base {
   * {
@@ -129,7 +204,7 @@
 }
 @layer base {
   h1, h2, h3 { letter-spacing: -0.018em; }
-  ::selection { background: #eadfc6; }
+  ::selection { background: var(--selection); }
   @media (prefers-reduced-motion: reduce) {
     *, ::before, ::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   }
@@ -138,13 +213,13 @@
 @layer components {
   /* Gradient colours come from the Turner painting: ember, haze and dusk. */
   .frame {
-    background-image: var(--grain), radial-gradient(55rem 34rem at 0% 0%, #f5dcc3 0%, transparent 68%), radial-gradient(50rem 40rem at 0% 100%, #cfdadd 0%, transparent 70%), linear-gradient(180deg, #f8f5ef 0%, #ebe9e3 100%);
+    background-image: var(--grain), radial-gradient(55rem 34rem at 0% 0%, var(--frame-ember) 0%, transparent 68%), radial-gradient(50rem 40rem at 0% 100%, var(--frame-haze) 0%, transparent 70%), linear-gradient(180deg, var(--frame-top) 0%, var(--frame-bottom) 100%);
     background-size: 220px 220px, cover, cover, cover;
     background-blend-mode: soft-light, normal, normal, normal;
     background-attachment: fixed;
   }
   .page-wash {
-    background-image: var(--grain), radial-gradient(38rem 13rem at 100% 0%, #f6d9bd 0%, transparent 72%), radial-gradient(42rem 13rem at 45% 0%, #dbe4e6 0%, transparent 75%), linear-gradient(#fff, #fff);
+    background-image: var(--grain), radial-gradient(38rem 13rem at 100% 0%, var(--wash-ember) 0%, transparent 72%), radial-gradient(42rem 13rem at 45% 0%, var(--wash-haze) 0%, transparent 75%), linear-gradient(var(--background), var(--background));
     background-size: 220px 220px, cover, cover, cover;
     background-blend-mode: soft-light, normal, normal, normal;
     mask-image: linear-gradient(transparent, #000 35%, transparent);
@@ -160,9 +235,11 @@
     pointer-events: none;
   }
   .paper {
-    background-image: var(--grain), linear-gradient(170deg, #fffefb 0%, #faf6ee 100%);
+    background-image: var(--grain), linear-gradient(170deg, var(--paper-top) 0%, var(--paper-bottom) 100%);
     background-blend-mode: soft-light, normal;
   }
+  /* On dark paper the grain reads as noise, so the sheet keeps only its gradient. */
+  .dark .paper { background-image: linear-gradient(170deg, var(--paper-top) 0%, var(--paper-bottom) 100%); }
 }
 
 /* Motion. Rows arrive, a slip lands, a seal is pressed, and the painting drifts. */
@@ -180,8 +257,8 @@
 .step-fill { animation: stroke-in linear both; }
 @keyframes stroke-in { from { transform: scaleY(0); } }
 @keyframes gap-in { from { background-size: 0% 100%; } }
-.gap-in { background: linear-gradient(#f3dccb, #f3dccb) no-repeat 0 0 / 100% 100%; }
-@utility ink-in { background: linear-gradient(#f3dccb, #f3dccb) no-repeat 0 0 / 100% 100%; animation: ink-in 700ms cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.gap-in { background: linear-gradient(var(--highlight), var(--highlight)) no-repeat 0 0 / 100% 100%; }
+@utility ink-in { background: linear-gradient(var(--highlight), var(--highlight)) no-repeat 0 0 / 100% 100%; animation: ink-in 700ms cubic-bezier(0.16, 1, 0.3, 1) backwards; }
 /* These two follow the scroll. A browser without scroll timelines shows the end state. */
 @supports (animation-timeline: view()) {
   .gap-in { animation: gap-in cubic-bezier(0.16, 1, 0.3, 1) both; animation-timeline: view(); animation-range: entry 60% cover 40%; }

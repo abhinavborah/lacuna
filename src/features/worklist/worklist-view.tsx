@@ -41,7 +41,7 @@ export function Summary({ claims }: { claims: ClaimRecord[] }) {
                 : `They are in ${s.claimsWithRefusal} of the ${s.read} claims read, and ${s.paidWithRefusal} of those ${s.paidWithRefusal === 1 ? "claim is" : "claims are"} marked paid. All claims here are synthetic.`}
           </p>
           {first && (
-            <Link href={`/claims/${first.claim.id}?item=${encodeURIComponent(first.item.id)}`} className="group/go mt-4 inline-flex h-9 w-fit items-center gap-2 rounded-lg bg-white/95 px-3.5 text-sm font-medium text-foreground shadow-md transition-colors outline-none hover:bg-white focus-visible:ring-3 focus-visible:ring-white/60">
+            <Link href={`/claims/${first.claim.id}?item=${encodeURIComponent(first.item.id)}`} className="group/go mt-4 inline-flex h-9 w-fit items-center gap-2 rounded-lg bg-white/95 px-3.5 text-sm font-medium text-ink shadow-md transition-colors outline-none hover:bg-white focus-visible:ring-3 focus-visible:ring-white/60">
               Open the first one <ArrowRight aria-hidden className="size-4 transition-transform duration-200 ease-out group-hover/go:translate-x-1" />
             </Link>
           )}

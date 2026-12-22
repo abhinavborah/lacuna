@@ -17,7 +17,7 @@ export function ItemTrail({ claim, item, onOpenEntry }: { claim: ClaimFile; item
   return (
     <ol className="flex flex-col">
       {events.map((e, n) => (
-        <Step key={`${e.entryId}-${n}`} label={DID[e.kind]} when={formatDate(e.date)} dot={NO.has(e.kind) ? "bg-amber-ink" : "bg-[#b9b5ab]"} line={last || n < events.length - 1} dashed={gap && n === events.length - 1}>
+        <Step key={`${e.entryId}-${n}`} label={DID[e.kind]} when={formatDate(e.date)} dot={NO.has(e.kind) ? "bg-amber-ink" : "bg-(--trail-dot)"} line={last || n < events.length - 1} dashed={gap && n === events.length - 1}>
           <Quote claim={claim} quote={e.quote} strong={NO.has(e.kind)} entryId={e.entryId} onOpen={onOpenEntry} />
         </Step>
       ))}
