@@ -4,6 +4,7 @@ import summary from "@/features/tests/summary.json";
 import { FirstTest } from "./first-test";
 import { letterTests } from "./letter-tests";
 import { LetterTestSection } from "./letter-test";
+import { TestHistory } from "./history";
 
 export default function Page() {
   // Newest first. The letter tests come from evals/*/summary.json, the earlier test from the app data.
@@ -11,9 +12,10 @@ export default function Page() {
   return (
     <>
       <PageHeader title="Test results">
-        Lacuna against one plain prompt, on synthetic claims. Set 1 and set 2 each test 12 different claims and count ready letters. The first run used 8 claims and counted refusals found.
+        Lacuna against one plain prompt, on synthetic claims. Each set tests 12 different claims and counts ready letters. The first run used 8 claims and counted refusals found.
       </PageHeader>
-      <div className="flex w-full min-w-0 flex-col gap-10 px-4 pb-12 md:px-8">
+      <div className="flex w-full min-w-0 flex-col gap-8 px-4 pb-12 md:px-8">
+        <TestHistory tests={tests} />
         <Tabs defaultValue={tests[0]?.id ?? "first"} className="gap-5">
           <TabsList variant="line" data-tour="test-tabs" className="h-auto w-full justify-start gap-1 overflow-x-auto border-b pb-1.5 [scrollbar-width:none]">
             {tests.map((t) => (

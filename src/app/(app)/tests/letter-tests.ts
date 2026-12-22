@@ -16,12 +16,14 @@ type Side = {
   minutes: number;
 };
 export type LetterSummary = { lacuna: Side; plain: Side; paired: { readyByClaim: { lacuna: Record<string, number>; plain: Record<string, number> }; diffs: number[]; p: number } };
-export type LetterTest = { id: string; label: string; title: string; data: LetterSummary };
+export type LetterTest = { id: string; label: string; title: string; engine: string; data: LetterSummary };
 
 /** Newest first. A folder that does not exist yet is skipped, so a new test needs no code change. */
-const FOLDERS = ["letters-fresh2", "letters-fresh"];
+const FOLDERS = ["letters-fresh3", "letters-fresh2", "letters-fresh"];
 /** Each set has its own 12 claims. The tab name says which set it is. */
-const SET: Record<string, string> = { "letters-fresh2": "Set 2", "letters-fresh": "Set 1" };
+const SET: Record<string, string> = { "letters-fresh3": "Set 3", "letters-fresh2": "Set 2", "letters-fresh": "Set 1" };
+/** The Lacuna engine each set tested. Each version was frozen before its set was read. */
+const ENGINE: Record<string, string> = { "letters-fresh3": "Lacuna v3", "letters-fresh2": "Lacuna v2", "letters-fresh": "Lacuna v1" };
 
 function read(dir: string): LetterSummary | null {
   if (dir === "letters-fresh") return fresh as unknown as LetterSummary;
@@ -39,7 +41,7 @@ export function letterTests(): LetterTest[] {
     const data = read(dir);
     if (!data) return [];
     const n = Object.keys(data.paired.readyByClaim.lacuna).length;
-    return [{ id: dir, label: SET[dir], title: `${SET[dir]}: test on ${n} new synthetic claims`, data }];
+    return [{ id: dir, label: SET[dir], title: `${SET[dir]}: test on ${n} new synthetic claims`, engine: ENGINE[dir], data }];
   }).map((t, i) => (i === 0 ? { ...t, label: `${t.label} (newest)` } : t));
 }
 
