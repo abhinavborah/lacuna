@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import fresh from "../../../../evals/letters-fresh/summary.json";
+import fresh from "../../../../evals/letters-fresh-naive-fair/summary.json";
 
 type Side = {
   ready: number[];
@@ -19,14 +19,14 @@ export type LetterSummary = { lacuna: Side; plain: Side; paired: { readyByClaim:
 export type LetterTest = { id: string; label: string; title: string; engine: string; data: LetterSummary };
 
 /** Newest first. A folder that does not exist yet is skipped, so a new test needs no code change. */
-const FOLDERS = ["letters-fresh3", "letters-fresh2", "letters-fresh"];
+const FOLDERS = ["letters-fresh3-naive-fair", "letters-fresh2-naive-fair", "letters-fresh-naive-fair"];
 /** Each set has its own 12 claims. The tab name says which set it is. */
-const SET: Record<string, string> = { "letters-fresh3": "Set 3", "letters-fresh2": "Set 2", "letters-fresh": "Set 1" };
+const SET: Record<string, string> = { "letters-fresh3-naive-fair": "Set 3", "letters-fresh2-naive-fair": "Set 2", "letters-fresh-naive-fair": "Set 1" };
 /** The Lacuna engine each set tested. Each version was frozen before its set was read. */
-const ENGINE: Record<string, string> = { "letters-fresh3": "Lacuna v3", "letters-fresh2": "Lacuna v2", "letters-fresh": "Lacuna v1" };
+const ENGINE: Record<string, string> = { "letters-fresh3-naive-fair": "Lacuna v3", "letters-fresh2-naive-fair": "Lacuna v2", "letters-fresh-naive-fair": "Lacuna v1" };
 
 function read(dir: string): LetterSummary | null {
-  if (dir === "letters-fresh") return fresh as unknown as LetterSummary;
+  if (dir === "letters-fresh-naive-fair") return fresh as unknown as LetterSummary;
   try {
     const raw = fs.readFileSync(path.join(process.cwd(), "evals", dir, "summary.json"), "utf8");
     const d = JSON.parse(raw) as LetterSummary;

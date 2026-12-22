@@ -64,9 +64,8 @@ export default function Landing() {
   const heroClaim = { ...hero, entries: hero.entries.filter((e) => e.kind === "letter" || heroEntries.has(e.id)) };
   const entries = exampleClaim.entries.filter((e) => SHOWN.includes(e.id)).map((e) => ({ id: e.id, when: day.format(new Date(e.date)), kind: e.kind, text: e.text }));
   const f = landingFacts(runs, seedClaims.length, summary.claims.length);
-  const test = letterTests().find((t) => t.id === "letters-fresh")!;
-  const test2 = letterTests().find((t) => t.id === "letters-fresh2");
-  const test3 = letterTests().find((t) => t.id === "letters-fresh3");
+  const tests = [...letterTests()].reverse(); // set 1 first
+  const test = tests[0];
   const testClaims = Object.keys(test.data.paired.readyByClaim.lacuna).length;
 
   return (
@@ -167,7 +166,7 @@ export default function Landing() {
                 </div>
               ))}
             </dl>
-            <p className="mt-10 max-w-3xl text-lg leading-relaxed text-pretty">In a test on {testClaims} new synthetic claims, one plain prompt gave more letters ready to approve than our multi-step reader: {sum(test.data.plain.ready)} against {sum(test.data.lacuna.ready)} of {test.data.lacuna.itemRuns}.{test2 && <> We found the cause, fixed it and ran a second test on 12 more claims: Lacuna {sum(test2.data.lacuna.ready)}, the plain prompt {sum(test2.data.plain.ready)}, a gap that could be chance.</>}{test3 && <> On a third set of 12 harder claims, the plain prompt led again: {sum(test3.data.plain.ready)} against {sum(test3.data.lacuna.ready)}. So the plan reads with one plain prompt.</>} Reading is the easy part. Lacuna also checks every refusal against every letter, asks a person to approve, and keeps the record.{" "}<Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the test and the plain prompt next to it</Link></p>
+            <p className="mt-10 max-w-3xl text-lg leading-relaxed text-pretty">We tested Lacuna on three sets of {testClaims} new synthetic claims against a naive prompt, the one line a person would type. Ready letters: Lacuna {tests.map((t) => sum(t.data.lacuna.ready)).join(", ")}; the naive prompt {tests.map((t) => sum(t.data.plain.ready)).join(", ")}, of about {test.data.lacuna.itemRuns} each. The naive prompt found the refusals, but gave a reason the file never gave in {tests.reduce((n, t) => n + t.data.plain.invented, 0)} letters. Reading is the easy part. Lacuna also checks every refusal against every letter, asks a person to approve, and keeps the record.{" "}<Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the tests</Link></p>
           </div>
         </section>
       </main>

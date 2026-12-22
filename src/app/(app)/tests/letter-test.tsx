@@ -26,11 +26,11 @@ const kindLabel = (k: string) => KIND[k] ?? k.replace(/_/g, " ");
 export function letterHeadline({ data: d }: LetterTest) {
   const l = sum(d.lacuna.ready);
   const p = sum(d.plain.ready);
-  const counts = `Lacuna ${l}, plain prompt ${p}, of ${d.lacuna.itemRuns} item runs.`;
+  const counts = `Lacuna ${l}, naive prompt ${p}, of ${d.lacuna.itemRuns} item runs.`;
   if (l === p) return `The two gave the same number of ready letters: ${counts}`;
   // Name a winner only when the sign flip test says the gap is unlikely to be chance.
   if (d.paired.p >= 0.05) return `No clear winner: ${counts} A gap this size could be chance.`;
-  return `${p > l ? "The plain prompt" : "Lacuna"} gave more ready letters: ${counts} The gap is unlikely to be chance.`;
+  return `${p > l ? "The naive prompt" : "Lacuna"} gave more ready letters: ${counts} The gap is unlikely to be chance.`;
 }
 
 /** A bar per method for each kind, with its number at the end. Same scale for all bars. */
@@ -84,7 +84,7 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
 
   const kinds = Object.entries(a.kinds ?? {}).map(([k, s]) => [k, { lacuna: s, plain: b.kinds![k], of: s.of }] as const);
   const gap = [...kinds].sort((x, y) => Math.abs(y[1].lacuna.ready - y[1].plain.ready) - Math.abs(x[1].lacuna.ready - x[1].plain.ready))[0];
-  const kindSummary = gap && `Biggest gap: ${kindLabel(gap[0]).toLowerCase()}. Lacuna ${gap[1].lacuna.ready}, plain prompt ${gap[1].plain.ready}, of ${gap[1].of}.`;
+  const kindSummary = gap && `Biggest gap: ${kindLabel(gap[0]).toLowerCase()}. Lacuna ${gap[1].lacuna.ready}, naive prompt ${gap[1].plain.ready}, of ${gap[1].of}.`;
 
   const perClaim: Row[] = ids.map((id) => {
     const x = paired.readyByClaim.lacuna[id];
@@ -103,7 +103,7 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
         <Stat label={`Letters ready, of ${n}`} a={{ text: String(la), win: wl }} b={{ text: String(lb), win: wp }} />
         <StatOne label="Could it be chance?" value={chanceAnswer(paired.p)} note={`${chanceWords(paired.p)} Sign flip test, p = ${pValue(paired.p)}.`} />
         <Stat label={`Refusals found, of ${n}`} a={{ text: String(a.checks.found) }} b={{ text: String(b.checks.found) }} />
-        <Stat label="Cost of all runs" a={{ text: money(a.costUsd) }} b={{ text: money(b.costUsd) }} note={`Time: Lacuna ${a.minutes} min, plain prompt ${b.minutes} min.`} />
+        <Stat label="Cost of all runs" a={{ text: money(a.costUsd) }} b={{ text: money(b.costUsd) }} note={`Time: Lacuna ${a.minutes} min, naive prompt ${b.minutes} min.`} />
       </Headline>
       <Accordion multiple>
         {kinds.length > 0 && (
@@ -115,7 +115,7 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
           </AccordionItem>
         )}
         <AccordionItem value="claim">
-          <AccordionTrigger summary={`${ids.length} claims. The plain prompt is ahead on ${behind}, Lacuna on ${ahead}.`}>By claim</AccordionTrigger>
+          <AccordionTrigger summary={`${ids.length} claims. The naive prompt is ahead on ${behind}, Lacuna on ${ahead}.`}>By claim</AccordionTrigger>
           <AccordionContent>
             <Compare rows={perClaim} first={`Claim, ready letters in ${runs} runs`} />
           </AccordionContent>

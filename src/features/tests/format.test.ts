@@ -8,8 +8,8 @@ describe("format", () => {
     expect(pValue(0.0004)).toBe("below 0.001");
     expect(pValue(0.0386)).toBe("0.039");
   });
-  it("says first when the plain prompt is as good or better", () => {
-    expect(headline({ found: 30, n: 44, range: r }, { found: 33, n: 44, range: r }, 0.5)).toContain("The plain prompt found more than Lacuna.");
+  it("says first when the one-call prompt is as good or better", () => {
+    expect(headline({ found: 30, n: 44, range: r }, { found: 33, n: 44, range: r }, 0.5)).toContain("The one-call prompt found more than Lacuna.");
     expect(headline({ found: 30, n: 44, range: r }, { found: 30, n: 44, range: r }, 1)).toContain("as many as");
   });
   it("uses the p value only when Lacuna is ahead", () => {

@@ -4,31 +4,28 @@ import { letterHeadline } from "./letter-test";
 
 describe("letter tests", () => {
   const tests = letterTests();
-  const set1 = tests.find((t) => t.id === "letters-fresh")!;
-  const set2 = tests.find((t) => t.id === "letters-fresh2")!;
-  it("shows the newest test first", () => expect(tests[0].id).toBe("letters-fresh3"));
-  it("names the plain prompt ahead on set 3", () => {
-    const set3 = tests.find((t) => t.id === "letters-fresh3")!;
+  const set1 = tests.find((t) => t.id === "letters-fresh-naive-fair")!;
+  const set2 = tests.find((t) => t.id === "letters-fresh2-naive-fair")!;
+  const set3 = tests.find((t) => t.id === "letters-fresh3-naive-fair")!;
+  it("shows the newest test first", () => expect(tests[0].id).toBe("letters-fresh3-naive-fair"));
+  it("labels the three sets", () => {
     expect(set3.label).toBe("Set 3 (newest)");
-    expect(letterHeadline(set3)).toContain("The plain prompt gave more ready letters: Lacuna 271, plain prompt 319");
-  });
-  it("reads the first 12 claim test from the data file", () => {
-    expect(set1.title).toContain("12 new synthetic claims");
-    expect(set1.label).toBe("Set 1");
     expect(set2.label).toBe("Set 2");
-    expect(sum(set1.data.plain.ready)).toBe(345);
-    expect(sum(set1.data.lacuna.ready)).toBe(316);
+    expect(set1.label).toBe("Set 1");
+    expect(set1.title).toContain("12 new synthetic claims");
+  });
+  it("reads Lacuna against the naive prompt from the data files", () => {
+    expect([set1, set2, set3].map((t) => sum(t.data.lacuna.ready))).toEqual([316, 302, 271]);
+    expect([set1, set2, set3].map((t) => sum(t.data.plain.ready))).toEqual([33, 20, 17]);
   });
   it("names a winner when the gap is unlikely to be chance", () => {
-    const h = letterHeadline(set1);
-    expect(h).toContain("The plain prompt gave more ready letters");
-    expect(h).toContain("Lacuna 316, plain prompt 345");
+    const h = letterHeadline(set3);
+    expect(h).toContain("Lacuna gave more ready letters: Lacuna 271, naive prompt 17");
     expect(h).toContain("unlikely to be chance");
   });
   it("names no winner when the gap could be chance", () => {
-    const h = letterHeadline(set2);
+    const h = letterHeadline({ ...set2, data: { ...set2.data, paired: { ...set2.data.paired, p: 0.7 } } });
     expect(h).toContain("No clear winner");
-    expect(h).toContain("Lacuna 290, plain prompt 281");
     expect(h).not.toContain("gave more");
   });
 });

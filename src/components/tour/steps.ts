@@ -18,7 +18,7 @@ const TOURS: Record<string, TourStep[]> = {
     { on: "[data-tour=file]", title: "The claim file", body: "Open the full file to check any quote against its source." },
   ],
   tests: [
-    { on: main, title: "Test results", body: "This page compares Lacuna with one plain prompt on synthetic claims." },
+    { on: main, title: "Test results", body: "This page compares Lacuna with a naive prompt on synthetic claims." },
     { on: "[data-tour=test-tabs]", title: "One test a tab", body: "Each tab is one test. The newest is first." },
     { on: "[data-tour=tests-result]", title: "One result", body: "What each method found and missed on the same claims." },
     { on: "[data-tour=tests-how]", title: "How the test was done", body: "What was read, what counts as ready, and the limits of the test." },

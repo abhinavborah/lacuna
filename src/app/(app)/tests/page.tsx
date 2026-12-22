@@ -11,7 +11,7 @@ export default function Page() {
   return (
     <>
       <PageHeader title="Test results">
-        Lacuna against one plain prompt. Three sets of 12 synthetic claims the engine had never seen, with a plan written before each. The first run used 8 claims and counted refusals found.
+        Lacuna against a naive prompt, the one line a person would type. Three sets of 12 synthetic claims the engine had never seen. The review notice and time limit are not counted, because the naive prompt had no contact list. The first run used 8 claims and a one-call prompt with Lacuna&apos;s rules.
       </PageHeader>
       <div className="flex w-full min-w-0 flex-col gap-8 px-4 pb-12 md:px-8">
         <TestHistory tests={tests} />

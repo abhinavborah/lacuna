@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import summary from "@/features/tests/summary.json";
 import { better, chanceAnswer, chanceWords, headline, pValue, range } from "@/features/tests/format";
-import { Compare, Headline, LINK, money, Stat, StatOne, type Row } from "./parts";
+import { Compare, FIRST_METHODS, Headline, LINK, money, Stat, StatOne, type Row } from "./parts";
 
 type Miss = { claimId: string; name: string; text: string };
 type Wrong = { claimId: string; name: string; quote: string; label: string | null };
@@ -84,22 +84,22 @@ export function FirstTest() {
   return (
     <section aria-label="First test" className="flex max-w-6xl min-w-0 flex-col gap-6">
       <Headline title={`First test on ${claims.length} held-out claims`} verdict={headline(m.noletter, m.plain, p.p)}>
-        <Stat label={`Refusals found, of ${m.noletter.n}`} a={{ text: String(m.noletter.found), win: fa }} b={{ text: String(m.plain.found), win: fb }} />
+        <Stat names={FIRST_METHODS} label={`Refusals found, of ${m.noletter.n}`} a={{ text: String(m.noletter.found), win: fa }} b={{ text: String(m.plain.found), win: fb }} />
         <StatOne label="Could it be chance?" value={chanceAnswer(p.p)} note={`${chanceWords(p.p)} With so few differing items, this test cannot tell the two apart. McNemar test, p = ${pValue(p.p)}.`} />
-        <Stat label="False rows" a={{ text: String(m.noletter.falseRowCount) }} b={{ text: String(m.plain.falseRowCount) }} />
-        <Stat label="Cost" a={{ text: money(m.noletter.costUsd) }} b={{ text: money(m.plain.costUsd) }} note={`Time: Lacuna ${m.noletter.seconds} s, plain prompt ${m.plain.seconds} s.`} />
+        <Stat names={FIRST_METHODS} label="False rows" a={{ text: String(m.noletter.falseRowCount) }} b={{ text: String(m.plain.falseRowCount) }} />
+        <Stat names={FIRST_METHODS} label="Cost" a={{ text: money(m.noletter.costUsd) }} b={{ text: money(m.plain.costUsd) }} note={`Time: Lacuna ${m.noletter.seconds} s, plain prompt ${m.plain.seconds} s.`} />
       </Headline>
       <Accordion multiple>
         <AccordionItem value="claims">
-          <AccordionTrigger summary={`${claims.length} claims. Paired by item: ${p.both} found by both, ${p.onlyNoletter} only by Lacuna, ${p.onlyPlain} only by the plain prompt, ${p.neither} by neither.`}>By claim</AccordionTrigger>
+          <AccordionTrigger summary={`${claims.length} claims. Paired by item: ${p.both} found by both, ${p.onlyNoletter} only by Lacuna, ${p.onlyPlain} only by the one-call prompt, ${p.neither} by neither.`}>By claim</AccordionTrigger>
           <AccordionContent>
-            <Compare rows={claimRows} first="Claim" wrap />
+            <Compare names={FIRST_METHODS} rows={claimRows} first="Claim" wrap />
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="measures">
           <AccordionTrigger summary={`All ${measures.length} measures, side by side.`}>All measures</AccordionTrigger>
           <AccordionContent>
-            <Compare rows={measures} first="Measure" wrap />
+            <Compare names={FIRST_METHODS} rows={measures} first="Measure" wrap />
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="missed">
@@ -108,8 +108,8 @@ export function FirstTest() {
             <div className="flex flex-col gap-4 p-4 pt-1">
               <Rows title="Lacuna, missed" rows={nl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="Lacuna missed none." />
               <Rows title="Lacuna, false rows" rows={nl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}, which has a different answer in the key` : "matches no item in the key" }))} empty="Lacuna listed no false rows." />
-              <Rows title="Plain prompt, missed" rows={pl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="The plain prompt missed none." />
-              <Rows title="Plain prompt, false rows" rows={pl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}` : "matches no item in the key" }))} empty="The plain prompt listed no false rows." />
+              <Rows title="One-call prompt, missed" rows={pl.missed.map((x) => ({ claimId: x.claimId, name: x.name, text: x.text }))} empty="The plain prompt missed none." />
+              <Rows title="One-call prompt, false rows" rows={pl.falseRows.map((x) => ({ claimId: x.claimId, name: x.name, text: x.quote, note: x.label ? `matches ${x.label}` : "matches no item in the key" }))} empty="The plain prompt listed no false rows." />
             </div>
           </AccordionContent>
         </AccordionItem>
@@ -118,14 +118,14 @@ export function FirstTest() {
           <AccordionContent>
             <ul className="m-0 flex list-disc flex-col gap-1.5 px-4 pt-1 pb-4 pl-9 text-sm">
             <li>Both methods used the same model, {summary.model}, through the claude command, on the same masked files.</li>
-            <li>The plain prompt reads the whole file in one call. It was told what an unwritten refusal is and was not given the answer key.</li>
+            <li>The one-call prompt reads the whole file in one call. It was told what an unwritten refusal is and was not given the answer key.</li>
             <li>A refusal counts as found when its item shares an entry id with the key, or has the same name or an alias. Each row can match only one key item.</li>
             <li>The claim files are synthetic. Claude wrote them, separately from the prompts under test. No insurer data was used.</li>
             <li>After the runs, a review found one wrong label, the East fence in C-0526. It is corrected here, and both methods missed it. Four other labels are open to debate.</li>
             <li>The review also found errors in the rules that set the trays. They are fixed in this app. The score is still the one from before the fix, because these claims are no longer new to the rules.</li>
             <li>One pass, {summary.n} items in {claims.length} claims. The ranges are wide for a sample this small.</li>
             <li>Both methods scored near the top, so these files may be too easy to separate them. Longer or messier files could give another result.</li>
-            <li>Costs use the engine price per token. The plain prompt is one call per claim, so it is cheaper and faster.</li>
+            <li>Costs use the engine price per token. The one-call prompt is one call per claim, so it is cheaper and faster.</li>
             <li>Nothing here says how the tool does on a real insurer file.</li>
           </ul>
           </AccordionContent>
