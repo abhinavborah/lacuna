@@ -155,7 +155,7 @@ describe("reasonCheck", () => {
 
 describe("draftLetter with the reason check", () => {
   it("explains the checked reason, and keeps the reasons from rules when the check fails", async () => {
-    const pick = [{ itemId: "storage", provisionId: "p1", quote: "while the home is not fit to live in", application: "The house is fit to live in again, so we stop paying for the storage unit." }];
+    const pick = [{ itemId: "storage", fact: "house is fit to live in", provisionId: "p1", quote: "while the home is not fit to live in", application: "The house is fit to live in again, so we stop paying for the storage unit." }];
     const ok = fake([{ itemId: "storage", add: [{ entryId: "E4", text: "house is fit to live in, so the family can move back" }], notes: ["Read the money clause aloud to PH."] }], pick);
     const d = await draftLetter(claim, [storage], { model: ok.model });
     expect(ok.prompts).toHaveLength(2);

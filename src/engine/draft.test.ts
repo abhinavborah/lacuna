@@ -35,8 +35,8 @@ describe("draftLetter", () => {
   it("keeps a quote that is in the policy and drops one that is not", async () => {
     const d = await draftLetter(exampleClaim, items, {
       model: fakeModel([
-        { itemId: "meals", provisionId: "cov-d", quote: "we cover any necessary increase in living expenses", application: "Meals with family are a normal cost, so they are not an increase." },
-        { itemId: "cleaning", provisionId: "settle", quote: "we will pay whatever it costs", application: "Cleaning is not covered." },
+        { itemId: "meals", fact: "Meals with family are normal cost", provisionId: "cov-d", quote: "we cover any necessary increase in living expenses", application: "Meals with family are a normal cost, so they are not an increase." },
+        { itemId: "cleaning", fact: "", provisionId: "settle", quote: "we will pay whatever it costs", application: "Cleaning is not covered." },
       ]),
     });
     expect(d.sections[0]).toMatchObject({ provisionId: "cov-d", provisionQuote: "we cover any necessary increase in living expenses", application: "Meals with family are a normal cost, so they are not an increase.", provisionFits: false });
@@ -44,11 +44,18 @@ describe("draftLetter", () => {
     expect(d.sections[1]).toMatchObject({ provisionId: "settle", provisionQuote: "", application: "", provisionFits: false });
   });
   it("drops an explanation with a number that the file and the provision do not hold", async () => {
-    const d = await draftLetter(exampleClaim, items, { model: fakeModel([{ itemId: "meals", provisionId: "cov-d", quote: "x", application: "We pay up to $75 a day." }]) });
+    const d = await draftLetter(exampleClaim, items, { model: fakeModel([{ itemId: "meals", fact: "Meals with family", provisionId: "cov-d", quote: "x", application: "We pay up to $75 a day." }]) });
     expect(d.sections[0].application).toBe("");
   });
+  it("drops an explanation whose fact is not word for word in the reason, and keeps the provision", async () => {
+    const pick = { itemId: "meals", provisionId: "cov-d", quote: "x", application: "Meals with family are a normal cost, so they are not an increase." };
+    for (const fact of ["", "meals are a normal cost"]) {
+      const d = await draftLetter(exampleClaim, items, { model: fakeModel([{ ...pick, fact }]) });
+      expect(d.sections[0]).toMatchObject({ provisionId: "cov-d", application: "" });
+    }
+  });
   it("ignores an unknown provision and a reason from the model", async () => {
-    const d = await draftLetter(exampleClaim, items, { model: fakeModel([{ itemId: "meals", provisionId: "nope", quote: "x", application: "x", reason: "invented" }]) });
+    const d = await draftLetter(exampleClaim, items, { model: fakeModel([{ itemId: "meals", fact: "x", provisionId: "nope", quote: "x", application: "x", reason: "invented" }]) });
     expect(d.sections[0]).toMatchObject({ provisionId: null, provisionQuote: "", reason: "Meals with family are normal cost, not on ALE." });
     expect(d.sections[1].reason).toBe("");
   });
