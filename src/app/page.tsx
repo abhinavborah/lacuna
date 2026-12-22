@@ -10,6 +10,7 @@ import { savedRuns } from "@/runs";
 import summary from "@/features/tests/summary.json";
 import { ClaimStory, type Step } from "@/features/landing/claim-story";
 import { HeroDemo } from "@/features/landing/hero-demo";
+import { ThemeIcon, ThemeSwitch } from "@/components/theme-switch";
 import { renderLetter } from "@/contract";
 import { draftFromRules } from "@/engine/draft";
 import { cn } from "@/lib/utils";
@@ -77,6 +78,7 @@ export default function Landing() {
           <nav aria-label="Main" className="flex items-center gap-6 text-base font-medium">
             <a href="#claim" className="hidden min-h-6 rounded-sm py-1 underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/60 sm:block">How it works</a>
             <a href="#rule" className="hidden min-h-6 rounded-sm py-1 underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-ring/60 sm:block">Why it matters</a>
+            <ThemeSwitch side="bottom" align="end" trigger={<button type="button" aria-label="Theme" className="inline-flex size-10 items-center justify-center rounded-md outline-none hover:bg-foreground/5 focus-visible:ring-3 focus-visible:ring-ring/60"><ThemeIcon className="size-5" strokeWidth={1.6} /></button>} />
             <Link href="/worklist" className={cn(button, "h-10 bg-primary px-4 text-primary-foreground")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </nav>
         </header>
@@ -173,7 +175,7 @@ export default function Landing() {
           <p className="max-w-3xl font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">Find the letters nobody wrote</p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             <Link href="/import" className="inline-flex h-11 items-center rounded-md text-base font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-3 focus-visible:ring-white/60">Add a claim file</Link>
-            <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
+            <Link href="/worklist" className={cn(button, "bg-white text-ink focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </div>
         </div>
         <p className="mt-20 text-sm text-white/75 tabular-nums">Synthetic claims. Read by {f.model}. Last run {f.lastRun}.</p>
