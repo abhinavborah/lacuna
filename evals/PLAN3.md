@@ -34,3 +34,6 @@ The cuts in the addendum above are taken back. Engine v2 runs on set 3 from its 
 
 ## Note on order (2026-12-22, before any result was read)
 For time, the judge starts before the blind labels are settled. No score is printed or read until they are. The judge cache is keyed by the full prompt, so an item whose key changes in the settlement is judged again with the new key.
+
+## Label settlement (2026-12-22, about 14:40, before any score was read)
+The blind labeller matched 143 of the 144 key items that need a letter, found no extra item, and marked 4 items unsure that agree with the key (3 take back money already paid, 1 with an unclear refused amount). One difference: C-0902 skylight, a duplicate payment taken back, was labelled needs_letter in the key. The blind label is right: nothing was refused, the item was paid once. Settled as closed. Set 3 now has 143 items that need a letter, so a method has 429 item runs. The test and its rule do not change.
