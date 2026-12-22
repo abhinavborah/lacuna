@@ -119,7 +119,7 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
             <Compare rows={measures} first="Measure" />
           </AccordionContent>
         </AccordionItem>
-        <AccordionItem value="how">
+        <AccordionItem value="how" data-tour="tests-how">
           <AccordionTrigger summary="What was read, what counts as ready, and the judge.">How the test was done and its limits</AccordionTrigger>
           <AccordionContent>
             <ul className="m-0 flex list-disc flex-col gap-1.5 px-4 pt-1 pb-4 pl-9 text-sm">

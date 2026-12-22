@@ -113,7 +113,7 @@ export function FirstTest() {
             </div>
           </AccordionContent>
         </AccordionItem>
-        <AccordionItem value="how">
+        <AccordionItem value="how" data-tour="tests-how">
           <AccordionTrigger summary="Same model and files for both. One pass, so the ranges are wide.">How the test was done and its limits</AccordionTrigger>
           <AccordionContent>
             <ul className="m-0 flex list-disc flex-col gap-1.5 px-4 pt-1 pb-4 pl-9 text-sm">

@@ -178,7 +178,7 @@ export function ImportForm() {
             <TabsList className="w-full sm:w-fit">
               <TabsTrigger value="paste" className="sm:px-3"><PenLine /> Paste</TabsTrigger>
               <TabsTrigger value="upload" className="sm:px-3"><FileUp /> Upload a .txt file</TabsTrigger>
-              <TabsTrigger value="sample" className="sm:px-3"><FlaskConical /> Use a sample</TabsTrigger>
+              <TabsTrigger value="sample" data-tour="sample" className="sm:px-3"><FlaskConical /> Use a sample</TabsTrigger>
             </TabsList>
 
             <TabsContent value="paste" className="grid gap-2">
@@ -241,7 +241,7 @@ export function ImportForm() {
           <p id={`${uid}-why`} className="text-sm text-muted-foreground" aria-live="polite">
             {reason ?? "Adding the claim does not read it. The claim page opens next."}
           </p>
-          <Button type="submit" size="lg" disabled={busy || !!reason} aria-describedby={`${uid}-why`} className="sm:min-w-40">
+          <Button type="submit" size="lg" data-tour="add-claim" disabled={busy || !!reason} aria-describedby={`${uid}-why`} className="sm:min-w-40">
             {busy ? <><Spinner data-icon="inline-start" /> Adding the claim</> : "Add the claim"}
           </Button>
         </div>
@@ -252,7 +252,7 @@ export function ImportForm() {
           <h2 className="font-medium">Format</h2>
           <FormatHelp />
         </section>
-        <section className="flex min-h-0 flex-col rounded-xl border bg-card">
+        <section data-tour="preview" className="flex min-h-0 flex-col rounded-xl border bg-card">
           <div className="flex items-baseline justify-between gap-3 border-b px-4 py-3">
             <h2 className="text-sm font-medium">Preview</h2>
             <p className="text-xs text-muted-foreground tabular-nums">

@@ -6,7 +6,8 @@ describe("tour steps", () => {
     expect(toursFor("/worklist")[1].on).toBe("[data-tour=rows]");
     expect(toursFor("/claims/C-0502")[2].on).toBe("[data-tour=trail]");
     expect(toursFor("/record").length).toBeGreaterThan(1);
-    expect(toursFor("/import")).toHaveLength(1);
+    expect(toursFor("/import").map((s) => s.on)).toEqual(["[data-tour=sample]", "[data-tour=preview]", "[data-tour=add-claim]"]);
+    expect(toursFor("/tests")).toHaveLength(4);
     expect(toursFor("/nowhere")).toHaveLength(1);
   });
   it("drops steps whose target is missing and keeps centred steps", () => {
