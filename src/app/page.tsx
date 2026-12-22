@@ -147,9 +147,9 @@ export default function Landing() {
           <div className="page-w">
             <div className="flex flex-col gap-6">
               <h2 className="font-serif text-4xl leading-[1.1] font-medium text-balance md:text-6xl">A missing letter is a fault that examiners count</h2>
-              <div className="flex max-w-3xl flex-col gap-5 sm:flex-row sm:items-center">
-                <p className="text-lg leading-relaxed text-pretty text-muted-foreground">California read 220 claim files of one home insurer. The report, adopted in May 2026, alleges these faults.</p>
-                <a href={EXAM} className="group/doc flex shrink-0 items-start gap-3 rounded-lg border bg-card px-4 py-3 shadow-sm outline-none transition-shadow duration-200 hover:shadow-md focus-visible:ring-3 focus-visible:ring-ring/50 sm:w-64">
+              <div className="grid items-center gap-x-10 gap-y-5 md:grid-cols-[7rem_minmax(0,1fr)_minmax(0,1fr)]">
+                <p className="text-lg leading-relaxed text-pretty text-muted-foreground md:col-span-2">California read 220 claim files of one home insurer. The report, adopted in May 2026, alleges these faults.</p>
+                <a href={EXAM} className="group/doc flex items-start gap-3 justify-self-start rounded-lg border bg-card px-4 py-3 shadow-sm outline-none transition-shadow duration-200 hover:shadow-md focus-visible:ring-3 focus-visible:ring-ring/50 sm:w-64">
                   <FileText aria-hidden className="mt-0.5 size-5 shrink-0 text-muted-foreground" />
                   <span className="text-sm leading-snug"><span className="block font-medium text-foreground">Market conduct report on State Farm General</span><span className="block text-muted-foreground">Adopted May 2026</span><span className="mt-1 inline-block text-link underline underline-offset-4">Read the report (PDF)</span></span>
                 </a>
@@ -166,7 +166,7 @@ export default function Landing() {
                 </div>
               ))}
             </dl>
-            <p className="mt-10 max-w-3xl text-lg leading-relaxed text-pretty">We tested Lacuna on three sets of {testClaims} new synthetic claims against a naive prompt, the one line a person would type. Ready letters: Lacuna {tests.map((t) => sum(t.data.lacuna.ready)).join(", ")}; the naive prompt {tests.map((t) => sum(t.data.plain.ready)).join(", ")}, of about {test.data.lacuna.itemRuns} each. The naive prompt found the refusals, but gave a reason the file never gave in {tests.reduce((n, t) => n + t.data.plain.invented, 0)} letters. Reading is the easy part. Lacuna also checks every refusal against every letter, asks a person to approve, and keeps the record.{" "}<Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the tests</Link></p>
+            <p className="mt-10 text-lg leading-relaxed text-pretty">We tested Lacuna on three sets of {testClaims} new synthetic claims against a naive prompt, the one line a person would type. Ready letters: Lacuna {tests.map((t) => sum(t.data.lacuna.ready)).join(", ")}; the naive prompt {tests.map((t) => sum(t.data.plain.ready)).join(", ")}, of about {test.data.lacuna.itemRuns} each. The naive prompt found the refusals, but gave a reason the file never gave in {tests.reduce((n, t) => n + t.data.plain.invented, 0)} letters. Reading is the easy part. Lacuna also checks every refusal against every letter, asks a person to approve, and keeps the record.{" "}<Link href="/tests" className="rounded-sm text-link underline underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">See the tests</Link></p>
           </div>
         </section>
       </main>
