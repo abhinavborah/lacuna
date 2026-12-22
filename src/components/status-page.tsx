@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 /** A full-page message for a missing page or an error, in the app's own type. */
 export function StatusPage({ code, lead, word, children, action }: { code: string; lead: string; word: string; children: React.ReactNode; action?: React.ReactNode }) {
   return (
-    <main id="main" className="grid min-h-svh place-items-center bg-background px-6 py-16">
+    <main id="main" data-status-page className="grid min-h-svh place-items-center bg-background px-6 py-16">
       <div className="flex max-w-xl flex-col items-center gap-6 text-center">
         <Image src={seal} alt="" width={72} height={72} priority />
         <p className="text-sm tracking-[0.14em] text-muted-foreground uppercase">{code}</p>

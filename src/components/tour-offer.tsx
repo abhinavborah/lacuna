@@ -8,8 +8,8 @@ import { Dialog, DialogClose, DialogContent, DialogDescription, DialogFooter, Di
 
 /** On the first visit to an app page, offer the tour once. The sidebar button stays the main way in. */
 export function TourOffer() {
-  // Not while a tour already runs (driver.js marks the body).
-  const offer = useSyncExternalStore(() => () => {}, () => shouldOffer(localStorage) && !document.body.classList.contains("driver-active"), () => false);
+  // Not while a tour already runs (driver.js marks the body), and not on a not-found or error page.
+  const offer = useSyncExternalStore(() => () => {}, () => shouldOffer(localStorage) && !document.body.classList.contains("driver-active") && !document.querySelector("[data-status-page]"), () => false);
   const [closed, setClosed] = useState(false);
   const [tour, setTour] = useState(false);
   const start = useRef(false);
