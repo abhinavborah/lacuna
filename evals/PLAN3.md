@@ -31,3 +31,6 @@ Published as it is. If v3 does not beat the plain prompt, the pack says so, and 
 
 ## Correction (2026-12-22, 14:40), before any result was read
 The cuts in the addendum above are taken back. Engine v2 runs on set 3 from its own commit 7c37deb (only its Lacuna arm; the plain prompt runs once, from the v3 commit, and is shared), so the Holm correction over the two tests holds as first planned. A blind labeller reads set 3 (planted entries and policy, exported by evals/export-blind.ts with no key) while the runs go; every difference is settled and counted before the judge runs.
+
+## Note on order (2026-12-22, before any result was read)
+For time, the judge starts before the blind labels are settled. No score is printed or read until they are. The judge cache is keyed by the full prompt, so an item whose key changes in the settlement is judged again with the new key.
