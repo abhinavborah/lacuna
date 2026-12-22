@@ -41,3 +41,9 @@ The result is published as it is. If v2 does not win, the pack keeps the plain p
 - Cost of all runs: $13.82 against $3.87. Time 34 against 16.3 minutes.
 - One Lacuna run failed once (no usable answer) and was run again, as the plan says.
 - Set 2 is now spent for tuning. It becomes a development set for engine v3; set 3 is the held-out test.
+
+## Development run: engine v3 on set 2 (2026-12-22, about 06:00)
+Set 2 is a development set after its test. This run is not a test result.
+- Engine at main after the reason check and reader route merges. Plain prompt files copied from letters-fresh2; the judge cache of the set 2 test was not saved, so the judge marked all letters again (plain prompt 280 now, 281 in the test).
+- Ready of 432: v3 315 (106, 106, 103), plain prompt 280. Found 432 against 425. False rows 3 against 0. Cost $19.30 against $3.87; 45.9 against 16.3 minutes.
+- Turned items: still 17 ready of 72. Cause found by the loss analysis: a later refusal entry with no reason empties the reason (sort.ts reasonSpans). Fixes follow in a later commit.
