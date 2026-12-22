@@ -91,7 +91,7 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
   // Bold marks a winner only where the test says the gap is unlikely to be chance.
   const [wl, wp] = paired.p < 0.05 ? better(la, lb) : [false, false];
   return (
-    <section aria-label={test.title} className="flex min-w-0 flex-col gap-6 xl:grid xl:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] xl:items-start xl:gap-10">
+    <section aria-label={test.title} className="flex min-w-0 flex-col gap-6 xl:grid xl:grid-cols-[minmax(0,34rem)_minmax(0,46rem)] xl:items-start xl:justify-start xl:gap-10">
       <Headline title={test.title} verdict={letterHeadline(test)}>
         <Stat label={`Letters ready, of ${n}`} a={{ text: String(la), win: wl }} b={{ text: String(lb), win: wp }} />
         <StatOne label="Could it be chance?" value={chanceAnswer(paired.p)} note={`${chanceWords(paired.p)} Sign flip test, p = ${pValue(paired.p)}.`} />
