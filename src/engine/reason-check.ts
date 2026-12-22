@@ -2,6 +2,7 @@ import { z } from "zod";
 import type { ClaimEvent, ClaimFile, Item } from "@/contract";
 import { findContact, type Masker } from "./mask";
 import type { ModelClient } from "./model";
+import { isYes, noTail } from "./sort";
 
 /** Entries shown before and after each "no" event of an item, in file order. */
 export const NEAR = 3;
@@ -13,20 +14,8 @@ const CheckSchema = z.object({
 
 const isNo = (k: ClaimEvent["kind"]) => k === "refusal" || k === "stop" || k === "part_payment";
 
-/** The "no" entries that can give the reason, latest first. Same walk by kind as reasonSpans in sort.ts. */
-function tailEntries(events: ClaimEvent[]): string[] {
-  const tail: string[] = [];
-  let yes = false;
-  let approved = false;
-  for (let i = events.length - 1; i >= 0; i--) {
-    const k = events[i].kind;
-    if (k === "payment" || k === "approval") {
-      yes = true;
-      if (k === "approval") approved = true;
-    } else if ((k === "stop" && !approved) || (!yes && (k === "refusal" || k === "part_payment"))) tail.push(events[i].entryId);
-  }
-  return [...new Set(tail)];
-}
+/** The "no" entries that can give the reason, latest first. Same walk as reasonSpans in sort.ts. */
+const tailEntries = (events: ClaimEvent[]) => [...new Set(noTail(events).map((e) => e.entryId))];
 
 /** The latest "no" entry that says an older reason was wrong or withdrawn (takesBackReason), or null. reasonSpans in sort.ts stops at the same entry. */
 function takeBack(item: Item, inFile: (id: string) => boolean): string | null {
@@ -104,7 +93,7 @@ ${list}
     const ans = answer.items.filter((a) => a.itemId === item.id);
     if (item.tray !== "needs_letter" || !ans.length) return item;
     const { ids } = shown.get(item.id)!;
-    const lastYes = item.events.findLast((e) => e.kind === "payment" || e.kind === "approval");
+    const lastYes = item.events.findLast((e) => isYes(e, item.events));
     const cut = takeBack(item, (id) => index.has(id));
     const text = item.reason ? dropNotes(item.reason.text, ans.flatMap((a) => a.notes.map((n) => masker.unmask(n).trim()))) : "";
     const source = text ? item.reason!.entryId : null;

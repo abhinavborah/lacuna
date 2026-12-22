@@ -135,6 +135,12 @@ describe("reasonCheck", () => {
     expect(r.reason).toEqual({ text: "the stain came out with one cleaning. Rug is clean and fine.", entryId: "E20" });
   });
 
+  it("does not count an approval as the last yes when its entry also refuses the item", async () => {
+    const rug = item("rug", [ev("approval", "E18"), ev("approval", "E20"), ev("refusal", "E20")], null);
+    const [r] = await check([{ itemId: "rug", add: [{ entryId: "E19", text: "the stain came out with one cleaning" }], notes: [] }], [rug]).out;
+    expect(r.reason).toEqual({ text: "the stain came out with one cleaning", entryId: "E19" });
+  });
+
   it("gives no reason when the whole reason was a note to staff", async () => {
     const only = { ...storage, reason: { text: "Read the money clause aloud to PH.", entryId: "E5" } };
     const [s] = await check([{ itemId: "storage", add: [], notes: ["Read the money clause aloud to PH."] }], [only]).out;
