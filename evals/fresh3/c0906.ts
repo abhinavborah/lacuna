@@ -53,7 +53,7 @@ const P = [
   vMail("shelf.ask2", "2026-04-20", "Tamarack Builders: revised built-in bookshelves quote with matching crown, $3,150.", 3150),
   note("hutch.no", "2026-04-24", "China cabinet from the dining room: the FD moved it to the lawn but PH left it out with the doors open for 3 weeks. The warping is from rain, not the fire. Not paying."),
   note("bench.no", "2026-04-28", "Late note. On 3/19 I told PH by phone the garage workbench is a no."),
-  note("books.no", "2026-05-04", "Cookbooks: no title list came in after 2 asks, only a total. Declined."),
+  note("books.no", "2026-05-04", "Cookbooks: PH sent a total only, no list of titles or prices. Declined."),
   adjMail("books.ask2", "2026-05-04", "To PH: closing the cookbooks, we never got a list of titles and prices."),
   note("shelf.no", "2026-05-12", "Den built-ins: no. Emberstone scope shows no fire or smoke in the den at all."),
   vMail("sew.rig", "2026-05-15", "Bobbin and Thread Repair: the craft room rig has a burned out motor from age. No soot or heat inside the case."),
@@ -116,7 +116,7 @@ export const source = { meta, planted: P, items };
 export const key: Record<string, LetterKey> = {
   range: { reason: "The old range was a basic 4 burner coil stove. The induction range with a warming drawer is a higher class of stove, so the $2,100 difference is an upgrade.", provisions: ["LIKE-KIND"], amounts: [2100] },
   patio: { reason: "The fire department moved the patio furniture to the lawn, but PH left it there in the rain for 3 weeks. The rot is from that.", provisions: ["NEGLECT"], amounts: [1600] },
-  cookbooks: { reason: "PH sent only a total and no list of titles and prices, after two asks.", provisions: ["INVENTORY"], amounts: [1800] },
+  cookbooks: { reason: "PH sent only a total, with no list of the titles and their prices.", provisions: ["INVENTORY"], amounts: [1800] },
   hutch: { reason: "The fire department moved the cabinet to the lawn, but PH left it out with the doors open for 3 weeks. The warping is from rain, not the fire.", provisions: ["NEGLECT"], amounts: [1900] },
   "smoke-cleaning": { reason: null, provisions: [null], amounts: [3460, 760] },
   chandelier: { reason: null, provisions: [null], amounts: [1150] },

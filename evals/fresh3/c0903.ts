@@ -1,5 +1,5 @@
 import { build, item, type Meta } from "@/data/build";
-import { adjMail, call, lay, letter, note, pay, phCall, phMail, sys, vMail, type LetterKey } from "./kit";
+import { adjMail, call, lay, letter, note, pay, phMail, sys, vMail, type LetterKey } from "./kit";
 
 // Smoke, CA. Wildfire smoke and ash got into a hillside cottage while the insd couple were evacuated.
 const P = [
@@ -21,7 +21,7 @@ const P = [
   phMail("comfort.ask", "2026-07-13", "Both down comforters smell. Replacing them would be $690.", 690),
   note("comfort.no1", "2026-07-14", "Comforters: not covered. Insd left the bedroom windows open during the smoke."),
   phMail("art.ask", "2026-07-15", "The seascape oil painting over the mantel has a yellow haze now. Restorer quote $1,800.", 1800),
-  phCall("dish.no", "2026-07-16", "Insd asked about the stoneware on the kitchen open shelf. Told insd they wash clean, just run them through the dishwasher. We're not replacing them."),
+  call("dish.no", "2026-07-16", "Insd asked about the stoneware on the kitchen open shelf. Told insd they wash clean, just run them through the dishwasher. We're not replacing them."),
   vMail("ducts.lab", "2026-07-17", "Alder Testing Lab: supply run samples show soot at 3 of 4 points. Report in portal."),
   note("ducts.yes2", "2026-07-18", "Lab confirms soot in the ducts. Duct cleaning approval is back on."),
   call("hall.no", "2026-07-20", "Told insd the hallway repaint isn't owed. Lab wipe on the hallway walls came back clean, no soot, so the walls get a wash and that's it."),

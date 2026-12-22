@@ -6,7 +6,7 @@ const P = [
   call("ctx.first", "2026-01-19", "1st contact w/ PH. Washer supply hose split overnight 1/17 in the upstairs laundry closet. Water came down through the kitchen ceiling of the lower unit. Upper unit has no water to the kitchen or bath, PH moving to a furnished short term rental for now."),
   invoice("plumb.inv", "2026-01-20", "Quillfeather Plumbing inv 2207. Line 1 after hours shutoff $285. Line 2 cut out and replace split supply hose and valve $340. Line 3 replace 18 ft galvanized branch line $1,960. Line 4 haul and disposal $95. Total $2,680.", 2680),
   note("packout.no", "2026-01-21", "Pack-out of upstairs contents: PH's brother boxed it all up, no vendor. Family labor isn't something we pay. Not covered."),
-  phMail("kfan.ask", "2026-01-22", "The ceiling fan in my kitchen shorted when the water came through. Electrician says replace it, quote attached, $340.", 340),
+  phMail("kfan.ask", "2026-01-22", "The ceiling fan in the lower unit kitchen shorted when the water came through. Electrician says replace it, quote attached, $340.", 340),
   pay("kfan.pay", "2026-01-23", "Payment: kitchen ceiling fan replacement, $340.", 340),
   phCall("truck.ask", "2026-01-24", "PH rented a 16 ft box truck to move their furniture to the short term rental. $460 for the day. Wants it reimbursed.", 460),
   note("ctx.rental", "2026-01-26", "Rental confirmed: 2 br, furnished, 3 month lease, in-unit stacked washer/dryer per the listing PH sent. ALE file opened."),
