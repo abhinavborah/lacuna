@@ -4,7 +4,9 @@ Finds the refusals in a claim file that never got a letter. A model reads the fi
 
 This is a prototype. All claims are synthetic, no letter is sent, and it has not been tested with an insurer.
 
-![Lacuna claim screen: one refusal, its quote, and the decision panel](docs/lacuna.webp)
+[![Watch the 1 minute walkthrough of Lacuna on YouTube](docs/lacuna.webp)](https://youtu.be/L3xL24TiI14)
+
+Watch the [1 minute walkthrough](https://youtu.be/L3xL24TiI14) or try the [live app](https://lacuna-opal.vercel.app) (read only).
 
 ## Result
 
