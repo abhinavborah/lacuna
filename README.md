@@ -4,6 +4,12 @@ Finds the refusals in a claim file that never got a letter. A model reads the fi
 
 This is a prototype. All claims are synthetic, no letter is sent, and it has not been tested with an insurer.
 
+![Lacuna claim screen: one refusal, its quote, and the decision panel](docs/lacuna.webp)
+
+## Result
+
+Three sets of 12 new synthetic claims, 3 runs each. Ready letters: Lacuna 316, 302 and 271; a naive prompt 33, 20 and 17. Details in [evals/NAIVE.md](evals/NAIVE.md).
+
 ## Run it
 
     npm install
