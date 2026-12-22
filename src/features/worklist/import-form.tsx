@@ -105,7 +105,7 @@ export function ImportForm() {
   }
 
   return (
-    <form onSubmit={submit} noValidate className="grid w-full gap-10 px-4 pb-12 md:px-8 lg:grid-cols-[minmax(0,3fr)_minmax(22rem,2fr)] lg:items-start">
+    <form onSubmit={submit} noValidate className="grid w-full gap-10 px-4 pb-12 md:px-8 lg:grid-cols-[minmax(0,3fr)_minmax(22rem,2fr)]">
       <FieldGroup className="gap-8">
         <Alert>
           <Info />
@@ -247,12 +247,12 @@ export function ImportForm() {
         </div>
       </FieldGroup>
 
-      <aside aria-label="Format, preview and next steps" className="flex flex-col gap-4 lg:sticky lg:top-6 lg:max-h-[calc(100svh-3rem)]">
+      <aside aria-label="Format, preview and next steps" className="flex flex-col gap-4">
         <section className="hidden flex-col gap-2 rounded-xl border bg-card p-4 text-sm lg:flex">
           <h2 className="font-medium">Format</h2>
           <FormatHelp />
         </section>
-        <section data-tour="preview" className="flex min-h-0 flex-col rounded-xl border bg-card">
+        <section data-tour="preview" className="flex min-h-0 flex-col rounded-xl border bg-card lg:flex-1">
           <div className="flex items-baseline justify-between gap-3 border-b px-4 py-3">
             <h2 className="text-sm font-medium">Preview</h2>
             <p className="text-xs text-muted-foreground tabular-nums">
@@ -262,7 +262,8 @@ export function ImportForm() {
           {rows.length === 0 ? (
             <p className="px-4 py-6 text-sm text-muted-foreground">Each entry shows here as you type, with any line that cannot be read.</p>
           ) : (
-            <ol className="max-h-96 min-h-0 divide-y overflow-y-auto lg:max-h-none">
+            <div className="relative lg:min-h-48 lg:flex-1">
+            <ol className="max-h-96 min-h-0 divide-y overflow-y-auto lg:absolute lg:inset-0 lg:max-h-none">
               {rows.slice(0, MAX_LINES).map((r) => (
                 <li key={r.line} className="grid grid-cols-[2rem_minmax(0,1fr)] gap-2 px-4 py-2.5 text-xs">
                   <span className="text-muted-foreground tabular-nums">{r.line}</span>
@@ -277,6 +278,7 @@ export function ImportForm() {
                 </li>
               ))}
             </ol>
+            </div>
           )}
         </section>
         <section className="flex flex-col gap-2 rounded-xl border bg-muted/40 p-4 text-sm">

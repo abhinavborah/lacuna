@@ -4,7 +4,7 @@ import { sum, type LetterTest } from "./letter-tests";
 export function TestHistory({ tests }: { tests: LetterTest[] }) {
   if (tests.length < 2) return null;
   return (
-    <ol aria-label="Tests so far" className={`m-0 grid max-w-6xl list-none gap-2 p-0 sm:gap-3 sm:grid-cols-2 ${tests.length > 2 ? "lg:grid-cols-3" : ""}`}>
+    <ol aria-label="Tests so far" className={`m-0 grid list-none gap-2 p-0 sm:gap-3 sm:grid-cols-2 ${tests.length > 2 ? "lg:grid-cols-3" : ""}`}>
       {tests.map((t) => {
         const l = sum(t.data.lacuna.ready);
         const p = sum(t.data.plain.ready);

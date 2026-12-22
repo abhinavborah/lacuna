@@ -82,7 +82,7 @@ export function FirstTest() {
   const missed = nl.missed.length + pl.missed.length;
   const wrong = nl.falseRows.length + pl.falseRows.length;
   return (
-    <section aria-label="First test" className="flex max-w-6xl min-w-0 flex-col gap-6">
+    <section aria-label="First test" className="flex min-w-0 flex-col gap-6">
       <Headline title={`First test on ${claims.length} held-out claims`} verdict={headline(m.noletter, m.plain, p.p)}>
         <Stat names={FIRST_METHODS} label={`Refusals found, of ${m.noletter.n}`} a={{ text: String(m.noletter.found), win: fa }} b={{ text: String(m.plain.found), win: fb }} />
         <StatOne label="Could it be chance?" value={chanceAnswer(p.p)} note={`${chanceWords(p.p)} With so few differing items, this test cannot tell the two apart. McNemar test, p = ${pValue(p.p)}.`} />

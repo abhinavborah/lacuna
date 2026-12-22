@@ -5,7 +5,7 @@ export function PageHeader({ title, children, actions, wide = false }: { title: 
       <div aria-hidden className="page-wash absolute inset-y-0 left-1/2 -z-10 w-[100vw] -translate-x-1/2" />
       <div className="min-w-0">
         <h1 className="font-serif text-3xl leading-tight font-medium text-balance">{title}</h1>
-        {children && <div className={`mt-1.5 text-sm text-muted-foreground ${wide ? "max-w-6xl" : "max-w-prose"}`}>{children}</div>}
+        {children && <div className={`mt-1.5 text-sm text-muted-foreground ${wide ? "" : "max-w-prose"}`}>{children}</div>}
       </div>
       {actions && <div className="flex items-center gap-2">{actions}</div>}
     </header>
