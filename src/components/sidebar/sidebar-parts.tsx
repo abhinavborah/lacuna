@@ -52,7 +52,9 @@ export function ClaimsNav({ side }: { side: SummaryProp }) {
   if (!side.claims.length) return null;
   return (
     <SidebarGroup className="min-h-0 group-data-[collapsible=icon]:hidden">
-      <SidebarGroupLabel>Claims</SidebarGroupLabel>
+      <SidebarGroupLabel className="justify-between">
+        Claims <span aria-hidden className="font-normal">Needs a letter</span>
+      </SidebarGroupLabel>
       <SidebarGroupContent>
         <SidebarMenu className="gap-0.5" aria-label="Claims">
           {side.claims.map((c) => {
@@ -61,12 +63,12 @@ export function ClaimsNav({ side }: { side: SummaryProp }) {
             const said = c.needsLetter === null ? "not read yet" : plural(c.needsLetter, "item needs", "items need") + " a letter";
             return (
               <SidebarMenuItem key={c.id}>
-                <SidebarMenuButton size="sm" isActive={active} aria-current={active ? "page" : undefined} aria-label={`${c.id}, ${c.title}, ${said}`} title={`${c.id}, ${c.title}`} className="pr-9" render={<Link href={href} />}>
+                <SidebarMenuButton size="sm" isActive={active} aria-current={active ? "page" : undefined} aria-label={`${c.id}, ${c.title}, ${said}`} title={`${c.id}, ${c.title}, ${said}`} className="pr-9" render={<Link href={href} />}>
                   <span className="shrink-0 tabular-nums">{c.id}</span>
                   <span className="truncate text-sidebar-foreground/60">{c.title}</span>
                 </SidebarMenuButton>
                 <SidebarMenuBadge aria-hidden className={c.needsLetter ? "top-1 text-amber-ink peer-hover/menu-button:text-amber-ink peer-data-active/menu-button:text-amber-ink" : "top-1 text-muted-foreground"}>
-                  {c.needsLetter === null ? "New" : count(c.needsLetter)}
+                  {c.needsLetter === null ? "Not read" : count(c.needsLetter)}
                 </SidebarMenuBadge>
               </SidebarMenuItem>
             );
