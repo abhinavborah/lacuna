@@ -1,0 +1,188 @@
+{
+  "claimId": "C-0910",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Rental car",
+      "entryIds": [
+        "E105",
+        "E306"
+      ],
+      "quote": "Told PH the rental car is off.",
+      "quoteEntryId": "E306",
+      "amount": 410,
+      "reason": "The hotel is 2 miles from the policyholder's office and the unit is 2.5 miles, so there is no extra commute cost.",
+      "provisionId": "USE",
+      "provisionQuote": "We pay the added cost to live elsewhere",
+      "application": "The policy pays the added cost of living elsewhere. The hotel is 2 miles from your office and the unit is 2.5 miles, so there is no extra commute cost to pay."
+    },
+    {
+      "name": "Vinyl records",
+      "entryIds": [
+        "E105",
+        "E126",
+        "E1050",
+        "E1071"
+      ],
+      "quote": "Records: no list of titles since we asked on 9/21. Denied.",
+      "quoteEntryId": "E1050",
+      "amount": 3000,
+      "reason": "The policyholder has not sent the list of titles with what each is worth, which was asked for on 9/21.",
+      "provisionId": "LISTS",
+      "provisionQuote": "Send us the receipts, bills and lists we ask for",
+      "application": "The policy asks you to send the lists we ask for to show your loss. We asked on 9/21 for a list of the record titles with what each is worth, and we have not received it."
+    },
+    {
+      "name": "Interior paint",
+      "entryIds": [
+        "E159",
+        "E174",
+        "E966"
+      ],
+      "quote": "Interior paint: approval taken back.",
+      "quoteEntryId": "E966",
+      "amount": 4400,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Wall and ceiling washing",
+      "entryIds": [
+        "E210",
+        "E804"
+      ],
+      "quote": "Pmt: Pinon Cleaning Co, unit 3C walls and ceilings, $3,100.",
+      "quoteEntryId": "E804",
+      "amount": 3900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Laptop payment recovery",
+      "entryIds": [
+        "E201",
+        "E909"
+      ],
+      "quote": "Taking the $1,400 back from PH's next payment.",
+      "quoteEntryId": "E909",
+      "amount": null,
+      "reason": "The technician cleaned the laptop and it works fine, with no fault found.",
+      "provisionId": "TECH",
+      "provisionQuote": "We replace electronics only when a qualified technician finds they cannot be made to work.",
+      "application": "The policy replaces electronics only when a qualified technician finds they cannot be made to work. The technician cleaned the laptop, it works fine and no fault was found."
+    },
+    {
+      "name": "Gaming PC",
+      "entryIds": [
+        "E336",
+        "E369",
+        "E1014"
+      ],
+      "quote": "Replacement not owed.",
+      "quoteEntryId": "E1014",
+      "amount": 2600,
+      "reason": "The technician cleaned the board and the PC boots and runs.",
+      "provisionId": "TECH",
+      "provisionQuote": "We replace electronics only when a qualified technician finds they cannot be made to work.",
+      "application": "The policy replaces electronics only when a qualified technician finds they cannot be made to work. The technician cleaned the board and the PC boots and runs."
+    },
+    {
+      "name": "Balcony glass railing",
+      "entryIds": [
+        "E384",
+        "E831"
+      ],
+      "quote": "It sits in the association's column on the master policy.",
+      "quoteEntryId": "E831",
+      "amount": 1700,
+      "reason": "The balcony railing sits in the association's column on the master policy.",
+      "provisionId": "MASTER",
+      "provisionQuote": "We do not cover any part of the building that the association's master policy must insure",
+      "application": "The policy does not cover parts of the building that the association's master policy must insure. The balcony railing sits in the association's column on the master policy."
+    },
+    {
+      "name": "Window blinds",
+      "entryIds": [
+        "E411",
+        "E840",
+        "E999"
+      ],
+      "quote": "Blinds: ultrasonic cleaning restored all 7. Denied.",
+      "quoteEntryId": "E999",
+      "amount": 1060,
+      "reason": "Ultrasonic cleaning restored all 7 blinds.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace it in that case.",
+      "application": "The policy pays to clean smoke damaged property when cleaning restores it, and does not pay to replace it in that case. Ultrasonic cleaning restored all 7 blinds."
+    },
+    {
+      "name": "Sectional couch",
+      "entryIds": [
+        "E231",
+        "E264",
+        "E861",
+        "E936"
+      ],
+      "quote": "Cleaning, not replacing. Not owed.",
+      "quoteEntryId": "E936",
+      "amount": 3200,
+      "reason": "Ashby got the smoke out of the sectional in one cleaning, so it was cleaned and not replaced.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace it in that case.",
+      "application": "The policy pays to clean smoke damaged property when cleaning restores it, and does not pay to replace it in that case. Ashby got the smoke out of the sectional in one cleaning."
+    },
+    {
+      "name": "Island counter stools",
+      "entryIds": [
+        "E279",
+        "E945"
+      ],
+      "quote": "wiped and degreased by Pinon, they came up like new. No.",
+      "quoteEntryId": "E945",
+      "amount": 660,
+      "reason": "Pinon wiped and degreased the stools and they came up like new.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace it in that case.",
+      "application": "The policy pays to clean smoke damaged property when cleaning restores it, and does not pay to replace it in that case. Pinon wiped and degreased the stools and they came up like new."
+    },
+    {
+      "name": "Rocking chair",
+      "entryIds": [
+        "E489",
+        "E894",
+        "E1041"
+      ],
+      "quote": "Ashby got the smoke out of the cushions. A new one isn't owed.",
+      "quoteEntryId": "E1041",
+      "amount": 1250,
+      "reason": "Ashby got the smoke out of the cushions.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace it in that case.",
+      "application": "The policy pays to clean smoke damaged property when cleaning restores it, and does not pay to replace it in that case. Ashby got the smoke out of the cushions."
+    },
+    {
+      "name": "Wine bottles",
+      "entryIds": [
+        "E1104",
+        "E1119"
+      ],
+      "quote": "the bottles are sealed, smoke can't get in, the labels just need a wipe.",
+      "quoteEntryId": "E1104",
+      "amount": 1150,
+      "reason": "The bottles are sealed, so smoke cannot get in, and the labels just need a wipe.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The bottles are sealed, so smoke cannot get in, and the labels just need a wipe."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to sue us on this claim. The last date to bring a suit is [date].",
+  "inputTokens": 61255,
+  "outputTokens": 4921,
+  "durationMs": 36292
+}

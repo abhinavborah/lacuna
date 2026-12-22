@@ -1,0 +1,190 @@
+{
+  "claimId": "C-0911",
+  "method": "plain",
+  "run": 2,
+  "items": [
+    {
+      "name": "Bronze garden statue",
+      "entryIds": [
+        "E100",
+        "E352"
+      ],
+      "quote": "Told PH we can't pay it.",
+      "quoteEntryId": "E352",
+      "amount": 2200,
+      "reason": "You have no receipt, no photo, and nothing else showing that you owned the statue or what it cost.",
+      "provisionId": "OWNED",
+      "provisionQuote": "You must give us proof that you owned the property and of its value",
+      "application": "The policy requires proof that you owned the property and of its value. The file holds no receipt, photo or other proof of ownership or cost for the statue."
+    },
+    {
+      "name": "Copper wire spools",
+      "entryIds": [
+        "E100",
+        "E900"
+      ],
+      "quote": "Building stock for a house mid build, which the theft section hands to the builder's risk policy.",
+      "quoteEntryId": "E900",
+      "amount": 1750,
+      "reason": "The spools are building stock for a house that was still being built, and the theft section hands such stock to the builder's risk policy.",
+      "provisionId": "BUILD",
+      "provisionQuote": "We do not cover theft of materials and supplies for use in the construction of a dwelling until the dwelling is finished and occupied.",
+      "application": "The copper spools were building stock for a house that was still under construction. The policy does not cover theft of construction materials and supplies until the dwelling is finished and occupied."
+    },
+    {
+      "name": "New range and fridge",
+      "entryIds": [
+        "E120",
+        "E952"
+      ],
+      "quote": "Theft of construction supplies before the house is done isn't covered.",
+      "quoteEntryId": "E952",
+      "amount": null,
+      "reason": "The range and fridge were not installed yet. They were remodel stock in the garage, and theft of construction supplies before the house is done is not covered.",
+      "provisionId": "BUILD",
+      "provisionQuote": "We do not cover theft of materials and supplies for use in the construction of a dwelling until the dwelling is finished and occupied.",
+      "application": "The range and fridge were not yet installed and were remodel stock kept in the garage. The policy does not cover theft of construction materials and supplies until the dwelling is finished and occupied."
+    },
+    {
+      "name": "Golf clubs and bag",
+      "entryIds": [
+        "E152",
+        "E166",
+        "E300",
+        "E420",
+        "E452",
+        "E1120"
+      ],
+      "quote": "Golf clubs: no.",
+      "quoteEntryId": "E1120",
+      "amount": 1900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Doorbell camera",
+      "entryIds": [
+        "E192",
+        "E200",
+        "E920"
+      ],
+      "quote": "Doorbell camera: pulling the approval.",
+      "quoteEntryId": "E920",
+      "amount": 260,
+      "reason": "The camera on the wall was the contractor's temporary camera. Your own camera is still in its box.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "The camera that was pulled off the wall was the contractor's temporary camera, not your own. The policy does not cover property of contractors or workers."
+    },
+    {
+      "name": "Antique mantel clock",
+      "entryIds": [
+        "E252",
+        "E266",
+        "E1092",
+        "E1100"
+      ],
+      "quote": "Mantel clock: no appraisal came since we asked on 6/17. Denied.",
+      "quoteEntryId": "E1092",
+      "amount": 2600,
+      "reason": "We asked for the old appraisal on 6/17 and it has not been provided.",
+      "provisionId": "OWNED",
+      "provisionQuote": "You must give us proof that you owned the property and of its value, when we ask.",
+      "application": "We asked you for the old appraisal of the clock, and it has not been provided. The policy requires proof of ownership and value when we ask."
+    },
+    {
+      "name": "Riding mower",
+      "entryIds": [
+        "E292",
+        "E966"
+      ],
+      "quote": "Lawn tractor from the side yard: the landscaper confirms it's the crew's own machine.",
+      "quoteEntryId": "E966",
+      "amount": 3100,
+      "reason": "The landscaper confirms the machine in the side yard is the crew's own machine, not yours.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "The landscaper confirms the machine taken from the side yard belongs to the crew. The policy does not cover property of contractors or workers, including their tools."
+    },
+    {
+      "name": "Telescope",
+      "entryIds": [
+        "E320",
+        "E1052",
+        "E1066"
+      ],
+      "quote": "SUV left unlocked, no forced entry. Not covered.",
+      "quoteEntryId": "E1052",
+      "amount": 1450,
+      "reason": "The telescope was taken from your SUV at the dark sky site on 5/30. The SUV was left unlocked and there was no forced entry.",
+      "provisionId": "VEHICLE",
+      "provisionQuote": "We do not cover theft from an unattended motor vehicle unless there are visible marks of forced entry.",
+      "application": "The telescope was taken from your unattended SUV, which was left unlocked with no forced entry. The policy does not cover theft from an unattended motor vehicle without visible marks of forced entry."
+    },
+    {
+      "name": "Rowing machine",
+      "entryIds": [
+        "E466",
+        "E492",
+        "E992"
+      ],
+      "quote": "Told PH the rowing machine is a no.",
+      "quoteEntryId": "E992",
+      "amount": 1700,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Pressure washer",
+      "entryIds": [
+        "E1000",
+        "E1020"
+      ],
+      "quote": "the pressure washer is out, it's the painter's machine, the painter confirmed.",
+      "quoteEntryId": "E1020",
+      "amount": 560,
+      "reason": "The pressure washer is the painter's machine, and the painter confirmed it.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "The pressure washer is the painter's own machine, as the painter confirmed. The policy does not cover property of contractors or workers, including their tools."
+    },
+    {
+      "name": "Garage side door repair",
+      "entryIds": [
+        "E220",
+        "E892"
+      ],
+      "quote": "Pmt: Larkfield Lock and Door, garage side door, $980.",
+      "quoteEntryId": "E892",
+      "amount": 1240,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Contractor's padlock",
+      "entryIds": [
+        "E400",
+        "E500",
+        "E520"
+      ],
+      "quote": "Inv 4471: padlock line left out, it's the contractor's padlock on his job box.",
+      "quoteEntryId": "E520",
+      "amount": 705,
+      "reason": "The padlock line was left out because it is the contractor's padlock on his job box.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "The padlock on the invoice belongs to the contractor and is on his job box. The policy does not cover property of contractors or workers."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit on this claim. The policy text does not give the date: [date].",
+  "inputTokens": 56843,
+  "outputTokens": 4650,
+  "durationMs": 28968
+}

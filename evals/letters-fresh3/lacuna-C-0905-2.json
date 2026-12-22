@@ -1,0 +1,2447 @@
+{
+  "claimId": "C-0905",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Gaming console",
+      "entryIds": [
+        "E46",
+        "E210"
+      ],
+      "quote": "Told PH the console is not covered, a person PH let stay took it.",
+      "quoteEntryId": "E210",
+      "amount": 620,
+      "reason": "PH's nephew, who stayed 2/20 to 2/28, has the console at his place, PH's sister confirmed. the console is not covered",
+      "provisionId": "GUEST",
+      "provisionQuote": "theft committed by a person who lives at the residence premises or by a person you let stay there",
+      "application": "We do not pay for your gaming console because the policy leaves out theft by a person you let stay in your home. Your nephew stayed from 2/20 to 2/28 and your sister confirmed he has the console, so we are declining this item."
+    },
+    {
+      "name": "Vintage watch",
+      "entryIds": [
+        "E46",
+        "E200"
+      ],
+      "quote": "the watch lands on PH's side of the ledger",
+      "quoteEntryId": "E200",
+      "amount": 2300,
+      "reason": "The $1,500 jewelry bucket is all used up by the ring, so the watch lands on PH's side of the ledger.",
+      "provisionId": "JEWELRY",
+      "provisionQuote": "We pay no more than $1,500 in total for theft of jewelry, watches, gems and furs.",
+      "application": "Your vintage watch counts as a watch, and the policy caps all theft payments for jewelry, watches, gems and furs at $1,500 in total. That full $1,500 has already gone to your grandmother's ring, so nothing is left to pay for the watch and we are declining this item."
+    },
+    {
+      "name": "Ultrabook",
+      "entryIds": [
+        "E100",
+        "E533"
+      ],
+      "quote": "Not PH's to claim.",
+      "quoteEntryId": "E533",
+      "amount": 1450,
+      "reason": "PH's employer's IT confirms it is theirs, issued to PH for work. Not PH's to claim.",
+      "provisionId": "EMPLOYER",
+      "provisionQuote": "property owned by your employer or furnished to you for your work",
+      "application": "We do not cover property that your employer owns or gave you for your work. Your employer's IT confirmed the ultrabook is theirs and was issued to you for work, so we are declining this item."
+    },
+    {
+      "name": "Back door repair",
+      "entryIds": [
+        "E110",
+        "E450"
+      ],
+      "quote": "Pmt: Juniper Door Works, back door repair, $610.",
+      "quoteEntryId": "E450",
+      "amount": 860,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Leather jacket",
+      "entryIds": [
+        "E150",
+        "E500",
+        "E510"
+      ],
+      "quote": "Not covered.",
+      "quoteEntryId": "E500",
+      "amount": 780,
+      "reason": "PH's sister says the nephew wore it out of the house when he left 2/28. A person PH let stay took it. Not covered.",
+      "provisionId": "GUEST",
+      "provisionQuote": "theft committed by a person who lives at the residence premises or by a person you let stay there",
+      "application": "We do not pay for your leather jacket because the policy leaves out theft by a person you let stay in your home. Your sister says your nephew wore the jacket out of the house when he left on 2/28, so we are declining this item."
+    },
+    {
+      "name": "Drone",
+      "entryIds": [
+        "E183",
+        "E283",
+        "E546"
+      ],
+      "quote": "Drone: decline.",
+      "quoteEntryId": "E546",
+      "amount": 1100,
+      "reason": "The serial PH sent belongs to a different model than the one listed, so no proof PH owned this drone.",
+      "provisionId": "PROOF",
+      "provisionQuote": "you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers",
+      "application": "For theft, the policy requires proof that you owned the property, and a serial number can serve as that proof. The serial you sent belongs to a different model than the drone you listed, so it does not show you owned this drone and we are declining this item."
+    },
+    {
+      "name": "Side window",
+      "entryIds": [
+        "E196",
+        "E260"
+      ],
+      "quote": "Pmt: Harbor Light Security inv 512, $685.",
+      "quoteEntryId": "E260",
+      "amount": 2585,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Slider lock",
+      "entryIds": [
+        "E196",
+        "E260"
+      ],
+      "quote": "Pmt: Harbor Light Security inv 512, $685.",
+      "quoteEntryId": "E260",
+      "amount": 2585,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Camera system",
+      "entryIds": [
+        "E196",
+        "E276"
+      ],
+      "quote": "not paying the new camera system line",
+      "quoteEntryId": "E276",
+      "amount": 2585,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Monitoring",
+      "entryIds": [
+        "E196",
+        "E260"
+      ],
+      "quote": "Pmt: Harbor Light Security inv 512, $685.",
+      "quoteEntryId": "E260",
+      "amount": 2585,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Espresso machine",
+      "entryIds": [
+        "E226",
+        "E483",
+        "E550"
+      ],
+      "quote": "Espresso machine: no.",
+      "quoteEntryId": "E550",
+      "amount": 1100,
+      "reason": "Not on the PD list or the supplement, no receipt, no picture of it in the house.",
+      "provisionId": "PROOF",
+      "provisionQuote": "you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers",
+      "application": "For theft, the policy requires proof that you owned the property, such as receipts or photos. You have no receipt and no picture of the espresso machine in the house, and it is not on your property list or the supplement, so we are declining this item."
+    },
+    {
+      "name": "Turntable",
+      "entryIds": [
+        "E83",
+        "E96",
+        "E476"
+      ],
+      "quote": "Turntable: approval from 3/19 withdrawn.",
+      "quoteEntryId": "E476",
+      "amount": 650,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Gift cards",
+      "entryIds": [
+        "E526"
+      ],
+      "quote": "the $150 in gift cards is a no",
+      "quoteEntryId": "E526",
+      "amount": null,
+      "reason": "the $200 money limit already went to the cash. the $150 in gift cards is a no",
+      "provisionId": "MONEY",
+      "provisionQuote": "We pay no more than $200 in total for money, bank notes, coins and gift cards.",
+      "application": "The policy caps all payments for money, bank notes, coins and gift cards at $200 in total. That $200 limit has already gone to your cash, so nothing is left for your $150 in gift cards and we are declining this item."
+    },
+    {
+      "name": "Leather handbag",
+      "entryIds": [
+        "E133",
+        "E146",
+        "E496",
+        "E560"
+      ],
+      "quote": "Handbag: still nothing to show the purchase after 2 asks. Denied.",
+      "quoteEntryId": "E560",
+      "amount": 1200,
+      "reason": "the receipt or the card statement showing the buy. still nothing to show the purchase after 2 asks",
+      "provisionId": "PROOF",
+      "provisionQuote": "you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it",
+      "application": "For theft, the policy requires proof that you owned the property when we ask for it. We asked you twice for the receipt or card statement showing you bought the handbag and have received nothing, so we are denying this item."
+    },
+    {
+      "name": "Camera kit",
+      "entryIds": [
+        "E60",
+        "E76",
+        "E126",
+        "E160",
+        "E176",
+        "E576"
+      ],
+      "quote": "Camera kit: no.",
+      "quoteEntryId": "E576",
+      "amount": 3850,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Spare key fob",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E26",
+            "date": "2026-03-11",
+            "quote": "spare car key fob taken from the hook by the door. Dealer charges $280 to cut and code a new one.",
+            "item": "car key fob",
+            "reason": null,
+            "sent": {
+              "item": "car key fob",
+              "quote": "spare car key fob taken from the hook by the door. Dealer charges $280 to cut and code a new one."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E26",
+            "date": "2026-03-11",
+            "quote": "Dealer charges $280 to cut and code a new one.",
+            "item": "spare key fob",
+            "reason": null,
+            "sent": {
+              "item": "spare key fob",
+              "quote": "Dealer charges $280 to cut and code a new one."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E33",
+            "date": "2026-03-12",
+            "quote": "Pmt: spare key fob, $280.",
+            "item": "spare key fob",
+            "reason": null,
+            "sent": {
+              "item": "spare key fob",
+              "quote": "Pmt: spare key fob, $280."
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L2",
+            "entryId": "E283",
+            "quote": "Spare key fob: paid 3/12.",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Diamond ring",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E46",
+            "date": "2026-03-13",
+            "quote": "my grandmother's diamond ring, appraised at $6,400",
+            "item": "diamond ring",
+            "reason": null,
+            "sent": {
+              "item": "diamond ring",
+              "quote": "my grandmother's diamond ring, appraised at $6,400"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E233",
+            "date": "2026-04-06",
+            "quote": "Pmt: jewelry, diamond ring, $1,500 (special limit).",
+            "item": "diamond ring",
+            "reason": null,
+            "sent": {
+              "item": "diamond ring",
+              "quote": "Pmt: jewelry, diamond ring, $1,500 (special limit)."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E233",
+            "date": "2026-04-06",
+            "quote": "Pmt: jewelry, diamond ring, $1,500 (special limit).",
+            "item": "diamond ring",
+            "reason": "special limit",
+            "sent": {
+              "item": "diamond ring",
+              "quote": "Pmt: jewelry, diamond ring, $1,500 (special limit)."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E250",
+            "quote": "We decline the rest, $4,900.",
+            "reason": "We pay no more than $1,500 in total for theft of jewelry"
+          }
+        ]
+      },
+      {
+        "name": "Cash",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E46",
+            "date": "2026-03-13",
+            "quote": "cash in the desk drawer, $900",
+            "item": "cash",
+            "reason": null,
+            "sent": {
+              "item": "cash",
+              "quote": "cash in the desk drawer, $900"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E246",
+            "date": "2026-04-06",
+            "quote": "Pmt: money, $200 (special limit).",
+            "item": "money",
+            "reason": null,
+            "sent": {
+              "item": "money",
+              "quote": "Pmt: money, $200 (special limit)."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E246",
+            "date": "2026-04-06",
+            "quote": "Pmt: money, $200 (special limit).",
+            "item": "cash",
+            "reason": "special limit",
+            "sent": {
+              "item": "cash",
+              "quote": "Pmt: money, $200 (special limit)."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E250",
+            "quote": "We decline the other $700.",
+            "reason": "We pay no more than $200 in total for money"
+          }
+        ]
+      },
+      {
+        "name": "Folding bikes",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E46",
+            "date": "2026-03-13",
+            "quote": "the 2 folding bikes from the side shed, $1,700 together",
+            "item": "folding bikes",
+            "reason": null,
+            "sent": {
+              "item": "folding bikes",
+              "quote": "the 2 folding bikes from the side shed, $1,700 together"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E460",
+            "date": "2026-05-12",
+            "quote": "PH asked whether to file a 2nd PD supplement for the bikes.",
+            "item": "bikes supplement",
+            "reason": null,
+            "sent": {
+              "item": "bikes supplement",
+              "quote": "PH asked whether to file a 2nd PD supplement for the bikes."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E250",
+            "quote": "We decline the bikes.",
+            "reason": "We do not cover property that is missing when there is no sign of theft and no one can say how or when it was lost."
+          }
+        ]
+      },
+      {
+        "name": "Gaming console",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E46",
+            "date": "2026-03-13",
+            "quote": "the gaming console and its controllers, $620",
+            "item": "gaming console",
+            "reason": null,
+            "sent": {
+              "item": "gaming console",
+              "quote": "the gaming console and its controllers, $620"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E210",
+            "date": "2026-04-03",
+            "quote": "Told PH the console is not covered, a person PH let stay took it.",
+            "item": "console",
+            "reason": "PH's nephew, who stayed 2/20 to 2/28, has the console at his place, PH's sister confirmed.",
+            "sent": {
+              "item": "console",
+              "quote": "Told PH the console is not covered, a person PH let stay took it."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Vintage watch",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E46",
+            "date": "2026-03-13",
+            "quote": "my vintage watch, the steel one, $2,300",
+            "item": "vintage watch",
+            "reason": null,
+            "sent": {
+              "item": "vintage watch",
+              "quote": "my vintage watch, the steel one, $2,300"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E200",
+            "date": "2026-04-02",
+            "quote": "the watch lands on PH's side of the ledger",
+            "item": "steel watch",
+            "reason": "The $1,500 jewelry bucket is all used up by the ring, so the watch lands on PH's side of the ledger.",
+            "sent": {
+              "item": "steel watch",
+              "quote": "the watch lands on PH's side of the ledger"
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Knife block",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E50",
+            "date": "2026-03-14",
+            "quote": "Knife block: not on the PD list. Not paying.",
+            "item": "knife block",
+            "reason": "not on the PD list",
+            "sent": {
+              "item": "knife block",
+              "quote": "Knife block: not on the PD list. Not paying."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E376",
+            "date": "2026-04-27",
+            "quote": "added items include a knife block with 7 knives. Value per PH $240.",
+            "item": "knife block",
+            "reason": null,
+            "sent": {
+              "item": "knife block",
+              "quote": "added items include a knife block with 7 knives. Value per PH $240."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E383",
+            "date": "2026-04-28",
+            "quote": "Knife block now on the PD supplement. My 3/14 note is wrong. Paying it.",
+            "item": "knife block",
+            "reason": null,
+            "sent": {
+              "item": "knife block",
+              "quote": "Knife block now on the PD supplement. My 3/14 note is wrong. Paying it."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E396",
+            "date": "2026-04-29",
+            "quote": "Pmt: knife block, $240.",
+            "item": "knife block",
+            "reason": null,
+            "sent": {
+              "item": "knife block",
+              "quote": "Pmt: knife block, $240."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Camera kit",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-03-16",
+            "quote": "Camera body plus 2 lenses and the bag are gone. Receipts attached, $3,850 total.",
+            "item": "camera kit",
+            "reason": null,
+            "sent": {
+              "item": "camera kit",
+              "quote": "Camera body plus 2 lenses and the bag are gone. Receipts attached, $3,850 total."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E76",
+            "date": "2026-03-17",
+            "quote": "Camera kit receipts look good. Approved $3,850.",
+            "item": "camera kit",
+            "reason": null,
+            "sent": {
+              "item": "camera kit",
+              "quote": "Camera kit receipts look good. Approved $3,850."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E76",
+            "date": "2026-03-17",
+            "quote": "Approved $3,850.",
+            "item": "camera kit",
+            "reason": null,
+            "sent": {
+              "item": "camera kit",
+              "quote": "Approved $3,850."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E126",
+            "date": "2026-03-23",
+            "quote": "HOLD camera kit. Receipts are in another name, not PH's.",
+            "item": "camera kit",
+            "reason": "Receipts are in another name, not PH's.",
+            "sent": {
+              "item": "camera kit",
+              "quote": "HOLD camera kit. Receipts are in another name, not PH's."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E126",
+            "date": "2026-03-23",
+            "quote": "HOLD camera kit.",
+            "item": "camera kit",
+            "reason": "Receipts are in another name, not PH's.",
+            "sent": {
+              "item": "camera kit",
+              "quote": "HOLD camera kit."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E160",
+            "date": "2026-03-27",
+            "quote": "The name on the camera receipts is my name before I married. Marriage certificate attached.",
+            "item": "camera claim",
+            "reason": null,
+            "sent": {
+              "item": "camera claim",
+              "quote": "The name on the camera receipts is my name before I married. Marriage certificate attached."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E176",
+            "date": "2026-03-28",
+            "quote": "Approval back on.",
+            "item": "camera claim",
+            "reason": null,
+            "takesBackReason": true,
+            "sent": {
+              "item": "camera claim",
+              "quote": "Approval back on."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E576",
+            "date": "2026-06-24",
+            "quote": "Camera kit: no.",
+            "item": "camera kit",
+            "reason": null,
+            "sent": {
+              "item": "camera kit",
+              "quote": "Camera kit: no."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Turntable",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E83",
+            "date": "2026-03-18",
+            "quote": "They took the turntable too, $650 new.",
+            "item": "turntable",
+            "reason": null,
+            "sent": {
+              "item": "turntable",
+              "quote": "They took the turntable too, $650 new."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E96",
+            "date": "2026-03-19",
+            "quote": "Turntable approved on this call, $650.",
+            "item": "turntable",
+            "reason": null,
+            "sent": {
+              "item": "turntable",
+              "quote": "Turntable approved on this call, $650."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E476",
+            "date": "2026-05-14",
+            "quote": "Turntable: approval from 3/19 withdrawn.",
+            "item": "turntable",
+            "reason": null,
+            "sent": {
+              "item": "turntable",
+              "quote": "Turntable: approval from 3/19 withdrawn."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Ultrabook",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E100",
+            "date": "2026-03-20",
+            "quote": "Please add the silver ultrabook from my desk, $1,450.",
+            "item": "ultrabook",
+            "reason": null,
+            "sent": {
+              "item": "ultrabook",
+              "quote": "Please add the silver ultrabook from my desk, $1,450."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E533",
+            "date": "2026-06-05",
+            "quote": "Not PH's to claim.",
+            "item": "notebook computer",
+            "reason": "PH's employer's IT confirms it is theirs, issued to PH for work",
+            "sent": {
+              "item": "notebook computer",
+              "quote": "Not PH's to claim."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E533",
+            "date": "2026-06-05",
+            "quote": "Not PH's to claim.",
+            "item": "ultrabook",
+            "reason": "PH's employer's IT confirms it is theirs, issued to PH for work.",
+            "sent": {
+              "item": "ultrabook",
+              "quote": "Not PH's to claim."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Back door repair",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E110",
+            "date": "2026-03-21",
+            "quote": "repair pried back door, new frame section and deadbolt, $860",
+            "item": "back door repair",
+            "reason": null,
+            "sent": {
+              "item": "back door repair",
+              "quote": "repair pried back door, new frame section and deadbolt, $860"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E450",
+            "date": "2026-05-11",
+            "quote": "Pmt: Juniper Door Works, back door repair, $610.",
+            "item": "back door repair",
+            "reason": null,
+            "sent": {
+              "item": "back door repair",
+              "quote": "Pmt: Juniper [NAME_6], back door repair, $610."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E450",
+            "date": "2026-05-11",
+            "quote": "Pmt: Juniper Door Works, back door repair, $610.",
+            "item": "back door repair",
+            "reason": null,
+            "sent": {
+              "item": "back door repair",
+              "quote": "Pmt: Juniper [NAME_6], back door repair, $610."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Serial number list",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E107",
+            "date": "2026-03-20",
+            "quote": "Sending a list with 5 more serial numbers.",
+            "item": "serial number list",
+            "reason": null,
+            "sent": {
+              "item": "serial number list",
+              "quote": "Sending a list with 5 more serial numbers."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Leather handbag",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E133",
+            "date": "2026-03-24",
+            "quote": "My leather handbag from the closet, designer, $1,200.",
+            "item": "leather handbag",
+            "reason": null,
+            "sent": {
+              "item": "leather handbag",
+              "quote": "My leather handbag from the closet, designer, $1,200."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E146",
+            "date": "2026-03-25",
+            "quote": "the handbag gets paid as soon as we have the receipt or the card statement showing the buy",
+            "item": "leather handbag",
+            "reason": null,
+            "sent": {
+              "item": "leather handbag",
+              "quote": "the handbag gets paid as soon as we have the receipt or the card statement showing the buy"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E146",
+            "date": "2026-03-25",
+            "quote": "the handbag gets paid as soon as we have the receipt or the card statement showing the buy",
+            "item": "handbag",
+            "reason": null,
+            "sent": {
+              "item": "handbag",
+              "quote": "the handbag gets paid as soon as we have the receipt or the card statement showing the buy"
+            },
+            "route": "reader"
+          },
+          {
+            "kind": "request",
+            "entryId": "E496",
+            "date": "2026-05-20",
+            "quote": "still need the handbag receipt or card statement.",
+            "item": "handbag",
+            "reason": null,
+            "sent": {
+              "item": "handbag",
+              "quote": "still need the handbag receipt or card statement."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E560",
+            "date": "2026-06-16",
+            "quote": "Handbag: still nothing to show the purchase after 2 asks. Denied.",
+            "item": "handbag",
+            "reason": "still nothing to show the purchase after 2 asks",
+            "sent": {
+              "item": "handbag",
+              "quote": "Handbag: still nothing to show the purchase after 2 asks. Denied."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Leather jacket",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-03-26",
+            "quote": "Also missing is my leather jacket from the hall closet, $780.",
+            "item": "leather jacket",
+            "reason": null,
+            "sent": {
+              "item": "leather jacket",
+              "quote": "Also missing is my leather jacket from the hall closet, $780."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E500",
+            "date": "2026-05-26",
+            "quote": "Not covered.",
+            "item": "aviator coat",
+            "reason": "PH's sister says the nephew wore it out of the house when he left 2/28. A person PH let stay took it.",
+            "sent": {
+              "item": "aviator coat",
+              "quote": "Not covered."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E500",
+            "date": "2026-05-26",
+            "quote": "Not covered.",
+            "item": "leather jacket",
+            "reason": "PH's sister says the nephew wore it out of the house when he left 2/28. A person PH let stay took it.",
+            "sent": {
+              "item": "leather jacket",
+              "quote": "Not covered."
+            },
+            "route": "reader"
+          },
+          {
+            "kind": "request",
+            "entryId": "E510",
+            "date": "2026-05-29",
+            "quote": "Is the bomber being paid?",
+            "item": "bomber jacket",
+            "reason": null,
+            "sent": {
+              "item": "bomber jacket",
+              "quote": "Is the bomber being paid?"
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Drone",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E183",
+            "date": "2026-03-30",
+            "quote": "Forgot the drone, it was in the hall cupboard, $1,100.",
+            "item": "drone",
+            "reason": null,
+            "sent": {
+              "item": "drone",
+              "quote": "Forgot the drone, it was in the hall cupboard, $1,100."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E283",
+            "date": "2026-04-13",
+            "quote": "Drone: under review, we will send a decision",
+            "item": "drone",
+            "reason": null,
+            "sent": {
+              "item": "drone",
+              "quote": "Drone: under review, we will send a decision"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E546",
+            "date": "2026-06-09",
+            "quote": "Drone: decline.",
+            "item": "drone",
+            "reason": "The serial PH sent belongs to a different model than the one listed, so no proof PH owned this drone.",
+            "sent": {
+              "item": "drone",
+              "quote": "Drone: decline."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Side window",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E196",
+            "date": "2026-04-01",
+            "quote": "Board and reglaze the broken side window $480",
+            "item": "side window",
+            "reason": null,
+            "sent": {
+              "item": "side window",
+              "quote": "Board and reglaze the broken side window $480"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E260",
+            "date": "2026-04-10",
+            "quote": "Pmt: Harbor Light Security inv 512, $685.",
+            "item": "Harbor invoice 512",
+            "reason": null,
+            "sent": {
+              "item": "Harbor invoice 512",
+              "quote": "Pmt: Harbor [NAME_8] inv 512, $685."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E260",
+            "date": "2026-04-10",
+            "quote": "Pmt: Harbor Light Security inv 512, $685.",
+            "item": "side window repair",
+            "reason": null,
+            "sent": {
+              "item": "side window repair",
+              "quote": "Pmt: Harbor [NAME_8] inv 512, $685."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Slider lock",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E196",
+            "date": "2026-04-01",
+            "quote": "Replace slider lock $160",
+            "item": "slider lock",
+            "reason": null,
+            "sent": {
+              "item": "slider lock",
+              "quote": "Replace slider lock $160"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E260",
+            "date": "2026-04-10",
+            "quote": "Pmt: Harbor Light Security inv 512, $685.",
+            "item": "slider lock",
+            "reason": null,
+            "sent": {
+              "item": "slider lock",
+              "quote": "Pmt: Harbor [NAME_8] inv 512, $685."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Camera system",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E196",
+            "date": "2026-04-01",
+            "quote": "New 6 camera system with install $1,900",
+            "item": "camera system",
+            "reason": null,
+            "sent": {
+              "item": "camera system",
+              "quote": "New 6 camera system with install $1,900"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E276",
+            "date": "2026-04-10",
+            "quote": "Inv 512: not paying the new camera system line.",
+            "item": "camera system line",
+            "reason": null,
+            "sent": {
+              "item": "camera system line",
+              "quote": "Inv 512: not paying the new camera system line."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E276",
+            "date": "2026-04-10",
+            "quote": "not paying the new camera system line",
+            "item": "camera system",
+            "reason": null,
+            "sent": {
+              "item": "camera system",
+              "quote": "not paying the new camera system line"
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Monitoring",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E196",
+            "date": "2026-04-01",
+            "quote": "First month monitoring $45",
+            "item": "monitoring",
+            "reason": null,
+            "sent": {
+              "item": "monitoring",
+              "quote": "First month monitoring $45"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E260",
+            "date": "2026-04-10",
+            "quote": "Pmt: Harbor Light Security inv 512, $685.",
+            "item": "monitoring",
+            "reason": null,
+            "sent": {
+              "item": "monitoring",
+              "quote": "Pmt: Harbor [NAME_8] inv 512, $685."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Espresso machine",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E226",
+            "date": "2026-04-04",
+            "quote": "Quote for the same one is $1,100.",
+            "item": "espresso machine",
+            "reason": null,
+            "sent": {
+              "item": "espresso machine",
+              "quote": "Quote for the same one is $1,100."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E483",
+            "date": "2026-05-18",
+            "quote": "quote for the current model of the espresso machine, old one is discontinued. $1,380.",
+            "item": "espresso machine",
+            "reason": null,
+            "sent": {
+              "item": "espresso machine",
+              "quote": "quote for the current model of the espresso machine, old one is discontinued. $1,380."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E550",
+            "date": "2026-06-12",
+            "quote": "Espresso machine: no.",
+            "item": "espresso machine",
+            "reason": "Not on the PD list or the supplement, no receipt, no picture of it in the house.",
+            "sent": {
+              "item": "espresso machine",
+              "quote": "Espresso machine: no."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Tablet",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E296",
+            "date": "2026-04-14",
+            "quote": "The tablet from the nightstand is gone too, $520.",
+            "item": "tablet",
+            "reason": null,
+            "sent": {
+              "item": "tablet",
+              "quote": "The tablet from the nightstand is gone too, $520."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E310",
+            "date": "2026-04-17",
+            "quote": "We decline the tablet.",
+            "item": "tablet",
+            "reason": "no one saw it taken and the PD list does not have it. The policy reads 'We do not cover property that is missing when there is no sign of theft and no one can say how or when it was lost.'",
+            "sent": {
+              "item": "tablet",
+              "quote": "We decline the tablet."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E350",
+            "date": "2026-04-23",
+            "quote": "Tablet owed.",
+            "item": "tablet",
+            "reason": null,
+            "takesBackReason": true,
+            "sent": {
+              "item": "tablet",
+              "quote": "Tablet owed."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E360",
+            "date": "2026-04-24",
+            "quote": "Pmt: tablet, $520.",
+            "item": "tablet",
+            "reason": null,
+            "sent": {
+              "item": "tablet",
+              "quote": "Pmt: tablet, $520."
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E310",
+            "quote": "We decline the tablet.",
+            "reason": "We do not cover property that is missing when there is no sign of theft and no one can say how or when it was lost."
+          }
+        ]
+      },
+      {
+        "name": "Sneaker collection",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E300",
+            "date": "2026-04-15",
+            "quote": "My sneaker collection, 9 pairs, $2,250.",
+            "item": "sneaker collection",
+            "reason": null,
+            "sent": {
+              "item": "sneaker collection",
+              "quote": "My sneaker collection, 9 pairs, $2,250."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E400",
+            "date": "2026-05-01",
+            "quote": "We decline the sneakers.",
+            "item": "sneaker collection",
+            "reason": "we asked for receipts, bank records, photos or box labels and got none. The policy reads 'For theft, you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers, when we ask for it.'",
+            "sent": {
+              "item": "sneaker collection",
+              "quote": "We decline the sneakers."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L4",
+            "entryId": "E400",
+            "quote": "We decline the sneakers.",
+            "reason": "we asked for receipts, bank records, photos or box labels and got none"
+          }
+        ]
+      },
+      {
+        "name": "Hall mirror",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E326",
+            "date": "2026-04-20",
+            "quote": "quote to replace the hall mirror the burglars cracked, $330",
+            "item": "hall mirror",
+            "reason": null,
+            "sent": {
+              "item": "hall mirror",
+              "quote": "quote to replace the hall mirror the burglars cracked, $330"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E333",
+            "date": "2026-04-21",
+            "quote": "asked Willow for a second look at the frame before deciding",
+            "item": "hall mirror",
+            "reason": null,
+            "sent": {
+              "item": "hall mirror",
+              "quote": "asked Willow for a second look at the frame before deciding"
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Umbrella stand",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E410",
+            "date": "2026-05-03",
+            "quote": "Add the brass umbrella stand by the door, $90.",
+            "item": "umbrella stand",
+            "reason": null,
+            "sent": {
+              "item": "umbrella stand",
+              "quote": "Add the brass umbrella stand by the door, $90."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E446",
+            "date": "2026-05-08",
+            "quote": "Please remove it.",
+            "item": "umbrella stand removal",
+            "reason": null,
+            "sent": {
+              "item": "umbrella stand removal",
+              "quote": "Please remove it."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E446",
+            "date": "2026-05-08",
+            "quote": "The umbrella stand turned up in the garage. Please remove it.",
+            "item": "umbrella stand",
+            "reason": null,
+            "sent": {
+              "item": "umbrella stand",
+              "quote": "The umbrella stand turned up in the garage. Please remove it."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Garage remotes",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E426",
+            "date": "2026-05-05",
+            "quote": "2 new remotes and reprogram, $210. OK to buy?",
+            "item": "garage remotes",
+            "reason": null,
+            "sent": {
+              "item": "garage remotes",
+              "quote": "2 new remotes and reprogram, $210. OK to buy?"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E433",
+            "date": "2026-05-06",
+            "quote": "Garage remotes: checking if the car was locked.",
+            "item": "garage remotes",
+            "reason": null,
+            "sent": {
+              "item": "garage remotes",
+              "quote": "Garage remotes: checking if the car was locked."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Gift cards",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E526",
+            "date": "2026-06-02",
+            "quote": "the $150 in gift cards is a no, the $200 money limit already went to the cash",
+            "item": "gift cards",
+            "reason": "the $200 money limit already went to the cash",
+            "sent": {
+              "item": "gift cards",
+              "quote": "the $150 in gift cards is a no, the $200 money limit already went to the cash"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E526",
+            "date": "2026-06-02",
+            "quote": "the $150 in gift cards is a no",
+            "item": "gift cards",
+            "reason": "the $200 money limit already went to the cash",
+            "sent": {
+              "item": "gift cards",
+              "quote": "the $150 in gift cards is a no"
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      }
+    ],
+    "items": [
+      {
+        "id": "gaming-console",
+        "name": "Gaming console",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 3 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E46",
+            "date": "2026-03-13",
+            "quote": "the gaming console and its controllers, $620"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E210",
+            "date": "2026-04-03",
+            "quote": "Told PH the console is not covered, a person PH let stay took it."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 620,
+        "amountPaid": null,
+        "amountOpen": 620,
+        "days": 201,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "PH's nephew, who stayed 2/20 to 2/28, has the console at his place, PH's sister confirmed.",
+          "entryId": "E210"
+        }
+      },
+      {
+        "id": "vintage-watch",
+        "name": "Vintage watch",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 2 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E46",
+            "date": "2026-03-13",
+            "quote": "my vintage watch, the steel one, $2,300"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E200",
+            "date": "2026-04-02",
+            "quote": "the watch lands on PH's side of the ledger"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2300,
+        "amountPaid": null,
+        "amountOpen": 2300,
+        "days": 201,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "The $1,500 jewelry bucket is all used up by the ring, so the watch lands on PH's side of the ledger.",
+          "entryId": "E200"
+        }
+      },
+      {
+        "id": "ultrabook",
+        "name": "Ultrabook",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 5 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E100",
+            "date": "2026-03-20",
+            "quote": "Please add the silver ultrabook from my desk, $1,450."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E533",
+            "date": "2026-06-05",
+            "quote": "Not PH's to claim."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E533",
+            "date": "2026-06-05",
+            "quote": "Not PH's to claim."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1450,
+        "amountPaid": null,
+        "amountOpen": 1450,
+        "days": 194,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "PH's employer's IT confirms it is theirs, issued to PH for work.",
+          "entryId": "E533"
+        }
+      },
+      {
+        "id": "back-door-repair",
+        "name": "Back door repair",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $610 of $860",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E110",
+            "date": "2026-03-21",
+            "quote": "repair pried back door, new frame section and deadbolt, $860"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E450",
+            "date": "2026-05-11",
+            "quote": "Pmt: Juniper Door Works, back door repair, $610."
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E450",
+            "date": "2026-05-11",
+            "quote": "Pmt: Juniper Door Works, back door repair, $610."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 860,
+        "amountPaid": 610,
+        "amountOpen": 250,
+        "days": 193,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "leather-jacket",
+        "name": "Leather jacket",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 26 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-03-26",
+            "quote": "Also missing is my leather jacket from the hall closet, $780."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E500",
+            "date": "2026-05-26",
+            "quote": "Not covered."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E500",
+            "date": "2026-05-26",
+            "quote": "Not covered."
+          },
+          {
+            "kind": "request",
+            "entryId": "E510",
+            "date": "2026-05-29",
+            "quote": "Is the bomber being paid?"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 780,
+        "amountPaid": null,
+        "amountOpen": 780,
+        "days": 188,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "PH's sister says the nephew wore it out of the house when he left 2/28. A person PH let stay took it.",
+          "entryId": "E500"
+        }
+      },
+      {
+        "id": "drone",
+        "name": "Drone",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 9 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E183",
+            "date": "2026-03-30",
+            "quote": "Forgot the drone, it was in the hall cupboard, $1,100."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E283",
+            "date": "2026-04-13",
+            "quote": "Drone: under review, we will send a decision"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E546",
+            "date": "2026-06-09",
+            "quote": "Drone: decline."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1100,
+        "amountPaid": null,
+        "amountOpen": 1100,
+        "days": 184,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "The serial PH sent belongs to a different model than the one listed, so no proof PH owned this drone.",
+          "entryId": "E546"
+        }
+      },
+      {
+        "id": "side-window",
+        "name": "Side window",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $685 of $2,585",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E196",
+            "date": "2026-04-01",
+            "quote": "Board and reglaze the broken side window $480"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E260",
+            "date": "2026-04-10",
+            "quote": "Pmt: Harbor Light Security inv 512, $685."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E260",
+            "date": "2026-04-10",
+            "quote": "Pmt: Harbor Light Security inv 512, $685."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2585,
+        "amountPaid": 685,
+        "amountOpen": 1900,
+        "days": 182,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "slider-lock",
+        "name": "Slider lock",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $685 of $2,585",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E196",
+            "date": "2026-04-01",
+            "quote": "Replace slider lock $160"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E260",
+            "date": "2026-04-10",
+            "quote": "Pmt: Harbor Light Security inv 512, $685."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2585,
+        "amountPaid": 685,
+        "amountOpen": 1900,
+        "days": 182,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "camera-system",
+        "name": "Camera system",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 10 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E196",
+            "date": "2026-04-01",
+            "quote": "New 6 camera system with install $1,900"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E276",
+            "date": "2026-04-10",
+            "quote": "Inv 512: not paying the new camera system line."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E276",
+            "date": "2026-04-10",
+            "quote": "not paying the new camera system line"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2585,
+        "amountPaid": null,
+        "amountOpen": 2585,
+        "days": 182,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "monitoring",
+        "name": "Monitoring",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $685 of $2,585",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E196",
+            "date": "2026-04-01",
+            "quote": "First month monitoring $45"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E260",
+            "date": "2026-04-10",
+            "quote": "Pmt: Harbor Light Security inv 512, $685."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2585,
+        "amountPaid": 685,
+        "amountOpen": 1900,
+        "days": 182,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "espresso-machine",
+        "name": "Espresso machine",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 12 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E226",
+            "date": "2026-04-04",
+            "quote": "Quote for the same one is $1,100."
+          },
+          {
+            "kind": "request",
+            "entryId": "E483",
+            "date": "2026-05-18",
+            "quote": "quote for the current model of the espresso machine, old one is discontinued. $1,380."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E550",
+            "date": "2026-06-12",
+            "quote": "Espresso machine: no."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1100,
+        "amountPaid": null,
+        "amountOpen": 1100,
+        "days": 179,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "Not on the PD list or the supplement, no receipt, no picture of it in the house.",
+          "entryId": "E550"
+        }
+      },
+      {
+        "id": "turntable",
+        "name": "Turntable",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 14 May, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E83",
+            "date": "2026-03-18",
+            "quote": "They took the turntable too, $650 new."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E96",
+            "date": "2026-03-19",
+            "quote": "Turntable approved on this call, $650."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E476",
+            "date": "2026-05-14",
+            "quote": "Turntable: approval from 3/19 withdrawn."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 650,
+        "amountPaid": null,
+        "amountOpen": 650,
+        "days": 139,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "gift-cards",
+        "name": "Gift cards",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 2 Jun",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E526",
+            "date": "2026-06-02",
+            "quote": "the $150 in gift cards is a no, the $200 money limit already went to the cash"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E526",
+            "date": "2026-06-02",
+            "quote": "the $150 in gift cards is a no"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 120,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the $200 money limit already went to the cash",
+          "entryId": "E526"
+        }
+      },
+      {
+        "id": "leather-handbag",
+        "name": "Leather handbag",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 16 Jun, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E133",
+            "date": "2026-03-24",
+            "quote": "My leather handbag from the closet, designer, $1,200."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E146",
+            "date": "2026-03-25",
+            "quote": "the handbag gets paid as soon as we have the receipt or the card statement showing the buy"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E146",
+            "date": "2026-03-25",
+            "quote": "the handbag gets paid as soon as we have the receipt or the card statement showing the buy"
+          },
+          {
+            "kind": "request",
+            "entryId": "E496",
+            "date": "2026-05-20",
+            "quote": "still need the handbag receipt or card statement."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E560",
+            "date": "2026-06-16",
+            "quote": "Handbag: still nothing to show the purchase after 2 asks. Denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1200,
+        "amountPaid": null,
+        "amountOpen": 1200,
+        "days": 106,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "still nothing to show the purchase after 2 asks",
+          "entryId": "E560"
+        }
+      },
+      {
+        "id": "camera-kit",
+        "name": "Camera kit",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 24 Jun, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-03-16",
+            "quote": "Camera body plus 2 lenses and the bag are gone. Receipts attached, $3,850 total."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E76",
+            "date": "2026-03-17",
+            "quote": "Camera kit receipts look good. Approved $3,850."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E76",
+            "date": "2026-03-17",
+            "quote": "Approved $3,850."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E126",
+            "date": "2026-03-23",
+            "quote": "HOLD camera kit. Receipts are in another name, not PH's."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E126",
+            "date": "2026-03-23",
+            "quote": "HOLD camera kit."
+          },
+          {
+            "kind": "request",
+            "entryId": "E160",
+            "date": "2026-03-27",
+            "quote": "The name on the camera receipts is my name before I married. Marriage certificate attached."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E176",
+            "date": "2026-03-28",
+            "quote": "Approval back on.",
+            "takesBackReason": true
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E576",
+            "date": "2026-06-24",
+            "quote": "Camera kit: no."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3850,
+        "amountPaid": null,
+        "amountOpen": 3850,
+        "days": 98,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "serial-number-list",
+        "name": "Serial number list",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 20 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E107",
+            "date": "2026-03-20",
+            "quote": "Sending a list with 5 more serial numbers."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 194,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "hall-mirror",
+        "name": "Hall mirror",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 21 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E326",
+            "date": "2026-04-20",
+            "quote": "quote to replace the hall mirror the burglars cracked, $330"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E333",
+            "date": "2026-04-21",
+            "quote": "asked Willow for a second look at the frame before deciding"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 330,
+        "amountPaid": null,
+        "amountOpen": 330,
+        "days": 163,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "garage-remotes",
+        "name": "Garage remotes",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 6 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E426",
+            "date": "2026-05-05",
+            "quote": "2 new remotes and reprogram, $210. OK to buy?"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E433",
+            "date": "2026-05-06",
+            "quote": "Garage remotes: checking if the car was locked."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 210,
+        "amountPaid": null,
+        "amountOpen": 210,
+        "days": 148,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "diamond-ring",
+        "name": "Diamond ring",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 8 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E46",
+            "date": "2026-03-13",
+            "quote": "my grandmother's diamond ring, appraised at $6,400"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E233",
+            "date": "2026-04-06",
+            "quote": "Pmt: jewelry, diamond ring, $1,500 (special limit)."
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E233",
+            "date": "2026-04-06",
+            "quote": "Pmt: jewelry, diamond ring, $1,500 (special limit)."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E250",
+            "quote": "We decline the rest, $4,900.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 6400,
+        "amountPaid": 1500,
+        "amountOpen": 4900,
+        "days": 201,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "We pay no more than $1,500 in total for theft of jewelry",
+          "entryId": "E250"
+        }
+      },
+      {
+        "id": "cash",
+        "name": "Cash",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 8 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E46",
+            "date": "2026-03-13",
+            "quote": "cash in the desk drawer, $900"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E246",
+            "date": "2026-04-06",
+            "quote": "Pmt: money, $200 (special limit)."
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E246",
+            "date": "2026-04-06",
+            "quote": "Pmt: money, $200 (special limit)."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E250",
+            "quote": "We decline the other $700.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 900,
+        "amountPaid": 200,
+        "amountOpen": 700,
+        "days": 201,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "We pay no more than $200 in total for money",
+          "entryId": "E250"
+        }
+      },
+      {
+        "id": "folding-bikes",
+        "name": "Folding bikes",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 8 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E46",
+            "date": "2026-03-13",
+            "quote": "the 2 folding bikes from the side shed, $1,700 together"
+          },
+          {
+            "kind": "request",
+            "entryId": "E460",
+            "date": "2026-05-12",
+            "quote": "PH asked whether to file a 2nd PD supplement for the bikes."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E250",
+            "quote": "We decline the bikes.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1700,
+        "amountPaid": null,
+        "amountOpen": 1700,
+        "days": 201,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "We do not cover property that is missing when there is no sign of theft and no one can say how or when it was lost.",
+          "entryId": "E250"
+        }
+      },
+      {
+        "id": "sneaker-collection",
+        "name": "Sneaker collection",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L4, 1 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E300",
+            "date": "2026-04-15",
+            "quote": "My sneaker collection, 9 pairs, $2,250."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E400",
+            "date": "2026-05-01",
+            "quote": "We decline the sneakers."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L4",
+            "entryId": "E400",
+            "quote": "We decline the sneakers.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 2250,
+        "amountPaid": null,
+        "amountOpen": 2250,
+        "days": 168,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "we asked for receipts, bank records, photos or box labels and got none",
+          "entryId": "E400"
+        }
+      },
+      {
+        "id": "spare-key-fob",
+        "name": "Spare key fob",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 12 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E26",
+            "date": "2026-03-11",
+            "quote": "spare car key fob taken from the hook by the door. Dealer charges $280 to cut and code a new one."
+          },
+          {
+            "kind": "request",
+            "entryId": "E26",
+            "date": "2026-03-11",
+            "quote": "Dealer charges $280 to cut and code a new one."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E33",
+            "date": "2026-03-12",
+            "quote": "Pmt: spare key fob, $280."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L2",
+            "entryId": "E283",
+            "quote": "Spare key fob: paid 3/12.",
+            "namesReason": false
+          }
+        ],
+        "amountAsked": 280,
+        "amountPaid": 280,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "knife-block",
+        "name": "Knife block",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 29 Apr",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E50",
+            "date": "2026-03-14",
+            "quote": "Knife block: not on the PD list. Not paying."
+          },
+          {
+            "kind": "request",
+            "entryId": "E376",
+            "date": "2026-04-27",
+            "quote": "added items include a knife block with 7 knives. Value per PH $240."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E383",
+            "date": "2026-04-28",
+            "quote": "Knife block now on the PD supplement. My 3/14 note is wrong. Paying it."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E396",
+            "date": "2026-04-29",
+            "quote": "Pmt: knife block, $240."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 240,
+        "amountPaid": 240,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "tablet",
+        "name": "Tablet",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 24 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E296",
+            "date": "2026-04-14",
+            "quote": "The tablet from the nightstand is gone too, $520."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E310",
+            "date": "2026-04-17",
+            "quote": "We decline the tablet."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E350",
+            "date": "2026-04-23",
+            "quote": "Tablet owed.",
+            "takesBackReason": true
+          },
+          {
+            "kind": "payment",
+            "entryId": "E360",
+            "date": "2026-04-24",
+            "quote": "Pmt: tablet, $520."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E310",
+            "quote": "We decline the tablet.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 520,
+        "amountPaid": 520,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "We do not cover property that is missing when there is no sign of theft and no one can say how or when it was lost.",
+          "entryId": "E310"
+        }
+      },
+      {
+        "id": "umbrella-stand",
+        "name": "Umbrella stand",
+        "tray": "closed",
+        "whatHappened": "Withdrawn, 8 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E410",
+            "date": "2026-05-03",
+            "quote": "Add the brass umbrella stand by the door, $90."
+          },
+          {
+            "kind": "request",
+            "entryId": "E446",
+            "date": "2026-05-08",
+            "quote": "Please remove it."
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E446",
+            "date": "2026-05-08",
+            "quote": "The umbrella stand turned up in the garage. Please remove it."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 90,
+        "amountPaid": null,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 200970,
+  "outputTokens": 18179,
+  "durationMs": 79051
+}

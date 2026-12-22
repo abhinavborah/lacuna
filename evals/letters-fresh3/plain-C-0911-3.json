@@ -1,0 +1,190 @@
+{
+  "claimId": "C-0911",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Range and fridge",
+      "entryIds": [
+        "E120",
+        "E952"
+      ],
+      "quote": "Taking the $4,600 back from the next payment.",
+      "quoteEntryId": "E952",
+      "amount": 4600,
+      "reason": "The range and fridge were not installed yet. They were remodel stock in the garage, and theft of construction supplies before the house is done is not covered.",
+      "provisionId": "BUILD",
+      "provisionQuote": "We do not cover theft of materials and supplies for use in the construction of a dwelling until the dwelling is finished and occupied.",
+      "application": "The range and fridge were remodel stock that had not been installed, so they count as materials and supplies for the construction of the dwelling, which the policy does not cover for theft until the dwelling is finished and occupied."
+    },
+    {
+      "name": "Bronze garden statue",
+      "entryIds": [
+        "E100",
+        "E352"
+      ],
+      "quote": "Told PH we can't pay it.",
+      "quoteEntryId": "E352",
+      "amount": 2200,
+      "reason": "There is no receipt, no photo and nothing else showing that you owned the statue or what it cost.",
+      "provisionId": "OWNED",
+      "provisionQuote": "You must give us proof that you owned the property and of its value, when we ask.",
+      "application": "The policy requires proof that you owned the statue and of its value when we ask, and the file holds no receipt, photo or other proof of ownership or cost."
+    },
+    {
+      "name": "Copper wire spools",
+      "entryIds": [
+        "E100",
+        "E900"
+      ],
+      "quote": "Copper spools. Building stock for a house mid build",
+      "quoteEntryId": "E900",
+      "amount": 1750,
+      "reason": "The copper spools are building stock for a house that was still being built, which the theft section hands to the builder's risk policy.",
+      "provisionId": "BUILD",
+      "provisionQuote": "We do not cover theft of materials and supplies for use in the construction of a dwelling until the dwelling is finished and occupied.",
+      "application": "The copper spools were materials for the remodel of a house still under construction, so the policy does not cover their theft until the dwelling is finished and occupied."
+    },
+    {
+      "name": "Golf clubs",
+      "entryIds": [
+        "E152",
+        "E166",
+        "E300",
+        "E420",
+        "E452",
+        "E1120"
+      ],
+      "quote": "Golf clubs: no.",
+      "quoteEntryId": "E1120",
+      "amount": 1900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Doorbell camera",
+      "entryIds": [
+        "E192",
+        "E200",
+        "E920"
+      ],
+      "quote": "Doorbell camera: pulling the approval.",
+      "quoteEntryId": "E920",
+      "amount": 260,
+      "reason": "The camera on the wall was the contractor's temporary camera, and your own camera is still in the box.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "The camera that was taken belonged to the contractor, and the policy does not cover property of contractors or workers."
+    },
+    {
+      "name": "Mantel clock",
+      "entryIds": [
+        "E252",
+        "E266",
+        "E1092",
+        "E1100"
+      ],
+      "quote": "Mantel clock: no appraisal came since we asked on 6/17. Denied.",
+      "quoteEntryId": "E1092",
+      "amount": 2600,
+      "reason": "We asked for the old appraisal on 6/17 and it was not received.",
+      "provisionId": "OWNED",
+      "provisionQuote": "You must give us proof that you owned the property and of its value, when we ask.",
+      "application": "The policy requires proof of ownership and value when we ask, and the appraisal we asked for was not received."
+    },
+    {
+      "name": "Rowing machine",
+      "entryIds": [
+        "E466",
+        "E492",
+        "E992"
+      ],
+      "quote": "Told PH the rowing machine is a no.",
+      "quoteEntryId": "E992",
+      "amount": 1700,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Riding mower",
+      "entryIds": [
+        "E292",
+        "E966"
+      ],
+      "quote": "the landscaper confirms it's the crew's own machine",
+      "quoteEntryId": "E966",
+      "amount": 3100,
+      "reason": "The landscaper confirmed that the machine is the crew's own, not yours.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "The machine belongs to the landscaping crew, and the policy does not cover property of contractors or workers."
+    },
+    {
+      "name": "Telescope",
+      "entryIds": [
+        "E320",
+        "E1052",
+        "E1066"
+      ],
+      "quote": "SUV left unlocked, no forced entry. Not covered.",
+      "quoteEntryId": "E1052",
+      "amount": 1450,
+      "reason": "The telescope was taken from your SUV at the dark sky site, the SUV was left unlocked, and there was no forced entry.",
+      "provisionId": "VEHICLE",
+      "provisionQuote": "We do not cover theft from an unattended motor vehicle unless there are visible marks of forced entry.",
+      "application": "The telescope was taken from an unattended SUV that was left unlocked with no forced entry, and the policy does not cover theft from an unattended vehicle without visible marks of forced entry."
+    },
+    {
+      "name": "Pressure washer",
+      "entryIds": [
+        "E1000",
+        "E1020"
+      ],
+      "quote": "the pressure washer is out, it's the painter's machine, the painter confirmed",
+      "quoteEntryId": "E1020",
+      "amount": 560,
+      "reason": "The pressure washer is the painter's machine, and the painter confirmed this.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "The pressure washer belongs to the painter, and the policy does not cover property of contractors or workers."
+    },
+    {
+      "name": "Garage door repair",
+      "entryIds": [
+        "E220",
+        "E892"
+      ],
+      "quote": "Pmt: Larkfield Lock and Door, garage side door, $980.",
+      "quoteEntryId": "E892",
+      "amount": 1240,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Contractor padlock",
+      "entryIds": [
+        "E400",
+        "E500",
+        "E520"
+      ],
+      "quote": "Inv 4471: padlock line left out, it's the contractor's padlock on his job box.",
+      "quoteEntryId": "E520",
+      "amount": 85,
+      "reason": "The padlock on the invoice is the contractor's padlock on his job box.",
+      "provisionId": "WORKERS",
+      "provisionQuote": "We do not cover property of contractors or workers, including their tools.",
+      "application": "The padlock belongs to the contractor, and the policy does not cover property of contractors or workers."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 56843,
+  "outputTokens": 4963,
+  "durationMs": 32984
+}

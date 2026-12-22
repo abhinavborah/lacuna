@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0909",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Gazebo shake roof",
+      "entryIds": [
+        "E75",
+        "E240"
+      ],
+      "quote": "Told insd the gazebo shakes aren't covered.",
+      "quoteEntryId": "E240",
+      "amount": 3300,
+      "reason": "The policy start inspection from 3/2025 already notes the split shakes, which came from the 2024 storm.",
+      "provisionId": "BEFORE",
+      "provisionQuote": "damage that happened before the policy period",
+      "application": "The split shakes were already noted at the 3/2025 policy start inspection and come from the 2024 storm. That is damage that happened before the policy period, which the policy does not cover."
+    },
+    {
+      "name": "Playset canopy",
+      "entryIds": [
+        "E75",
+        "E263"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E263",
+      "amount": 240,
+      "reason": "The canopy was sun rotted and split at the seams, and it was going anyway.",
+      "provisionId": "AGE",
+      "provisionQuote": "wear and tear, aging, dry rot or sun damage",
+      "application": "The canopy was sun rotted and split at the seams before the hail. The policy does not cover loss caused by sun damage or aging."
+    },
+    {
+      "name": "Trim paint",
+      "entryIds": [
+        "E90",
+        "E218",
+        "E338",
+        "E349",
+        "E840"
+      ],
+      "quote": "Trim paint: denied after all.",
+      "quoteEntryId": "E840",
+      "amount": 1950,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Deck restain",
+      "entryIds": [
+        "E113",
+        "E124",
+        "E668"
+      ],
+      "quote": "Deck restain: approval from 5/29 is off.",
+      "quoteEntryId": "E668",
+      "amount": 1100,
+      "reason": "The deck guy's photos show the stain peeling bare in big patches, which is age, not hail.",
+      "provisionId": "AGE",
+      "provisionQuote": "wear and tear, aging, dry rot or sun damage",
+      "application": "The stain is peeling bare in big patches, which is age and not hail. The policy does not cover loss caused by wear and tear or aging."
+    },
+    {
+      "name": "Porch railing recoat",
+      "entryIds": [
+        "E150",
+        "E165",
+        "E713",
+        "E724"
+      ],
+      "quote": "Still not owed.",
+      "quoteEntryId": "E724",
+      "amount": 1480,
+      "reason": "The dings are only marks in the metal coating, the railing is sound and nothing leaks.",
+      "provisionId": "DENTS",
+      "provisionQuote": "marks, dents or pits from hail on metal or vinyl surfaces that do not let water in",
+      "application": "The dings are only marks in the metal coating, and the railing is sound and nothing leaks. The policy does not pay for hail marks on metal surfaces that do not let water in."
+    },
+    {
+      "name": "AC condenser",
+      "entryIds": [
+        "E188",
+        "E225",
+        "E690"
+      ],
+      "quote": "The swap insd wants rides on insd's own budget.",
+      "quoteEntryId": "E690",
+      "amount": 4200,
+      "reason": "The fins are pressed flat but the unit cools to spec, so it is a dent only loss.",
+      "provisionId": "DENTS",
+      "provisionQuote": "marks, dents or pits from hail on metal or vinyl surfaces that do not let water in",
+      "application": "The condenser fins are pressed flat but the unit still cools to spec. The policy does not pay for hail dents on metal surfaces that do not let water in."
+    },
+    {
+      "name": "Canoe hull",
+      "entryIds": [
+        "E199",
+        "E799",
+        "E818"
+      ],
+      "quote": "Not hail.",
+      "quoteEntryId": "E818",
+      "amount": 1600,
+      "reason": "Cedar Creek says the hull has dry rot and the crack runs along the rot, from years of sitting out. It is not hail damage.",
+      "provisionId": "AGE",
+      "provisionQuote": "wear and tear, aging, dry rot or sun damage",
+      "application": "The hull crack runs along dry rot from years of sitting out. The policy does not cover loss caused by dry rot or aging."
+    },
+    {
+      "name": "Bay window copper roof",
+      "entryIds": [
+        "E300",
+        "E315",
+        "E825"
+      ],
+      "quote": "Bay window copper roof: denied.",
+      "quoteEntryId": "E825",
+      "amount": 2700,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Garage roof shingles",
+      "entryIds": [
+        "E293",
+        "E368",
+        "E375"
+      ],
+      "quote": "Inv 2290: garage roof line not paid.",
+      "quoteEntryId": "E375",
+      "amount": 3900,
+      "reason": "The 3/2025 policy start inspection notes hail hits on the garage roof already, from the 2024 storm.",
+      "provisionId": "BEFORE",
+      "provisionQuote": "damage that happened before the policy period",
+      "application": "The 3/2025 policy start inspection already notes hail hits on the garage roof from the 2024 storm. That is damage that happened before the policy period, which the policy does not cover."
+    },
+    {
+      "name": "North wall siding",
+      "entryIds": [
+        "E143",
+        "E649"
+      ],
+      "quote": "Pmt: north wall vinyl siding, $4,300.",
+      "quoteEntryId": "E649",
+      "amount": 5600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Window well covers",
+      "entryIds": [
+        "E675",
+        "E743",
+        "E750"
+      ],
+      "quote": "Not hail. No.",
+      "quoteEntryId": "E750",
+      "amount": 520,
+      "reason": "The plastic is brittle and yellow and cracked from age. It is not hail damage.",
+      "provisionId": "AGE",
+      "provisionQuote": "wear and tear, aging, dry rot or sun damage",
+      "application": "The covers are brittle and yellow and cracked from age, not from hail. The policy does not cover loss caused by wear and tear or aging."
+    },
+    {
+      "name": "Deck speakers",
+      "entryIds": [
+        "E765",
+        "E788"
+      ],
+      "quote": "the deck speakers are a no",
+      "quoteEntryId": "E765",
+      "amount": 640,
+      "reason": "The speakers play fine and the hail only pitted the metal grilles.",
+      "provisionId": "DENTS",
+      "provisionQuote": "marks, dents or pits from hail on metal or vinyl surfaces that do not let water in",
+      "application": "The speakers still play fine and the hail only pitted the metal grilles. The policy does not pay for hail pits on metal surfaces that do not let water in."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Illinois Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "There is a time limit to bring a lawsuit on this claim. The policy text does not give the date, so the deadline is [date].",
+  "inputTokens": 47677,
+  "outputTokens": 4826,
+  "durationMs": 36326
+}

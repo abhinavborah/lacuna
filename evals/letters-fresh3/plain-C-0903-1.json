@@ -1,0 +1,176 @@
+{
+  "claimId": "C-0903",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Motel nights",
+      "entryIds": [
+        "E12",
+        "E16",
+        "E141",
+        "E222"
+      ],
+      "quote": "Motel nights closed at zero.",
+      "quoteEntryId": "E222",
+      "amount": 338,
+      "reason": "The adjuster asked for the motel receipt twice since June and none came in.",
+      "provisionId": "RECORDS",
+      "provisionQuote": "At our request you must give us bills, receipts and related documents that support the figures you claim.",
+      "application": "We asked you for the motel receipt and did not receive it. The policy requires you to give us receipts that support the figures you claim, so we could not pay these nights."
+    },
+    {
+      "name": "Hallway repaint",
+      "entryIds": [
+        "E41",
+        "E54",
+        "E112"
+      ],
+      "quote": "the hallway repaint isn't owed",
+      "quoteEntryId": "E112",
+      "amount": 1350,
+      "reason": "The lab wipe on the hallway walls came back clean with no soot, so the walls get a wash only.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "The lab wipe of the hallway walls found no soot, so washing the walls is the remedy. The policy does not pay to replace property that cleaning restores."
+    },
+    {
+      "name": "Bisque dish set",
+      "entryIds": [
+        "E41",
+        "E97"
+      ],
+      "quote": "We're not replacing them.",
+      "quoteEntryId": "E97",
+      "amount": 760,
+      "reason": "The adjuster said the stoneware washes clean and can be run through the dishwasher.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "The dishes wash clean, so cleaning is the remedy. The policy does not pay to replace property that cleaning restores."
+    },
+    {
+      "name": "Wedding quilt",
+      "entryIds": [
+        "E47",
+        "E200",
+        "E255"
+      ],
+      "quote": "A new copy isn't owed.",
+      "quoteEntryId": "E255",
+      "amount": 2400,
+      "reason": "The conservator says a wet clean removes the smoke smell.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "A wet clean removes the smoke smell from the quilt, so cleaning is the remedy. The policy does not pay to replace property that cleaning restores."
+    },
+    {
+      "name": "Attic insulation",
+      "entryIds": [
+        "E55",
+        "E62",
+        "E241"
+      ],
+      "quote": "Pulling the attic insulation approval.",
+      "quoteEntryId": "E241",
+      "amount": 2600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E37",
+        "E72",
+        "E100",
+        "E105",
+        "E247"
+      ],
+      "quote": "Duct cleaning: off.",
+      "quoteEntryId": "E247",
+      "amount": 1480,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Linen curtains",
+      "entryIds": [
+        "E75",
+        "E147"
+      ],
+      "quote": "the new set insd picked out is insd's call",
+      "quoteEntryId": "E147",
+      "amount": 1320,
+      "reason": "A test panel got the smoke out in one wash, so cleaning is what we pay for.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "A test wash removed the smoke from a curtain panel, so cleaning is the remedy. The policy does not pay to replace property that cleaning restores."
+    },
+    {
+      "name": "Down comforters",
+      "entryIds": [
+        "E80",
+        "E87",
+        "E237"
+      ],
+      "quote": "no replacement owed",
+      "quoteEntryId": "E237",
+      "amount": 690,
+      "reason": "A test wash took the odor fully out of one comforter, so they can be cleaned.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "A test wash fully removed the odor from a comforter, so cleaning is the remedy. The policy does not pay to replace property that cleaning restores."
+    },
+    {
+      "name": "Seascape painting",
+      "entryIds": [
+        "E91",
+        "E125",
+        "E250"
+      ],
+      "quote": "Seascape restoration: denied.",
+      "quoteEntryId": "E250",
+      "amount": 1800,
+      "reason": "The 2023 appraisal photos show the same yellowed varnish before the fire.",
+      "provisionId": "PRIOR",
+      "provisionQuote": "We do not cover damage that existed before the loss.",
+      "application": "Appraisal photos from 2023 show the same yellowed varnish before the fire. The policy does not cover damage that existed before the loss."
+    },
+    {
+      "name": "Patio cushions",
+      "entryIds": [
+        "E262",
+        "E266"
+      ],
+      "quote": "the patio cushions are out",
+      "quoteEntryId": "E262",
+      "amount": 420,
+      "reason": "Your own pre-fire photos from May show the cushions already mildewed.",
+      "provisionId": "PRIOR",
+      "provisionQuote": "We do not cover damage that existed before the loss.",
+      "application": "Your photos from May show the cushions were already mildewed before the fire. The policy does not cover damage that existed before the loss."
+    },
+    {
+      "name": "Dry cleaning garments",
+      "entryIds": [
+        "E66",
+        "E137"
+      ],
+      "quote": "Pmt: Lupine Cleaners, cottage garments, $780.",
+      "quoteEntryId": "E137",
+      "amount": 1140,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 19621,
+  "outputTokens": 3977,
+  "durationMs": 25865
+}

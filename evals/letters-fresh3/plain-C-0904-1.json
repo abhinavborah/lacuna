@@ -1,0 +1,194 @@
+{
+  "claimId": "C-0904",
+  "method": "plain",
+  "run": 1,
+  "items": [
+    {
+      "name": "Pool drain and refill",
+      "entryIds": [
+        "E76",
+        "E233"
+      ],
+      "quote": "Told PH we don't do pool upkeep, that one's on them.",
+      "quoteEntryId": "E233",
+      "amount": 520,
+      "reason": "The adjuster told the policyholder that the insurer does not pay for pool upkeep.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "We told you by phone that pool upkeep is not something we pay for, so the drain, refill and chemicals are not paid."
+    },
+    {
+      "name": "Shutter tracks",
+      "entryIds": [
+        "E76",
+        "E246",
+        "E583"
+      ],
+      "quote": "the shutter tracks are a no",
+      "quoteEntryId": "E583",
+      "amount": 980,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Screen enclosure overpayment",
+      "entryIds": [
+        "E83",
+        "E160",
+        "E176",
+        "E560"
+      ],
+      "quote": "Taking $800 off the next payment to PH.",
+      "quoteEntryId": "E560",
+      "amount": 5800,
+      "reason": "The screen limit is $5,000 per hurricane. $4,200 was paid for the cage and $1,600 for the entry screen, which is $800 over the limit.",
+      "provisionId": "SCREENS",
+      "provisionQuote": "We pay no more than $5,000 in total for screen enclosures and pool cages in one hurricane loss.",
+      "application": "The pool cage and the entry screen enclosure together came to $5,800, which is $800 over the $5,000 total in the policy. We are therefore taking $800 off the next payment."
+    },
+    {
+      "name": "Dock light posts",
+      "entryIds": [
+        "E260",
+        "E310",
+        "E326"
+      ],
+      "quote": "Inv 3310: dock light posts not paid, they are part of the dock.",
+      "quoteEntryId": "E326",
+      "amount": 720,
+      "reason": "The dock light posts are part of the dock.",
+      "provisionId": "DOCKS",
+      "provisionQuote": "We do not cover docks, piers, wharves, seawalls or boat lifts.",
+      "application": "The dock light posts are part of the dock, and the policy does not cover docks. They were therefore not paid on invoice 3310."
+    },
+    {
+      "name": "Upstairs bedroom ceiling",
+      "entryIds": [
+        "E96",
+        "E226",
+        "E276",
+        "E283",
+        "E546"
+      ],
+      "quote": "Upstairs ceiling: AC tech report says the stain is from the air handler drain pan in the attic overflowing. Denied.",
+      "quoteEntryId": "E546",
+      "amount": 1320,
+      "reason": "The AC tech report says the stain comes from the air handler drain pan in the attic overflowing.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The AC technician's report says the ceiling stain came from the air handler drain pan overflowing in the attic, so the ceiling repair was denied."
+    },
+    {
+      "name": "Front entry door",
+      "entryIds": [
+        "E100",
+        "E110",
+        "E476"
+      ],
+      "quote": "Rescinding the front door OK.",
+      "quoteEntryId": "E476",
+      "amount": 1980,
+      "reason": "The swelling is at the bottom 6 inches only, and the water line matches the canal surge that ran up the front walk. It was not wind.",
+      "provisionId": "FLOOD",
+      "provisionQuote": "We do not cover loss caused by flood, storm surge, waves or tidal water, whether driven by wind or not.",
+      "application": "The swelling on the door matches the water line of the canal surge that ran up the front walk. The policy does not cover loss caused by storm surge, so the earlier approval was withdrawn."
+    },
+    {
+      "name": "Boat lift motor",
+      "entryIds": [
+        "E126",
+        "E450"
+      ],
+      "quote": "Under the form the lift sits with the dock, and that leaves it outside what we pick up on this claim.",
+      "quoteEntryId": "E450",
+      "amount": 2750,
+      "reason": "Under the policy form the boat lift sits with the dock, which leaves it outside what is covered on this claim.",
+      "provisionId": "DOCKS",
+      "provisionQuote": "We do not cover docks, piers, wharves, seawalls or boat lifts.",
+      "application": "The policy places the boat lift with the dock, and it does not cover docks or boat lifts. The lift motor is therefore not covered."
+    },
+    {
+      "name": "Fallen palm removal",
+      "entryIds": [
+        "E133",
+        "E533"
+      ],
+      "quote": "Told PH we have no removal pay for it.",
+      "quoteEntryId": "E533",
+      "amount": 380,
+      "reason": "The cycad by the pool fell into the yard, hit nothing and does not block the drive.",
+      "provisionId": "TREES",
+      "provisionQuote": "We pay to remove a fallen tree only if it hits a covered structure or blocks a driveway.",
+      "application": "The fallen plant by the pool did not hit a covered structure and does not block the driveway. The policy pays for removal only in those cases, so removal is not paid."
+    },
+    {
+      "name": "Living room carpet",
+      "entryIds": [
+        "E146",
+        "E183",
+        "E346",
+        "E526",
+        "E576"
+      ],
+      "quote": "No wind opening there, so still not covered.",
+      "quoteEntryId": "E526",
+      "amount": 2460,
+      "reason": "The rain came in through the slider track, and the slider was not damaged. There was no wind opening there.",
+      "provisionId": "RAIN",
+      "provisionQuote": "We do not cover rain damage to the interior of a building unless wind first makes an opening in the roof or walls through which the rain enters.",
+      "application": "The rain entered through the slider track, and no wind made an opening in the roof or walls there. The policy covers interior rain damage only when wind first makes such an opening, so the carpet is not covered."
+    },
+    {
+      "name": "Pool pump motor",
+      "entryIds": [
+        "E196",
+        "E383",
+        "E550"
+      ],
+      "quote": "Pool pump: no.",
+      "quoteEntryId": "E550",
+      "amount": 940,
+      "reason": "The pump sat under canal water for a day, which is surge.",
+      "provisionId": "FLOOD",
+      "provisionQuote": "We do not cover loss caused by flood, storm surge, waves or tidal water, whether driven by wind or not.",
+      "application": "The pool pump sat under canal water for a day, and that is storm surge. The policy does not cover loss caused by storm surge, so the pump is not covered."
+    },
+    {
+      "name": "Window board-up",
+      "entryIds": [
+        "E46",
+        "E50",
+        "E500",
+        "E510"
+      ],
+      "quote": "Board-up: still no lumber receipt or handyman bill since we asked on 10/1. Closing it unpaid.",
+      "quoteEntryId": "E500",
+      "amount": 1140,
+      "reason": "We asked for the lumber receipt and the handyman's bill on 10/1 and never received them.",
+      "provisionId": "PROTECT",
+      "provisionQuote": "You must keep records of those costs and show them to us.",
+      "application": "The policy requires you to keep records of repair costs and show them to us. We have not received the lumber receipt or the handyman's bill, so the board-up item was closed unpaid."
+    },
+    {
+      "name": "Den drying shortfall",
+      "entryIds": [
+        "E150",
+        "E350"
+      ],
+      "quote": "Pmt: Mangrove Drying Co, den extraction and drying, $2,140.",
+      "quoteEntryId": "E350",
+      "amount": 2980,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Florida Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "There is a time limit to bring a lawsuit on this claim. The policy text does not give the date, so the deadline is [date].",
+  "inputTokens": 33330,
+  "outputTokens": 5066,
+  "durationMs": 31861
+}
