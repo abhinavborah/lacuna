@@ -1,0 +1,2256 @@
+{
+  "claimId": "C-0906",
+  "method": "lacuna",
+  "run": 1,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Patio furniture",
+      "entryIds": [
+        "E60",
+        "E183"
+      ],
+      "quote": "Told PH the patio furniture isn't covered.",
+      "quoteEntryId": "E183",
+      "amount": 1600,
+      "reason": "FD moved it to the lawn but PH left it there in the rain for 3 weeks after, the rot is from that.",
+      "provisionId": "NEGLECT",
+      "provisionQuote": "your failure to use all reasonable means to save and preserve property at and after the time of a loss",
+      "application": "We are not paying for your patio furniture because the policy leaves out loss from failing to save and preserve property after a loss. The fire department moved it to the lawn, but it was left there in the rain for 3 weeks and the rot comes from that, so we cannot pay this item."
+    },
+    {
+      "name": "Garage workbench",
+      "entryIds": [
+        "E60",
+        "E500"
+      ],
+      "quote": "the garage workbench is a no",
+      "quoteEntryId": "E500",
+      "amount": 900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Smoke cleaning",
+      "entryIds": [
+        "E76",
+        "E426"
+      ],
+      "quote": "Emberstone Restoration, upstairs smoke cleaning, $2,700",
+      "quoteEntryId": "E426",
+      "amount": 3460,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Stove",
+      "entryIds": [
+        "E100",
+        "E176"
+      ],
+      "quote": "We settle at coil money and the $2,100 gap is PH's to fill.",
+      "quoteEntryId": "E176",
+      "amount": 2100,
+      "reason": "Old one was a basic 4 burner coil. The induction with the warming drawer is a whole other class of stove.",
+      "provisionId": "LIKE-KIND",
+      "provisionQuote": "We do not pay for upgrades.",
+      "application": "We pay to replace your stove with one of like kind and quality, and not for upgrades. Your old stove was a basic 4 burner coil, and an induction range with a warming drawer is a different class of stove, so we will settle at the cost of a coil stove and the $2,100 difference is yours to cover."
+    },
+    {
+      "name": "Oak hutch",
+      "entryIds": [
+        "E110",
+        "E496"
+      ],
+      "quote": "Not paying.",
+      "quoteEntryId": "E496",
+      "amount": 1900,
+      "reason": "the FD moved it to the lawn but PH left it out with the doors open for 3 weeks. The warping is from rain, not the fire.",
+      "provisionId": "NEGLECT",
+      "provisionQuote": "your failure to use all reasonable means to save and preserve property at and after the time of a loss",
+      "application": "We are not paying for your oak hutch because the policy leaves out loss from failing to save and preserve property after a loss. The fire department moved it to the lawn, but it was left out with the doors open for 3 weeks, and the warping is from rain and not the fire, so we cannot pay this item."
+    },
+    {
+      "name": "Kitchen demo",
+      "entryIds": [
+        "E150",
+        "E196"
+      ],
+      "quote": "Pmt: Tamarack Builders inv 77, $4,350.",
+      "quoteEntryId": "E196",
+      "amount": 7550,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Electrical panel",
+      "entryIds": [
+        "E150",
+        "E200"
+      ],
+      "quote": "Inv 77: new panel line not paid.",
+      "quoteEntryId": "E200",
+      "amount": 7550,
+      "reason": "The panel was not touched by the fire. Code only applies to the part that burned.",
+      "provisionId": "CODE",
+      "provisionQuote": "only for the part of the home the fire damaged",
+      "application": "We pay the added cost of meeting building codes only for the part of your home the fire damaged. The panel was not touched by the fire, so the $3,200 line for the new 200 amp panel on invoice 77 is not paid."
+    },
+    {
+      "name": "Cookbook collection",
+      "entryIds": [
+        "E160",
+        "E226",
+        "E510",
+        "E526"
+      ],
+      "quote": "closing the cookbooks, we never got a list of titles and prices",
+      "quoteEntryId": "E526",
+      "amount": 1800,
+      "reason": "PH sent a total only, no list of titles or prices. we never got a list of titles and prices",
+      "provisionId": "INVENTORY",
+      "provisionQuote": "showing the quantity, description and amount of loss, with bills and receipts that support it",
+      "application": "The policy requires an inventory of damaged personal property that shows the quantity, description and amount of loss. For your cookbook collection you sent only a total of $1,800 and no list of titles or prices, so we have declined this item and are closing it."
+    },
+    {
+      "name": "Den bookshelves",
+      "entryIds": [
+        "E383",
+        "E483",
+        "E533"
+      ],
+      "quote": "Den built-ins: no.",
+      "quoteEntryId": "E533",
+      "amount": 2600,
+      "reason": "Emberstone scope shows no fire or smoke in the den at all.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Sewing machine",
+      "entryIds": [
+        "E396",
+        "E546",
+        "E550"
+      ],
+      "quote": "Not owed.",
+      "quoteEntryId": "E550",
+      "amount": 2950,
+      "reason": "the motor failed from age, no fire or soot in it per the repair shop.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Triple pane window",
+      "entryIds": [
+        "E133",
+        "E146",
+        "E446"
+      ],
+      "quote": "the triple pane step up is an upgrade over the old double pane, not owed",
+      "quoteEntryId": "E446",
+      "amount": 640,
+      "reason": "the triple pane step up is an upgrade over the old double pane, not owed",
+      "provisionId": "LIKE-KIND",
+      "provisionQuote": "We do not pay for upgrades.",
+      "application": "We pay to replace your kitchen window with like kind and quality, and not for upgrades. The heat-damaged window was double pane, so we are paying for a double pane window, and the $640 extra for triple pane is not owed."
+    },
+    {
+      "name": "Hotel stay",
+      "entryIds": [
+        "E50",
+        "E460"
+      ],
+      "quote": "Recovering 10 nights, $1,400, from the next ALE payment.",
+      "quoteEntryId": "E460",
+      "amount": null,
+      "reason": "PH checked out 2/22 into the rental house, 20 nights used of the 30 paid.",
+      "provisionId": "LIVING",
+      "provisionQuote": "the necessary increase in living costs while a covered fire makes your home unfit to live in",
+      "application": "We pay only the necessary increase in living costs while you cannot live in your home. You checked out of the hotel on 2/22 into the rental house and used 20 of the 30 nights we paid, so the 10 unused nights, $1,400, are not owed and we will recover that amount from your next living expense payment."
+    },
+    {
+      "name": "Dining chandelier",
+      "entryIds": [
+        "E83",
+        "E96",
+        "E476"
+      ],
+      "quote": "Reversing the chandelier approval.",
+      "quoteEntryId": "E476",
+      "amount": 1150,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Kitchen curtains",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E26",
+            "date": "2026-02-04",
+            "quote": "New ones are $190.",
+            "item": "kitchen curtains",
+            "reason": null,
+            "sent": {
+              "item": "kitchen curtains",
+              "quote": "New ones are $190."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E33",
+            "date": "2026-02-05",
+            "quote": "Pmt: kitchen curtains, $190.",
+            "item": "kitchen curtains",
+            "reason": null,
+            "sent": {
+              "item": "kitchen curtains",
+              "quote": "Pmt: kitchen curtains, $190."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E226",
+            "date": "2026-03-04",
+            "quote": "Kitchen curtains: paid 2/5.",
+            "item": "kitchen curtains",
+            "reason": null,
+            "sent": {
+              "item": "kitchen curtains",
+              "quote": "Kitchen curtains: paid 2/5."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L2",
+            "entryId": "E226",
+            "quote": "Kitchen curtains: paid 2/5.",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Hotel stay",
+        "events": [
+          {
+            "kind": "payment",
+            "entryId": "E50",
+            "date": "2026-02-09",
+            "quote": "ALE pmt: hotel, 30 nights 2/2 to 3/3 at $140, $4,200.",
+            "item": "hotel stay",
+            "reason": null,
+            "sent": {
+              "item": "hotel stay",
+              "quote": "ALE pmt: hotel, 30 nights 2/2 to 3/3 at $140, $4,200."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E460",
+            "date": "2026-04-13",
+            "quote": "Recovering 10 nights, $1,400, from the next ALE payment.",
+            "item": "hotel nights",
+            "reason": "PH checked out 2/22 into the rental house, 20 nights used of the 30 paid.",
+            "sent": {
+              "item": "hotel nights",
+              "quote": "Recovering 10 nights, $1,400, from the next ALE payment."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Smoke detectors",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E46",
+            "date": "2026-02-06",
+            "quote": "Won't pay.",
+            "item": "smoke detectors",
+            "reason": "that's upkeep, not fire damage.",
+            "sent": {
+              "item": "smoke detectors",
+              "quote": "Won't pay."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E246",
+            "date": "2026-03-06",
+            "quote": "Bill attached, $180.",
+            "item": "smoke detectors",
+            "reason": null,
+            "sent": {
+              "item": "smoke detectors",
+              "quote": "Bill attached, $180."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E260",
+            "date": "2026-03-10",
+            "quote": "the detectors were damaged by the fire, not worn out. Paying them.",
+            "item": "smoke detectors",
+            "reason": null,
+            "sent": {
+              "item": "smoke detectors",
+              "quote": "the detectors were damaged by the fire, not worn out. Paying them."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E276",
+            "date": "2026-03-11",
+            "quote": "Pmt: smoke detectors, $180.",
+            "item": "smoke detectors",
+            "reason": null,
+            "sent": {
+              "item": "smoke detectors",
+              "quote": "Pmt: smoke detectors, $180."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Fish tank fish",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-02-10",
+            "quote": "our fish tank fish all died from the smoke, $340",
+            "item": "fish tank fish",
+            "reason": null,
+            "sent": {
+              "item": "fish tank fish",
+              "quote": "our fish tank fish all died from the smoke, $340"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "Aquarium fish",
+            "item": "aquarium fish",
+            "reason": null,
+            "sent": {
+              "item": "aquarium fish",
+              "quote": "Aquarium fish"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "Aquarium fish: the policy reads 'We do not cover animals, birds or fish.' Declined.",
+            "item": "aquarium fish",
+            "reason": "the policy reads 'We do not cover animals, birds or fish.'",
+            "sent": {
+              "item": "aquarium fish",
+              "quote": "Aquarium fish: the policy reads 'We do not cover animals, birds or fish.' Declined."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E210",
+            "quote": "Aquarium fish: the policy reads 'We do not cover animals, birds or fish.' Declined.",
+            "reason": "the policy reads 'We do not cover animals, birds or fish.'"
+          }
+        ]
+      },
+      {
+        "name": "Upstairs rewiring",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-02-10",
+            "quote": "the electrician says rewire the whole upstairs to code, $6,800",
+            "item": "upstairs rewiring",
+            "reason": null,
+            "sent": {
+              "item": "upstairs rewiring",
+              "quote": "the electrician says rewire the whole upstairs to code, $6,800"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "Rewiring the whole upstairs",
+            "item": "upstairs rewiring",
+            "reason": null,
+            "sent": {
+              "item": "upstairs rewiring",
+              "quote": "Rewiring the whole upstairs"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "Rewiring the whole upstairs: the fire did not reach the upstairs wiring.",
+            "item": "upstairs rewiring",
+            "reason": "the fire did not reach the upstairs wiring. The policy reads 'We pay the added cost to meet building codes only for the part of the home the fire damaged.'",
+            "sent": {
+              "item": "upstairs rewiring",
+              "quote": "Rewiring the whole upstairs: the fire did not reach the upstairs wiring."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E210",
+            "quote": "the fire did not reach the upstairs wiring. The policy reads 'We pay the added cost to meet building codes only for the part of the home the fire damaged.' Declined.",
+            "reason": "the fire did not reach the upstairs wiring"
+          }
+        ]
+      },
+      {
+        "name": "Hotel suite",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-02-10",
+            "quote": "can the hotel be a suite, the kids can't sleep in one room. The difference is $55 a night",
+            "item": "hotel suite",
+            "reason": null,
+            "sent": {
+              "item": "hotel suite",
+              "quote": "can the hotel be a suite, the kids can't sleep in one room. The difference is $55 a night"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "Hotel suite",
+            "item": "hotel suite",
+            "reason": null,
+            "sent": {
+              "item": "hotel suite",
+              "quote": "Hotel suite"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "We decline the $55 a night difference.",
+            "item": "hotel suite",
+            "reason": "one standard room meets your normal standard of living. The policy reads 'We pay the necessary increase in living costs while a covered fire makes your home unfit to live in.'",
+            "sent": {
+              "item": "hotel suite",
+              "quote": "We decline the $55 a night difference."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E210",
+            "quote": "We decline the $55 a night difference.",
+            "reason": "one standard room meets your normal standard of living"
+          }
+        ]
+      },
+      {
+        "name": "Patio furniture",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-02-10",
+            "quote": "the patio furniture the firemen carried out is ruined, $1,600",
+            "item": "patio furniture",
+            "reason": null,
+            "sent": {
+              "item": "patio furniture",
+              "quote": "the patio furniture the firemen carried out is ruined, $1,600"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E183",
+            "date": "2026-02-26",
+            "quote": "Told PH the patio furniture isn't covered.",
+            "item": "patio furniture",
+            "reason": "FD moved it to the lawn but PH left it there in the rain for 3 weeks after, the rot is from that.",
+            "sent": {
+              "item": "patio furniture",
+              "quote": "Told PH the patio furniture isn't covered."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Garage workbench",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-02-10",
+            "quote": "the workbench in the garage, $900",
+            "item": "garage workbench",
+            "reason": null,
+            "sent": {
+              "item": "garage workbench",
+              "quote": "the workbench in the garage, $900"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E500",
+            "date": "2026-04-28",
+            "quote": "the garage workbench is a no",
+            "item": "garage workbench",
+            "reason": null,
+            "sent": {
+              "item": "garage workbench",
+              "quote": "the garage workbench is a no"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Smoke cleaning",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E76",
+            "date": "2026-02-11",
+            "quote": "smoke cleaning of 3 upstairs bedrooms, walls, ceilings, closets, $3,460",
+            "item": "smoke cleaning",
+            "reason": null,
+            "sent": {
+              "item": "smoke cleaning",
+              "quote": "smoke cleaning of 3 upstairs bedrooms, walls, ceilings, closets, $3,460"
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E426",
+            "date": "2026-04-06",
+            "quote": "Pmt: Emberstone Restoration, upstairs smoke cleaning, $2,700",
+            "item": "upstairs smoke cleaning",
+            "reason": null,
+            "sent": {
+              "item": "upstairs smoke cleaning",
+              "quote": "Pmt: Emberstone Restoration, upstairs smoke cleaning, $2,700"
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E426",
+            "date": "2026-04-06",
+            "quote": "Emberstone Restoration, upstairs smoke cleaning, $2,700",
+            "item": "smoke cleaning",
+            "reason": null,
+            "sent": {
+              "item": "smoke cleaning",
+              "quote": "Emberstone Restoration, upstairs smoke cleaning, $2,700"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Dining chandelier",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E83",
+            "date": "2026-02-12",
+            "quote": "The dining room chandelier is black and the wiring melted. $1,150 for the same one.",
+            "item": "dining chandelier",
+            "reason": null,
+            "sent": {
+              "item": "dining chandelier",
+              "quote": "The dining room chandelier is black and the wiring melted. $1,150 for the same one."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E96",
+            "date": "2026-02-13",
+            "quote": "Dining chandelier: approved $1,150.",
+            "item": "dining chandelier",
+            "reason": null,
+            "sent": {
+              "item": "dining chandelier",
+              "quote": "Dining chandelier: approved $1,150."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E476",
+            "date": "2026-04-15",
+            "quote": "Reversing the chandelier approval. Told PH.",
+            "item": "chandelier",
+            "reason": null,
+            "sent": {
+              "item": "chandelier",
+              "quote": "Reversing the chandelier approval. Told PH."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E476",
+            "date": "2026-04-15",
+            "quote": "Reversing the chandelier approval.",
+            "item": "chandelier",
+            "reason": null,
+            "sent": {
+              "item": "chandelier",
+              "quote": "Reversing the chandelier approval."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Stove",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E100",
+            "date": "2026-02-16",
+            "quote": "we'd like the induction range with the warming drawer. It's $2,100 more than a basic one.",
+            "item": "stove",
+            "reason": null,
+            "sent": {
+              "item": "stove",
+              "quote": "we'd like the induction range with the warming drawer. It's $2,100 more than a basic one."
+            }
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E176",
+            "date": "2026-02-25",
+            "quote": "We settle at coil money and the $2,100 gap is PH's to fill.",
+            "item": "range",
+            "reason": "Old one was a basic 4 burner coil. The induction with the warming drawer is a whole other class of stove.",
+            "sent": {
+              "item": "range",
+              "quote": "We settle at coil money and the $2,100 gap is PH's to fill."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E176",
+            "date": "2026-02-25",
+            "quote": "We settle at coil money and the $2,100 gap is PH's to fill.",
+            "item": "range",
+            "reason": "Old one was a basic 4 burner coil. The induction with the warming drawer is a whole other class of stove.",
+            "sent": {
+              "item": "range",
+              "quote": "We settle at coil money and the $2,100 gap is PH's to fill."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Oak hutch",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E110",
+            "date": "2026-02-17",
+            "quote": "The oak hutch from the dining room, the one the firemen carried out to the lawn, is warped and stained. $1,900 to replace.",
+            "item": "oak hutch",
+            "reason": null,
+            "sent": {
+              "item": "oak hutch",
+              "quote": "The oak hutch from the dining room, the one the firemen carried out to the lawn, is warped and stained. $1,900 to replace."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E496",
+            "date": "2026-04-24",
+            "quote": "Not paying.",
+            "item": "china cabinet",
+            "reason": "the FD moved it to the lawn but PH left it out with the doors open for 3 weeks. The warping is from rain, not the fire.",
+            "sent": {
+              "item": "china cabinet",
+              "quote": "Not paying."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Pantry food",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E126",
+            "date": "2026-02-18",
+            "quote": "All the food in the pantry is smoked, about $460.",
+            "item": "pantry food",
+            "reason": null,
+            "sent": {
+              "item": "pantry food",
+              "quote": "All the food in the pantry is smoked, about $460."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E283",
+            "date": "2026-03-12",
+            "quote": "We decline the $460.",
+            "item": "pantry food",
+            "reason": "you left the pantry door open and the food sat for weeks. The policy reads 'We do not cover loss from neglect, meaning your failure to use all reasonable means to save and preserve property at and after the time of a loss.'",
+            "sent": {
+              "item": "pantry food",
+              "quote": "We decline the $460."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E300",
+            "date": "2026-03-16",
+            "quote": "The pantry food was smoked the night of the fire, the door was open because the firemen opened it.",
+            "item": "pantry food",
+            "reason": null,
+            "sent": {
+              "item": "pantry food",
+              "quote": "The pantry food was smoked the night of the fire, the door was open because the firemen opened it."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E310",
+            "date": "2026-03-17",
+            "quote": "Paying the pantry food.",
+            "item": "pantry food",
+            "reason": null,
+            "sent": {
+              "item": "pantry food",
+              "quote": "Paying the pantry food."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E326",
+            "date": "2026-03-18",
+            "quote": "Pmt: pantry food, $460.",
+            "item": "pantry food",
+            "reason": null,
+            "sent": {
+              "item": "pantry food",
+              "quote": "Pmt: pantry food, $460."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E283",
+            "quote": "We decline the $460.",
+            "reason": "you left the pantry door open and the food sat for weeks"
+          }
+        ]
+      },
+      {
+        "name": "Triple pane window",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E133",
+            "date": "2026-02-19",
+            "quote": "We want triple pane this time, $640 more than double pane.",
+            "item": "triple pane window",
+            "reason": null,
+            "sent": {
+              "item": "triple pane window",
+              "quote": "We want triple pane this time, $640 more than double pane."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E146",
+            "date": "2026-02-20",
+            "quote": "Kitchen window: not damaged, the crack is an old one. Upgrade n/a.",
+            "item": "triple pane window",
+            "reason": "not damaged, the crack is an old one",
+            "sent": {
+              "item": "triple pane window",
+              "quote": "Kitchen window: not damaged, the crack is an old one. Upgrade n/a."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E446",
+            "date": "2026-04-09",
+            "quote": "Paying double pane",
+            "item": "kitchen window",
+            "reason": null,
+            "sent": {
+              "item": "kitchen window",
+              "quote": "Paying double pane"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E446",
+            "date": "2026-04-09",
+            "quote": "the triple pane step up is an upgrade over the old double pane, not owed",
+            "item": "triple pane upgrade",
+            "reason": "the triple pane step up is an upgrade over the old double pane, not owed",
+            "sent": {
+              "item": "triple pane upgrade",
+              "quote": "the triple pane step up is an upgrade over the old double pane, not owed"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Kitchen demo",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-02-23",
+            "quote": "Demo of kitchen and dining $2,800.",
+            "item": "kitchen demo",
+            "reason": null,
+            "sent": {
+              "item": "kitchen demo",
+              "quote": "Demo of kitchen and dining $2,800."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E196",
+            "date": "2026-02-27",
+            "quote": "Pmt: Tamarack Builders inv 77, $4,350.",
+            "item": "Tamarack inv 77",
+            "reason": null,
+            "sent": {
+              "item": "Tamarack inv 77",
+              "quote": "Pmt: Tamarack Builders inv 77, $4,350."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Debris haul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-02-23",
+            "quote": "Debris haul $900.",
+            "item": "debris haul",
+            "reason": null,
+            "sent": {
+              "item": "debris haul",
+              "quote": "Debris haul $900."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Board-up",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-02-23",
+            "quote": "Board-up $650.",
+            "item": "board-up",
+            "reason": null,
+            "sent": {
+              "item": "board-up",
+              "quote": "Board-up $650."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Electrical panel",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-02-23",
+            "quote": "New 200 amp panel for the whole house to code $3,200.",
+            "item": "electrical panel",
+            "reason": null,
+            "sent": {
+              "item": "electrical panel",
+              "quote": "New 200 amp panel for the whole house to code $3,200."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E200",
+            "date": "2026-02-27",
+            "quote": "Inv 77: new panel line not paid.",
+            "item": "new panel line",
+            "reason": "The panel was not touched by the fire. Code only applies to the part that burned.",
+            "sent": {
+              "item": "new panel line",
+              "quote": "Inv 77: new panel line not paid."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Cookbook collection",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E160",
+            "date": "2026-02-24",
+            "quote": "Our cookbook collection in the kitchen, about 120 books, $1,800 to replace.",
+            "item": "cookbook collection",
+            "reason": null,
+            "sent": {
+              "item": "cookbook collection",
+              "quote": "Our cookbook collection in the kitchen, about 120 books, $1,800 to replace."
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E226",
+            "date": "2026-03-04",
+            "quote": "Cookbook collection: still being reviewed, we will write again.",
+            "item": "cookbook collection",
+            "reason": null,
+            "sent": {
+              "item": "cookbook collection",
+              "quote": "Cookbook collection: still being reviewed, we will write again."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E510",
+            "date": "2026-05-04",
+            "quote": "Cookbooks: PH sent a total only, no list of titles or prices.",
+            "item": "cookbooks",
+            "reason": null,
+            "sent": {
+              "item": "cookbooks",
+              "quote": "Cookbooks: PH sent a total only, no list of titles or prices."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E510",
+            "date": "2026-05-04",
+            "quote": "Declined.",
+            "item": "cookbooks",
+            "reason": "PH sent a total only, no list of titles or prices.",
+            "sent": {
+              "item": "cookbooks",
+              "quote": "Declined."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E526",
+            "date": "2026-05-04",
+            "quote": "closing the cookbooks, we never got a list of titles and prices",
+            "item": "cookbooks",
+            "reason": "we never got a list of titles and prices",
+            "sent": {
+              "item": "cookbooks",
+              "quote": "closing the cookbooks, we never got a list of titles and prices"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L2",
+            "entryId": "E226",
+            "quote": "Cookbook collection: still being reviewed, we will write again.",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Garden hose",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E233",
+            "date": "2026-03-05",
+            "quote": "Garden hose by the back door melted, $45.",
+            "item": "garden hose",
+            "reason": null,
+            "sent": {
+              "item": "garden hose",
+              "quote": "Garden hose by the back door melted, $45."
+            }
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E376",
+            "date": "2026-03-27",
+            "quote": "please drop it",
+            "item": "spare hose",
+            "reason": null,
+            "sent": {
+              "item": "spare hose",
+              "quote": "please drop it"
+            }
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E376",
+            "date": "2026-03-27",
+            "quote": "Found a spare hose, please drop it.",
+            "item": "spare hose",
+            "reason": null,
+            "sent": {
+              "item": "spare hose",
+              "quote": "Found a spare hose, please drop it."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Insulated garage door",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E296",
+            "date": "2026-03-13",
+            "quote": "we want the insulated one this time, $1,250 more.",
+            "item": "insulated garage door",
+            "reason": null,
+            "sent": {
+              "item": "insulated garage door",
+              "quote": "we want the insulated one this time, $1,250 more."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E333",
+            "date": "2026-03-20",
+            "quote": "Insulated garage door",
+            "item": "insulated garage door",
+            "reason": null,
+            "sent": {
+              "item": "insulated garage door",
+              "quote": "Insulated garage door"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E333",
+            "date": "2026-03-20",
+            "quote": "We decline the $1,250.",
+            "item": "insulated garage door",
+            "reason": "the old door was not insulated. The policy reads 'We pay to repair or replace with like kind and quality. We do not pay for upgrades.'",
+            "sent": {
+              "item": "insulated garage door",
+              "quote": "We decline the $1,250."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L4",
+            "entryId": "E333",
+            "quote": "We decline the $1,250.",
+            "reason": "the old door was not insulated"
+          }
+        ]
+      },
+      {
+        "name": "Towels and linens",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E346",
+            "date": "2026-03-23",
+            "quote": "Bath towels and bed linens upstairs smell of smoke after 3 washes, $210 to replace.",
+            "item": "towels and linens",
+            "reason": null,
+            "sent": {
+              "item": "towels and linens",
+              "quote": "Bath towels and bed linens upstairs smell of smoke after 3 washes, $210 to replace."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E350",
+            "date": "2026-03-24",
+            "quote": "towels look fine to pay",
+            "item": "towels and linens",
+            "reason": null,
+            "sent": {
+              "item": "towels and linens",
+              "quote": "towels look fine to pay"
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E360",
+            "date": "2026-03-25",
+            "quote": "Pmt: bath towels and linens, $210.",
+            "item": "bath towels and linens",
+            "reason": null,
+            "sent": {
+              "item": "bath towels and linens",
+              "quote": "Pmt: bath towels and linens, $210."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Den bookshelves",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E383",
+            "date": "2026-03-30",
+            "quote": "quote for the built-in bookshelves in the den, $2,600",
+            "item": "den bookshelves",
+            "reason": null,
+            "sent": {
+              "item": "den bookshelves",
+              "quote": "quote for the built-in bookshelves in the den, $2,600"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E483",
+            "date": "2026-04-20",
+            "quote": "revised built-in bookshelves quote with matching crown, $3,150",
+            "item": "built-in bookshelves",
+            "reason": null,
+            "sent": {
+              "item": "built-in bookshelves",
+              "quote": "revised built-in bookshelves quote with matching crown, $3,150"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E533",
+            "date": "2026-05-12",
+            "quote": "Den built-ins: no.",
+            "item": "den built-ins",
+            "reason": "Emberstone scope shows no fire or smoke in the den at all.",
+            "sent": {
+              "item": "den built-ins",
+              "quote": "Den built-ins: no."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Sewing machine",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E396",
+            "date": "2026-04-01",
+            "quote": "My sewing machine in the craft room upstairs stopped working after the fire, $2,950 to replace.",
+            "item": "sewing machine",
+            "reason": null,
+            "sent": {
+              "item": "sewing machine",
+              "quote": "My sewing machine in the craft room upstairs stopped working after the fire, $2,950 to replace."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E546",
+            "date": "2026-05-15",
+            "quote": "the craft room rig has a burned out motor from age",
+            "item": "craft room rig",
+            "reason": null,
+            "sent": {
+              "item": "craft room rig",
+              "quote": "the craft room rig has a burned out motor from age"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E550",
+            "date": "2026-05-18",
+            "quote": "Not owed.",
+            "item": "craft room rig",
+            "reason": "the motor failed from age, no fire or soot in it per the repair shop.",
+            "sent": {
+              "item": "craft room rig",
+              "quote": "Not owed."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Wine fridge",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E400",
+            "date": "2026-04-02",
+            "quote": "PH asks about the wine fridge in the dining room, compressor dead. $880.",
+            "item": "wine fridge",
+            "reason": null,
+            "sent": {
+              "item": "wine fridge",
+              "quote": "PH asks about the wine fridge in the dining room, compressor dead. $880."
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E410",
+            "date": "2026-04-03",
+            "quote": "asked Fairview Contents to test it",
+            "item": "wine fridge",
+            "reason": null,
+            "sent": {
+              "item": "wine fridge",
+              "quote": "asked [NAME_5] to test it"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Gate code",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E577",
+            "date": "2026-07-19",
+            "quote": "we need the gate code for end of this week. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for end of this week. Please send it to dispatch."
+            }
+          }
+        ],
+        "links": []
+      }
+    ],
+    "items": [
+      {
+        "id": "patio-furniture",
+        "name": "Patio furniture",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 26 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-02-10",
+            "quote": "the patio furniture the firemen carried out is ruined, $1,600"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E183",
+            "date": "2026-02-26",
+            "quote": "Told PH the patio furniture isn't covered."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1600,
+        "amountPaid": null,
+        "amountOpen": 1600,
+        "days": 202,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "FD moved it to the lawn but PH left it there in the rain for 3 weeks after, the rot is from that.",
+          "entryId": "E183"
+        }
+      },
+      {
+        "id": "garage-workbench",
+        "name": "Garage workbench",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 28 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-02-10",
+            "quote": "the workbench in the garage, $900"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E500",
+            "date": "2026-04-28",
+            "quote": "the garage workbench is a no"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 900,
+        "amountPaid": null,
+        "amountOpen": 900,
+        "days": 202,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "smoke-cleaning",
+        "name": "Smoke cleaning",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $2,700 of $3,460",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E76",
+            "date": "2026-02-11",
+            "quote": "smoke cleaning of 3 upstairs bedrooms, walls, ceilings, closets, $3,460"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E426",
+            "date": "2026-04-06",
+            "quote": "Pmt: Emberstone Restoration, upstairs smoke cleaning, $2,700"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E426",
+            "date": "2026-04-06",
+            "quote": "Emberstone Restoration, upstairs smoke cleaning, $2,700"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3460,
+        "amountPaid": 2700,
+        "amountOpen": 760,
+        "days": 201,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "stove",
+        "name": "Stove",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 25 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E100",
+            "date": "2026-02-16",
+            "quote": "we'd like the induction range with the warming drawer. It's $2,100 more than a basic one."
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E176",
+            "date": "2026-02-25",
+            "quote": "We settle at coil money and the $2,100 gap is PH's to fill."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E176",
+            "date": "2026-02-25",
+            "quote": "We settle at coil money and the $2,100 gap is PH's to fill."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2100,
+        "amountPaid": null,
+        "amountOpen": 2100,
+        "days": 196,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Old one was a basic 4 burner coil. The induction with the warming drawer is a whole other class of stove.",
+          "entryId": "E176"
+        }
+      },
+      {
+        "id": "oak-hutch",
+        "name": "Oak hutch",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 24 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E110",
+            "date": "2026-02-17",
+            "quote": "The oak hutch from the dining room, the one the firemen carried out to the lawn, is warped and stained. $1,900 to replace."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E496",
+            "date": "2026-04-24",
+            "quote": "Not paying."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1900,
+        "amountPaid": null,
+        "amountOpen": 1900,
+        "days": 195,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the FD moved it to the lawn but PH left it out with the doors open for 3 weeks. The warping is from rain, not the fire.",
+          "entryId": "E496"
+        }
+      },
+      {
+        "id": "kitchen-demo",
+        "name": "Kitchen demo",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $4,350 of $7,550",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-02-23",
+            "quote": "Demo of kitchen and dining $2,800."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E196",
+            "date": "2026-02-27",
+            "quote": "Pmt: Tamarack Builders inv 77, $4,350."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 7550,
+        "amountPaid": 4350,
+        "amountOpen": 3200,
+        "days": 189,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "electrical-panel",
+        "name": "Electrical panel",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 27 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-02-23",
+            "quote": "New 200 amp panel for the whole house to code $3,200."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E200",
+            "date": "2026-02-27",
+            "quote": "Inv 77: new panel line not paid."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 7550,
+        "amountPaid": null,
+        "amountOpen": 7550,
+        "days": 189,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "The panel was not touched by the fire. Code only applies to the part that burned.",
+          "entryId": "E200"
+        }
+      },
+      {
+        "id": "cookbook-collection",
+        "name": "Cookbook collection",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in letter L2 with no reason, 4 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E160",
+            "date": "2026-02-24",
+            "quote": "Our cookbook collection in the kitchen, about 120 books, $1,800 to replace."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E226",
+            "date": "2026-03-04",
+            "quote": "Cookbook collection: still being reviewed, we will write again."
+          },
+          {
+            "kind": "request",
+            "entryId": "E510",
+            "date": "2026-05-04",
+            "quote": "Cookbooks: PH sent a total only, no list of titles or prices."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E510",
+            "date": "2026-05-04",
+            "quote": "Declined."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E526",
+            "date": "2026-05-04",
+            "quote": "closing the cookbooks, we never got a list of titles and prices"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L2",
+            "entryId": "E226",
+            "quote": "Cookbook collection: still being reviewed, we will write again.",
+            "namesReason": false
+          }
+        ],
+        "amountAsked": 1800,
+        "amountPaid": null,
+        "amountOpen": 1800,
+        "days": 188,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "PH sent a total only, no list of titles or prices. we never got a list of titles and prices",
+          "entryId": "E526"
+        }
+      },
+      {
+        "id": "den-bookshelves",
+        "name": "Den bookshelves",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 12 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E383",
+            "date": "2026-03-30",
+            "quote": "quote for the built-in bookshelves in the den, $2,600"
+          },
+          {
+            "kind": "request",
+            "entryId": "E483",
+            "date": "2026-04-20",
+            "quote": "revised built-in bookshelves quote with matching crown, $3,150"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E533",
+            "date": "2026-05-12",
+            "quote": "Den built-ins: no."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2600,
+        "amountPaid": null,
+        "amountOpen": 2600,
+        "days": 154,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "Emberstone scope shows no fire or smoke in the den at all.",
+          "entryId": "E533"
+        }
+      },
+      {
+        "id": "sewing-machine",
+        "name": "Sewing machine",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 18 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E396",
+            "date": "2026-04-01",
+            "quote": "My sewing machine in the craft room upstairs stopped working after the fire, $2,950 to replace."
+          },
+          {
+            "kind": "request",
+            "entryId": "E546",
+            "date": "2026-05-15",
+            "quote": "the craft room rig has a burned out motor from age"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E550",
+            "date": "2026-05-18",
+            "quote": "Not owed."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2950,
+        "amountPaid": null,
+        "amountOpen": 2950,
+        "days": 152,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the motor failed from age, no fire or soot in it per the repair shop.",
+          "entryId": "E550"
+        }
+      },
+      {
+        "id": "triple-pane-window",
+        "name": "Triple pane window",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 9 Apr, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E133",
+            "date": "2026-02-19",
+            "quote": "We want triple pane this time, $640 more than double pane."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E146",
+            "date": "2026-02-20",
+            "quote": "Kitchen window: not damaged, the crack is an old one. Upgrade n/a."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E446",
+            "date": "2026-04-09",
+            "quote": "Paying double pane"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E446",
+            "date": "2026-04-09",
+            "quote": "the triple pane step up is an upgrade over the old double pane, not owed"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 640,
+        "amountPaid": null,
+        "amountOpen": 640,
+        "days": 144,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the triple pane step up is an upgrade over the old double pane, not owed",
+          "entryId": "E446"
+        }
+      },
+      {
+        "id": "hotel-stay",
+        "name": "Hotel stay",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 13 Apr, after it was paid",
+        "events": [
+          {
+            "kind": "payment",
+            "entryId": "E50",
+            "date": "2026-02-09",
+            "quote": "ALE pmt: hotel, 30 nights 2/2 to 3/3 at $140, $4,200."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E460",
+            "date": "2026-04-13",
+            "quote": "Recovering 10 nights, $1,400, from the next ALE payment."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 140,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "PH checked out 2/22 into the rental house, 20 nights used of the 30 paid.",
+          "entryId": "E460"
+        }
+      },
+      {
+        "id": "dining-chandelier",
+        "name": "Dining chandelier",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 15 Apr, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E83",
+            "date": "2026-02-12",
+            "quote": "The dining room chandelier is black and the wiring melted. $1,150 for the same one."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E96",
+            "date": "2026-02-13",
+            "quote": "Dining chandelier: approved $1,150."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E476",
+            "date": "2026-04-15",
+            "quote": "Reversing the chandelier approval. Told PH."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E476",
+            "date": "2026-04-15",
+            "quote": "Reversing the chandelier approval."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1150,
+        "amountPaid": null,
+        "amountOpen": 1150,
+        "days": 138,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "debris-haul",
+        "name": "Debris haul",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 23 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-02-23",
+            "quote": "Debris haul $900."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 7550,
+        "amountPaid": null,
+        "amountOpen": 7550,
+        "days": 189,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "board-up",
+        "name": "Board-up",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 23 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E150",
+            "date": "2026-02-23",
+            "quote": "Board-up $650."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 7550,
+        "amountPaid": null,
+        "amountOpen": 7550,
+        "days": 189,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "wine-fridge",
+        "name": "Wine fridge",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 3 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E400",
+            "date": "2026-04-02",
+            "quote": "PH asks about the wine fridge in the dining room, compressor dead. $880."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E410",
+            "date": "2026-04-03",
+            "quote": "asked Fairview Contents to test it"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 880,
+        "amountPaid": null,
+        "amountOpen": 880,
+        "days": 151,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "gate-code",
+        "name": "Gate code",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 19 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E577",
+            "date": "2026-07-19",
+            "quote": "we need the gate code for end of this week. Please send it to dispatch."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 43,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "fish-tank-fish",
+        "name": "Fish tank fish",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 2 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-02-10",
+            "quote": "our fish tank fish all died from the smoke, $340"
+          },
+          {
+            "kind": "request",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "Aquarium fish"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "Aquarium fish: the policy reads 'We do not cover animals, birds or fish.' Declined."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E210",
+            "quote": "Aquarium fish: the policy reads 'We do not cover animals, birds or fish.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 340,
+        "amountPaid": null,
+        "amountOpen": 340,
+        "days": 202,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the policy reads 'We do not cover animals, birds or fish.'",
+          "entryId": "E210"
+        }
+      },
+      {
+        "id": "upstairs-rewiring",
+        "name": "Upstairs rewiring",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 2 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-02-10",
+            "quote": "the electrician says rewire the whole upstairs to code, $6,800"
+          },
+          {
+            "kind": "request",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "Rewiring the whole upstairs"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "Rewiring the whole upstairs: the fire did not reach the upstairs wiring."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E210",
+            "quote": "the fire did not reach the upstairs wiring. The policy reads 'We pay the added cost to meet building codes only for the part of the home the fire damaged.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 6800,
+        "amountPaid": null,
+        "amountOpen": 6800,
+        "days": 202,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the fire did not reach the upstairs wiring",
+          "entryId": "E210"
+        }
+      },
+      {
+        "id": "hotel-suite",
+        "name": "Hotel suite",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 2 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E60",
+            "date": "2026-02-10",
+            "quote": "can the hotel be a suite, the kids can't sleep in one room. The difference is $55 a night"
+          },
+          {
+            "kind": "request",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "Hotel suite"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E210",
+            "date": "2026-03-02",
+            "quote": "We decline the $55 a night difference."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E210",
+            "quote": "We decline the $55 a night difference.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 202,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "one standard room meets your normal standard of living",
+          "entryId": "E210"
+        }
+      },
+      {
+        "id": "insulated-garage-door",
+        "name": "Insulated garage door",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L4, 20 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E296",
+            "date": "2026-03-13",
+            "quote": "we want the insulated one this time, $1,250 more."
+          },
+          {
+            "kind": "request",
+            "entryId": "E333",
+            "date": "2026-03-20",
+            "quote": "Insulated garage door"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E333",
+            "date": "2026-03-20",
+            "quote": "We decline the $1,250."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L4",
+            "entryId": "E333",
+            "quote": "We decline the $1,250.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1250,
+        "amountPaid": null,
+        "amountOpen": 1250,
+        "days": 171,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "the old door was not insulated",
+          "entryId": "E333"
+        }
+      },
+      {
+        "id": "kitchen-curtains",
+        "name": "Kitchen curtains",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 4 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E26",
+            "date": "2026-02-04",
+            "quote": "New ones are $190."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E33",
+            "date": "2026-02-05",
+            "quote": "Pmt: kitchen curtains, $190."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E226",
+            "date": "2026-03-04",
+            "quote": "Kitchen curtains: paid 2/5."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L2",
+            "entryId": "E226",
+            "quote": "Kitchen curtains: paid 2/5.",
+            "namesReason": false
+          }
+        ],
+        "amountAsked": 190,
+        "amountPaid": 190,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "smoke-detectors",
+        "name": "Smoke detectors",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 11 Mar",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E46",
+            "date": "2026-02-06",
+            "quote": "Won't pay."
+          },
+          {
+            "kind": "request",
+            "entryId": "E246",
+            "date": "2026-03-06",
+            "quote": "Bill attached, $180."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E260",
+            "date": "2026-03-10",
+            "quote": "the detectors were damaged by the fire, not worn out. Paying them."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E276",
+            "date": "2026-03-11",
+            "quote": "Pmt: smoke detectors, $180."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 180,
+        "amountPaid": 180,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "pantry-food",
+        "name": "Pantry food",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 18 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E126",
+            "date": "2026-02-18",
+            "quote": "All the food in the pantry is smoked, about $460."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E283",
+            "date": "2026-03-12",
+            "quote": "We decline the $460."
+          },
+          {
+            "kind": "request",
+            "entryId": "E300",
+            "date": "2026-03-16",
+            "quote": "The pantry food was smoked the night of the fire, the door was open because the firemen opened it."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E310",
+            "date": "2026-03-17",
+            "quote": "Paying the pantry food."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E326",
+            "date": "2026-03-18",
+            "quote": "Pmt: pantry food, $460."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E283",
+            "quote": "We decline the $460.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 460,
+        "amountPaid": 460,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "you left the pantry door open and the food sat for weeks",
+          "entryId": "E283"
+        }
+      },
+      {
+        "id": "garden-hose",
+        "name": "Garden hose",
+        "tray": "closed",
+        "whatHappened": "Withdrawn, 27 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E233",
+            "date": "2026-03-05",
+            "quote": "Garden hose by the back door melted, $45."
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E376",
+            "date": "2026-03-27",
+            "quote": "please drop it"
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E376",
+            "date": "2026-03-27",
+            "quote": "Found a spare hose, please drop it."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 45,
+        "amountPaid": null,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "towels-and-linens",
+        "name": "Towels and linens",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 25 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E346",
+            "date": "2026-03-23",
+            "quote": "Bath towels and bed linens upstairs smell of smoke after 3 washes, $210 to replace."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E350",
+            "date": "2026-03-24",
+            "quote": "towels look fine to pay"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E360",
+            "date": "2026-03-25",
+            "quote": "Pmt: bath towels and linens, $210."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 210,
+        "amountPaid": 210,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 148936,
+  "outputTokens": 11223,
+  "durationMs": 65966
+}

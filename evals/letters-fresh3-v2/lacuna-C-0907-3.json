@@ -1,0 +1,1985 @@
+{
+  "claimId": "C-0907",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the New York Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Kitchen cabinets",
+      "entryIds": [
+        "E75",
+        "E293"
+      ],
+      "quote": "Told PH that freeze isn't covered.",
+      "quoteEntryId": "E293",
+      "amount": 4100,
+      "reason": "GA was vacant with the heat off and the water not drained. Told PH that freeze isn't covered.",
+      "provisionId": "FREEZE",
+      "provisionQuote": "We do not cover freezing of a plumbing system while the home or any unit of it is vacant",
+      "application": "Your kitchen cabinets in the GA unit swelled from water from a frozen pipe, and this policy leaves out freezing of plumbing while a unit is vacant unless heat was kept on or the water was shut off and the system drained. The GA unit was vacant with the heat off and the water not drained, so we cannot pay for the cabinets."
+    },
+    {
+      "name": "Parlor ceiling plaster",
+      "entryIds": [
+        "E113",
+        "E649"
+      ],
+      "quote": "Pmt: Brick Lane Plaster, parlor ceiling, $3,950.",
+      "quoteEntryId": "E649",
+      "amount": 4800,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Dining room flooring",
+      "entryIds": [
+        "E165",
+        "E668"
+      ],
+      "quote": "Whatever PH does past that line is PH's own job.",
+      "quoteEntryId": "E668",
+      "amount": 3700,
+      "reason": "Dining room boards are dry and sound. Our scope stops at the parlor threshold where the water went. Whatever PH does past that line is PH's own job.",
+      "provisionId": "MATCH",
+      "provisionQuote": "we do not pay to replace undamaged material in other rooms to make it match",
+      "application": "You asked us to pay $3,700 to replace the dining room flooring so it matches the parlor parquet. We pay for damaged material but not for undamaged material in other rooms to make it match, and your dining room boards are dry and sound, so we will not pay for that flooring."
+    },
+    {
+      "name": "GA floors",
+      "entryIds": [
+        "E188",
+        "E199",
+        "E750"
+      ],
+      "quote": "still not covered",
+      "quoteEntryId": "E750",
+      "amount": 2900,
+      "reason": "water came up through the floor drain, that's a backup. The water is from the GA kitchen line that froze. GA was vacant with the heat off and the lines not drained",
+      "provisionId": "FREEZE",
+      "provisionQuote": "We do not cover freezing of a plumbing system while the home or any unit of it is vacant",
+      "application": "The water that buckled your GA floors came from the GA kitchen line that froze, and this policy leaves out freezing of plumbing while a unit is vacant unless heat was kept on or the system was drained. The GA unit was vacant with the heat off and the lines not drained, so we cannot pay to replace the floors."
+    },
+    {
+      "name": "Pantry closet mold",
+      "entryIds": [
+        "E240",
+        "E788"
+      ],
+      "quote": "Food cupboard by the TF bath: black spotting is surface mold on the paint, not in the wall. No.",
+      "quoteEntryId": "E788",
+      "amount": 1100,
+      "reason": "black spotting is surface mold on the paint, not in the wall",
+      "provisionId": "MOLD",
+      "provisionQuote": "We do not cover mold, fungus or wet rot",
+      "application": "The black spots on your pantry closet walls are mold, and this policy covers mold only when it is hidden within walls or ceilings and results from a covered water loss. The spotting is surface mold on the paint, not in the wall, so we cannot pay the $1,100 to treat it."
+    },
+    {
+      "name": "Plaster cornice repair",
+      "entryIds": [
+        "E274",
+        "E368",
+        "E840"
+      ],
+      "quote": "the hall cornice isn't covered",
+      "quoteEntryId": "E840",
+      "amount": 2200,
+      "reason": "Plaster consultant says the cracks are from the building settling years ago.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Bath wall tile",
+      "entryIds": [
+        "E349",
+        "E690",
+        "E799"
+      ],
+      "quote": "TF bath tile: only 1 wall was wet. The 3 dry walls are just for match. Denied.",
+      "quoteEntryId": "E799",
+      "amount": 2800,
+      "reason": "only 1 wall was wet. The 3 dry walls are just for match.",
+      "provisionId": "MATCH",
+      "provisionQuote": "This also applies to undamaged walls or surfaces in the same room.",
+      "application": "Your tile quote includes the 3 dry walls of the bath so they match the wet wall that is being replaced. We do not pay to replace undamaged walls in the same room to make them match, and only 1 wall was wet, so we will not pay for the 3 dry walls."
+    },
+    {
+      "name": "Antique wardrobe",
+      "entryIds": [
+        "E413",
+        "E818"
+      ],
+      "quote": "Not owed.",
+      "quoteEntryId": "E818",
+      "amount": 2400,
+      "reason": "the water rings on the back panel are old, Fernwood dates them to a radiator leak years back.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Radiator cover",
+      "entryIds": [
+        "E75",
+        "E90",
+        "E724"
+      ],
+      "quote": "Radiator cover: OK from 2/3 is reversed.",
+      "quoteEntryId": "E724",
+      "amount": 560,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hotel stay",
+      "entryIds": [
+        "E124",
+        "E765"
+      ],
+      "quote": "Taking back 4 nights, $880, from the next payment.",
+      "quoteEntryId": "E765",
+      "amount": null,
+      "reason": "drying log shows the TF bedroom was dry and usable from 1/27. PH could live there from day 2.",
+      "provisionId": "ALE",
+      "provisionQuote": "only while the part of the home where you live cannot be lived in",
+      "application": "We pay for a hotel only while the part of your home where you live cannot be lived in. The drying log shows your TF bedroom was dry and usable from 1/27, so you could live there from day 2, and we are taking back 4 nights, $880, from your next payment."
+    },
+    {
+      "name": "Framed prints",
+      "entryIds": [
+        "E218",
+        "E225",
+        "E825"
+      ],
+      "quote": "Denied.",
+      "quoteEntryId": "E825",
+      "amount": 1150,
+      "reason": "no gallery invoices came after 2 asks.",
+      "provisionId": "RECORDS",
+      "provisionQuote": "You must send us the bills, invoices and records we ask for",
+      "application": "You claimed $1,150 for the 4 framed prints, and we asked twice for the gallery invoices to support that amount. No invoices came, so we cannot pay for the prints."
+    },
+    {
+      "name": "Persian rug cleaning",
+      "entryIds": [
+        "E143",
+        "E150",
+        "E263",
+        "E338",
+        "E863"
+      ],
+      "quote": "Denied.",
+      "quoteEntryId": "E863",
+      "amount": 620,
+      "reason": "Rug cleaner says that is what bled.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Emergency plumbing callout",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E38",
+            "date": "2026-01-28",
+            "quote": "Stoopside Plumbing: emergency callout 1/25 overnight, shut off and cap, $350.",
+            "item": "emergency plumbing callout",
+            "reason": null,
+            "sent": {
+              "item": "emergency plumbing callout",
+              "quote": "Stoopside Plumbing: emergency callout 1/25 overnight, shut off and cap, $350."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E49",
+            "date": "2026-01-29",
+            "quote": "Pmt: Stoopside Plumbing emergency callout, $350.",
+            "item": "emergency plumbing callout",
+            "reason": null,
+            "sent": {
+              "item": "emergency plumbing callout",
+              "quote": "Pmt: Stoopside Plumbing emergency callout, $350."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E368",
+            "date": "2026-02-27",
+            "quote": "Emergency plumber: paid 1/29.",
+            "item": "emergency plumber",
+            "reason": null,
+            "sent": {
+              "item": "emergency plumber",
+              "quote": "Emergency plumber: paid 1/29."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L2",
+            "entryId": "E368",
+            "quote": "Emergency plumber: paid 1/29.",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Parlor light fixture",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E68",
+            "date": "2026-01-30",
+            "quote": "Not paying for it.",
+            "item": "parlor light fixture",
+            "reason": "it still lights up",
+            "sent": {
+              "item": "parlor light fixture",
+              "quote": "Not paying for it."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E499",
+            "date": "2026-03-16",
+            "quote": "parlor light fixture, water in the canopy, corroded contacts, replace, $380",
+            "item": "parlor light fixture",
+            "reason": null,
+            "sent": {
+              "item": "parlor light fixture",
+              "quote": "parlor light fixture, water in the canopy, corroded contacts, replace, $380"
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E518",
+            "date": "2026-03-17",
+            "quote": "Fixture has water in it per the electrician. My 1/30 note was wrong. Paying it.",
+            "item": "parlor light fixture",
+            "reason": null,
+            "sent": {
+              "item": "parlor light fixture",
+              "quote": "Fixture has water in it per the electrician. My 1/30 note was wrong. Paying it."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E525",
+            "date": "2026-03-18",
+            "quote": "Pmt: parlor light fixture, $380.",
+            "item": "parlor light fixture",
+            "reason": null,
+            "sent": {
+              "item": "parlor light fixture",
+              "quote": "Pmt: parlor light fixture, $380."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Bath grout mold",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-02-02",
+            "quote": "the black mold in the TF bath grout, regrout $780",
+            "item": "bath grout mold",
+            "reason": null,
+            "sent": {
+              "item": "bath grout mold",
+              "quote": "the black mold in the TF bath grout, regrout $780"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E300",
+            "quote": "Declined.",
+            "reason": "the mold is on the surface of the grout, not hidden in a wall. The policy reads 'We do not cover mold, fungus or wet rot, unless it is hidden within walls or ceilings and results from a covered water loss.'"
+          }
+        ]
+      },
+      {
+        "name": "Burst pipe valve",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-02-02",
+            "quote": "the burst pipe itself and the new valve, $1,240",
+            "item": "burst pipe valve",
+            "reason": null,
+            "sent": {
+              "item": "burst pipe valve",
+              "quote": "the burst pipe itself and the new valve, $1,240"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E300",
+            "quote": "Declined.",
+            "reason": "the policy reads 'We pay to tear out and replace the part of the building needed to reach the system. We do not pay for the system itself that leaked.'"
+          }
+        ]
+      },
+      {
+        "name": "Parlor floor repaint",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-02-02",
+            "quote": "repaint the whole parlor floor so the colors match, $3,900",
+            "item": "parlor floor repaint",
+            "reason": null,
+            "sent": {
+              "item": "parlor floor repaint",
+              "quote": "repaint the whole parlor floor so the colors match, $3,900"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E300",
+            "quote": "We pay the ceiling and the 2 wet walls only and decline the rest.",
+            "reason": "the policy reads 'When we replace damaged material we do not pay to replace undamaged material in other rooms to make it match.'"
+          }
+        ]
+      },
+      {
+        "name": "Kitchen cabinets",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-02-02",
+            "quote": "the GA kitchen cabinets, swollen from the GA pipe, $4,100",
+            "item": "kitchen cabinets",
+            "reason": null,
+            "sent": {
+              "item": "kitchen cabinets",
+              "quote": "the GA kitchen cabinets, swollen from the GA pipe, $4,100"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-02-20",
+            "quote": "PH asked about the GA kitchen cabinets.",
+            "item": "GA kitchen cabinets",
+            "reason": null,
+            "sent": {
+              "item": "GA kitchen cabinets",
+              "quote": "PH asked about the GA kitchen cabinets."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E293",
+            "date": "2026-02-20",
+            "quote": "Told PH that freeze isn't covered.",
+            "item": "GA kitchen cabinets",
+            "reason": "GA was vacant with the heat off and the water not drained. Told PH that freeze isn't covered.",
+            "sent": {
+              "item": "GA kitchen cabinets",
+              "quote": "Told PH that freeze isn't covered."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Radiator cover",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-02-02",
+            "quote": "the radiator cover in the parlor, warped, $560",
+            "item": "radiator cover",
+            "reason": null,
+            "sent": {
+              "item": "radiator cover",
+              "quote": "the radiator cover in the parlor, warped, $560"
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E90",
+            "date": "2026-02-03",
+            "quote": "Radiator cover in parlor: OK'd on the phone, $560.",
+            "item": "radiator cover",
+            "reason": null,
+            "sent": {
+              "item": "radiator cover",
+              "quote": "Radiator cover in parlor: OK'd on the phone, $560."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E724",
+            "date": "2026-04-15",
+            "quote": "Radiator cover: OK from 2/3 is reversed.",
+            "item": "radiator cover",
+            "reason": null,
+            "sent": {
+              "item": "radiator cover",
+              "quote": "Radiator cover: OK from 2/3 is reversed."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Parlor ceiling plaster",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E113",
+            "date": "2026-02-04",
+            "quote": "parlor ceiling plaster repair, lath and skim, $4,800",
+            "item": "parlor ceiling plaster",
+            "reason": null,
+            "sent": {
+              "item": "parlor ceiling plaster",
+              "quote": "parlor ceiling plaster repair, lath and skim, $4,800"
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E649",
+            "date": "2026-04-02",
+            "quote": "Pmt: Brick Lane Plaster, parlor ceiling, $3,950.",
+            "item": "parlor ceiling",
+            "reason": null,
+            "sent": {
+              "item": "parlor ceiling",
+              "quote": "Pmt: Brick [NAME_7], parlor ceiling, $3,950."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Hotel stay",
+        "events": [
+          {
+            "kind": "payment",
+            "entryId": "E124",
+            "date": "2026-02-05",
+            "quote": "ALE pmt: hotel 6 nights 1/25 to 1/31, $1,320",
+            "item": "hotel stay",
+            "reason": null,
+            "sent": {
+              "item": "hotel stay",
+              "quote": "ALE pmt: hotel 6 nights 1/25 to 1/31, $1,320"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E765",
+            "date": "2026-04-23",
+            "quote": "Taking back 4 nights, $880, from the next payment.",
+            "item": "ALE nights",
+            "reason": "drying log shows the TF bedroom was dry and usable from 1/27. PH could live there from day 2.",
+            "sent": {
+              "item": "ALE nights",
+              "quote": "Taking back 4 nights, $880, from the next payment."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Persian rug cleaning",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E143",
+            "date": "2026-02-06",
+            "quote": "Rug cleaner quotes $620 to wash and dry it.",
+            "item": "Persian rug cleaning",
+            "reason": null,
+            "sent": {
+              "item": "Persian rug cleaning",
+              "quote": "Rug cleaner quotes $620 to wash and dry it."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E150",
+            "date": "2026-02-07",
+            "quote": "Persian rug cleaning approved, $620.",
+            "item": "Persian rug cleaning",
+            "reason": null,
+            "sent": {
+              "item": "Persian rug cleaning",
+              "quote": "Persian rug cleaning approved, $620."
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E263",
+            "date": "2026-02-18",
+            "quote": "hold the cleaning. Color bleed at one end. Want the rug cleaner's view first.",
+            "item": "Persian rug cleaning",
+            "reason": null,
+            "sent": {
+              "item": "Persian rug cleaning",
+              "quote": "hold the cleaning. Color bleed at one end. Want the rug cleaner's view first."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E338",
+            "date": "2026-02-25",
+            "quote": "Approval back on, $620.",
+            "item": "rug cleaning",
+            "reason": null,
+            "sent": {
+              "item": "rug cleaning",
+              "quote": "Approval back on, $620."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E863",
+            "date": "2026-05-27",
+            "quote": "Persian rug: after washing, the old pet stain at the end shows through.",
+            "item": "Persian rug",
+            "reason": null,
+            "sent": {
+              "item": "Persian rug",
+              "quote": "Persian rug: after washing, the old pet stain at the end shows through."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E863",
+            "date": "2026-05-27",
+            "quote": "Denied.",
+            "item": "Persian rug",
+            "reason": "Rug cleaner says that is what bled.",
+            "sent": {
+              "item": "Persian rug",
+              "quote": "Denied."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Dining room flooring",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E165",
+            "date": "2026-02-09",
+            "quote": "Flooring guy says do the dining room too so it all matches, the dining room part is $3,700.",
+            "item": "dining room flooring",
+            "reason": null,
+            "sent": {
+              "item": "dining room flooring",
+              "quote": "Flooring guy says do the dining room too so it all matches, the dining room part is $3,700."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E668",
+            "date": "2026-04-06",
+            "quote": "Whatever PH does past that line is PH's own job.",
+            "item": "parquet flooring",
+            "reason": "Dining room boards are dry and sound. Our scope stops at the parlor threshold where the water went. Whatever PH does past that line is PH's own job.",
+            "sent": {
+              "item": "parquet flooring",
+              "quote": "Whatever PH does past that line is PH's own job."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "GA floors",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E188",
+            "date": "2026-02-10",
+            "quote": "GA floors are buckled from the water, $2,900 to replace.",
+            "item": "GA floors",
+            "reason": null,
+            "sent": {
+              "item": "GA floors",
+              "quote": "GA floors are buckled from the water, $2,900 to replace."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E199",
+            "date": "2026-02-11",
+            "quote": "GA floor: water came up through the floor drain, that's a backup. Not covered.",
+            "item": "GA floors",
+            "reason": "water came up through the floor drain, that's a backup.",
+            "sent": {
+              "item": "GA floors",
+              "quote": "GA floor: water came up through the floor drain, that's a backup. Not covered."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E750",
+            "date": "2026-04-20",
+            "quote": "still not covered",
+            "item": "GA floor",
+            "reason": "The water is from the GA kitchen line that froze. GA was vacant with the heat off and the lines not drained",
+            "sent": {
+              "item": "GA floor",
+              "quote": "still not covered"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Framed prints",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E218",
+            "date": "2026-02-12",
+            "quote": "The 4 framed prints on the parlor stair wall got wet behind the glass. $1,150 for all 4.",
+            "item": "framed prints",
+            "reason": null,
+            "sent": {
+              "item": "framed prints",
+              "quote": "The 4 framed prints on the parlor stair wall got wet behind the glass. $1,150 for all 4."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E225",
+            "date": "2026-02-13",
+            "quote": "we can pay the prints once we see the gallery invoices for them",
+            "item": "framed prints",
+            "reason": null,
+            "sent": {
+              "item": "framed prints",
+              "quote": "we can pay the prints once we see the gallery invoices for them"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E825",
+            "date": "2026-05-15",
+            "quote": "Denied.",
+            "item": "framed prints",
+            "reason": "no gallery invoices came after 2 asks.",
+            "sent": {
+              "item": "framed prints",
+              "quote": "Denied."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Pantry closet mold",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E240",
+            "date": "2026-02-16",
+            "quote": "Please add, $1,100.",
+            "item": "pantry closet mold",
+            "reason": null,
+            "sent": {
+              "item": "pantry closet mold",
+              "quote": "Please add, $1,100."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E788",
+            "date": "2026-04-27",
+            "quote": "Food cupboard by the TF bath: black spotting is surface mold on the paint, not in the wall. No.",
+            "item": "Food cupboard",
+            "reason": "black spotting is surface mold on the paint, not in the wall",
+            "sent": {
+              "item": "Food cupboard",
+              "quote": "Food cupboard by the TF bath: black spotting is surface mold on the paint, not in the wall. No."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Gate code",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E253",
+            "date": "2026-02-17",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E272",
+            "date": "2026-02-18",
+            "quote": "we need the gate code for next week. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for next week. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E277",
+            "date": "2026-02-19",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E430",
+            "date": "2026-03-06",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E453",
+            "date": "2026-03-10",
+            "quote": "we need the gate code for in about 10 days. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for in about 10 days. Please send it to dispatch."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Plaster cornice repair",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E274",
+            "date": "2026-02-19",
+            "quote": "The plaster cornice in the front hall has new cracks. Restorer says $2,200.",
+            "item": "plaster cornice repair",
+            "reason": null,
+            "sent": {
+              "item": "plaster cornice repair",
+              "quote": "The plaster cornice in the front hall has new cracks. Restorer says $2,200."
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E368",
+            "date": "2026-02-27",
+            "quote": "Front hall plaster cornice: our plaster consultant is still looking at it.",
+            "item": "plaster cornice",
+            "reason": null,
+            "sent": {
+              "item": "plaster cornice",
+              "quote": "Front hall plaster cornice: our plaster consultant is still looking at it."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E840",
+            "date": "2026-05-20",
+            "quote": "the hall cornice isn't covered",
+            "item": "hall cornice",
+            "reason": "Plaster consultant says the cracks are from the building settling years ago.",
+            "sent": {
+              "item": "hall cornice",
+              "quote": "the hall cornice isn't covered"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Bath wall tile",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E349",
+            "date": "2026-02-26",
+            "quote": "TF bath, replace wet wall tile, 1 wall, plus the 3 dry walls to match, $2,800.",
+            "item": "bath wall tile",
+            "reason": null,
+            "sent": {
+              "item": "bath wall tile",
+              "quote": "TF bath, replace wet wall tile, 1 wall, plus the 3 dry walls to match, $2,800."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E690",
+            "date": "2026-04-10",
+            "quote": "revised TF bath tile quote, the old tile is no longer made, $3,350",
+            "item": "bath tile",
+            "reason": null,
+            "sent": {
+              "item": "bath tile",
+              "quote": "revised TF bath tile quote, the old tile is no longer made, $3,350"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E799",
+            "date": "2026-05-04",
+            "quote": "TF bath tile: only 1 wall was wet. The 3 dry walls are just for match. Denied.",
+            "item": "TF bath tile",
+            "reason": "only 1 wall was wet. The 3 dry walls are just for match.",
+            "sent": {
+              "item": "TF bath tile",
+              "quote": "TF bath tile: only 1 wall was wet. The 3 dry walls are just for match. Denied."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Kitchen backsplash",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E375",
+            "date": "2026-03-02",
+            "quote": "Kitchen backsplash on the parlor floor got wet behind and tiles popped. $1,050.",
+            "item": "kitchen backsplash",
+            "reason": null,
+            "sent": {
+              "item": "kitchen backsplash",
+              "quote": "Kitchen backsplash on the parlor floor got wet behind and tiles popped. $1,050."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E390",
+            "date": "2026-03-04",
+            "quote": "Kitchen backsplash",
+            "item": "kitchen backsplash",
+            "reason": null,
+            "sent": {
+              "item": "kitchen backsplash",
+              "quote": "Kitchen backsplash"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E390",
+            "date": "2026-03-04",
+            "quote": "We decline the backsplash.",
+            "item": "kitchen backsplash",
+            "reason": "the tiles are dry and only the grout lines differ in color. The policy reads 'When we replace damaged material we do not pay to replace undamaged material in other rooms to make it match.'",
+            "sent": {
+              "item": "kitchen backsplash",
+              "quote": "We decline the backsplash."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E443",
+            "date": "2026-03-09",
+            "quote": "Moisture readings from my contractor behind the backsplash are 30 percent, and 4 tiles fell off.",
+            "item": "backsplash wall",
+            "reason": null,
+            "sent": {
+              "item": "backsplash wall",
+              "quote": "Moisture readings from my contractor behind the backsplash are 30 percent, and 4 tiles fell off."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E450",
+            "date": "2026-03-10",
+            "quote": "L3 wrong. Paying it.",
+            "item": "backsplash wall",
+            "reason": null,
+            "sent": {
+              "item": "backsplash wall",
+              "quote": "L3 wrong. Paying it."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E465",
+            "date": "2026-03-11",
+            "quote": "Pmt: kitchen backsplash, $1,050.",
+            "item": "kitchen backsplash",
+            "reason": null,
+            "sent": {
+              "item": "kitchen backsplash",
+              "quote": "Pmt: kitchen backsplash, $1,050."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E390",
+            "quote": "We decline the backsplash.",
+            "reason": "the tiles are dry and only the grout lines differ in color. The policy reads 'When we replace damaged material we do not pay to replace undamaged material in other rooms to make it match.'"
+          }
+        ]
+      },
+      {
+        "name": "Antique wardrobe",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E413",
+            "date": "2026-03-05",
+            "quote": "Grandpa's wardrobe in the TF bedroom against the bath wall has water damage at the back. $2,400 for a similar antique.",
+            "item": "antique wardrobe",
+            "reason": null,
+            "sent": {
+              "item": "antique wardrobe",
+              "quote": "Grandpa's wardrobe in the TF bedroom against the bath wall has water damage at the back. $2,400 for a similar antique."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E818",
+            "date": "2026-05-11",
+            "quote": "Not owed.",
+            "item": "walnut linen press",
+            "reason": "the water rings on the back panel are old, Fernwood dates them to a radiator leak years back.",
+            "sent": {
+              "item": "walnut linen press",
+              "quote": "Not owed."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Bath ceiling repaint",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E424",
+            "date": "2026-03-06",
+            "quote": "Cleaning and repaint $460.",
+            "item": "bath ceiling repaint",
+            "reason": null,
+            "sent": {
+              "item": "bath ceiling repaint",
+              "quote": "Cleaning and repaint $460."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E488",
+            "date": "2026-03-13",
+            "quote": "We decline the $460.",
+            "item": "bath ceiling mildew",
+            "reason": "it is on the paint surface, not hidden. The policy reads 'We do not cover mold, fungus or wet rot, unless it is hidden within walls or ceilings and results from a covered water loss.'",
+            "sent": {
+              "item": "bath ceiling mildew",
+              "quote": "We decline the $460."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L4",
+            "entryId": "E488",
+            "quote": "We decline the $460.",
+            "reason": "it is on the paint surface, not hidden. The policy reads 'We do not cover mold, fungus or wet rot, unless it is hidden within walls or ceilings and results from a covered water loss.'"
+          }
+        ]
+      },
+      {
+        "name": "Bookshelf",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E540",
+            "date": "2026-03-19",
+            "quote": "The bookshelf by the TF bath door got wet at the base, $690.",
+            "item": "bookshelf",
+            "reason": null,
+            "sent": {
+              "item": "bookshelf",
+              "quote": "The bookshelf by the TF bath door got wet at the base, $690."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E563",
+            "date": "2026-03-20",
+            "quote": "Bookshelf: asked PH for the make and the age.",
+            "item": "bookshelf",
+            "reason": null,
+            "sent": {
+              "item": "bookshelf",
+              "quote": "Bookshelf: asked PH for the make and the age."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Doormat",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E574",
+            "date": "2026-03-23",
+            "quote": "And the doormat by the parlor door, $40.",
+            "item": "doormat",
+            "reason": null,
+            "sent": {
+              "item": "doormat",
+              "quote": "And the doormat by the parlor door, $40."
+            }
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E615",
+            "date": "2026-03-27",
+            "quote": "Forget the doormat.",
+            "item": "doormat",
+            "reason": null,
+            "sent": {
+              "item": "doormat",
+              "quote": "Forget the doormat."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Door intercom",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E593",
+            "date": "2026-03-25",
+            "quote": "Wants it replaced, $520.",
+            "item": "door intercom",
+            "reason": null,
+            "sent": {
+              "item": "door intercom",
+              "quote": "Wants it replaced, $520."
+            }
+          }
+        ],
+        "links": []
+      }
+    ],
+    "items": [
+      {
+        "id": "kitchen-cabinets",
+        "name": "Kitchen cabinets",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 20 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-02-02",
+            "quote": "the GA kitchen cabinets, swollen from the GA pipe, $4,100"
+          },
+          {
+            "kind": "request",
+            "entryId": "E293",
+            "date": "2026-02-20",
+            "quote": "PH asked about the GA kitchen cabinets."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E293",
+            "date": "2026-02-20",
+            "quote": "Told PH that freeze isn't covered."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4100,
+        "amountPaid": null,
+        "amountOpen": 4100,
+        "days": 291,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "GA was vacant with the heat off and the water not drained. Told PH that freeze isn't covered.",
+          "entryId": "E293"
+        }
+      },
+      {
+        "id": "parlor-ceiling-plaster",
+        "name": "Parlor ceiling plaster",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $3,950 of $4,800",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E113",
+            "date": "2026-02-04",
+            "quote": "parlor ceiling plaster repair, lath and skim, $4,800"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E649",
+            "date": "2026-04-02",
+            "quote": "Pmt: Brick Lane Plaster, parlor ceiling, $3,950."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4800,
+        "amountPaid": 3950,
+        "amountOpen": 850,
+        "days": 289,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "dining-room-flooring",
+        "name": "Dining room flooring",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 6 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E165",
+            "date": "2026-02-09",
+            "quote": "Flooring guy says do the dining room too so it all matches, the dining room part is $3,700."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E668",
+            "date": "2026-04-06",
+            "quote": "Whatever PH does past that line is PH's own job."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3700,
+        "amountPaid": null,
+        "amountOpen": 3700,
+        "days": 284,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Dining room boards are dry and sound. Our scope stops at the parlor threshold where the water went. Whatever PH does past that line is PH's own job.",
+          "entryId": "E668"
+        }
+      },
+      {
+        "id": "ga-floors",
+        "name": "GA floors",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 11 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E188",
+            "date": "2026-02-10",
+            "quote": "GA floors are buckled from the water, $2,900 to replace."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E199",
+            "date": "2026-02-11",
+            "quote": "GA floor: water came up through the floor drain, that's a backup. Not covered."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E750",
+            "date": "2026-04-20",
+            "quote": "still not covered"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2900,
+        "amountPaid": null,
+        "amountOpen": 2900,
+        "days": 283,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "water came up through the floor drain, that's a backup. The water is from the GA kitchen line that froze. GA was vacant with the heat off and the lines not drained",
+          "entryId": "E750"
+        }
+      },
+      {
+        "id": "pantry-closet-mold",
+        "name": "Pantry closet mold",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 27 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E240",
+            "date": "2026-02-16",
+            "quote": "Please add, $1,100."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E788",
+            "date": "2026-04-27",
+            "quote": "Food cupboard by the TF bath: black spotting is surface mold on the paint, not in the wall. No."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1100,
+        "amountPaid": null,
+        "amountOpen": 1100,
+        "days": 277,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "black spotting is surface mold on the paint, not in the wall",
+          "entryId": "E788"
+        }
+      },
+      {
+        "id": "plaster-cornice-repair",
+        "name": "Plaster cornice repair",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 20 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E274",
+            "date": "2026-02-19",
+            "quote": "The plaster cornice in the front hall has new cracks. Restorer says $2,200."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E368",
+            "date": "2026-02-27",
+            "quote": "Front hall plaster cornice: our plaster consultant is still looking at it."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E840",
+            "date": "2026-05-20",
+            "quote": "the hall cornice isn't covered"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2200,
+        "amountPaid": null,
+        "amountOpen": 2200,
+        "days": 274,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Plaster consultant says the cracks are from the building settling years ago.",
+          "entryId": "E840"
+        }
+      },
+      {
+        "id": "bath-wall-tile",
+        "name": "Bath wall tile",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 4 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E349",
+            "date": "2026-02-26",
+            "quote": "TF bath, replace wet wall tile, 1 wall, plus the 3 dry walls to match, $2,800."
+          },
+          {
+            "kind": "request",
+            "entryId": "E690",
+            "date": "2026-04-10",
+            "quote": "revised TF bath tile quote, the old tile is no longer made, $3,350"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E799",
+            "date": "2026-05-04",
+            "quote": "TF bath tile: only 1 wall was wet. The 3 dry walls are just for match. Denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2800,
+        "amountPaid": null,
+        "amountOpen": 2800,
+        "days": 267,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "only 1 wall was wet. The 3 dry walls are just for match.",
+          "entryId": "E799"
+        }
+      },
+      {
+        "id": "antique-wardrobe",
+        "name": "Antique wardrobe",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 11 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E413",
+            "date": "2026-03-05",
+            "quote": "Grandpa's wardrobe in the TF bedroom against the bath wall has water damage at the back. $2,400 for a similar antique."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E818",
+            "date": "2026-05-11",
+            "quote": "Not owed."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2400,
+        "amountPaid": null,
+        "amountOpen": 2400,
+        "days": 260,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the water rings on the back panel are old, Fernwood dates them to a radiator leak years back.",
+          "entryId": "E818"
+        }
+      },
+      {
+        "id": "radiator-cover",
+        "name": "Radiator cover",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 15 Apr, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-02-02",
+            "quote": "the radiator cover in the parlor, warped, $560"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E90",
+            "date": "2026-02-03",
+            "quote": "Radiator cover in parlor: OK'd on the phone, $560."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E724",
+            "date": "2026-04-15",
+            "quote": "Radiator cover: OK from 2/3 is reversed."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 560,
+        "amountPaid": null,
+        "amountOpen": 560,
+        "days": 219,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "hotel-stay",
+        "name": "Hotel stay",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 23 Apr, after it was paid",
+        "events": [
+          {
+            "kind": "payment",
+            "entryId": "E124",
+            "date": "2026-02-05",
+            "quote": "ALE pmt: hotel 6 nights 1/25 to 1/31, $1,320"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E765",
+            "date": "2026-04-23",
+            "quote": "Taking back 4 nights, $880, from the next payment."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 211,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "drying log shows the TF bedroom was dry and usable from 1/27. PH could live there from day 2.",
+          "entryId": "E765"
+        }
+      },
+      {
+        "id": "framed-prints",
+        "name": "Framed prints",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 15 May, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E218",
+            "date": "2026-02-12",
+            "quote": "The 4 framed prints on the parlor stair wall got wet behind the glass. $1,150 for all 4."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E225",
+            "date": "2026-02-13",
+            "quote": "we can pay the prints once we see the gallery invoices for them"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E825",
+            "date": "2026-05-15",
+            "quote": "Denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1150,
+        "amountPaid": null,
+        "amountOpen": 1150,
+        "days": 189,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "no gallery invoices came after 2 asks.",
+          "entryId": "E825"
+        }
+      },
+      {
+        "id": "persian-rug-cleaning",
+        "name": "Persian rug cleaning",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 27 May, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E143",
+            "date": "2026-02-06",
+            "quote": "Rug cleaner quotes $620 to wash and dry it."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E150",
+            "date": "2026-02-07",
+            "quote": "Persian rug cleaning approved, $620."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E263",
+            "date": "2026-02-18",
+            "quote": "hold the cleaning. Color bleed at one end. Want the rug cleaner's view first."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E338",
+            "date": "2026-02-25",
+            "quote": "Approval back on, $620."
+          },
+          {
+            "kind": "request",
+            "entryId": "E863",
+            "date": "2026-05-27",
+            "quote": "Persian rug: after washing, the old pet stain at the end shows through."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E863",
+            "date": "2026-05-27",
+            "quote": "Denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 620,
+        "amountPaid": null,
+        "amountOpen": 620,
+        "days": 177,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "Rug cleaner says that is what bled.",
+          "entryId": "E863"
+        }
+      },
+      {
+        "id": "gate-code",
+        "name": "Gate code",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 10 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E253",
+            "date": "2026-02-17",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E272",
+            "date": "2026-02-18",
+            "quote": "we need the gate code for next week. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E277",
+            "date": "2026-02-19",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E430",
+            "date": "2026-03-06",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E453",
+            "date": "2026-03-10",
+            "quote": "we need the gate code for in about 10 days. Please send it to dispatch."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 276,
+        "flags": [],
+        "repeatCount": 5,
+        "reason": null
+      },
+      {
+        "id": "bookshelf",
+        "name": "Bookshelf",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 20 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E540",
+            "date": "2026-03-19",
+            "quote": "The bookshelf by the TF bath door got wet at the base, $690."
+          },
+          {
+            "kind": "request",
+            "entryId": "E563",
+            "date": "2026-03-20",
+            "quote": "Bookshelf: asked PH for the make and the age."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 690,
+        "amountPaid": null,
+        "amountOpen": 690,
+        "days": 246,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "door-intercom",
+        "name": "Door intercom",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 25 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E593",
+            "date": "2026-03-25",
+            "quote": "Wants it replaced, $520."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 520,
+        "amountPaid": null,
+        "amountOpen": 520,
+        "days": 240,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "bath-grout-mold",
+        "name": "Bath grout mold",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 23 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-02-02",
+            "quote": "the black mold in the TF bath grout, regrout $780"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E300",
+            "quote": "Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 780,
+        "amountPaid": null,
+        "amountOpen": 780,
+        "days": 291,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the mold is on the surface of the grout, not hidden in a wall. The policy reads 'We do not cover mold, fungus or wet rot, unless it is hidden within walls or ceilings and results from a covered water loss.'",
+          "entryId": "E300"
+        }
+      },
+      {
+        "id": "burst-pipe-valve",
+        "name": "Burst pipe valve",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 23 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-02-02",
+            "quote": "the burst pipe itself and the new valve, $1,240"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E300",
+            "quote": "Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1240,
+        "amountPaid": null,
+        "amountOpen": 1240,
+        "days": 291,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the policy reads 'We pay to tear out and replace the part of the building needed to reach the system. We do not pay for the system itself that leaked.'",
+          "entryId": "E300"
+        }
+      },
+      {
+        "id": "parlor-floor-repaint",
+        "name": "Parlor floor repaint",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 23 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-02-02",
+            "quote": "repaint the whole parlor floor so the colors match, $3,900"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E300",
+            "quote": "We pay the ceiling and the 2 wet walls only and decline the rest.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 3900,
+        "amountPaid": null,
+        "amountOpen": 3900,
+        "days": 291,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the policy reads 'When we replace damaged material we do not pay to replace undamaged material in other rooms to make it match.'",
+          "entryId": "E300"
+        }
+      },
+      {
+        "id": "bath-ceiling-repaint",
+        "name": "Bath ceiling repaint",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L4, 13 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E424",
+            "date": "2026-03-06",
+            "quote": "Cleaning and repaint $460."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E488",
+            "date": "2026-03-13",
+            "quote": "We decline the $460."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L4",
+            "entryId": "E488",
+            "quote": "We decline the $460.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 460,
+        "amountPaid": null,
+        "amountOpen": 460,
+        "days": 259,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "it is on the paint surface, not hidden. The policy reads 'We do not cover mold, fungus or wet rot, unless it is hidden within walls or ceilings and results from a covered water loss.'",
+          "entryId": "E488"
+        }
+      },
+      {
+        "id": "emergency-plumbing-callout",
+        "name": "Emergency plumbing callout",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 27 Feb",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E38",
+            "date": "2026-01-28",
+            "quote": "Stoopside Plumbing: emergency callout 1/25 overnight, shut off and cap, $350."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E49",
+            "date": "2026-01-29",
+            "quote": "Pmt: Stoopside Plumbing emergency callout, $350."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E368",
+            "date": "2026-02-27",
+            "quote": "Emergency plumber: paid 1/29."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L2",
+            "entryId": "E368",
+            "quote": "Emergency plumber: paid 1/29.",
+            "namesReason": false
+          }
+        ],
+        "amountAsked": 350,
+        "amountPaid": 350,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "parlor-light-fixture",
+        "name": "Parlor light fixture",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 18 Mar",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E68",
+            "date": "2026-01-30",
+            "quote": "Not paying for it."
+          },
+          {
+            "kind": "request",
+            "entryId": "E499",
+            "date": "2026-03-16",
+            "quote": "parlor light fixture, water in the canopy, corroded contacts, replace, $380"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E518",
+            "date": "2026-03-17",
+            "quote": "Fixture has water in it per the electrician. My 1/30 note was wrong. Paying it."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E525",
+            "date": "2026-03-18",
+            "quote": "Pmt: parlor light fixture, $380."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 380,
+        "amountPaid": 380,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "kitchen-backsplash",
+        "name": "Kitchen backsplash",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 11 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E375",
+            "date": "2026-03-02",
+            "quote": "Kitchen backsplash on the parlor floor got wet behind and tiles popped. $1,050."
+          },
+          {
+            "kind": "request",
+            "entryId": "E390",
+            "date": "2026-03-04",
+            "quote": "Kitchen backsplash"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E390",
+            "date": "2026-03-04",
+            "quote": "We decline the backsplash."
+          },
+          {
+            "kind": "request",
+            "entryId": "E443",
+            "date": "2026-03-09",
+            "quote": "Moisture readings from my contractor behind the backsplash are 30 percent, and 4 tiles fell off."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E450",
+            "date": "2026-03-10",
+            "quote": "L3 wrong. Paying it."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E465",
+            "date": "2026-03-11",
+            "quote": "Pmt: kitchen backsplash, $1,050."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E390",
+            "quote": "We decline the backsplash.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1050,
+        "amountPaid": 1050,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 3,
+        "reason": {
+          "text": "the tiles are dry and only the grout lines differ in color. The policy reads 'When we replace damaged material we do not pay to replace undamaged material in other rooms to make it match.'",
+          "entryId": "E390"
+        }
+      },
+      {
+        "id": "doormat",
+        "name": "Doormat",
+        "tray": "closed",
+        "whatHappened": "Withdrawn, 27 Mar",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E574",
+            "date": "2026-03-23",
+            "quote": "And the doormat by the parlor door, $40."
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E615",
+            "date": "2026-03-27",
+            "quote": "Forget the doormat."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 40,
+        "amountPaid": null,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 216585,
+  "outputTokens": 11168,
+  "durationMs": 84647
+}

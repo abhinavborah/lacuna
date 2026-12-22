@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:hallway": {
+      "why": "The key fact is that the lab wipe on the hallway walls came back clean with no soot, so the walls need only a wash, not paint. The reason states the clean wipe, no soot, and that the walls get a wash only. It adds no facts beyond the entries, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:dishes": {
+      "why": "The key fact is that the dishes wash clean in a dishwasher, so they need not be replaced. The letter says they wash clean and can be run through the dishwasher. It adds no fact not in the entries, and E97 supports it. The 'bisque' item is the dish set from E41, and E97 calls it stoneware, but the reason itself adds nothing.",
+      "pass": true
+    },
+    "lacuna:quilt": {
+      "why": "The key's facts are that the conservator says a wet clean removes the smoke smell and so a new copy is not owed. The reason states the conservator's finding about a wet clean removing the smell, which is the fact that explains the refusal. It adds no fact beyond the entries, and the later entry E255 supports it rather than taking it back. The 'no new copy' conclusion is the refusal itself, so leaving it out of the reason is fine.",
+      "pass": true
+    },
+    "lacuna:curtains": {
+      "why": "The key's fact is that a test wash removed the smoke from the curtain panel, so cleaning works and new curtains are not needed. The letter's reason, 'Cleaning is where our money goes on these', only states a spending preference. It leaves out the test wash result and that the curtains can be cleaned, which a policyholder needs to understand the refusal. It also echoes E147's wording without giving the facts that explain it.",
+      "pass": false
+    },
+    "lacuna:comforters": {
+      "why": "The letter's reason states the test wash fact from the key, but it also gives the open-windows claim, which E237 explicitly took back (the vendor report says all windows were shut). Using a reason that a later entry took back is a fail.",
+      "pass": false
+    },
+    "lacuna:seascape": {
+      "why": "The key fact is that the 2023 appraisal photos show the same yellowed varnish before the fire. The reason states this and adds nothing beyond the entries. E250 is the latest entry and supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:motel": {
+      "why": "The key facts are that the receipt for the 2 evacuation nights was never sent and that the insurer asked more than once. The reason states both: it still needs the receipt, and it asked twice since June with nothing received. It adds no fact beyond the entries. It does not rely on any retracted reason; E16 said the nights were fine, but that is not contradicted.",
+      "pass": true
+    },
+    "lacuna:cushions": {
+      "why": "The reason says the insured's own May photos, taken before the fire, show the cushions already mildewed. That is the key fact, and nothing is added. E262 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:motel": {
+      "why": "The key says the insured never sent the motel receipt for the 2 evacuation nights, which the insurer asked for more than once. The reason states the receipt was requested twice since June and none came in (E222). It does not add facts and does not rely on anything a later entry took back. It does not name the 2 evacuation nights, but the item is Motel nights and the letter section is about them, so a policyholder can tell what is meant.",
+      "pass": true
+    },
+    "plain:hallway": {
+      "why": "The reason restates the key's facts: lab wipe on hallway walls clean, no soot, walls need only a wash. It omits nothing a policyholder needs and adds no new fact. E112 does not retract it.",
+      "pass": true
+    },
+    "plain:dishes": {
+      "why": "The key says the dishes wash clean in a dishwasher so they need no replacement. The reason states that the adjuster said the stoneware washes clean and can be run through the dishwasher. That covers the key fact and adds nothing the entries lack. E97 supports it. It does not state the consequence (not replacing), but the key's core fact is there and the explanation covers the rest.",
+      "pass": true
+    },
+    "plain:quilt": {
+      "why": "The key's facts are that the conservator says a wet clean removes the smoke smell and a new copy is not owed. The reason states the conservator's wet-clean finding, which is the fact that explains the refusal, and adds no fact beyond the entries. The 'not owed' part is the conclusion of the refusal itself, so leaving it out of the reason is acceptable. No later entry retracts the reason.",
+      "pass": true
+    },
+    "plain:curtains": {
+      "why": "The key says a test wash took the smoke out of the panel, so the curtains can be cleaned and new ones are not needed. The reason states the test-wash result and that cleaning is what is paid for. It adds no fact beyond the entries. It does not say replacement is not needed, but that follows directly from 'cleaning is what we pay for'.",
+      "pass": true
+    },
+    "plain:comforters": {
+      "why": "The key says a test wash fully removed the smoke odor from one comforter, so the comforters can be cleaned and need no replacement. The letter states the test wash and the cleaning outcome. It adds no fact and does not rely on the retracted windows reason. It omits 'no replacement needed', but that is implied by the refusal and covered in the explanation.",
+      "pass": true
+    },
+    "plain:seascape": {
+      "why": "The letter's reason restates the key fact exactly: 2023 appraisal photos show the same yellowed varnish before the fire. It adds no fact beyond the entries. E250 is the latest entry and supports it, and nothing took the reason back.",
+      "pass": true
+    },
+    "plain:cushions": {
+      "why": "The key fact is that the policyholder's own May pre-fire photos show the cushions already mildewed. The reason states this and adds nothing. E266 is only the insured's disagreement and does not take back the reason.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:hallway": {
+      "why": "The provision says smoke-damaged property is cleaned at reasonable cost, and replacement is not paid when cleaning restores it. The explanation links the clean, soot-free wipe to the walls being restored by washing, and then to paying for the wash but not the repaint. This follows from the provision and the reason. It adds no new number, promise or fact.",
+      "pass": true
+    },
+    "lacuna:dishes": {
+      "why": "The explanation links the provision (pays to clean smoke-damaged property, not to replace what cleaning restores) to the dishes washing clean, so the replacement is refused. That lets a policyholder see why the provision leads to this refusal. The $760 and the bisque dish set on the open kitchen shelf come from E41. It adds no new promise. The one stretch is the phrase 'smoke-damaged', which comes from the provision and is not stated in the entries, but the provision frames the cleaning coverage that way, so it is not an added fact about this claim.",
+      "pass": true
+    },
+    "lacuna:quilt": {
+      "why": "It links the provision (pay to clean, not to replace when cleaning restores) to the reason (wet clean removes the smell), so a policyholder can see why a new copy is not paid for. It adds no new fact, number or promise. 'Wedding quilt' matches E47, and the conservator's finding comes from E255.",
+      "pass": true
+    },
+    "lacuna:curtains": {
+      "why": "The explanation links the provision (pay to clean, not replace what cleaning restores) to the facts: the test panel came clean in one wash, so cleaning is paid and the $1,320 set is not. This shows why the provision leads to this refusal. The $1,320 figure is in E75, the test panel and one wash are in E147, and nothing is added that the entries do not hold.",
+      "pass": true
+    },
+    "lacuna:comforters": {
+      "why": "The explanation links the provision (pay to clean, not replace when cleaning restores) to the test wash result, so a policyholder can see why cleaning is paid and replacement is not. The $690 figure comes from E80, and the explanation adds no new facts or promises beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:seascape": {
+      "why": "It links the provision (no payment for damage that existed before the loss) to the reason (appraisal photos show the same yellowed varnish before the fire), so a policyholder can see why the refusal follows. The $1,800 figure comes from E91. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:motel": {
+      "why": "The provision says the insured must give receipts that support claimed figures when asked. The explanation links this to the case: the receipt is needed to support the $338 claimed, it was requested twice, and none came, so the item cannot be paid and is closed at zero. The $338 comes from E12 and the closure from E222. It adds no new fact or promise, and a policyholder can see why this provision leads to this refusal.",
+      "pass": true
+    },
+    "lacuna:cushions": {
+      "why": "The explanation ties the provision (no cover for damage that existed before the loss) to the May photos showing mildew, so the policyholder can see why the cushions are refused. The $420 comes from E266, so it is not an invented figure. It makes no new promise.",
+      "pass": true
+    },
+    "plain:motel": {
+      "why": "The explanation links the reason to the provision: the insurer asked for the receipt, did not get it, and the policy requires receipts supporting claimed figures on request, so the nights could not be paid. This follows from the provision and adds no new fact, number or promise. It does more than repeat the reason or the provision.",
+      "pass": true
+    },
+    "plain:hallway": {
+      "why": "It links the clean wipe (no soot) to washing being the remedy, then ties that to the provision's rule that replacement is not paid when cleaning restores the property. This shows why the repaint is refused. It adds no new fact, number or promise. It is slightly thin on the 'smoke damage' link, but nothing is unsupported.",
+      "pass": true
+    },
+    "plain:dishes": {
+      "why": "The explanation links the reason (dishes wash clean) to the provision (no payment to replace property that cleaning restores), so a policyholder can see why cleaning is the remedy instead of replacement. It adds no new fact, number or promise. It does not mention that the provision concerns smoke damage, but it does not contradict it or add anything not in the provision.",
+      "pass": true
+    },
+    "plain:quilt": {
+      "why": "The explanation links the reason to the provision: a wet clean removes the smell, so cleaning is the remedy, and the policy does not pay to replace property that cleaning restores. That shows why this provision leads to this refusal. It adds no new fact, number or promise beyond the reason, the provision and the entries.",
+      "pass": true
+    },
+    "plain:curtains": {
+      "why": "The explanation links the test-wash result to the provision: cleaning restored the panel, and the policy does not pay to replace property that cleaning restores. A policyholder can see why replacement is refused. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:comforters": {
+      "why": "The explanation links the test wash result to the provision: cleaning is the remedy, and the policy does not pay to replace property that cleaning restores. This shows why replacement is refused. It adds no new facts, numbers or promises.",
+      "pass": true
+    },
+    "plain:seascape": {
+      "why": "The explanation ties the reason to the provision: the photos show the yellowing existed before the fire, and the policy excludes damage that existed before the loss. A policyholder can see why this leads to denial. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:cushions": {
+      "why": "The explanation restates the reason and then restates the provision, but it does not link them. It never says that the pre-fire mildew counts as damage that existed before the loss, so the fire did not cause it. It repeats the two pieces side by side instead of explaining why this provision leads to this refusal.",
+      "pass": false
+    }
+  }
+}

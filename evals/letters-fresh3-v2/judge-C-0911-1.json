@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:statue": {
+      "why": "The key fact is that PH has no receipt, no photo and nothing showing ownership or cost. The letter states all of these and adds no fact beyond the entries. E352 supports it. No later entry retracts it.",
+      "pass": true
+    },
+    "lacuna:copper": {
+      "why": "The key facts are that the wire was building stock for the remodel and the house was still under construction. The reason states both: building stock for a house mid build. The mention of the theft section handing it to the builder's risk policy comes from entry E900, so it adds no fact the entries lack. No fact was left out or taken back.",
+      "pass": true
+    },
+    "lacuna:telescope": {
+      "why": "The reason states the key facts: taken from the SUV at the dark sky site, SUV unlocked, no forced entry. The added date 5/30 comes from E1052, so it is not an invented fact. Nothing is left out and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:doorbell": {
+      "why": "The reason states the key's facts: the wall camera was the contractor's temporary camera and PH's own is still in the box. It attributes this to the foreman, which E920 supports. It adds no unsupported fact and does not rely on a withdrawn reason. E200's approval was pulled, and the reason does not lean on it.",
+      "pass": true
+    },
+    "lacuna:appliances": {
+      "why": "The reason states the key facts: the range and fridge were not installed and were remodel stock in the garage of a house under construction (the 'before the house is done' wording conveys this). It adds no fact beyond the entries and does not rely on a retracted reason. E120 was the original payment, which E952 reverses, and the letter uses the later one.",
+      "pass": true
+    },
+    "lacuna:pressure-washer": {
+      "why": "The key facts are that the washer belongs to the painter and the painter confirmed it. The reason states both and adds no fact beyond the entries (E1020 supports them). No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:clock": {
+      "why": "The key fact is that the policyholder never sent the requested appraisal. The reason says no appraisal came since the insurer asked on 6/17, which matches E1092. It adds no unsupported fact and does not rely on a retracted reason. E1100 confirms the policyholder cannot find it, which is consistent.",
+      "pass": true
+    },
+    "plain:statue": {
+      "why": "The reason matches the key: no receipt, no photo, nothing showing ownership or cost. It adds no fact beyond the entries, and E352 supports it. No later entry took it back.",
+      "pass": true
+    },
+    "plain:copper": {
+      "why": "The reason states the key facts: the spools were building stock for a house still being built. The added point that the theft section hands this to the builder's risk policy comes from entry E900, so it is not an invented fact. Nothing a later entry took back is used, and nothing is left out.",
+      "pass": true
+    },
+    "plain:doorbell": {
+      "why": "The key has two facts: the wall camera was the contractor's temporary camera, and the policyholder's own camera is still in its box. The reason states both, attributes them to the foreman as in E920, and adds no new fact. It does not rely on the earlier approval (E200), which E920 took back.",
+      "pass": true
+    },
+    "plain:clock": {
+      "why": "The key fact is that the policyholder never sent the requested appraisal. The reason says the insurer asked for the old appraisal on 6/17 and none has been received. The date comes from E1092, and it adds no unsupported facts. The policyholder's later statement (E1100) that they can't find it does not contradict the reason.",
+      "pass": true
+    },
+    "plain:telescope": {
+      "why": "The letter states both key facts: the telescope was taken from the SUV at the dark sky site, and the SUV was left unlocked with no forced entry. It adds no fact beyond the entries, and no later entry takes back the reason.",
+      "pass": true
+    },
+    "plain:riding-mower": {
+      "why": "The key fact is that the landscaper confirms the mower belongs to the landscaping crew, not the policyholder. The reason states this (the machine in the side yard is the crew's own, not yours). E966 backs it up, and nothing is added or left out. E292 only lists the item and its value, so it does not contradict the reason.",
+      "pass": true
+    },
+    "plain:appliances": {
+      "why": "The reason states both key facts: the range and fridge were not installed and were remodel stock in the garage. It also says theft of construction supplies before the house is done is not covered, which matches E952. It leaves out the point that the house is still under construction, but the reason does say 'before the house is done'. It adds no fact the entries do not hold. E952 does not reverse it.",
+      "pass": true
+    },
+    "plain:pressure-washer": {
+      "why": "The reason states both key facts: the washer is the painter's machine and the painter confirmed it. It adds no fact beyond the entries, and the later entry E1020 supports it rather than withdrawing it.",
+      "pass": true
+    },
+    "plain:padlock": {
+      "why": "The key says the padlock belongs to the contractor and was on his job box. The reason states both facts and adds nothing beyond the entries (E520 confirms them). No later entry takes it back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:statue": {
+      "why": "It ties the provision (proof of ownership and value when asked) to the reason (no receipt, photo or other evidence), so a policyholder can see why missing proof leads to no payment. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:copper": {
+      "why": "It links the reason to the provision: the wire is construction material for a house still being built, and the provision excludes theft of such materials until the dwelling is finished and occupied, so the refusal follows. The builder's risk point is in the reason and E900. It adds no new number or promise.",
+      "pass": true
+    },
+    "lacuna:telescope": {
+      "why": "It links the reason to the provision: theft from an unattended vehicle is covered only with visible forced entry, and here there was none, so the claim is refused. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:doorbell": {
+      "why": "It links the reason to the provision: the camera on the wall belonged to the contractor, and the policy excludes property of contractors or workers, so the approval is withdrawn. A policyholder can see why this provision leads to the refusal. The $260 comes from the entries, and no new fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:appliances": {
+      "why": "The explanation ties the facts (uninstalled remodel stock in the garage) to the exclusion for theft of construction supplies before the house is done, so the link to the refusal is visible. But it leaves out the provision's condition that the dwelling must be finished and occupied, and it does not say how that applies here. The $4,600 and the recovery from the next payment come from E120 and E952, so nothing is invented. It is largely a restatement of the reason, though, with only the 'this coverage leaves out' step added. It still shows why the provision leads to this refusal, so it passes.",
+      "pass": true
+    },
+    "lacuna:pressure-washer": {
+      "why": "It links the reason to the provision: the washer is the painter's, and the policy excludes property and tools of contractors or workers, so the claim is not paid. The $560 amount comes from E1000. No unsupported fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:clock": {
+      "why": "The explanation links the reason to the provision: the insurer asked for the appraisal, none came, so there is no proof of value, and the policy requires proof when asked. This shows why the provision leads to the refusal. The 6/17 date and the request come from E1092 and the reason. It adds no new number or promise.",
+      "pass": true
+    },
+    "plain:statue": {
+      "why": "It links the provision (proof of ownership and value when we ask) to the file, which holds no such proof, so the policyholder can see why the statue is refused. It adds no new fact, number or promise. It goes beyond merely repeating the reason by tying it to the policy requirement.",
+      "pass": true
+    },
+    "plain:copper": {
+      "why": "The explanation links the reason to the provision: the spools were materials for a house under construction, and the provision excludes theft of such materials until the dwelling is finished and occupied. This lets a policyholder see why the refusal follows. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:doorbell": {
+      "why": "It links the reason to the provision: the removed camera is said to be the contractor's, and the policy excludes property of contractors or workers. This shows why the refusal follows. It adds no new fact, number or promise. It is brief but does connect the two.",
+      "pass": true
+    },
+    "plain:clock": {
+      "why": "The explanation links the provision (proof of ownership and value on request) to the facts: the insurer asked for the appraisal and it has not arrived. A policyholder can see that the missing proof is why the clock claim is refused. It adds no new facts, numbers or promises. It mostly restates the provision and the reason, but it does connect them.",
+      "pass": true
+    },
+    "plain:telescope": {
+      "why": "It links the facts to the provision: the theft was from an unattended, unlocked SUV with no forced entry, and the policy covers such theft only with visible marks of forced entry. It adds no new fact, number or promise. One small point is that 'unattended' comes from the provision's wording and is not stated in the entries, but it fits the facts and does not change the outcome.",
+      "pass": true
+    },
+    "plain:riding-mower": {
+      "why": "The explanation links the reason to the provision: the machine belongs to the landscaping crew, and the policy excludes property of contractors or workers. A policyholder can see why this leads to a refusal. It adds no new fact, number or promise, though it largely restates the two inputs side by side.",
+      "pass": true
+    },
+    "plain:appliances": {
+      "why": "It links the reason to the provision: the items were uninstalled remodel stock, and the policy excludes theft of construction materials and supplies until the dwelling is finished and occupied. A policyholder can see why this leads to the refusal. It adds no new fact, number or promise. It largely restates the reason and the provision, but it does connect them by treating the stock as construction materials and supplies.",
+      "pass": true
+    },
+    "plain:pressure-washer": {
+      "why": "It links the reason to the provision by saying the washer is the painter's and the policy excludes property of contractors or workers. A policyholder can see why this leads to a refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:padlock": {
+      "why": "It links the reason (padlock belongs to the contractor) to the provision (property of contractors or workers is not covered), so the policyholder can see why the line was left out. It adds no new fact, number or promise. The mention of 'tools' is only in the provision, and the explanation does not go beyond it.",
+      "pass": true
+    }
+  }
+}

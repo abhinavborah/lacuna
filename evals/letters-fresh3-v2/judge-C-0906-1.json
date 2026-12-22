@@ -1,0 +1,134 @@
+{
+  "reason": {
+    "lacuna:patio": {
+      "why": "The letter states the key facts: the fire department moved the furniture to the lawn, the policyholder left it in the rain for 3 weeks, and the rot came from that. E183 supports all of it and no later entry takes it back. No fact is added.",
+      "pass": true
+    },
+    "lacuna:range": {
+      "why": "The key facts are that the old range was a basic 4 burner coil stove and the induction range with warming drawer is a higher class, making the $2,100 difference an upgrade. The reason states the coil old range and the different class of the induction range. It does not state the $2,100 difference, but the explanation carries it, and the reason adds no unsupported facts and uses no withdrawn reason. The 'upgrade' framing is implied by 'whole other class'. Passes.",
+      "pass": true
+    },
+    "lacuna:hutch": {
+      "why": "The letter's reason states the key's facts: the fire department moved it to the lawn, it was left out with doors open for 3 weeks, and the warping is from rain, not the fire. It uses abbreviations (FD, PH) but adds no fact and omits none. E496 is not taken back by any later entry.",
+      "pass": true
+    },
+    "lacuna:cookbooks": {
+      "why": "The key fact is that PH sent only a total with no list of titles and prices. The reason states this and adds nothing beyond the entries (E510, E526). E226 said it was still under review, but E510 later declined it, so no reason was taken back.",
+      "pass": true
+    },
+    "lacuna:bookshelves": {
+      "why": "The key fact is that the restoration scope shows no fire or smoke damage in the den. The letter's reason states this (Emberstone scope shows no fire or smoke in the den at all). It adds no fact beyond the entries, and E533 holds it. No later entry took it back. The quotes in E383 and E483 are not needed to explain the refusal.",
+      "pass": true
+    },
+    "lacuna:sewing": {
+      "why": "The reason states the key facts: motor failed from age, and the repair shop found no fire or soot in it. E546 and E550 support this. It adds no fact beyond the entries. It omits 'heat' from the key, but it conveys the same finding. E433 was only a placeholder and was not taken back.",
+      "pass": true
+    },
+    "lacuna:window": {
+      "why": "The key fact is that the old kitchen window was double pane and triple pane is an upgrade over it. The reason states the upgrade point and names the old double pane window. It adds no fact beyond the entries, and it does not rely on the withdrawn 'not damaged' claim.",
+      "pass": true
+    },
+    "lacuna:hotel": {
+      "why": "The key fact is that the policyholder checked out of the hotel on 2/22 into the rental house, so only 20 of 30 paid nights were used. The letter's reason states exactly this and adds no fact not in the entries. E460 supports 'PH checked out 2/22 into the rental house, 20 nights used of the 30 paid.' No later entry retracts it.",
+      "pass": true
+    },
+    "plain:patio": {
+      "why": "The reason restates the key's facts: the fire department moved the furniture to the lawn, it was left in the rain for 3 weeks, and the rot came from that. It adds no new fact and omits nothing needed. E183 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:range": {
+      "why": "The key's facts are the old range was a basic 4 burner coil, the induction with warming drawer is a higher class, and the $2,100 difference is an upgrade. The reason states the coil vs. higher-class contrast, which explains the refusal. It adds no fact beyond the entries. The $2,100 figure is omitted here, but it appears in the explanation and the reason's core facts are all there.",
+      "pass": true
+    },
+    "plain:hutch": {
+      "why": "The letter states all key facts: the fire department moved the cabinet to the lawn, it was left out with doors open for 3 weeks, and the warping is from rain, not the fire. It adds no fact beyond the entries and no later entry retracts it. 'It' for 'PH' is fine.",
+      "pass": true
+    },
+    "plain:window": {
+      "why": "The key says the old window was double pane and triple pane is an upgrade over it. The reason states exactly that, adds no outside fact, and uses no reason that a later entry took back (E446 withdrew 'not damaged', not the upgrade reason).",
+      "pass": true
+    },
+    "plain:panel": {
+      "why": "The key has two facts: the fire did not touch the panel, and code costs are paid only for the part that burned. The reason states both and adds no fact beyond the entries. E200 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:cookbooks": {
+      "why": "The key fact is that PH sent only a total with no list of titles and prices. The reason states this and adds nothing the entries do not hold. E226's 'still being reviewed' was superseded by E510 and the reason does not rely on it.",
+      "pass": true
+    },
+    "plain:sewing": {
+      "why": "The key facts are that the motor failed from age and the repair shop found no fire, heat or soot inside the case. The letter states age failure and no fire or soot, which covers the cause and the shop's finding. It drops 'heat', but 'no fire' already conveys that and the policyholder loses nothing needed. E433 (long-arm quilter, will report) was superseded by later entries, and the letter does not rely on it. No added facts.",
+      "pass": true
+    },
+    "plain:bookshelves": {
+      "why": "The key fact is that the restoration scope shows no fire or smoke damage in the den. The reason states this (Emberstone scope, no fire or smoke in the den at all). It adds no fact beyond the entries; E533 holds the same statement. No later entry takes it back.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:patio": {
+      "why": "The explanation ties the neglect provision (failing to save and preserve property after a loss) to the facts: the furniture was left in the rain for 3 weeks and rotted, so the loss falls under the exclusion. A policyholder can see why this leads to the refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "lacuna:range": {
+      "why": "The explanation links the provision (like kind and quality, no upgrades) to the facts: old stove was a basic coil, the induction range is a different class, so settlement is at coil cost and the $2,100 gap is the policyholder's. It follows from the provision and adds no facts, numbers or promises beyond the reason, provision and entries ($2,100 and coil settlement are in E176).",
+      "pass": true
+    },
+    "lacuna:hutch": {
+      "why": "It links the reason to the provision: the policy excludes loss from failing to save and preserve property after a loss, and leaving the hutch out in the rain for 3 weeks with doors open is such a failure, so the rain damage is not paid. It adds no new fact, number or promise beyond the reason and provision.",
+      "pass": true
+    },
+    "lacuna:cookbooks": {
+      "why": "The explanation links the provision's inventory requirement (quantity, description, amount of loss) to what was sent, a total only with no titles or prices, so the policyholder can see why the item was declined. The $1,800 figure comes from E160 and the entries. It adds no unsupported promise or fact.",
+      "pass": true
+    },
+    "lacuna:bookshelves": {
+      "why": "The explanation is empty, and the provision is 'none'. Nothing links the reason to a provision or shows why the absence of damage leads to refusal. It does not add any unsupported fact, but it also does not explain anything, so it fails.",
+      "pass": false
+    },
+    "lacuna:sewing": {
+      "why": "The explanation is empty. It does not link the reason to any provision, so a policyholder cannot see why the facts lead to the refusal. Although no provision exists, the explanation still has nothing that connects the reason to the refusal.",
+      "pass": false
+    },
+    "lacuna:window": {
+      "why": "It links the provision (like kind and quality, no upgrades) to the refusal: the damaged window was double pane, so double pane is the like kind replacement and the $640 triple pane extra is an upgrade not owed. The $640 figure comes from E133, and no new fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:hotel": {
+      "why": "The explanation ties the provision (pays only the necessary increase in living costs while the home is unfit) to the refusal: the policyholder no longer needed the hotel after moving into the rental house, so the 10 unused nights are not owed. The $1,400 and recovery from the next payment are in E460, so no new fact is added. One gap is that the link is somewhat implicit, but a policyholder can follow why unused nights are not a necessary cost.",
+      "pass": true
+    },
+    "plain:patio": {
+      "why": "The explanation links the reason to the provision. The furniture was left in the rain for 3 weeks after the move and rotted, and the neglect exclusion covers a failure to use reasonable means to preserve property after a loss. That shows why this refusal follows. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:range": {
+      "why": "The explanation links the old coil range and the different class of the induction range to the provision's like kind and quality and no-upgrades terms, so the $2,100 difference is an uncovered upgrade. The $2,100 comes from the entries and key. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:hutch": {
+      "why": "It links the reason to the provision: the cabinet was left out for 3 weeks after the fire, and the neglect exclusion covers failure to use reasonable means to preserve property after a loss. This lets a policyholder see why the refusal follows. It adds no new fact, number or promise beyond the reason and provision; it partly restates the reason but does connect it to the exclusion.",
+      "pass": true
+    },
+    "plain:window": {
+      "why": "It links the reason to the provision: the old window was double pane, triple pane is an upgrade, and the policy does not pay for upgrades. The $640 figure comes from E133, so it is in the entries. It adds no new promise or unsupported fact.",
+      "pass": true
+    },
+    "plain:panel": {
+      "why": "It links the reason to the provision: the panel was not damaged, and the policy pays code costs only for the damaged part, so the new panel is not covered. It does not just repeat either one and adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:cookbooks": {
+      "why": "It restates the reason and the provision side by side but does not link them. It never says that a bare total cannot show the quantity, description and amount of loss, so the policyholder is left to infer why this leads to refusal. It adds nothing new, but it only repeats the reason and the provision.",
+      "pass": false
+    },
+    "plain:sewing": {
+      "why": "There is no provision, so there is nothing to link the reason to. The explanation just restates the reason (motor failed from age, no fire or soot) as the shop's finding. It does not show how any provision leads to the refusal, so it only repeats the reason.",
+      "pass": false
+    },
+    "plain:bookshelves": {
+      "why": "The explanation only repeats the reason word for word. There is no provision (provision is none), and it does not link the reason to any rule or say why no fire or smoke damage leads to a refusal of the built-ins. A policyholder cannot see the connection from it.",
+      "pass": false
+    }
+  }
+}

@@ -1,0 +1,1834 @@
+{
+  "claimId": "C-0903",
+  "method": "lacuna",
+  "run": 3,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Hallway repaint",
+      "entryIds": [
+        "E41",
+        "E112"
+      ],
+      "quote": "the hallway repaint isn't owed",
+      "quoteEntryId": "E112",
+      "amount": 1350,
+      "reason": "Lab wipe on the hallway walls came back clean, no soot",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay the reasonable cost to clean property damaged by smoke.",
+      "application": "For your hallway repaint ($1,350), we pay to clean smoke-damaged property, and the lab wipe on the hallway walls came back clean with no soot. Because the walls only need a wash, we are not paying for a repaint."
+    },
+    {
+      "name": "Bisque dish set",
+      "entryIds": [
+        "E41",
+        "E97"
+      ],
+      "quote": "We're not replacing them.",
+      "quoteEntryId": "E97",
+      "amount": 760,
+      "reason": "they wash clean, just run them through the dishwasher.",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "For your bisque dish set ($760), we leave out replacing property that cleaning restores, and these dishes wash clean in the dishwasher. We will not replace the set, and running them through the dishwasher is what they need."
+    },
+    {
+      "name": "Wedding quilt",
+      "entryIds": [
+        "E47",
+        "E255"
+      ],
+      "quote": "A new copy isn't owed.",
+      "quoteEntryId": "E255",
+      "amount": 2400,
+      "reason": "conservator says a wet clean removes the smoke smell",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "For your wedding quilt, we leave out replacing property that cleaning restores, and the conservator says a wet clean removes the smoke smell. We therefore do not owe the $2,400 for a new copy, and the cleaning is what we pay for."
+    },
+    {
+      "name": "Dry cleaning",
+      "entryIds": [
+        "E66",
+        "E137"
+      ],
+      "quote": "Pmt: Lupine Cleaners, cottage garments, $780.",
+      "quoteEntryId": "E137",
+      "amount": 1140,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Linen curtains",
+      "entryIds": [
+        "E75",
+        "E147"
+      ],
+      "quote": "the new set insd picked out is insd's call",
+      "quoteEntryId": "E147",
+      "amount": 1320,
+      "reason": "Lupine got the smoke out of the test panel in one wash. Cleaning is where our money goes on these",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We pay the reasonable cost to clean property damaged by smoke.",
+      "application": "For your linen curtains, we pay to clean smoke-damaged property rather than replace it, and Lupine got the smoke out of the test panel in one wash. We will pay for cleaning the curtains, not for the new $1,320 set you picked out."
+    },
+    {
+      "name": "Down comforters",
+      "entryIds": [
+        "E80",
+        "E87",
+        "E237"
+      ],
+      "quote": "so they clean, no replacement owed",
+      "quoteEntryId": "E237",
+      "amount": 690,
+      "reason": "Insd left the bedroom windows open during the smoke. Lupine test wash took the odor fully out of one comforter",
+      "provisionId": "CLEAN",
+      "provisionQuote": "We do not pay to replace property that cleaning restores.",
+      "application": "For your down comforters ($690), we leave out replacing property that cleaning restores, and Lupine's test wash took the odor fully out of one comforter. We will pay to clean them, and no replacement is owed."
+    },
+    {
+      "name": "Oil painting",
+      "entryIds": [
+        "E91",
+        "E250"
+      ],
+      "quote": "Seascape restoration: denied.",
+      "quoteEntryId": "E250",
+      "amount": 1800,
+      "reason": "The 2023 appraisal photos show the same yellowed varnish before the fire.",
+      "provisionId": "PRIOR",
+      "provisionQuote": "We do not cover damage that existed before the loss.",
+      "application": "For your seascape oil painting, we do not cover damage that existed before the fire, and the 2023 appraisal photos show the same yellowed varnish before the fire. We are therefore not paying the $1,800 restoration quote."
+    },
+    {
+      "name": "Motel nights",
+      "entryIds": [
+        "E12",
+        "E16",
+        "E141",
+        "E222"
+      ],
+      "quote": "Motel nights closed at zero.",
+      "quoteEntryId": "E222",
+      "amount": 338,
+      "reason": "Asked insd twice since June for the motel receipt. Nothing came in.",
+      "provisionId": "RECORDS",
+      "provisionQuote": "At our request you must give us bills, receipts and related documents that support the figures you claim.",
+      "application": "For your 2 motel nights ($338), we need the receipts that support the figure you claim, and we asked you twice since June for the motel receipt but nothing came in. Without it we cannot pay these nights, so this item is closed at zero."
+    },
+    {
+      "name": "Attic insulation",
+      "entryIds": [
+        "E55",
+        "E62",
+        "E241"
+      ],
+      "quote": "Pulling the attic insulation approval.",
+      "quoteEntryId": "E241",
+      "amount": 2600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E37",
+        "E72",
+        "E105",
+        "E247"
+      ],
+      "quote": "Duct cleaning: off.",
+      "quoteEntryId": "E247",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Patio cushions",
+      "entryIds": [
+        "E262",
+        "E266"
+      ],
+      "quote": "the patio cushions are out",
+      "quoteEntryId": "E262",
+      "amount": 420,
+      "reason": "insd's own pre-fire photos from May show them already mildewed",
+      "provisionId": "PRIOR",
+      "provisionQuote": "We do not cover damage that existed before the loss.",
+      "application": "For your patio cushions ($420), we do not cover damage that existed before the fire, and your own pre-fire photos from May show them already mildewed. We are therefore not paying for the cushions."
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Motel nights",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E12",
+            "date": "2026-06-24",
+            "quote": "We stayed 2 nights at a motel in town during the evacuation, $338. Can that be paid?",
+            "item": "motel nights",
+            "reason": null,
+            "sent": {
+              "item": "motel nights",
+              "quote": "We stayed 2 nights at a motel in town during the evacuation, $338. Can that be paid?"
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E16",
+            "date": "2026-06-25",
+            "quote": "the 2 motel nights are fine, we pay once we have the motel receipt",
+            "item": "motel nights",
+            "reason": null,
+            "sent": {
+              "item": "motel nights",
+              "quote": "the 2 motel nights are fine, we pay once we have the motel receipt"
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E141",
+            "date": "2026-07-30",
+            "quote": "still need the motel receipt for the 2 evacuation nights before we can pay them",
+            "item": "motel evacuation nights",
+            "reason": null,
+            "sent": {
+              "item": "motel evacuation nights",
+              "quote": "still need the motel receipt for the 2 evacuation nights before we can pay them"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E222",
+            "date": "2026-08-24",
+            "quote": "Motel nights closed at zero.",
+            "item": "motel nights",
+            "reason": "Asked insd twice since June for the motel receipt. Nothing came in.",
+            "sent": {
+              "item": "motel nights",
+              "quote": "Motel nights closed at zero."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Ceiling fan cleaning",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E22",
+            "date": "2026-06-26",
+            "quote": "Ceiling fan blade cleaning, 4 fans: no, that's housekeeping, not claim.",
+            "item": "ceiling fan cleaning",
+            "reason": "that's housekeeping, not claim",
+            "sent": {
+              "item": "ceiling fan cleaning",
+              "quote": "Ceiling fan blade cleaning, 4 fans: no, that's housekeeping, not claim."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E180",
+            "date": "2026-08-11",
+            "quote": "degrease and wash of 4 ceiling fans, soot on the blades, $160",
+            "item": "ceiling fans",
+            "reason": null,
+            "sent": {
+              "item": "ceiling fans",
+              "quote": "degrease and wash of 4 ceiling fans, soot on the blades, $160"
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E187",
+            "date": "2026-08-12",
+            "quote": "That cleaning is owed.",
+            "item": "ceiling fan cleaning",
+            "reason": null,
+            "sent": {
+              "item": "ceiling fan cleaning",
+              "quote": "That cleaning is owed."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E191",
+            "date": "2026-08-13",
+            "quote": "Pmt: Pinon Cleaning Co, ceiling fans, $160.",
+            "item": "ceiling fan cleaning",
+            "reason": null,
+            "sent": {
+              "item": "ceiling fan cleaning",
+              "quote": "Pmt: Pinon Cleaning Co, ceiling fans, $160."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Closet ozone treatment",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E25",
+            "date": "2026-06-27",
+            "quote": "ozone treatment of the bedroom closets, 1 day, $310.",
+            "item": "closet ozone treatment",
+            "reason": null,
+            "sent": {
+              "item": "closet ozone treatment",
+              "quote": "ozone treatment of the bedroom closets, 1 day, $310."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E30",
+            "date": "2026-06-28",
+            "quote": "Pmt: Pinon Cleaning Co, closet ozone, $310.",
+            "item": "closet ozone treatment",
+            "reason": null,
+            "sent": {
+              "item": "closet ozone treatment",
+              "quote": "Pmt: Pinon Cleaning Co, closet ozone, $310."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E30",
+            "date": "2026-06-28",
+            "quote": "Pinon Cleaning Co, closet ozone, $310",
+            "item": "closet ozone",
+            "reason": null,
+            "sent": {
+              "item": "closet ozone",
+              "quote": "Pinon Cleaning Co, closet ozone, $310"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L2",
+            "entryId": "E125",
+            "quote": "Closet ozone treatment: paid 6/28.",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Duct cleaning",
+        "events": [
+          {
+            "kind": "approval",
+            "entryId": "E37",
+            "date": "2026-06-29",
+            "quote": "Approved, insd can schedule",
+            "item": "duct cleaning",
+            "reason": null,
+            "sent": {
+              "item": "duct cleaning",
+              "quote": "Approved, insd can schedule"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E72",
+            "date": "2026-07-09",
+            "quote": "Ducts: put the approval on hold.",
+            "item": "ducts",
+            "reason": null,
+            "sent": {
+              "item": "ducts",
+              "quote": "Ducts: put the approval on hold."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E105",
+            "date": "2026-07-18",
+            "quote": "Duct cleaning approval is back on.",
+            "item": "duct cleaning",
+            "reason": null,
+            "sent": {
+              "item": "duct cleaning",
+              "quote": "Duct cleaning approval is back on."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E247",
+            "date": "2026-09-08",
+            "quote": "Duct cleaning: off.",
+            "item": "duct cleaning",
+            "reason": null,
+            "sent": {
+              "item": "duct cleaning",
+              "quote": "Duct cleaning: off."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Freezer contents",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E41",
+            "date": "2026-07-01",
+            "quote": "The freezer in the garage, everything spoiled while the power was out, about $410",
+            "item": "freezer contents",
+            "reason": null,
+            "sent": {
+              "item": "freezer contents",
+              "quote": "The freezer in the garage, everything spoiled while the power was out, about $410"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E116",
+            "quote": "off the residence premises.' Declined.",
+            "reason": "the power went out because the utility cut it off, away from your home. The policy reads 'We do not cover loss caused by the failure of power or other utility service if the failure takes place off the residence premises.'"
+          }
+        ]
+      },
+      {
+        "name": "Deck boards",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E41",
+            "date": "2026-07-01",
+            "quote": "The deck boards that are cracked, $1,900",
+            "item": "deck boards",
+            "reason": null,
+            "sent": {
+              "item": "deck boards",
+              "quote": "The deck boards that are cracked, $1,900"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E116",
+            "quote": "before the loss.' Declined.",
+            "reason": "your 2024 sale listing photos show the same cracks. The policy reads 'We do not cover damage that existed before the loss.'"
+          }
+        ]
+      },
+      {
+        "name": "Sheepskin throws",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E41",
+            "date": "2026-07-01",
+            "quote": "The sheepskin throws on the couch, I want new ones, $560",
+            "item": "sheepskin throws",
+            "reason": null,
+            "sent": {
+              "item": "sheepskin throws",
+              "quote": "The sheepskin throws on the couch, I want new ones, $560"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E116",
+            "quote": "cleaning restores.' Declined.",
+            "reason": "they came clean in one cleaning. The policy reads 'We do not pay to replace property that cleaning restores.'"
+          }
+        ]
+      },
+      {
+        "name": "Hallway repaint",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E41",
+            "date": "2026-07-01",
+            "quote": "Repaint the hallway, it smells, $1,350",
+            "item": "hallway repaint",
+            "reason": null,
+            "sent": {
+              "item": "hallway repaint",
+              "quote": "Repaint the hallway, it smells, $1,350"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E112",
+            "date": "2026-07-20",
+            "quote": "the hallway repaint isn't owed",
+            "item": "hallway repaint",
+            "reason": "Lab wipe on the hallway walls came back clean, no soot",
+            "sent": {
+              "item": "hallway repaint",
+              "quote": "the hallway repaint isn't owed"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Bisque dish set",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E41",
+            "date": "2026-07-01",
+            "quote": "The bisque-fired dish set on the open kitchen shelf, $760 to replace",
+            "item": "bisque dish set",
+            "reason": null,
+            "sent": {
+              "item": "bisque dish set",
+              "quote": "The bisque-fired dish set on the open kitchen shelf, $760 to replace"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E97",
+            "date": "2026-07-16",
+            "quote": "Insd asked about the stoneware on the kitchen open shelf.",
+            "item": "stoneware",
+            "reason": null,
+            "sent": {
+              "item": "stoneware",
+              "quote": "Insd asked about the stoneware on the kitchen open shelf."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E97",
+            "date": "2026-07-16",
+            "quote": "We're not replacing them.",
+            "item": "stoneware",
+            "reason": "they wash clean, just run them through the dishwasher.",
+            "sent": {
+              "item": "stoneware",
+              "quote": "We're not replacing them."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Wedding quilt",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E47",
+            "date": "2026-07-02",
+            "quote": "My wedding quilt on the guest bed reeks of smoke",
+            "item": "wedding quilt",
+            "reason": null,
+            "sent": {
+              "item": "wedding quilt",
+              "quote": "My wedding quilt on the guest bed reeks of smoke"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E255",
+            "date": "2026-09-18",
+            "quote": "A new copy isn't owed.",
+            "item": "coverlet replacement",
+            "reason": "conservator says a wet clean removes the smoke smell",
+            "sent": {
+              "item": "coverlet replacement",
+              "quote": "A new copy isn't owed."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Hotel stay",
+        "events": [
+          {
+            "kind": "payment",
+            "entryId": "E50",
+            "date": "2026-07-03",
+            "quote": "hotel in town, 7 nights 6/24 to 6/30 while the cottage is aired out, $1,050",
+            "item": "hotel stay",
+            "reason": null,
+            "sent": {
+              "item": "hotel stay",
+              "quote": "hotel in town, 7 nights 6/24 to 6/30 while the cottage is aired out, $1,050"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Attic insulation",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E55",
+            "date": "2026-07-06",
+            "quote": "the attic insulation smells of smoke and should come out. Quote $2,600",
+            "item": "attic insulation",
+            "reason": null,
+            "sent": {
+              "item": "attic insulation",
+              "quote": "the attic insulation smells of smoke and should come out. Quote $2,600"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E55",
+            "date": "2026-07-06",
+            "quote": "the attic insulation smells of smoke and should come out. Quote $2,600.",
+            "item": "attic insulation",
+            "reason": null,
+            "sent": {
+              "item": "attic insulation",
+              "quote": "the attic insulation smells of smoke and should come out. Quote $2,600."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E62",
+            "date": "2026-07-07",
+            "quote": "Attic insulation: approved at $2,600.",
+            "item": "attic insulation",
+            "reason": null,
+            "sent": {
+              "item": "attic insulation",
+              "quote": "Attic insulation: approved at $2,600."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E241",
+            "date": "2026-09-02",
+            "quote": "Pulling the attic insulation approval.",
+            "item": "attic insulation",
+            "reason": null,
+            "sent": {
+              "item": "attic insulation",
+              "quote": "Pulling the attic insulation approval."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Dry cleaning",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E66",
+            "date": "2026-07-08",
+            "quote": "dry cleaning, 61 garments and 9 coats from the cottage, $1,140.",
+            "item": "dry cleaning",
+            "reason": null,
+            "sent": {
+              "item": "dry cleaning",
+              "quote": "dry cleaning, 61 garments and 9 coats from the cottage, $1,140."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E137",
+            "date": "2026-07-29",
+            "quote": "Pmt: Lupine Cleaners, cottage garments, $780.",
+            "item": "cottage garments",
+            "reason": null,
+            "sent": {
+              "item": "cottage garments",
+              "quote": "Pmt: Lupine Cleaners, cottage garments, $780."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Linen curtains",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-07-10",
+            "quote": "The linen curtains in the living room smell. I picked out a new set, $1,320.",
+            "item": "linen curtains",
+            "reason": null,
+            "sent": {
+              "item": "linen curtains",
+              "quote": "The linen curtains in the living room smell. I picked out a new set, $1,320."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E147",
+            "date": "2026-07-31",
+            "quote": "the new set insd picked out is insd's call",
+            "item": "new curtains",
+            "reason": "Lupine got the smoke out of the test panel in one wash. Cleaning is where our money goes on these",
+            "sent": {
+              "item": "new curtains",
+              "quote": "the new set insd picked out is insd's call"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Down comforters",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E80",
+            "date": "2026-07-13",
+            "quote": "Both down comforters smell. Replacing them would be $690.",
+            "item": "down comforters",
+            "reason": null,
+            "sent": {
+              "item": "down comforters",
+              "quote": "Both down comforters smell. Replacing them would be $690."
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E80",
+            "date": "2026-07-13",
+            "quote": "Replacing them would be $690.",
+            "item": "down comforters",
+            "reason": null,
+            "sent": {
+              "item": "down comforters",
+              "quote": "Replacing them would be $690."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E87",
+            "date": "2026-07-14",
+            "quote": "Comforters: not covered.",
+            "item": "down comforters",
+            "reason": "Insd left the bedroom windows open during the smoke.",
+            "sent": {
+              "item": "down comforters",
+              "quote": "Comforters: not covered."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E237",
+            "date": "2026-08-31",
+            "quote": "so they clean, no replacement owed",
+            "item": "comforter replacement",
+            "reason": "Lupine test wash took the odor fully out of one comforter",
+            "sent": {
+              "item": "comforter replacement",
+              "quote": "so they clean, no replacement owed"
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Oil painting",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E91",
+            "date": "2026-07-15",
+            "quote": "Restorer quote $1,800.",
+            "item": "oil painting",
+            "reason": null,
+            "sent": {
+              "item": "oil painting",
+              "quote": "Restorer quote $1,800."
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E250",
+            "date": "2026-09-15",
+            "quote": "Seascape restoration: denied.",
+            "item": "Seascape restoration",
+            "reason": "The 2023 appraisal photos show the same yellowed varnish before the fire.",
+            "sent": {
+              "item": "Seascape restoration",
+              "quote": "Seascape restoration: denied."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Aviary ash wash",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E122",
+            "date": "2026-07-22",
+            "quote": "quote for ash wash of the outdoor bird aviary, $260. Please approve.",
+            "item": "aviary ash wash",
+            "reason": null,
+            "sent": {
+              "item": "aviary ash wash",
+              "quote": "quote for ash wash of the outdoor bird aviary, $260. Please approve."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Study bookcases",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E130",
+            "date": "2026-07-27",
+            "quote": "wipe down of the 3 study bookcases and deodorizing of the books, $540",
+            "item": "bookcase cleaning",
+            "reason": null,
+            "sent": {
+              "item": "bookcase cleaning",
+              "quote": "wipe down of the 3 study bookcases and deodorizing of the books, $540"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E130",
+            "date": "2026-07-27",
+            "quote": "wipe down of the 3 study bookcases and deodorizing of the books, $540",
+            "item": "study bookcases",
+            "reason": null,
+            "sent": {
+              "item": "study bookcases",
+              "quote": "wipe down of the 3 study bookcases and deodorizing of the books, $540"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E150",
+            "date": "2026-08-03",
+            "quote": "We decline the $540 wipe-down and deodorizing.",
+            "item": "study bookcases",
+            "reason": "our notes show the bookcase finish was already flaking. The policy reads 'We do not cover damage that existed before the loss.'",
+            "sent": {
+              "item": "study bookcases",
+              "quote": "We decline the $540 wipe-down and deodorizing."
+            }
+          },
+          {
+            "kind": "approval",
+            "entryId": "E166",
+            "date": "2026-08-07",
+            "quote": "Bookcase wipe-down and books owed.",
+            "item": "study bookcases and books",
+            "reason": null,
+            "sent": {
+              "item": "study bookcases and books",
+              "quote": "Bookcase wipe-down and books owed."
+            }
+          },
+          {
+            "kind": "payment",
+            "entryId": "E172",
+            "date": "2026-08-08",
+            "quote": "study bookcases and books, $540",
+            "item": "study bookcases and books",
+            "reason": null,
+            "sent": {
+              "item": "study bookcases and books",
+              "quote": "study bookcases and books, $540"
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E150",
+            "quote": "We decline the $540 wipe-down and deodorizing.",
+            "reason": "our notes show the bookcase finish was already flaking. The policy reads 'We do not cover damage that existed before the loss.'"
+          }
+        ]
+      },
+      {
+        "name": "Kitchen cabinets",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E155",
+            "date": "2026-08-04",
+            "quote": "refinish all the kitchen cabinets to get rid of the smoke film, $3,400",
+            "item": "kitchen cabinets",
+            "reason": null,
+            "sent": {
+              "item": "kitchen cabinets",
+              "quote": "refinish all the kitchen cabinets to get rid of the smoke film, $3,400"
+            }
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E175",
+            "date": "2026-08-10",
+            "quote": "We decline the $3,400 refinish.",
+            "item": "kitchen cabinets",
+            "reason": "a test wash removed the smoke film fully. The policy reads 'We do not pay to replace property that cleaning restores.'",
+            "sent": {
+              "item": "kitchen cabinets",
+              "quote": "We decline the $3,400 refinish."
+            }
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L4",
+            "entryId": "E175",
+            "quote": "We decline the $3,400 refinish.",
+            "reason": "a test wash removed the smoke film fully. The policy reads 'We do not pay to replace property that cleaning restores.'"
+          }
+        ]
+      },
+      {
+        "name": "Dog bed",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E197",
+            "date": "2026-08-14",
+            "quote": "Add the dog's bed, it smells, $95.",
+            "item": "dog bed",
+            "reason": null,
+            "sent": {
+              "item": "dog bed",
+              "quote": "Add the dog's bed, it smells, $95."
+            }
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E216",
+            "date": "2026-08-21",
+            "quote": "Forget the dog bed, it washed fine.",
+            "item": "dog bed",
+            "reason": null,
+            "sent": {
+              "item": "dog bed",
+              "quote": "Forget the dog bed, it washed fine."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Fireplace screen cleaning",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E205",
+            "date": "2026-08-19",
+            "quote": "Fireplace screen and tools are covered in ash film, Pinon quoted $180 to clean.",
+            "item": "fireplace screen cleaning",
+            "reason": null,
+            "sent": {
+              "item": "fireplace screen cleaning",
+              "quote": "Fireplace screen and tools are covered in ash film, Pinon quoted $180 to clean."
+            }
+          },
+          {
+            "kind": "pending",
+            "entryId": "E212",
+            "date": "2026-08-20",
+            "quote": "Fireplace screen cleaning: waiting on Pinon photos.",
+            "item": "fireplace screen cleaning",
+            "reason": null,
+            "sent": {
+              "item": "fireplace screen cleaning",
+              "quote": "Fireplace screen cleaning: waiting on Pinon photos."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Patio cushions",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E262",
+            "date": "2026-09-22",
+            "quote": "the patio cushions are out",
+            "item": "patio cushions",
+            "reason": "insd's own pre-fire photos from May show them already mildewed",
+            "sent": {
+              "item": "patio cushions",
+              "quote": "the patio cushions are out"
+            }
+          },
+          {
+            "kind": "request",
+            "entryId": "E266",
+            "date": "2026-09-25",
+            "quote": "I still think the patio cushions should be covered, $420.",
+            "item": "patio cushions",
+            "reason": null,
+            "sent": {
+              "item": "patio cushions",
+              "quote": "I still think the patio cushions should be covered, $420."
+            }
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Not joined: gate code",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E280",
+            "date": "2026-11-10",
+            "quote": "we need the gate code for next week. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for next week. Please send it to dispatch."
+            }
+          }
+        ],
+        "links": [],
+        "unjoined": true
+      }
+    ],
+    "items": [
+      {
+        "id": "hallway-repaint",
+        "name": "Hallway repaint",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 20 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E41",
+            "date": "2026-07-01",
+            "quote": "Repaint the hallway, it smells, $1,350"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E112",
+            "date": "2026-07-20",
+            "quote": "the hallway repaint isn't owed"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1350,
+        "amountPaid": null,
+        "amountOpen": 1350,
+        "days": 162,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Lab wipe on the hallway walls came back clean, no soot",
+          "entryId": "E112"
+        }
+      },
+      {
+        "id": "bisque-dish-set",
+        "name": "Bisque dish set",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 16 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E41",
+            "date": "2026-07-01",
+            "quote": "The bisque-fired dish set on the open kitchen shelf, $760 to replace"
+          },
+          {
+            "kind": "request",
+            "entryId": "E97",
+            "date": "2026-07-16",
+            "quote": "Insd asked about the stoneware on the kitchen open shelf."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E97",
+            "date": "2026-07-16",
+            "quote": "We're not replacing them."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 760,
+        "amountPaid": null,
+        "amountOpen": 760,
+        "days": 162,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "they wash clean, just run them through the dishwasher.",
+          "entryId": "E97"
+        }
+      },
+      {
+        "id": "wedding-quilt",
+        "name": "Wedding quilt",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 18 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E47",
+            "date": "2026-07-02",
+            "quote": "My wedding quilt on the guest bed reeks of smoke"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E255",
+            "date": "2026-09-18",
+            "quote": "A new copy isn't owed."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2400,
+        "amountPaid": null,
+        "amountOpen": 2400,
+        "days": 161,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "conservator says a wet clean removes the smoke smell",
+          "entryId": "E255"
+        }
+      },
+      {
+        "id": "dry-cleaning",
+        "name": "Dry cleaning",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $780 of $1,140",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E66",
+            "date": "2026-07-08",
+            "quote": "dry cleaning, 61 garments and 9 coats from the cottage, $1,140."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E137",
+            "date": "2026-07-29",
+            "quote": "Pmt: Lupine Cleaners, cottage garments, $780."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1140,
+        "amountPaid": 780,
+        "amountOpen": 360,
+        "days": 155,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "linen-curtains",
+        "name": "Linen curtains",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 31 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E75",
+            "date": "2026-07-10",
+            "quote": "The linen curtains in the living room smell. I picked out a new set, $1,320."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E147",
+            "date": "2026-07-31",
+            "quote": "the new set insd picked out is insd's call"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1320,
+        "amountPaid": null,
+        "amountOpen": 1320,
+        "days": 153,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Lupine got the smoke out of the test panel in one wash. Cleaning is where our money goes on these",
+          "entryId": "E147"
+        }
+      },
+      {
+        "id": "down-comforters",
+        "name": "Down comforters",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 14 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E80",
+            "date": "2026-07-13",
+            "quote": "Both down comforters smell. Replacing them would be $690."
+          },
+          {
+            "kind": "request",
+            "entryId": "E80",
+            "date": "2026-07-13",
+            "quote": "Replacing them would be $690."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E87",
+            "date": "2026-07-14",
+            "quote": "Comforters: not covered."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E237",
+            "date": "2026-08-31",
+            "quote": "so they clean, no replacement owed"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 690,
+        "amountPaid": null,
+        "amountOpen": 690,
+        "days": 150,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Insd left the bedroom windows open during the smoke. Lupine test wash took the odor fully out of one comforter",
+          "entryId": "E237"
+        }
+      },
+      {
+        "id": "oil-painting",
+        "name": "Oil painting",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 15 Sept",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E91",
+            "date": "2026-07-15",
+            "quote": "Restorer quote $1,800."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E250",
+            "date": "2026-09-15",
+            "quote": "Seascape restoration: denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1800,
+        "amountPaid": null,
+        "amountOpen": 1800,
+        "days": 148,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "The 2023 appraisal photos show the same yellowed varnish before the fire.",
+          "entryId": "E250"
+        }
+      },
+      {
+        "id": "motel-nights",
+        "name": "Motel nights",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 24 Aug, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E12",
+            "date": "2026-06-24",
+            "quote": "We stayed 2 nights at a motel in town during the evacuation, $338. Can that be paid?"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E16",
+            "date": "2026-06-25",
+            "quote": "the 2 motel nights are fine, we pay once we have the motel receipt"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E141",
+            "date": "2026-07-30",
+            "quote": "still need the motel receipt for the 2 evacuation nights before we can pay them"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E222",
+            "date": "2026-08-24",
+            "quote": "Motel nights closed at zero."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 338,
+        "amountPaid": null,
+        "amountOpen": 338,
+        "days": 108,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Asked insd twice since June for the motel receipt. Nothing came in.",
+          "entryId": "E222"
+        }
+      },
+      {
+        "id": "attic-insulation",
+        "name": "Attic insulation",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 2 Sept, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E55",
+            "date": "2026-07-06",
+            "quote": "the attic insulation smells of smoke and should come out. Quote $2,600"
+          },
+          {
+            "kind": "request",
+            "entryId": "E55",
+            "date": "2026-07-06",
+            "quote": "the attic insulation smells of smoke and should come out. Quote $2,600."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E62",
+            "date": "2026-07-07",
+            "quote": "Attic insulation: approved at $2,600."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E241",
+            "date": "2026-09-02",
+            "quote": "Pulling the attic insulation approval."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2600,
+        "amountPaid": null,
+        "amountOpen": 2600,
+        "days": 99,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "duct-cleaning",
+        "name": "Duct cleaning",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 8 Sept, after it was approved",
+        "events": [
+          {
+            "kind": "approval",
+            "entryId": "E37",
+            "date": "2026-06-29",
+            "quote": "Approved, insd can schedule"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E72",
+            "date": "2026-07-09",
+            "quote": "Ducts: put the approval on hold."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E105",
+            "date": "2026-07-18",
+            "quote": "Duct cleaning approval is back on."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E247",
+            "date": "2026-09-08",
+            "quote": "Duct cleaning: off."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 93,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "patio-cushions",
+        "name": "Patio cushions",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 22 Sept",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E262",
+            "date": "2026-09-22",
+            "quote": "the patio cushions are out"
+          },
+          {
+            "kind": "request",
+            "entryId": "E266",
+            "date": "2026-09-25",
+            "quote": "I still think the patio cushions should be covered, $420."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 420,
+        "amountPaid": null,
+        "amountOpen": 420,
+        "days": 76,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "insd's own pre-fire photos from May show them already mildewed",
+          "entryId": "E262"
+        }
+      },
+      {
+        "id": "aviary-ash-wash",
+        "name": "Aviary ash wash",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 22 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E122",
+            "date": "2026-07-22",
+            "quote": "quote for ash wash of the outdoor bird aviary, $260. Please approve."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 260,
+        "amountPaid": null,
+        "amountOpen": 260,
+        "days": 141,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "fireplace-screen-cleaning",
+        "name": "Fireplace screen cleaning",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 20 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E205",
+            "date": "2026-08-19",
+            "quote": "Fireplace screen and tools are covered in ash film, Pinon quoted $180 to clean."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E212",
+            "date": "2026-08-20",
+            "quote": "Fireplace screen cleaning: waiting on Pinon photos."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 180,
+        "amountPaid": null,
+        "amountOpen": 180,
+        "days": 113,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "not-joined-gate-code",
+        "name": "Not joined: gate code",
+        "tray": "cannot_tell",
+        "whatHappened": "Not joined to an item, 10 Nov",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E280",
+            "date": "2026-11-10",
+            "quote": "we need the gate code for next week. Please send it to dispatch."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 30,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "freezer-contents",
+        "name": "Freezer contents",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 21 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E41",
+            "date": "2026-07-01",
+            "quote": "The freezer in the garage, everything spoiled while the power was out, about $410"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E116",
+            "quote": "off the residence premises.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 410,
+        "amountPaid": null,
+        "amountOpen": 410,
+        "days": 162,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the power went out because the utility cut it off, away from your home. The policy reads 'We do not cover loss caused by the failure of power or other utility service if the failure takes place off the residence premises.'",
+          "entryId": "E116"
+        }
+      },
+      {
+        "id": "deck-boards",
+        "name": "Deck boards",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 21 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E41",
+            "date": "2026-07-01",
+            "quote": "The deck boards that are cracked, $1,900"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E116",
+            "quote": "before the loss.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1900,
+        "amountPaid": null,
+        "amountOpen": 1900,
+        "days": 162,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "your 2024 sale listing photos show the same cracks. The policy reads 'We do not cover damage that existed before the loss.'",
+          "entryId": "E116"
+        }
+      },
+      {
+        "id": "sheepskin-throws",
+        "name": "Sheepskin throws",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 21 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E41",
+            "date": "2026-07-01",
+            "quote": "The sheepskin throws on the couch, I want new ones, $560"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E116",
+            "quote": "cleaning restores.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 560,
+        "amountPaid": null,
+        "amountOpen": 560,
+        "days": 162,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "they came clean in one cleaning. The policy reads 'We do not pay to replace property that cleaning restores.'",
+          "entryId": "E116"
+        }
+      },
+      {
+        "id": "kitchen-cabinets",
+        "name": "Kitchen cabinets",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L4, 10 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E155",
+            "date": "2026-08-04",
+            "quote": "refinish all the kitchen cabinets to get rid of the smoke film, $3,400"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E175",
+            "date": "2026-08-10",
+            "quote": "We decline the $3,400 refinish."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L4",
+            "entryId": "E175",
+            "quote": "We decline the $3,400 refinish.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 3400,
+        "amountPaid": null,
+        "amountOpen": 3400,
+        "days": 128,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "a test wash removed the smoke film fully. The policy reads 'We do not pay to replace property that cleaning restores.'",
+          "entryId": "E175"
+        }
+      },
+      {
+        "id": "ceiling-fan-cleaning",
+        "name": "Ceiling fan cleaning",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 13 Aug",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E22",
+            "date": "2026-06-26",
+            "quote": "Ceiling fan blade cleaning, 4 fans: no, that's housekeeping, not claim."
+          },
+          {
+            "kind": "request",
+            "entryId": "E180",
+            "date": "2026-08-11",
+            "quote": "degrease and wash of 4 ceiling fans, soot on the blades, $160"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E187",
+            "date": "2026-08-12",
+            "quote": "That cleaning is owed."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E191",
+            "date": "2026-08-13",
+            "quote": "Pmt: Pinon Cleaning Co, ceiling fans, $160."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 160,
+        "amountPaid": 160,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "closet-ozone-treatment",
+        "name": "Closet ozone treatment",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 28 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E25",
+            "date": "2026-06-27",
+            "quote": "ozone treatment of the bedroom closets, 1 day, $310."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E30",
+            "date": "2026-06-28",
+            "quote": "Pmt: Pinon Cleaning Co, closet ozone, $310."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E30",
+            "date": "2026-06-28",
+            "quote": "Pinon Cleaning Co, closet ozone, $310"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L2",
+            "entryId": "E125",
+            "quote": "Closet ozone treatment: paid 6/28.",
+            "namesReason": false
+          }
+        ],
+        "amountAsked": 310,
+        "amountPaid": 310,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "hotel-stay",
+        "name": "Hotel stay",
+        "tray": "closed",
+        "whatHappened": "Paid, 3 Jul",
+        "events": [
+          {
+            "kind": "payment",
+            "entryId": "E50",
+            "date": "2026-07-03",
+            "quote": "hotel in town, 7 nights 6/24 to 6/30 while the cottage is aired out, $1,050"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "study-bookcases",
+        "name": "Study bookcases",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 8 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E130",
+            "date": "2026-07-27",
+            "quote": "wipe down of the 3 study bookcases and deodorizing of the books, $540"
+          },
+          {
+            "kind": "request",
+            "entryId": "E130",
+            "date": "2026-07-27",
+            "quote": "wipe down of the 3 study bookcases and deodorizing of the books, $540"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E150",
+            "date": "2026-08-03",
+            "quote": "We decline the $540 wipe-down and deodorizing."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E166",
+            "date": "2026-08-07",
+            "quote": "Bookcase wipe-down and books owed."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E172",
+            "date": "2026-08-08",
+            "quote": "study bookcases and books, $540"
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E150",
+            "quote": "We decline the $540 wipe-down and deodorizing.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 540,
+        "amountPaid": 540,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "our notes show the bookcase finish was already flaking. The policy reads 'We do not cover damage that existed before the loss.'",
+          "entryId": "E150"
+        }
+      },
+      {
+        "id": "dog-bed",
+        "name": "Dog bed",
+        "tray": "closed",
+        "whatHappened": "Withdrawn, 21 Aug",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E197",
+            "date": "2026-08-14",
+            "quote": "Add the dog's bed, it smells, $95."
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E216",
+            "date": "2026-08-21",
+            "quote": "Forget the dog bed, it washed fine."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 95,
+        "amountPaid": null,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 80931,
+  "outputTokens": 11178,
+  "durationMs": 52702
+}

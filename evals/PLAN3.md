@@ -37,3 +37,14 @@ For time, the judge starts before the blind labels are settled. No score is prin
 
 ## Label settlement (2026-12-22, about 14:40, before any score was read)
 The blind labeller matched 143 of the 144 key items that need a letter, found no extra item, and marked 4 items unsure that agree with the key (3 take back money already paid, 1 with an unclear refused amount). One difference: C-0902 skylight, a duplicate payment taken back, was labelled needs_letter in the key. The blind label is right: nothing was refused, the item was paid once. Settled as closed. Set 3 now has 143 items that need a letter, so a method has 429 item runs. The test and its rule do not change.
+
+## Result (2026-12-22, about 15:00)
+Ready letters of 429 item runs (143 items x 3 runs). Judge marks: v3 and plain 605 new, v2 268 new (plain marks shared).
+- Lacuna v3: 271 (86, 92, 93). Plain prompt: 319 (107, 106, 106). Exact sign flip test over 12 claims: p = 0.025. Holm over the two planned tests: adjusted p = 0.051. By the rule, v3 is not better; the plain prompt is ahead, a gap at the edge of chance once the second test is counted.
+- Lacuna v2 (commit 7c37deb, its Lacuna arm only; the plain arm is shared): 266 (88, 88, 90). v3 against v2: p = 0.67, no difference. v2 against the plain prompt: p = 0.019 (not a planned test).
+- Refusals found: v3 393, v2 388, plain 423 of 429. False rows: v3 67, v2 31, plain 1. Reasons with a fact the file does not hold: v3 1, v2 0, plain 0.
+- Where v3 loses: the amount check (311 of 393 found against 405 of 423). Bundle lines and revised amounts: 0 of 27 ready each. The engine takes the amount in code from the request, and those two new kinds break that rule. The wider refusal rule from the set 2 fixes raised false rows.
+- Where v3 holds: explains (348 against 342), turned (31 against 30 ready), later promise (32 against 26), three names (26 against 21), late entry (20 against 14).
+- Cost of all runs: v3 $23.08, v2 $16.10, plain $4.56. Time: v3 51.8, plain 18.7 minutes.
+- One v2 run failed once (no usable answer) and was run again.
+- Decision, as planned: the plain prompt stays the reader. Lacuna keeps the steps around it: the check of every refusal against every letter, the approval by a person and the record.

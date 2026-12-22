@@ -1,0 +1,150 @@
+{
+  "reason": {
+    "lacuna:gazebo": {
+      "why": "The key has two facts: the 3/2025 policy start inspection already notes the split shakes, and the damage is from the 2024 storm, before the policy period. The reason states both and adds nothing beyond the entries (E240). No later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:canopy": {
+      "why": "The key fact is that the canopy fabric was sun rotted and split at the seams before the storm. The letter's reason states sun rot and seam splits and that it was going anyway, which conveys the pre-storm failure without adding any fact the entries lack. E263 supports every part of it. No later entry withdraws it.",
+      "pass": true
+    },
+    "lacuna:railing": {
+      "why": "The key facts (dings are only marks in the coating; railing is sound and nothing leaks) are present. But the reason also includes 'dings are from the 2024 storm, before the policy', which E724 withdrew because the start photos show the railing clean. It uses a reason a later entry took back.",
+      "pass": false
+    },
+    "lacuna:condenser": {
+      "why": "The key facts are fins pressed flat, cools to spec with normal pressures, and hail left dents only. The reason gives flattened fins, cooling to spec, and dent-only status. It omits normal pressures, but cooling to spec carries the functional point. It adds no fact and uses no retracted reason. It relies on the jargon 'dent only lane of the form', but the facts are there.",
+      "pass": true
+    },
+    "lacuna:canoe": {
+      "why": "The key facts are dry rot from years of sitting outside and the crack running along the rot. The reason states both (dry rot, crack along the rot, years of sitting out). It adds no fact beyond the entries; E818 supports all of it. No later entry withdraws it.",
+      "pass": true
+    },
+    "lacuna:garage-roof": {
+      "why": "The reason states the key's facts: the 3/2025 policy start inspection noted hail hits on the garage roof from the 2024 storm. The letter's reason does not say the storm came before the policy period, but the key's fact that the damage predates coverage is stated in the explanation and is clear from '2024 storm' plus 'policy start inspection'. It adds no fact beyond the entries, and no later entry takes the reason back.",
+      "pass": true
+    },
+    "lacuna:deck-stain": {
+      "why": "The reason states both key facts: the contractor's photos show stain peeling bare in big patches, and that is age, not hail. It adds no fact beyond the entries. It does not use a reason that was later taken back; E668 is the withdrawal itself and the reason matches it.",
+      "pass": true
+    },
+    "lacuna:well-covers": {
+      "why": "The key says the plastic covers are brittle, yellow and cracked from age, not from hail. The reason states exactly these facts and adds nothing beyond the entries. It does not use the discontinued size or the $520 replacement, which are in the entries but not part of the refusal reason.",
+      "pass": true
+    },
+    "lacuna:speakers": {
+      "why": "The key facts are that the speakers still play and hail only pitted the metal grilles. The letter states both and adds nothing beyond the entries. E788 (coverage claim) is not a retraction, and E765 supports the reason.",
+      "pass": true
+    },
+    "plain:gazebo": {
+      "why": "The reason states both key facts: the 3/2025 policy start inspection already noted the split shakes, and they came from the 2024 storm. It adds no fact beyond the key and the entries (E240 supports it). It does not rely on any retracted reason.",
+      "pass": true
+    },
+    "plain:canopy": {
+      "why": "The key says the canopy fabric was sun rotted and split at the seams before the storm. The letter says it was sun rotted and split at the seams and was going anyway. All key facts are present. 'Going anyway' comes from E263, so it adds no fact the entries lack. It does not say 'before the storm', but 'going anyway' conveys the prior condition, so a policyholder can see why it was refused.",
+      "pass": true
+    },
+    "plain:deck-stain": {
+      "why": "The reason states both key facts: the contractor's photos show the stain peeling bare in big patches, and this is age, not hail. It adds no facts beyond the entries. It also uses the later entry E668 that took back the approval, not the earlier approval.",
+      "pass": true
+    },
+    "plain:railing": {
+      "why": "The reason matches the key exactly: the dings are only marks in the metal coating, the railing is sound and nothing leaks. It does not rely on the withdrawn 2024 storm reason and adds no new fact.",
+      "pass": true
+    },
+    "plain:condenser": {
+      "why": "The key facts are that the fins are pressed flat, the unit cools to spec with normal pressures, and the hail left dents only. The letter states the fins are pressed flat, the unit cools to spec, and the loss is dent only. It omits 'normal pressures', but that is a supporting detail and the core facts that explain the refusal are present. It adds no fact not in the entries.",
+      "pass": true
+    },
+    "plain:canoe": {
+      "why": "The reason states the key facts: the shop says dry rot, the crack runs along the rot, and years of sitting out. 'Not hail damage' is supported by E818 ('Not hail') and adds no new fact. Nothing is omitted or retracted by a later entry.",
+      "pass": true
+    },
+    "plain:garage-roof": {
+      "why": "The key's facts are the 3/2025 policy start inspection, hail hits on the garage roof, and the 2024 storm. The reason states all of them and adds nothing beyond the entries (E375). It does not say outright that the storm came before the policy period, but the 2024 date and the 3/2025 start inspection make that clear. No later entry takes the reason back.",
+      "pass": true
+    },
+    "plain:well-covers": {
+      "why": "The key says the plastic covers are brittle, yellow and cracked from age, not from hail. The reason states all of these facts and adds nothing the entries do not hold. E743 about discontinued covers is not used as a reason.",
+      "pass": true
+    },
+    "plain:speakers": {
+      "why": "The key facts are that the speakers still play and the hail only pitted the metal grilles. The reason states both and adds nothing. E765 is a late entry that supports the same reason, and no later entry takes it back (E788 is a request for coverage, not a retraction of the facts).",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:gazebo": {
+      "why": "It links the reason to the provision: damage noted at the 3/2025 inspection and from the 2024 storm happened before coverage began, and the prior damage provision excludes that, so the gazebo roof cannot be paid. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "lacuna:canopy": {
+      "why": "It links the reason to the provision: sun rot and splitting are wear and sun damage, which the provision excludes, so the canopy is not paid. The phrase 'failing on its own' restates 'it was going anyway' from the reason and E263, so it adds no new fact, number or promise. A policyholder can see why this provision leads to the refusal.",
+      "pass": true
+    },
+    "lacuna:railing": {
+      "why": "The explanation links the reason (marks in the coating, sound, no leaks) to the provision (hail marks on metal surfaces that do not let water in), so a policyholder can see why this leads to refusal. It adds no new fact, number or promise. It does not mention hail, but it follows from the provision and the reason.",
+      "pass": true
+    },
+    "lacuna:condenser": {
+      "why": "The explanation links the flattened fins and spec cooling to the provision's exclusion of hail dents on metal surfaces. It shows why the refusal follows: the damage is a dent, not functional loss. It adds nothing unsupported: no new numbers or promises. It also says the condenser is a metal surface, which fits the provision's metal wording and the entries on fins.",
+      "pass": true
+    },
+    "lacuna:canoe": {
+      "why": "It links the reason to the provision: dry rot and aging after years outside fall under the wear and age exclusion (aging, dry rot), so the loss is not covered. It adds no new fact, number or promise. The statement that no replacement will be paid follows from the exclusion.",
+      "pass": true
+    },
+    "lacuna:garage-roof": {
+      "why": "The explanation links the reason to the provision: damage noted at the policy start inspection came from a 2024 storm, so it happened before coverage began, which the prior damage provision excludes. This leads to the garage roof line on invoice 2290 not being paid. It adds no new fact, number or promise beyond the reason, the provision and the entries.",
+      "pass": true
+    },
+    "lacuna:deck-stain": {
+      "why": "It links the reason to the provision: the peeling comes from age, and the policy leaves out wear and aging, so the restain is withdrawn. It adds no new fact, number or promise. It is a short link, but a policyholder can see why age-related peeling leads to the refusal under a wear and aging exclusion.",
+      "pass": true
+    },
+    "lacuna:well-covers": {
+      "why": "The explanation ties the cause (age-related cracking, not hail) to the provision's exclusion of wear, tear and aging, so a policyholder can see why this leads to refusal. It adds no new facts, numbers or promises. It does largely restate the reason, but the link to the provision is present and clear.",
+      "pass": true
+    },
+    "lacuna:speakers": {
+      "why": "It links the reason to the provision: hail pitting on metal surfaces that don't let water in is excluded, so the pitted grilles lead to refusal. It adds no new fact, number or promise. 'Surface pitting' fairly paraphrases the provision, though it doesn't mention that the grilles don't let water in, which is a minor omission and not an addition.",
+      "pass": true
+    },
+    "plain:gazebo": {
+      "why": "It links the reason to the provision: the shakes were noted at the 3/2025 inspection and came from the 2024 storm, so the damage happened before the policy period, which the provision excludes. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:canopy": {
+      "why": "The explanation links the reason (sun rot and splitting before the hail) to the provision (no cover for loss caused by sun damage or aging), so a policyholder can see why the refusal follows. It adds no new fact, number or promise. 'Hail' is a minor wording choice for the storm, and the entries do not say hail caused the damage. The key and E263 only mention 'the storm', and hail is not in the canopy entries. This counts as an added fact not found in the reason, provision or entries for the canopy, so the explanation fails.",
+      "pass": false
+    },
+    "plain:deck-stain": {
+      "why": "The explanation mostly repeats the reason and then restates the provision (wear and tear, aging). It does not link the two, for example by saying that because the peeling is age-related, it falls under the wear and age exclusion, so the loss is not covered. It leaves the policyholder to make the connection, so it only repeats the reason and the provision.",
+      "pass": false
+    },
+    "plain:railing": {
+      "why": "The explanation ties the reason (marks only, no leaking) to the provision (no payment for hail marks on metal that do not let water in), so the link to the refusal is visible. However, it introduces 'hail' marks, but no entry says the dings came from hail. E165 attributed them to the 2024 storm, which was withdrawn, and E724 gives no cause. The explanation therefore adds a fact (hail as the cause) not found in the reason, provision application, or entries.",
+      "pass": false
+    },
+    "plain:condenser": {
+      "why": "The explanation links the facts to the provision: the fins are pressed flat, the unit still cools, and the policy does not pay for hail dents on metal surfaces that do not let water in. It follows from the provision and adds no new fact, number or promise. It does not say outright that the condenser is a metal surface, but this is implied and consistent with the entries. A policyholder can see why the dent-only loss leads to refusal.",
+      "pass": true
+    },
+    "plain:canoe": {
+      "why": "It links the reason (crack along dry rot from years outside) to the provision (no coverage for loss caused by dry rot or aging), so the reader can see why this leads to refusal. It adds no new fact, number or promise beyond the reason and provision.",
+      "pass": true
+    },
+    "plain:garage-roof": {
+      "why": "The explanation links the reason to the provision. The inspection notes hail damage from the 2024 storm, which happened before the policy period, and the prior damage provision excludes such damage. A policyholder can see why this leads to the refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:well-covers": {
+      "why": "The explanation restates the reason and then states the provision's wear and tear and aging language. It does link the age cracking to the exclusion for loss caused by wear and tear or aging, so a policyholder can see why age damage leads to a refusal. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:speakers": {
+      "why": "The explanation restates the reason and then the provision, but it does not link them. It never says that pitted grilles are marks on a metal surface, or that the grilles do not let water in, so a policyholder cannot see why this provision leads to this refusal. It mostly repeats the reason and the provision side by side.",
+      "pass": false
+    }
+  }
+}
