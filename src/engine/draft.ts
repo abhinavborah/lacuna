@@ -3,6 +3,7 @@ import { openingLine, type ClaimFile, type Draft, type Item } from "@/contract";
 import { createMasker, findContact } from "./mask";
 import type { ModelClient } from "./model";
 import { reasonCheck } from "./reason-check";
+import { isYes } from "./sort";
 
 const STATES = "AL Alabama,AK Alaska,AZ Arizona,AR Arkansas,CA California,CO Colorado,CT Connecticut,DE Delaware,DC District of Columbia,FL Florida,GA Georgia,HI Hawaii,ID Idaho,IL Illinois,IN Indiana,IA Iowa,KS Kansas,KY Kentucky,LA Louisiana,ME Maine,MD Maryland,MA Massachusetts,MI Michigan,MN Minnesota,MS Mississippi,MO Missouri,MT Montana,NE Nebraska,NV Nevada,NH New Hampshire,NJ New Jersey,NM New Mexico,NY New York,NC North Carolina,ND North Dakota,OH Ohio,OK Oklahoma,OR Oregon,PA Pennsylvania,RI Rhode Island,SC South Carolina,SD South Dakota,TN Tennessee,TX Texas,UT Utah,VT Vermont,VA Virginia,WA Washington,WV West Virginia,WI Wisconsin,WY Wyoming";
 const STATE_NAME = new Map(STATES.split(",").map((s) => [s.slice(0, 2), s.slice(3)]));
@@ -57,7 +58,10 @@ export async function draftLetter(claim: ClaimFile, given: Item[], opts: { model
   const text = (id: string) => masker.mask(claim.entries.find((e) => e.id === id)?.text ?? "");
   const list = items
     .map((i) => {
-      const entries = [...new Set(i.events.map((e) => e.entryId))].map((id) => `  ${id}: ${text(id)}`).join("\n");
+      // A turned item: entries before the last yes hold the old decision and its old ground, so they are marked.
+      const yes = i.flags.includes("turned") ? i.events.findLast((e) => isYes(e, i.events)) : undefined;
+      const tag = (id: string) => (yes && (claim.entries.find((e) => e.id === id)?.date ?? "") < yes.date ? ` (before the ${yes.kind === "payment" ? "payment" : "approval"}, not the current decision)` : "");
+      const entries = [...new Set(i.events.map((e) => e.entryId))].map((id) => `  ${id}${tag(id)}: ${text(id)}`).join("\n");
       return `<item id="${i.id}">\nname: ${masker.mask(i.name)}\nreason in the file: ${i.reason ? masker.mask(i.reason.text) : "(none)"}\nentries:\n${entries}\n</item>`;
     })
     .join("\n");

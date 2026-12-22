@@ -162,6 +162,13 @@ describe("draftLetter with the reason check", () => {
     expect(ok.prompts[1]).toContain("reason in the file: house is fit to live in, so the family can move back. Contents are back in the house.");
     expect(d.sections[0]).toMatchObject({ reason: "house is fit to live in, so the family can move back. Contents are back in the house.", reasonSource: "E5", provisionId: "p1", application: pick[0].application });
 
+    const turned = fake([], pick);
+    await draftLetter(claim, [{ ...storage, flags: ["turned"] }], { model: turned.model });
+    expect(turned.prompts[1]).toContain("E1 (before the approval, not the current decision): Please pay the storage unit");
+    expect(turned.prompts[1]).toContain("  E2: Approved storage unit.");
+    expect(turned.prompts[1]).toContain("  E5: Storage unit stopped.");
+    expect(ok.prompts[1]).not.toContain("not the current decision");
+
     const down = fake(new Error("down"), pick);
     const d2 = await draftLetter(claim, [storage], { model: down.model });
     expect(d2.sections[0]).toMatchObject({ reason: storage.reason!.text, provisionId: "p1" });
