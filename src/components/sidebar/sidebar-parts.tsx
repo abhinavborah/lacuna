@@ -85,6 +85,7 @@ export function SideFooter({ onTour }: { onTour: () => void }) {
   const [taken, setTaken] = useState(false);
   const unseen = useSyncExternalStore(() => () => {}, () => { try { return !localStorage.getItem("lacuna-tour"); } catch { return false; } }, () => false);
   const hint = unseen && !taken;
+  const mac = useSyncExternalStore(() => () => {}, () => /Mac|iPhone|iPad/.test(navigator.platform), () => false);
   return (
     <>
       <p className="px-2 text-xs leading-snug text-muted-foreground group-data-[collapsible=icon]:hidden">
@@ -102,7 +103,7 @@ export function SideFooter({ onTour }: { onTour: () => void }) {
           <SidebarMenuButton tooltip="Expand sidebar (Ctrl or Cmd B)" onClick={toggleSidebar} aria-keyshortcuts="Control+B Meta+B">
             <PanelLeftClose strokeWidth={1.6} className="group-data-[collapsible=icon]:rotate-180" />
             <span className="group-data-[collapsible=icon]:hidden">Collapse</span>
-            <kbd className="ml-auto font-sans text-xs text-muted-foreground group-data-[collapsible=icon]:hidden">Ctrl B</kbd>
+            <kbd className="ml-auto font-sans text-xs text-muted-foreground group-data-[collapsible=icon]:hidden">{mac ? "Cmd B" : "Ctrl B"}</kbd>
           </SidebarMenuButton>
         </SidebarMenuItem>
       </SidebarMenu>
