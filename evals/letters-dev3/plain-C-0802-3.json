@@ -1,0 +1,189 @@
+{
+  "claimId": "C-0802",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Cat boarding",
+      "entryIds": [
+        "E34",
+        "E38",
+        "E46",
+        "E171",
+        "E174"
+      ],
+      "quote": "Reversing the cat boarding payment.",
+      "quoteEntryId": "E171",
+      "amount": 280,
+      "reason": "The kennel confirmed the cats were booked for the policyholder's trip before the fire. The 8/9 to 8/17 stay was already planned.",
+      "provisionId": "ale",
+      "provisionQuote": "any necessary and reasonable increase in living expenses",
+      "application": "The boarding was already planned before the fire, so it was not an increase in living expenses caused by the loss, which is what this coverage pays."
+    },
+    {
+      "name": "Wool throws",
+      "entryIds": [
+        "E53",
+        "E129"
+      ],
+      "quote": "We'll treat the throws as done.",
+      "quoteEntryId": "E129",
+      "amount": 570,
+      "reason": "The throws came back from the cleaner and after one wash cycle the odor test was clean.",
+      "provisionId": "contents",
+      "provisionQuote": "direct physical loss caused by smoke",
+      "application": "The odor test was clean after cleaning, so the file shows no remaining direct physical loss caused by smoke that would call for replacement."
+    },
+    {
+      "name": "Hammock",
+      "entryIds": [
+        "E56",
+        "E154"
+      ],
+      "quote": "Hammock: I'm leaving it out of the payment, full stop.",
+      "quoteEntryId": "E154",
+      "amount": 190,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Paperback books",
+      "entryIds": [
+        "E69",
+        "E194"
+      ],
+      "quote": "dropping from the contents list",
+      "quoteEntryId": "E194",
+      "amount": 900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Leather recliner",
+      "entryIds": [
+        "E74",
+        "E186"
+      ],
+      "quote": "No replacement.",
+      "quoteEntryId": "E186",
+      "amount": 1350,
+      "reason": "The chair went through the cleaner's ozone pass. The retest was clean and the odor was gone.",
+      "provisionId": "contents",
+      "provisionQuote": "direct physical loss caused by smoke",
+      "application": "The retest was clean and the odor gone after the ozone pass, so the file shows no remaining direct physical loss caused by smoke to the chair."
+    },
+    {
+      "name": "TV and stereo cleaning",
+      "entryIds": [
+        "E83",
+        "E91",
+        "E230",
+        "E233",
+        "E237"
+      ],
+      "quote": "Not paying the electronics invoice after all.",
+      "quoteEntryId": "E233",
+      "amount": 460,
+      "reason": "The technician's own report says both units powered on fine and showed no residue inside, so cleaning was not needed.",
+      "provisionId": "contents",
+      "provisionQuote": "direct physical loss caused by smoke",
+      "application": "The technician found no residue inside either unit, so the file shows no direct physical loss caused by smoke that required cleaning."
+    },
+    {
+      "name": "Duct cleaning",
+      "entryIds": [
+        "E95",
+        "E142"
+      ],
+      "quote": "Not covering it.",
+      "quoteEntryId": "E142",
+      "amount": 680,
+      "reason": "The HVAC was off the whole event according to the policyholder, and the filter test came back clean.",
+      "provisionId": "dwelling",
+      "provisionQuote": "direct physical loss to the dwelling caused by smoke",
+      "application": "The HVAC was off during the event and the filter test was clean, so the file shows no direct physical loss caused by smoke in the ducts."
+    },
+    {
+      "name": "Gas to sister's",
+      "entryIds": [
+        "E95",
+        "E150"
+      ],
+      "quote": "Gas to the sister's, $160, is out.",
+      "quoteEntryId": "E150",
+      "amount": 160,
+      "reason": "The county lifted the smoke advisory on 8/10 and the house was fit to live in. The policyholder chose to stay away for 9 days.",
+      "provisionId": "ale",
+      "provisionQuote": "When a covered loss makes your home unfit to live in",
+      "application": "The house was fit to live in after the county lifted the advisory on 8/10, so this coverage for homes unfit to live in does not apply to the gas."
+    },
+    {
+      "name": "Quilt cleaning",
+      "entryIds": [
+        "E106",
+        "E164",
+        "E245"
+      ],
+      "quote": "the quilts won't be cleaned on the claim",
+      "quoteEntryId": "E245",
+      "amount": 1800,
+      "reason": "The quilts were sealed in the cedar chest the whole time, and the specialist found no odor or residue on them.",
+      "provisionId": "contents",
+      "provisionQuote": "direct physical loss caused by smoke",
+      "application": "The specialist found no odor or residue on the quilts, so the file shows no direct physical loss caused by smoke to them."
+    },
+    {
+      "name": "Skylight film",
+      "entryIds": [
+        "E113",
+        "E164",
+        "E251"
+      ],
+      "quote": "Skylight film declined.",
+      "quoteEntryId": "E251",
+      "amount": 540,
+      "reason": "The haze is on the outer face of the glass and the film is on the inside, so the haze is not smoke.",
+      "provisionId": "dwelling",
+      "provisionQuote": "direct physical loss to the dwelling caused by smoke",
+      "application": "The haze is on the outer face of the glass and the film is on the inside, so the file shows this is not direct physical loss caused by smoke."
+    },
+    {
+      "name": "Wall washing balance",
+      "entryIds": [
+        "E116",
+        "E178",
+        "E254"
+      ],
+      "quote": "Payment to Hillcrest Restoration: wall and ceiling washing, $2,950.",
+      "quoteEntryId": "E178",
+      "amount": 3600,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Drapery cleaning balance",
+      "entryIds": [
+        "E157",
+        "E222"
+      ],
+      "quote": "Payment to Hillcrest Restoration: drapery cleaning, $540.",
+      "quoteEntryId": "E222",
+      "amount": 720,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last day to sue is [date].",
+  "inputTokens": 19307,
+  "outputTokens": 3956,
+  "durationMs": 26916
+}

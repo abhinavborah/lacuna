@@ -1,0 +1,126 @@
+{
+  "reason": {
+    "lacuna:studio-canvases": {
+      "why": "The reason restates the key's facts: the policyholder said the door was propped open that morning, so grit entered through an already-open door, not an opening made by wind. It omits nothing needed, relies on no withdrawn reason (E325 supports it, E96 does not contradict it), and adds no new fact.",
+      "pass": true
+    },
+    "lacuna:fin-sculpture": {
+      "why": "The reason states both key facts: base welds cracked and rusted through, and the sculpture was already leaning in the photo on the policyholder's own studio website from last fall. It adds no fact beyond the entries. No later entry takes anything back. The wording is informal ('PH', 'Not paying' omitted) but that is fine.",
+      "pass": true
+    },
+    "lacuna:teak-daybed": {
+      "why": "The key says the daybed was found intact in the canyon brush and the nephew brought it back. The letter's reason states both facts in the entries' own wording and adds nothing that the entries do not hold. E502 is the later entry and the letter uses it, not the earlier blew-off-the-deck claim. Shorthand like 'PH' and 'lounger' is only wording.",
+      "pass": true
+    },
+    "lacuna:gate-motor": {
+      "why": "The key's fact is that the technician found the motor burned out from a stuck limit switch, not from the wind. The reason states exactly that and adds no fact beyond the entries. E391 supports it, and no later entry takes it back.",
+      "pass": true
+    },
+    "lacuna:patio-heaters": {
+      "why": "The key says both heaters light and work and the dents are on the hoods only. The letter's reason states both facts (both light and work, dents on the hoods only) and adds nothing not in the entries. No fact is left out and no earlier reason was taken back.",
+      "pass": true
+    },
+    "lacuna:glass-railing": {
+      "why": "The reason restates the key's facts: the installer's finding of nickel sulfide inclusions, spontaneous breakage, and the butterfly pattern. It adds no fact beyond the entries. E457 (review not done) is a pending notice, not a reason, and E738 is the later denial entry that supports this reason.",
+      "pass": true
+    },
+    "lacuna:palm-trimming": {
+      "why": "The reason states both facts in the key (routine upkeep, fronds were due) and adds nothing beyond the entries. E764 gives this reason. E457 is only a holding message saying the review was not done; it does not take back the reason.",
+      "pass": true
+    },
+    "plain:studio-canvases": {
+      "why": "The reason restates the key fact: the door was propped open that morning, so grit came through an already open door and not an opening made by wind. It adds no fact beyond the entries and does not use a reason that was taken back. E325 confirms it.",
+      "pass": true
+    },
+    "plain:outdoor-tv": {
+      "why": "The reason restates both key facts: the same TV is mounted and working in the den, and the policyholder moved it inside before the wind. It adds no fact beyond the entries. The earlier approval and payment entries were taken back by E648, and the reason does not rely on them.",
+      "pass": true
+    },
+    "plain:studio-door": {
+      "why": "The reason restates the key fact: the carpenter's photos show the hinge screws were in a rotted jamb. It adds no fact beyond the entries, and it does not rely on the earlier approval (E199) that E708 reversed.",
+      "pass": true
+    },
+    "plain:fin-sculpture": {
+      "why": "The letter's reason restates both facts in the key: the base welds were cracked and rusted through, and the piece was already leaning in a photo on the policyholder's own studio website from last fall. It adds no fact beyond the entries. E213 (bent over, $2,800) is not contradicted or taken back by E475.",
+      "pass": true
+    },
+    "plain:gate-motor": {
+      "why": "The reason matches the key exactly: the technician says a stuck limit switch burned out the motor, not the wind. It states the fact that explains the refusal, and E391 holds it. No fact is added and no later entry takes it back.",
+      "pass": true
+    },
+    "plain:patio-heaters": {
+      "why": "The reason restates both key facts: both heaters light and work, and the dents are on the hoods only. It adds no fact that the entries do not hold, and it does not use anything a later entry took back.",
+      "pass": true
+    },
+    "plain:glass-railing": {
+      "why": "The letter states the installer's finding of nickel sulfide inclusions causing spontaneous breakage and the butterfly pattern on the pieces. That covers every fact in the key. It adds nothing beyond the entries. E457 only said the review was pending, and E738 supersedes it, so no withdrawn reason is used.",
+      "pass": true
+    },
+    "plain:palm-trimming": {
+      "why": "The letter's reason restates the key: routine upkeep and the fronds were due. It leaves out no fact from the key and adds none. The E457 entry is a holding notice, not a retraction of the reason, so the reason stands.",
+      "pass": true
+    }
+  },
+  "explains": {
+    "lacuna:studio-canvases": {
+      "why": "It ties the provision's condition (dust damage inside a building is not paid unless the wind first makes an opening in a roof or wall) to the reason (door already propped open, so no wind-made opening), so the policyholder can see why the provision leads to refusal. The $2,400 figure comes from E96 and is among the entries. No new fact or promise is added.",
+      "pass": true
+    },
+    "lacuna:fin-sculpture": {
+      "why": "The explanation links the wear/deterioration wording of the provision to the rusted-through welds and the earlier lean, so a policyholder can see why this is not storm damage. However, it adds a fact not in the reason, provision or entries: that the damage 'did not come from this storm'. No entry mentions a storm. It also calls the sculpture a 'fin sculpture' and cites the $2,800, which are from the entries and fine, but the storm claim is an added fact.",
+      "pass": false
+    },
+    "lacuna:teak-daybed": {
+      "why": "The explanation links the reason to the provision: the provision covers direct loss by windstorm, and the daybed was recovered intact, so there was no loss. This lets a policyholder see why the provision leads to the refusal. It adds no new fact or promise. The $1,700 figure and the nothing-owed point come from E240 and E502, and the 'teak daybed' wording is in the entries.",
+      "pass": true
+    },
+    "lacuna:gate-motor": {
+      "why": "It ties the provision (other structures covered for direct physical loss caused by windstorm) to the finding that the motor burned out from a stuck limit switch and not wind, so the loss is not windstorm damage and falls outside coverage. A policyholder can see why this provision leads to this refusal. The $1,350 comes from E285, so it is an entry fact, not an invented one. It adds no new promise.",
+      "pass": true
+    },
+    "lacuna:patio-heaters": {
+      "why": "The explanation is empty and the provision is none. There is no link between the reason and any provision, so a policyholder cannot see why these facts lead to the refusal.",
+      "pass": false
+    },
+    "lacuna:glass-railing": {
+      "why": "It links the provision (latent defect) to the facts: nickel sulfide inclusions breaking tempered glass on its own, shown by the butterfly pattern, so the loss falls under latent defect and is not paid. The $3,800 comes from E334. However, 'which break tempered glass on its own' restates 'spontaneous breakage' from the entries, so it is not new. The explanation adds no unsupported number or promise.",
+      "pass": true
+    },
+    "lacuna:palm-trimming": {
+      "why": "The explanation is empty and there is no provision. Nothing links the reason to a provision, so a policyholder cannot see why this leads to the refusal.",
+      "pass": false
+    },
+    "plain:studio-canvases": {
+      "why": "It links the reason to the provision: the grit came through an already open door, and the provision excludes dust damage unless wind first makes an opening in a roof or wall. It adds no new fact, number or promise. 'Falls under this limit' is a slightly loose label for an exclusion, but the logic follows from the provision.",
+      "pass": true
+    },
+    "plain:outdoor-tv": {
+      "why": "The explanation links the reason to the provision's requirement of direct loss caused by windstorm: the TV was inside and working, so there is no windstorm loss. This follows from the provision and adds no new fact, number or promise. It does not just repeat the reason or the provision.",
+      "pass": true
+    },
+    "plain:studio-door": {
+      "why": "The explanation links the reason (screws in a rotted jamb) to the provision (no payment for loss caused by deterioration), calling the rot deterioration and stating the policy excludes it. It adds no new fact, number or promise beyond the reason, provision and entries.",
+      "pass": true
+    },
+    "plain:fin-sculpture": {
+      "why": "It links the reason to the provision: cracked, rusted welds and prior leaning show deterioration, which the wear and defects provision excludes. However, it adds 'before the storm', a fact not in the reason, provision or entries. No entry mentions a storm, so this is an added fact.",
+      "pass": false
+    },
+    "plain:gate-motor": {
+      "why": "The explanation links the provision (coverage for direct physical loss caused by windstorm) to the reason (the motor burned out from a stuck limit switch, not wind). It concludes this is not a windstorm loss, so the provision does not apply. It adds no new fact, number or promise.",
+      "pass": true
+    },
+    "plain:patio-heaters": {
+      "why": "There is no provision, so the explanation has nothing to link the reason to. It only repeats the reason and then states the refusal ('we are not paying this item'). It does not show why these facts lead to a refusal, such as a rule that covers only damage that affects function or use.",
+      "pass": false
+    },
+    "plain:glass-railing": {
+      "why": "The explanation links the reason to the provision: nickel sulfide inclusions are described as a defect inside the glass, and the provision excludes loss caused by latent defect. A policyholder can see why this leads to refusal. The phrase 'a defect inside the glass' is a plain-language gloss of nickel sulfide inclusions, not a new fact, number or promise. It also says 'the installer found', which matches the entries.",
+      "pass": true
+    },
+    "plain:palm-trimming": {
+      "why": "No provision applies (provision: none), so there is nothing to link the reason to. The explanation only repeats the reason ('routine upkeep that was due') and adds the conclusion that the item is not paid. It does not show why any provision leads to the refusal.",
+      "pass": false
+    }
+  }
+}
