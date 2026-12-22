@@ -18,30 +18,39 @@ export function statedAmount(text: string): number | undefined {
   return all.length === 1 && !all[0][2] ? Number(all[0][1].replaceAll(",", "")) : undefined;
 }
 
-/**
- * The reason spans of the "no" events (refusal, stop, part payment) after the last payment or approval, and of every stop, in date order.
- * The latest entry with a "no" decides: when it gives no reason, a reason given before it was taken back, and the item has none.
- * Going back from there, every entry whose "no" gives a reason adds its span, up to the first one that gives none.
- */
-export function reasonSpans(sorted: VerifiedEvent[]): { text: string; entryId: string }[] {
-  const tail: VerifiedEvent[] = [];
+/** A payment, or an approval. When one entry holds both an approval and a refusal of the item, the refusal decides and the approval is no yes. */
+export const isYes = (e: ClaimEvent, all: ClaimEvent[]) => e.kind === "payment" || (e.kind === "approval" && !all.some((x) => x.kind === "refusal" && x.entryId === e.entryId));
+
+/** The "no" events (refusal, stop, part payment) after the last yes, and every stop up to an approval, latest first. Events must be in date order. */
+export function noTail<T extends ClaimEvent>(sorted: T[]): T[] {
+  const tail: T[] = [];
   let yes = false;
   let approved = false;
   for (let i = sorted.length - 1; i >= 0; i--) {
     const k = sorted[i].kind;
     // A payment or approval takes back a refusal or part payment before it. A payment does not take back a stop: it is often the last one for the time before it. An approval does.
-    if (k === "payment" || k === "approval") {
+    if (isYes(sorted[i], sorted)) {
       yes = true;
       if (k === "approval") approved = true;
     } else if ((k === "stop" && !approved) || (!yes && (k === "refusal" || k === "part_payment"))) tail.push(sorted[i]);
   }
+  return tail;
+}
+
+/**
+ * The reason spans of the "no" events (refusal, stop, part payment) after the last payment or approval, and of every stop, in date order.
+ * Going back from the latest "no" entry, every entry whose "no" gives a reason adds its span. An entry that gives none is skipped: it often only repeats the "no".
+ * The walk stops at an entry that takes an older reason back (takesBackReason), after that entry's own span.
+ */
+export function reasonSpans(sorted: VerifiedEvent[]): { text: string; entryId: string }[] {
+  const tail = noTail(sorted);
   const out: { text: string; entryId: string }[] = [];
   // One entry can hold two "no" events of the item. It gives a reason when one of them does.
   for (const id of new Set(tail.map((e) => e.entryId))) {
     // tail runs from the end, so reverse to keep the order of the entry.
     const texts = [...new Set(tail.filter((e) => e.entryId === id && e.reason).map((e) => e.reason!))].reverse();
-    if (!texts.length) break;
     out.unshift(...texts.map((text) => ({ text, entryId: id })));
+    if (tail.some((e) => e.entryId === id && e.takesBackReason)) break;
   }
   // A span inside a longer span adds nothing.
   return out.filter((r, i) => !out.some((o, j) => j !== i && o.text.includes(r.text) && (o.text !== r.text || j < i)));
@@ -69,7 +78,8 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
 
   function build(g: Group): Item {
     const sorted = [...g.events].sort((a, b) => a.date.localeCompare(b.date) || entry.get(a.entryId)!.i - entry.get(b.entryId)!.i);
-    const events: ClaimEvent[] = sorted.map(({ kind, entryId, date, quote }) => ({ kind, entryId, date, quote }));
+    // takesBackReason goes on only when true, so reason-check can find the take-back and other events stay as they were.
+    const events: ClaimEvent[] = sorted.map(({ kind, entryId, date, quote, takesBackReason }) => ({ kind, entryId, date, quote, ...(takesBackReason ? { takesBackReason } : {}) }));
     const of = (...k: ClaimEvent["kind"][]) => events.filter((e) => k.includes(e.kind));
     const amountOf = (e: ClaimEvent) => entry.get(e.entryId)!.e.amount;
 
@@ -91,7 +101,7 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
     const reasonLinks = g.links.filter((l) => l.reason !== null);
     // The latest dated decision wins. A refusal after an approval or payment, or a stop after an approval, makes the item open again ("turned").
     // A stop after a payment is the normal end of living expenses that were paid until then, so it is not turned.
-    const lastYes = events.findLastIndex((e) => e.kind === "payment" || e.kind === "approval");
+    const lastYes = events.findLastIndex((e) => isYes(e, events));
     const lastNo = lastYes < 0 ? -1 : events.findLastIndex((e, i) => i > lastYes && (e.kind === "refusal" || (e.kind === "stop" && events[lastYes].kind === "approval")));
     const turned = lastNo >= 0;
     const yes = lastYes >= 0 ? events[lastYes] : undefined;

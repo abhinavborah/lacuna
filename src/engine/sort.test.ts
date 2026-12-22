@@ -16,9 +16,18 @@ const entries: Entry[] = [
   { id: "E10", date: "2027-01-22", kind: "call", author: "adjuster", text: "Told PH the fence is fine with me at $1,000.", amount: 1000 },
   { id: "E11", date: "2027-02-10", kind: "call", author: "adjuster", text: "Told PH we will not pay for the fence after all. The fence was rotten before the storm." },
   { id: "E12", date: "2027-02-12", kind: "note", author: "adjuster", text: "The reason I gave PH on 10 Feb was wrong. I have no reason on file. Fence stays unpaid for now." },
+  { id: "E13", date: "2027-02-14", kind: "note", author: "adjuster", text: "Fence approval is taken back." },
 ];
 const claim: ClaimFile = { ...exampleClaim, runDate: "2027-03-01", entries };
-const E = (kind: VerifiedEvent["kind"], entryId: string, reason: string | null = null): VerifiedEvent => ({ kind, entryId, date: entries.find((e) => e.id === entryId)!.date, quote: "q", item: "Fence", reason });
+const E = (kind: VerifiedEvent["kind"], entryId: string, reason: string | null = null, takesBackReason?: boolean): VerifiedEvent => ({
+  kind,
+  entryId,
+  date: entries.find((e) => e.id === entryId)!.date,
+  quote: "q",
+  item: "Fence",
+  reason,
+  ...(takesBackReason ? { takesBackReason } : {}),
+});
 const one = (events: VerifiedEvent[], links: Group["links"] = []) => sortItems(claim, [{ name: "Fence", events, links }])[0];
 const link = (entryId: string, letterId: string, reason: string | null) => ({ letterId, entryId, quote: "q", reason });
 
@@ -126,10 +135,16 @@ describe("flags, days and counts", () => {
     expect(one([E("refusal", "E2", "We do not pay"), E("refusal", "E11", "We do not pay for the fence")]).reason).toEqual({ text: "We do not pay for the fence", entryId: "E11" });
   });
   it("has no reason when a later entry takes the reason back", () => {
-    expect(one([E("request", "E1"), E("refusal", "E11", "The fence was rotten before the storm."), E("refusal", "E12")]).reason).toBeNull();
+    const i = one([E("request", "E1"), E("refusal", "E11", "The fence was rotten before the storm."), E("refusal", "E12", null, true)]);
+    expect(i.reason).toBeNull();
+    expect(i.events.at(-1)).toMatchObject({ entryId: "E12", takesBackReason: true });
   });
-  it("has no reason when the latest refusal gives none", () => {
-    expect(one([E("request", "E1"), E("refusal", "E2", "We do not pay for the fence."), E("refusal", "E11")]).reason).toBeNull();
+  it("keeps the older reason when the latest refusal only says no again", () => {
+    expect(one([E("request", "E1"), E("refusal", "E2", "We do not pay for the fence."), E("refusal", "E11")]).reason).toEqual({ text: "We do not pay for the fence.", entryId: "E2" });
+  });
+  it("keeps only the new reason when an entry replaces an old one", () => {
+    const r = one([E("request", "E1"), E("refusal", "E2", "We do not pay for the fence."), E("refusal", "E11", "The fence was rotten before the storm.", true), E("refusal", "E12")]).reason;
+    expect(r).toEqual({ text: "The fence was rotten before the storm.", entryId: "E11" });
   });
   it("keeps the reason when one of two events in the latest entry gives it", () => {
     expect(one([E("refusal", "E11"), E("refusal", "E11", "The fence was rotten before the storm.")]).reason).toEqual({ text: "The fence was rotten before the storm.", entryId: "E11" });
@@ -141,6 +156,12 @@ describe("flags, days and counts", () => {
     const i = one([E("request", "E1"), E("stop", "E2", "House is fit to live in."), E("approval", "E10"), E("refusal", "E11", "The fence was rotten before the storm.")]);
     expect(i.tray).toBe("needs_letter");
     expect(i.reason?.text).toBe("The fence was rotten before the storm.");
+  });
+  it("lets the refusal decide when one entry holds an approval and a refusal of the item", () => {
+    const i = one([E("request", "E1"), E("approval", "E10"), E("refusal", "E11", "The fence was rotten before the storm."), E("approval", "E13"), E("refusal", "E13")]);
+    expect(i).toMatchObject({ tray: "needs_letter", reason: { text: "The fence was rotten before the storm.", entryId: "E11" } });
+    expect(i.flags).toContain("turned");
+    expect(i.whatHappened).toBe("Refused in a note, 14 Feb, after it was approved");
   });
   it("counts the days of a turned item from the refusal after the yes", () => {
     const i = one([E("request", "E1"), E("approval", "E10"), E("refusal", "E11")]);

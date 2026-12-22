@@ -44,6 +44,8 @@ export const EventSchema = z.object({
   date: isoDate,
   /** Word for word from the entry. */
   quote: z.string().min(1),
+  /** True when the entry says that a reason given earlier for the item was wrong or is withdrawn. Absent means no. */
+  takesBackReason: z.boolean().optional(),
 });
 
 export const LetterLinkSchema = z.object({

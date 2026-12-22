@@ -33,6 +33,9 @@ const claim: ClaimFile = {
     e("E15", "2025-03-02", "Dryer refused."),
     e("E16", "2025-03-03", "Dryer: vendor found lint fire in the vent."),
     e("E17", "2025-03-04", "Dryer refused again: it was not damaged by the fire."),
+    e("E18", "2025-03-10", "Rug replacement asked."),
+    e("E19", "2025-03-12", "Rug: the stain came out with one cleaning."),
+    e("E20", "2025-03-14", "Rug is clean and fine. No replacement. Told PH."),
   ],
 };
 const ev = (kind: ClaimEvent["kind"], entryId: string): ClaimEvent => ({ kind, entryId, date: claim.entries.find((x) => x.id === entryId)!.date, quote: "x" });
@@ -53,8 +56,8 @@ const item = (id: string, events: ClaimEvent[], reason: Item["reason"], tray: It
 });
 const storage = item("storage", [ev("request", "E1"), ev("approval", "E2"), ev("stop", "E5")], { text: "Contents are back in the house. Read the money clause aloud to PH.", entryId: "E5" });
 // E13 takes back the reason of E11, so the item has none.
-const bookcase = item("bookcase", [ev("request", "E10"), ev("refusal", "E11"), ev("refusal", "E13")], null);
-// E15 refuses with no reason, so only the refusal in E17 and what comes after E15 can give one.
+const bookcase = item("bookcase", [ev("request", "E10"), ev("refusal", "E11"), { ...ev("refusal", "E13"), takesBackReason: true }], null);
+// E15 refuses with no reason. It only says no, so it takes nothing back.
 const dryer = item("dryer", [ev("request", "E14"), ev("refusal", "E15"), ev("refusal", "E17")], { text: "it was not damaged by the fire", entryId: "E17" });
 const closed = item("closed", [ev("request", "E6")], null, "closed");
 
@@ -88,15 +91,21 @@ describe("reasonCheck", () => {
     expect(prompts[0]).not.toContain('<item id="closed">');
     expect(prompts[0]).not.toContain("Ann Lee");
     expect(prompts[0]).toMatch(/E3 \| 2025-01-10 \| near \| \[NAME_\d+\] called about the shed\./);
-    // E9 is four entries after the stop, so it is not shown for the storage unit.
+    // E9 is four entries after the stop, but it names the storage unit after the approval, so it is shown as named. E10 is not shown.
     const block = prompts[0].split('<item id="storage">')[1].split("</item>")[0];
     expect(block).toContain("E8 |");
-    expect(block).not.toContain("E9 |");
+    expect(block).toContain("E9 | 2025-01-20 | named | Storage unit costs");
+    expect(block).not.toContain("E10 |");
   });
 
   it("keeps a span from a neighbour entry and drops a note to staff", async () => {
     const [s] = await check([{ itemId: "storage", add: [{ entryId: "E4", text: "house is fit to live in, so the family can move back" }], notes: ["Read the money clause aloud to PH."] }]).out;
     expect(s.reason).toEqual({ text: "house is fit to live in, so the family can move back. Contents are back in the house.", entryId: "E5" });
+  });
+
+  it("keeps a span from a later entry that names the item, far from the stop", async () => {
+    const [s] = await check([{ itemId: "storage", add: [{ entryId: "E9", text: "Storage unit costs are not covered after the move back." }], notes: [] }], [storage]).out;
+    expect(s.reason).toEqual({ text: "Contents are back in the house. Read the money clause aloud to PH. Storage unit costs are not covered after the move back.", entryId: "E9" });
   });
 
   it("drops a span before the last approval, one not in the entry, and one from an entry not shown", async () => {
@@ -106,7 +115,7 @@ describe("reasonCheck", () => {
         add: [
           { entryId: "E1", text: "the house is a mess" },
           { entryId: "E4", text: "house is safe to live in" },
-          { entryId: "E9", text: "Storage unit costs are not covered after the move back." },
+          { entryId: "E16", text: "vendor found lint fire in the vent" },
           { entryId: "E99", text: "x" },
         ],
         notes: ["read the money clause", "not in the reason"],
@@ -120,10 +129,22 @@ describe("reasonCheck", () => {
   it("does not add back a reason that a later entry took back", async () => {
     const out = await check([
       { itemId: "bookcase", add: [{ entryId: "E11", text: "business property" }, { entryId: "E13", text: "business property" }], notes: [] },
-      { itemId: "dryer", add: [{ entryId: "E14", text: "the dryer was old" }, { entryId: "E16", text: "vendor found lint fire in the vent" }], notes: [] },
+      { itemId: "dryer", add: [{ entryId: "E16", text: "vendor found lint fire in the vent" }], notes: [] },
     ]).out;
     expect(out[1]).toBe(bookcase);
     expect(out[2].reason).toEqual({ text: "vendor found lint fire in the vent. it was not damaged by the fire", entryId: "E17" });
+  });
+
+  it("with no reason and no take-back, adds from the refusal's own entry and from the entry before it", async () => {
+    const rug = item("rug", [ev("request", "E18"), ev("refusal", "E20")], null);
+    const [r] = await check([{ itemId: "rug", add: [{ entryId: "E20", text: "Rug is clean and fine." }, { entryId: "E19", text: "the stain came out with one cleaning" }], notes: [] }], [rug]).out;
+    expect(r.reason).toEqual({ text: "the stain came out with one cleaning. Rug is clean and fine.", entryId: "E20" });
+  });
+
+  it("does not count an approval as the last yes when its entry also refuses the item", async () => {
+    const rug = item("rug", [ev("approval", "E18"), ev("approval", "E20"), ev("refusal", "E20")], null);
+    const [r] = await check([{ itemId: "rug", add: [{ entryId: "E19", text: "the stain came out with one cleaning" }], notes: [] }], [rug]).out;
+    expect(r.reason).toEqual({ text: "the stain came out with one cleaning", entryId: "E19" });
   });
 
   it("gives no reason when the whole reason was a note to staff", async () => {
@@ -140,12 +161,19 @@ describe("reasonCheck", () => {
 
 describe("draftLetter with the reason check", () => {
   it("explains the checked reason, and keeps the reasons from rules when the check fails", async () => {
-    const pick = [{ itemId: "storage", provisionId: "p1", quote: "while the home is not fit to live in", application: "The house is fit to live in again, so we stop paying for the storage unit." }];
+    const pick = [{ itemId: "storage", fact: "house is fit to live in", provisionId: "p1", quote: "while the home is not fit to live in", application: "The house is fit to live in again, so we stop paying for the storage unit." }];
     const ok = fake([{ itemId: "storage", add: [{ entryId: "E4", text: "house is fit to live in, so the family can move back" }], notes: ["Read the money clause aloud to PH."] }], pick);
     const d = await draftLetter(claim, [storage], { model: ok.model });
     expect(ok.prompts).toHaveLength(2);
-    expect(ok.prompts[1]).toContain("reason in the file: house is fit to live in, so the family can move back. Contents are back in the house.");
+    expect(ok.prompts[1]).toContain("reason in the file (from E5, dated 2025-01-14): house is fit to live in, so the family can move back. Contents are back in the house.");
     expect(d.sections[0]).toMatchObject({ reason: "house is fit to live in, so the family can move back. Contents are back in the house.", reasonSource: "E5", provisionId: "p1", application: pick[0].application });
+
+    const turned = fake([], pick);
+    await draftLetter(claim, [{ ...storage, flags: ["turned"] }], { model: turned.model });
+    expect(turned.prompts[1]).toContain("E1 (before the approval, not the current decision): Please pay the storage unit");
+    expect(turned.prompts[1]).toContain("  E2: Approved storage unit.");
+    expect(turned.prompts[1]).toContain("  E5: Storage unit stopped.");
+    expect(ok.prompts[1]).not.toContain("not the current decision");
 
     const down = fake(new Error("down"), pick);
     const d2 = await draftLetter(claim, [storage], { model: down.model });

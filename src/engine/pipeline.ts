@@ -12,7 +12,7 @@ const PRICE_IN = 2 / 1e6;
 const PRICE_OUT = 10 / 1e6;
 
 const ExtractSchema = z.object({
-  events: z.array(z.object({ kind: EventSchema.shape.kind, entryId: z.string(), quote: z.string(), item: z.string(), reason: z.string().nullable() })),
+  events: z.array(z.object({ kind: EventSchema.shape.kind, entryId: z.string(), quote: z.string(), item: z.string(), reason: z.string().nullable(), takesBackReason: z.boolean() })),
 });
 const LinkSchema = z.object({
   items: z.array(z.object({ name: z.string(), events: z.array(z.string()) })),
@@ -52,13 +52,13 @@ const line = (e: Entry, text: string) => `${e.id} | ${e.date} | ${e.kind}${e.let
 /** Event kinds and output rules. The window prompt and the whole-file prompt share them, so both routes name events the same way. */
 const EVENT_RULES = `Event kinds:
 - request: the policyholder or a vendor asks for something, asks about it, or sends an invoice for it. A short question counts when it is about paying for or doing something on this claim. A question that asks for no payment or work, such as a renewal price or whether another home is covered, is not a request, and the answer to it is not a refusal. Skip both.
-- refusal: the adjuster tells the policyholder that an item is not paid, not covered, or will not be done. A call or a note counts, with or without a reason. An adjuster who takes back an earlier yes or approval also gives a refusal. Money paid and then asked back or taken off a later payment is a refusal.
+- refusal: an entry that decides an item will not be paid, is left to the policyholder, or is done without payment. Any entry counts: a call, an email or a note to the file, with or without the word no, and with or without a reason. Decide by effect: if after this entry the item will not be paid or done as asked, it is a refusal. For example "Closing out the shed line at zero.", "The estimate keeps the old tile, not the stone the PH wants.", "The gutter work goes back to the owner to arrange." and "The dishwasher was fixed on the service visit, so it is not replaced." An adjuster who takes back an earlier yes or approval also gives a refusal. Money paid and then asked back or taken off a later payment is a refusal.
 - stop: payments for housing or living expenses end, or a note says they end.
 - part_payment: an item is paid for less than the amount asked.
-- payment: money is paid for an item.
+- payment: money is paid for an item, to the policyholder or to a vendor.
 - approval: the adjuster says yes to an item, for example "the fence is fine at $860", but no money is paid in this entry. An approval is not a payment.
 - withdrawal: the policyholder drops the request. Only the policyholder withdraws. When the adjuster takes back a yes, that is a refusal.
-- pending: the adjuster says only that the item will be looked at. No answer yet.
+- pending: the adjuster says only that the item will be looked at, or only weighs a "no" without deciding it. No answer yet.
 
 One entry can hold two events, for example a request and its refusal. List both.
 
@@ -67,6 +67,7 @@ Rules:
 - quote is a short span copied word for word from that entry text. Do not change it, not even a space.
 - item is 1 to 4 words that name the thing. Use the same name every time.
 - reason is words copied word for word from the same entry that say why the item is refused, stopped or short. Copy every fact that explains it, from the first to the last, also when that takes two or three sentences. One unbroken span. Use null when the entry gives no reason. Never write a reason yourself.
+- takesBackReason is true only when the entry says that a reason given earlier for this item was wrong or no longer holds, for example "the reason I gave before was wrong". An entry that only says the "no" again, or that gives a reason for the first time, is false. When true and the entry gives the new reason, put that in reason.
 - Do not list entries of kind letter. Skip entries that are not about an item.`;
 
 const extractPrompt = (lines: string) => `You read one part of an insurance claim file. List each request, answer, stop, approval and payment about a thing the policyholder asked for.
@@ -348,7 +349,7 @@ export function verifyEvents(raw: Raw, claim: ClaimFile, masker: Masker): { kept
       continue;
     }
     const reason = r.reason ? masker.unmask(r.reason).trim() : "";
-    kept.push({ kind: r.kind, entryId: entry.id, date: entry.date, quote, item: masker.unmask(r.item).trim() || "item", reason: reason && entry.text.includes(reason) ? reason : null, sent: { item: r.item, quote: r.quote } });
+    kept.push({ kind: r.kind, entryId: entry.id, date: entry.date, quote, item: masker.unmask(r.item).trim() || "item", reason: reason && entry.text.includes(reason) ? reason : null, ...(r.takesBackReason ? { takesBackReason: true } : {}), sent: { item: r.item, quote: r.quote } });
   }
   return { kept, dropped };
 }

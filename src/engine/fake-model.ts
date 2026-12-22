@@ -1,7 +1,7 @@
 import type { z } from "zod";
 import type { ModelClient } from "./model";
 
-export type FakeEvent = { kind: string; entryId: string; quote: string; item: string; reason?: string | null };
+export type FakeEvent = { kind: string; entryId: string; quote: string; item: string; reason?: string | null; takesBackReason?: boolean };
 export type FakeLink = { item: string; entryId: string; quote: string; reason?: string | null };
 
 /**
@@ -19,7 +19,7 @@ export function fakeModel(opts: { events: (ids: string[], call: number) => FakeE
       let out: unknown;
       if (prompt.includes("<file>")) {
         const ids = [...prompt.matchAll(/^(E\d+) \| /gm)].map((m) => m[1]);
-        out = { events: opts.events(ids, extractCalls++).map((e) => ({ ...e, reason: e.reason ?? null })) };
+        out = { events: opts.events(ids, extractCalls++).map((e) => ({ ...e, reason: e.reason ?? null, takesBackReason: e.takesBackReason ?? false })) };
       } else if (prompt.includes("<events>")) {
         const rows = [...prompt.matchAll(/^(E[\d.]+) \| [\d-]+ \| \w+ \| (.*?) \| "/gm)].map((m) => ({ ref: m[1], label: m[2] }));
         const labels = [...new Set(rows.map((r) => r.label))].filter((l) => !opts.leaveOut?.includes(l));
