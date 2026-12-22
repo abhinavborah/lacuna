@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { ClaimRecord } from "@/db/queries";
 import type { Item } from "@/contract";
-import { csvCell, filterRows, rowsOf, sortRows, sortRowsBy, summarize, toCsv, trayCounts, type Row } from "./logic";
+import { PAGE_SIZE, csvCell, filterRows, pageSizeFor, readPageSize, rowsOf, sortRows, sortRowsBy, summarize, toCsv, trayCounts, type Row } from "./logic";
 import { SAMPLE, checkLines } from "./entries";
 
 const item = (id: string, over: Partial<Item> = {}): Item => ({
@@ -103,5 +103,22 @@ describe("checkLines", () => {
   });
   it("keeps a pipe inside the text", () => {
     expect(checkLines("2027-01-01 | note | adjuster | a | b").problems).toEqual([]);
+  });
+});
+
+describe("page size", () => {
+  it("keeps 6 on phones and short windows, and fills tall windows", () => {
+    expect(pageSizeFor(390, 2000)).toBe(PAGE_SIZE);
+    expect(pageSizeFor(1440, 700)).toBe(PAGE_SIZE);
+    expect(pageSizeFor(1920, 1080)).toBe(9);
+    expect(pageSizeFor(2560, 1440)).toBe(15);
+    expect(pageSizeFor(2560, 5000)).toBe(30);
+  });
+  it("reads only sane cookie values", () => {
+    expect(readPageSize(undefined)).toBe(6);
+    expect(readPageSize("12")).toBe(12);
+    expect(readPageSize("2")).toBe(6);
+    expect(readPageSize("999")).toBe(6);
+    expect(readPageSize("9.5")).toBe(6);
   });
 });
