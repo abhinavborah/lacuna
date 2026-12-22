@@ -23,7 +23,7 @@ const TOURS: Record<string, TourStep[]> = {
   ],
   record: [
     { on: main, title: "The record", body: "This page lists every decision, with the time and the note." },
-    { on: "#main table", title: "Decisions", body: "Each row is one decision. The record does not show that a letter was enough or on time." },
+    { on: "[data-tour=decisions]", title: "Decisions", body: "Each row is one decision. The record does not show that a letter was enough or on time." },
     { on: "[data-tour=csv]", title: "Download", body: "Download the record as a CSV file." },
   ],
   import: [

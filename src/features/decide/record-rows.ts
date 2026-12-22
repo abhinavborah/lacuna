@@ -1,4 +1,4 @@
-import { renderLetter, type Action } from "@/contract";
+import { formatDate, renderLetter, type Action } from "@/contract";
 import { isExample } from "@/db/examples";
 import type { ClaimRecord } from "@/db/queries";
 
@@ -41,3 +41,6 @@ export function buildRows(claims: ClaimRecord[]): RecordRow[] {
 
 /** Same in every time zone, so the server and the browser print the same text. */
 export const formatTime = (iso: string) => `${iso.slice(0, 16).replace("T", " ")} UTC`;
+
+/** For the page: the date as on every other page, then the time. */
+export const formatWhen = (iso: string) => `${formatDate(iso)}, ${iso.slice(11, 16)} UTC`;

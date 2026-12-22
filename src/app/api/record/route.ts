@@ -7,7 +7,7 @@ export async function GET() {
   const rows = buildRows(await listClaims());
   const csv = toCsv([
     ["Time", "Claim", "Items", "Action", "Note", "Letter"],
-    ...rows.map((r) => [formatTime(r.createdAt), r.claimId, r.itemNames.join("; "), ACTION_LABEL[r.action], r.note, r.letter ?? ""]),
+    ...rows.map((r) => [formatTime(r.createdAt), r.claimId, r.itemNames.join("; "), ACTION_LABEL[r.action], r.example ? `Example: ${r.note}` : r.note, r.letter ?? ""]),
   ]);
   return new Response(csv, { headers: { "content-type": "text/csv; charset=utf-8", "content-disposition": 'attachment; filename="noletter-record.csv"' } });
 }
