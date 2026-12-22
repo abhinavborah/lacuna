@@ -12,7 +12,7 @@ const PRICE_IN = 2 / 1e6;
 const PRICE_OUT = 10 / 1e6;
 
 const ExtractSchema = z.object({
-  events: z.array(z.object({ kind: EventSchema.shape.kind, entryId: z.string(), quote: z.string(), item: z.string(), reason: z.string().nullable() })),
+  events: z.array(z.object({ kind: EventSchema.shape.kind, entryId: z.string(), quote: z.string(), item: z.string(), reason: z.string().nullable(), takesBackReason: z.boolean() })),
 });
 const LinkSchema = z.object({
   items: z.array(z.object({ name: z.string(), events: z.array(z.string()) })),
@@ -67,6 +67,7 @@ Rules:
 - quote is a short span copied word for word from that entry text. Do not change it, not even a space.
 - item is 1 to 4 words that name the thing. Use the same name every time.
 - reason is words copied word for word from the same entry that say why the item is refused, stopped or short. Copy every fact that explains it, from the first to the last, also when that takes two or three sentences. One unbroken span. Use null when the entry gives no reason. Never write a reason yourself.
+- takesBackReason is true only when the entry says that a reason given earlier for this item was wrong or no longer holds, for example "the reason I gave before was wrong". An entry that only says the "no" again, or that gives a reason for the first time, is false. When true and the entry gives the new reason, put that in reason.
 - Do not list entries of kind letter. Skip entries that are not about an item.`;
 
 const extractPrompt = (lines: string) => `You read one part of an insurance claim file. List each request, answer, stop, approval and payment about a thing the policyholder asked for.
@@ -348,7 +349,7 @@ export function verifyEvents(raw: Raw, claim: ClaimFile, masker: Masker): { kept
       continue;
     }
     const reason = r.reason ? masker.unmask(r.reason).trim() : "";
-    kept.push({ kind: r.kind, entryId: entry.id, date: entry.date, quote, item: masker.unmask(r.item).trim() || "item", reason: reason && entry.text.includes(reason) ? reason : null, sent: { item: r.item, quote: r.quote } });
+    kept.push({ kind: r.kind, entryId: entry.id, date: entry.date, quote, item: masker.unmask(r.item).trim() || "item", reason: reason && entry.text.includes(reason) ? reason : null, ...(r.takesBackReason ? { takesBackReason: true } : {}), sent: { item: r.item, quote: r.quote } });
   }
   return { kept, dropped };
 }

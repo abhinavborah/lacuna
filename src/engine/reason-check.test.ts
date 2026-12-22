@@ -53,8 +53,8 @@ const item = (id: string, events: ClaimEvent[], reason: Item["reason"], tray: It
 });
 const storage = item("storage", [ev("request", "E1"), ev("approval", "E2"), ev("stop", "E5")], { text: "Contents are back in the house. Read the money clause aloud to PH.", entryId: "E5" });
 // E13 takes back the reason of E11, so the item has none.
-const bookcase = item("bookcase", [ev("request", "E10"), ev("refusal", "E11"), ev("refusal", "E13")], null);
-// E15 refuses with no reason, so only the refusal in E17 and what comes after E15 can give one.
+const bookcase = item("bookcase", [ev("request", "E10"), ev("refusal", "E11"), { ...ev("refusal", "E13"), takesBackReason: true }], null);
+// E15 refuses with no reason. It only says no, so it takes nothing back.
 const dryer = item("dryer", [ev("request", "E14"), ev("refusal", "E15"), ev("refusal", "E17")], { text: "it was not damaged by the fire", entryId: "E17" });
 const closed = item("closed", [ev("request", "E6")], null, "closed");
 
@@ -120,7 +120,7 @@ describe("reasonCheck", () => {
   it("does not add back a reason that a later entry took back", async () => {
     const out = await check([
       { itemId: "bookcase", add: [{ entryId: "E11", text: "business property" }, { entryId: "E13", text: "business property" }], notes: [] },
-      { itemId: "dryer", add: [{ entryId: "E14", text: "the dryer was old" }, { entryId: "E16", text: "vendor found lint fire in the vent" }], notes: [] },
+      { itemId: "dryer", add: [{ entryId: "E16", text: "vendor found lint fire in the vent" }], notes: [] },
     ]).out;
     expect(out[1]).toBe(bookcase);
     expect(out[2].reason).toEqual({ text: "vendor found lint fire in the vent. it was not damaged by the fire", entryId: "E17" });

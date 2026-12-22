@@ -109,6 +109,13 @@ describe("quote check", () => {
     expect(run.items.find((i) => i.id === "meals")).toMatchObject({ tray: "needs_letter", reason: null });
   });
 
+  it("carries a take-back flag to the item's event, and only when it is true", async () => {
+    const list = exampleEvents.map((e) => (e.entryId === "E12" && e.kind === "refusal" ? { ...e, takesBackReason: true } : e));
+    const run = await runClaim(exampleClaim, { model: fakeModel({ events: (ids) => pick(ids, list), links: letter }).client });
+    const events = run.items.flatMap((i) => i.events);
+    expect(events.filter((e) => "takesBackReason" in e).map((e) => [e.entryId, e.kind, e.takesBackReason])).toEqual([["E12", "refusal", true]]);
+  });
+
   it("ignores a letter quote that is not in the letter", async () => {
     const { client } = fakeModel({ events: (ids) => pick(ids, exampleEvents), links: [{ ...letter[0], quote: "We refuse everything." }] });
     const run = await runClaim(exampleClaim, { model: client });
@@ -228,7 +235,7 @@ function withReader(base: ReturnType<typeof fakeModel>, read: FakeEvent[] | Erro
       if (!prompt.startsWith(READER)) return base.client.generate(prompt, schema, signal);
       base.prompts.push(prompt);
       if (read instanceof Error) return Promise.reject(read);
-      return Promise.resolve({ value: schema.parse({ events: read.map((e) => ({ ...e, reason: e.reason ?? null })) }), inputTokens: 1000, outputTokens: 200 });
+      return Promise.resolve({ value: schema.parse({ events: read.map((e) => ({ ...e, reason: e.reason ?? null, takesBackReason: e.takesBackReason ?? false })) }), inputTokens: 1000, outputTokens: 200 });
     },
   };
   return { client, prompts: base.prompts };

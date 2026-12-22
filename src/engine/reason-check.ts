@@ -28,28 +28,9 @@ function tailEntries(events: ClaimEvent[]): string[] {
   return [...new Set(tail)];
 }
 
-/**
- * The entry that took any older reason back, or null. reasonSpans joins the spans of the latest "no" entries with one space, up to the first entry that gives none.
- * Going back, each tail entry strips the spans it holds from the end of the reason. The first entry that strips nothing is that entry.
- * shortcut: a span that sort.ts dropped as part of a longer span makes its entry look empty, so the cut can come later than in the file. That only rejects more.
- */
-function takeBack(item: Item, text: (id: string) => string): string | null {
-  let rest = item.reason?.text ?? "";
-  for (const id of tailEntries(item.events)) {
-    if (!text(id)) continue; // Not an entry of this file.
-    const before = rest;
-    for (let next = stripEnd(rest, text(id)); rest && next !== null; next = stripEnd(rest, text(id))) rest = next;
-    if (rest === before) return id;
-  }
-  return null;
-}
-
-/** The text without its longest end, starting at a word, that `hay` holds. Null when `hay` holds no such end. */
-function stripEnd(text: string, hay: string): string | null {
-  for (let p = 0; ; p = text.indexOf(" ", p) + 1) {
-    if (hay.includes(text.slice(p))) return text.slice(0, p).trimEnd();
-    if (text.indexOf(" ", p) < 0) return null;
-  }
+/** The latest "no" entry that says an older reason was wrong or withdrawn (takesBackReason), or null. reasonSpans in sort.ts stops at the same entry. */
+function takeBack(item: Item, inFile: (id: string) => boolean): string | null {
+  return tailEntries(item.events).find((id) => inFile(id) && item.events.some((e) => e.entryId === id && e.takesBackReason)) ?? null;
 }
 
 /** A reason without the staff notes. Spaces and loose separators that the cut leaves are tidied. */
@@ -122,7 +103,7 @@ ${list}
     if (item.tray !== "needs_letter" || !ans.length) return item;
     const { ids } = shown.get(item.id)!;
     const lastYes = item.events.findLast((e) => e.kind === "payment" || e.kind === "approval");
-    const cut = takeBack(item, raw);
+    const cut = takeBack(item, (id) => index.has(id));
     const text = item.reason ? dropNotes(item.reason.text, ans.flatMap((a) => a.notes.map((n) => masker.unmask(n).trim()))) : "";
     const source = text ? item.reason!.entryId : null;
     const adds = ans

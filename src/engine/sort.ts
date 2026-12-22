@@ -20,8 +20,8 @@ export function statedAmount(text: string): number | undefined {
 
 /**
  * The reason spans of the "no" events (refusal, stop, part payment) after the last payment or approval, and of every stop, in date order.
- * The latest entry with a "no" decides: when it gives no reason, a reason given before it was taken back, and the item has none.
- * Going back from there, every entry whose "no" gives a reason adds its span, up to the first one that gives none.
+ * Going back from the latest "no" entry, every entry whose "no" gives a reason adds its span. An entry that gives none is skipped: it often only repeats the "no".
+ * The walk stops at an entry that takes an older reason back (takesBackReason), after that entry's own span.
  */
 export function reasonSpans(sorted: VerifiedEvent[]): { text: string; entryId: string }[] {
   const tail: VerifiedEvent[] = [];
@@ -40,8 +40,8 @@ export function reasonSpans(sorted: VerifiedEvent[]): { text: string; entryId: s
   for (const id of new Set(tail.map((e) => e.entryId))) {
     // tail runs from the end, so reverse to keep the order of the entry.
     const texts = [...new Set(tail.filter((e) => e.entryId === id && e.reason).map((e) => e.reason!))].reverse();
-    if (!texts.length) break;
     out.unshift(...texts.map((text) => ({ text, entryId: id })));
+    if (tail.some((e) => e.entryId === id && e.takesBackReason)) break;
   }
   // A span inside a longer span adds nothing.
   return out.filter((r, i) => !out.some((o, j) => j !== i && o.text.includes(r.text) && (o.text !== r.text || j < i)));
@@ -69,7 +69,8 @@ export function sortItems(claim: ClaimFile, groups: Group[]): Item[] {
 
   function build(g: Group): Item {
     const sorted = [...g.events].sort((a, b) => a.date.localeCompare(b.date) || entry.get(a.entryId)!.i - entry.get(b.entryId)!.i);
-    const events: ClaimEvent[] = sorted.map(({ kind, entryId, date, quote }) => ({ kind, entryId, date, quote }));
+    // takesBackReason goes on only when true, so reason-check can find the take-back and other events stay as they were.
+    const events: ClaimEvent[] = sorted.map(({ kind, entryId, date, quote, takesBackReason }) => ({ kind, entryId, date, quote, ...(takesBackReason ? { takesBackReason } : {}) }));
     const of = (...k: ClaimEvent["kind"][]) => events.filter((e) => k.includes(e.kind));
     const amountOf = (e: ClaimEvent) => entry.get(e.entryId)!.e.amount;
 
