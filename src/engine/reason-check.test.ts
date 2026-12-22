@@ -159,7 +159,7 @@ describe("draftLetter with the reason check", () => {
     const ok = fake([{ itemId: "storage", add: [{ entryId: "E4", text: "house is fit to live in, so the family can move back" }], notes: ["Read the money clause aloud to PH."] }], pick);
     const d = await draftLetter(claim, [storage], { model: ok.model });
     expect(ok.prompts).toHaveLength(2);
-    expect(ok.prompts[1]).toContain("reason in the file: house is fit to live in, so the family can move back. Contents are back in the house.");
+    expect(ok.prompts[1]).toContain("reason in the file (from E5, dated 2025-01-14): house is fit to live in, so the family can move back. Contents are back in the house.");
     expect(d.sections[0]).toMatchObject({ reason: "house is fit to live in, so the family can move back. Contents are back in the house.", reasonSource: "E5", provisionId: "p1", application: pick[0].application });
 
     const turned = fake([], pick);

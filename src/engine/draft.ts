@@ -64,7 +64,9 @@ export async function draftLetter(claim: ClaimFile, given: Item[], opts: { model
       const yes = i.flags.includes("turned") ? i.events.findLast((e) => isYes(e, i.events)) : undefined;
       const tag = (id: string) => (yes && (claim.entries.find((e) => e.id === id)?.date ?? "") < yes.date ? ` (before the ${yes.kind === "payment" ? "payment" : "approval"}, not the current decision)` : "");
       const entries = [...new Set(i.events.map((e) => e.entryId))].map((id) => `  ${id}${tag(id)}: ${text(id)}`).join("\n");
-      return `<item id="${i.id}">\nname: ${masker.mask(i.name)}\nreason in the file: ${i.reason ? masker.mask(i.reason.text) : "(none)"}\nentries:\n${entries}\n</item>`;
+      // The reason is copied word for word, so a word such as "today" only means something with the date of its entry.
+      const dated = i.reason ? ` (from ${i.reason.entryId}, dated ${claim.entries.find((e) => e.id === i.reason!.entryId)?.date ?? "unknown"})` : "";
+      return `<item id="${i.id}">\nname: ${masker.mask(i.name)}\nreason in the file${dated}: ${i.reason ? masker.mask(i.reason.text) : "(none)"}\nentries:\n${entries}\n</item>`;
     })
     .join("\n");
   if (findContact(list)) return draft; // A contact detail got through the mask. No model call, the person writes the letter.
@@ -76,7 +78,7 @@ fact: words copied word for word from the reason in the file that decide the ref
 provisionId: pick the provision whose rule decides these facts, not one that is only on the same topic. When the fact meets a limit or an exclusion, the provision is that limit or exclusion, not the part that covers the item in general.
 quote: the words of the provision that state that rule.
 Use provisionId null, an empty quote and an empty application when no provision fits.
-application: one or two plain sentences to the policyholder, in the words of a letter ("you", "we"). Name the item, say what the provision pays for or leaves out, and say why the facts of this item put it on that side. End with what follows for this item. Do not only repeat the reason or the provision. Do not write "the file shows" or "this provision". Use only facts from the entries and the provision. Add no new fact, number or promise. Leave it empty when the reason in the file is (none).
+application: one or two plain sentences to the policyholder, in the words of a letter ("you", "we"). Name the item, say what the provision pays for or leaves out, and say why the facts of this item put it on that side. End with what follows for this item. Do not only repeat the reason or the provision. Do not write "the file shows" or "this provision". When the reason says "today" or "yesterday", give the date instead, from the date of the reason. Use only facts from the entries and the provision. Add no new fact, number or promise. Leave it empty when the reason in the file is (none).
 
 <items>
 ${list}
