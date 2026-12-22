@@ -48,3 +48,4 @@ Ready letters of 429 item runs (143 items x 3 runs). Judge marks: v3 and plain 6
 - Cost of all runs: v3 $23.08, v2 $16.10, plain $4.56. Time: v3 51.8, plain 18.7 minutes.
 - One v2 run failed once (no usable answer) and was run again.
 - Decision, as planned: the plain prompt stays the reader. Lacuna keeps the steps around it: the check of every refusal against every letter, the approval by a person and the record.
+- Second reader (blind to method and to the judge, 30 random judge cases, seeded): agrees on reason 29 of 30 and on explains 27 of 30. In all 4 differences the judge failed a letter that the second reader passed (3 plain prompt letters, 1 Lacuna letter). Files: evals/letters-fresh3/second-reader/.

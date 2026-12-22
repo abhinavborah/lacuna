@@ -1,0 +1,332 @@
+[
+  {
+    "case": 1,
+    "reason": {
+      "why": "States the key fact: no pool service invoice after two asks. Terse but complete, nothing added.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Explanation is empty, so nothing links the reason to the records provision.",
+      "pass": false
+    }
+  },
+  {
+    "case": 2,
+    "reason": {
+      "why": "States dry rot, crack along the rot, years outside. 'Not hail' is in E818. Nothing added.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links the crack along dry rot to the provision that excludes loss caused by dry rot.",
+      "pass": true
+    }
+  },
+  {
+    "case": 3,
+    "reason": {
+      "why": "Says trees are covered only for the listed causes and wind is outside that list. That is the key fact, in staff wording.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Ties the wind cause to the tree limit; 3 trees and $1,800 come from E165.",
+      "pass": true
+    }
+  },
+  {
+    "case": 4,
+    "reason": {
+      "why": "States trees are covered only for the listed causes and wind is not one. Matches the key.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Puts the wind cause next to the tree limit for wind; the link is plain even though the conclusion is implied.",
+      "pass": true
+    }
+  },
+  {
+    "case": 5,
+    "reason": {
+      "why": "States the limb hit nothing and landed on grass, the key facts. The covered-structure rule is in the provision.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Explanation is empty.",
+      "pass": false
+    }
+  },
+  {
+    "case": 6,
+    "reason": {
+      "why": "States the clips were removed and never put back, which is why panels blew off. Does not use the retracted 'old and brittle' reason.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links removed clips to the lack-of-upkeep exclusion; 14 panels and $1,700 come from E90.",
+      "pass": true
+    }
+  },
+  {
+    "case": 7,
+    "reason": {
+      "why": "States the home utility accounts were suspended, so rental bills replace them. 4/8 is in E373.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Ties 'increase only, less costs you no longer have' to the suspended home utility bills.",
+      "pass": true
+    }
+  },
+  {
+    "case": 8,
+    "reason": {
+      "why": "States both distances and no extra commute cost, as in the key.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links 'added cost only' to the shorter commute; $410 comes from E105.",
+      "pass": true
+    }
+  },
+  {
+    "case": 9,
+    "reason": {
+      "why": "States the photos show stain peeling bare in big patches, from age, not hail. Does not use the withdrawn approval.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links age to the wear and aging exclusion; conclusion implied but clear.",
+      "pass": true
+    }
+  },
+  {
+    "case": 10,
+    "reason": {
+      "why": "States dining room boards are dry and sound and water stopped at the parlor. Leaves the 'only to match' point implicit, but the policyholder made that request.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links undamaged boards replaced only to match to the matching provision.",
+      "pass": true
+    }
+  },
+  {
+    "case": 11,
+    "reason": {
+      "why": "States ultrasonic cleaning restored all 7 blinds, the key fact.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links restoration by cleaning to the cleaning provision and draws the no-replace result.",
+      "pass": true
+    }
+  },
+  {
+    "case": 12,
+    "reason": {
+      "why": "States the limbs are still on a living tree and did not fall on anything.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links 'fallen tree removal only when it damages a covered structure' to limbs that have not fallen.",
+      "pass": true
+    }
+  },
+  {
+    "case": 13,
+    "reason": {
+      "why": "States the camera was the contractor's temporary camera and the policyholder's own is still boxed.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links the contractor's camera to the property-of-contractors exclusion. 'Is said to be' hedges but adds no fact.",
+      "pass": true
+    }
+  },
+  {
+    "case": 14,
+    "reason": {
+      "why": "States brittle, yellow, cracked from age, not hail.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links age cracking to the aging exclusion; 'basement' is in E675.",
+      "pass": true
+    }
+  },
+  {
+    "case": 15,
+    "reason": {
+      "why": "Same as the key: clips removed and never put back caused the blow-off. Retracted reason not used.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links clip removal to the lack-of-upkeep exclusion; 14 panels and $1,700 come from E90.",
+      "pass": true
+    }
+  },
+  {
+    "case": 16,
+    "reason": {
+      "why": "States the temp contractor camera and the boxed own camera, as in the key.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links contractor property to the exclusion; the withdrawn $260 approval is in E200 and E920.",
+      "pass": true
+    }
+  },
+  {
+    "case": 17,
+    "reason": {
+      "why": "States the washer is the painter's and the painter confirmed it.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Puts the painter's machine next to the exclusion for workers' tools; link is clear.",
+      "pass": true
+    }
+  },
+  {
+    "case": 18,
+    "reason": {
+      "why": "States clips removed and not put back caused the blow-off. Passive voice drops 'PH', but the fact is kept.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links clip removal to the lack-of-upkeep exclusion and concludes not covered.",
+      "pass": true
+    }
+  },
+  {
+    "case": 19,
+    "reason": {
+      "why": "Says the kiln drives the policyholder's pottery sales, so it is business property. Drops 'online', which is not needed.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links use for sales to the business property exclusion.",
+      "pass": true
+    }
+  },
+  {
+    "case": 20,
+    "reason": {
+      "why": "States the deposit returns at lease end, so it is not a cost.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links 'pays the increase in living cost' to a deposit that is not a cost.",
+      "pass": true
+    }
+  },
+  {
+    "case": 21,
+    "reason": {
+      "why": "States brittle, yellow, cracked from age, not hail.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links age cracking to the aging exclusion; $360, two covers, and the $520 larger size all come from E675 and E743.",
+      "pass": true
+    }
+  },
+  {
+    "case": 22,
+    "reason": {
+      "why": "States the limbs are still on a living tree and did not fall on anything.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links not having fallen on a covered structure to the fallen-tree removal rule.",
+      "pass": true
+    }
+  },
+  {
+    "case": 23,
+    "reason": {
+      "why": "States the water rings are old and the shop dates them to an old radiator leak.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Provision is none, so the explanation cannot link the reason to a provision; 'not owed' rests on no policy term.",
+      "pass": false
+    }
+  },
+  {
+    "case": 24,
+    "reason": {
+      "why": "States the speakers play fine and hail only pitted the metal grilles.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links hail pits on metal grilles to the hail-marks exclusion.",
+      "pass": true
+    }
+  },
+  {
+    "case": 25,
+    "reason": {
+      "why": "States the burned cabinets went to the dump on 4/9 before inspection. Passive voice drops who hauled them, but the fact is kept.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links the duty to keep damaged property for inspection to the cabinets being dumped first.",
+      "pass": true
+    }
+  },
+  {
+    "case": 26,
+    "reason": {
+      "why": "States the padlock is the contractor's, on his job box.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links contractor ownership to the property-of-contractors exclusion.",
+      "pass": true
+    }
+  },
+  {
+    "case": 27,
+    "reason": {
+      "why": "States both distances and no extra commute cost.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links 'added cost of living elsewhere' to no extra commute cost.",
+      "pass": true
+    }
+  },
+  {
+    "case": 28,
+    "reason": {
+      "why": "States the landscaper confirms it is the crew's machine, not the policyholder's. Uses staff shorthand 'PH' but the fact is complete.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links crew ownership to the property-of-workers exclusion; $3,100 and side yard come from E292.",
+      "pass": true
+    }
+  },
+  {
+    "case": 29,
+    "reason": {
+      "why": "States no receipt, no photo, nothing showing ownership or cost.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Links the proof-of-ownership and value duty to the missing proof.",
+      "pass": true
+    }
+  },
+  {
+    "case": 30,
+    "reason": {
+      "why": "States clips removed and not put back caused the blow-off. Retracted reason not used.",
+      "pass": true
+    },
+    "explains": {
+      "why": "Names the clip removal as lack of upkeep and ties it to the exclusion.",
+      "pass": true
+    }
+  }
+]
