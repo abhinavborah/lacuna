@@ -63,7 +63,7 @@ export function ClaimsNav({ side }: { side: SummaryProp }) {
             const said = c.needsLetter === null ? "not read yet" : plural(c.needsLetter, "item needs", "items need") + " a letter";
             return (
               <SidebarMenuItem key={c.id}>
-                <SidebarMenuButton size="sm" isActive={active} aria-current={active ? "page" : undefined} aria-label={`${c.id}, ${c.title}, ${said}`} title={`${c.id}, ${c.title}, ${said}`} className="pr-9" render={<Link href={href} />}>
+                <SidebarMenuButton size="sm" isActive={active} aria-current={active ? "page" : undefined} aria-label={`${c.id}, ${c.title}, ${said}`} title={`${c.id}, ${c.title}, ${said}`} className={c.needsLetter === null ? "pr-16" : "pr-9"} render={<Link href={href} />}>
                   <span className="shrink-0 tabular-nums">{c.id}</span>
                   <span className="truncate text-sidebar-foreground/60">{c.title}</span>
                 </SidebarMenuButton>
