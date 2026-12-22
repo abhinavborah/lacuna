@@ -167,7 +167,7 @@ function ItemsTable({ claims, p, size }: { claims: ClaimRecord[]; p: Params; siz
           </div>
           <div className="flex flex-wrap items-center justify-between gap-2 px-4 text-sm text-muted-foreground md:px-8">
             <p className="tabular-nums" aria-live="polite">
-              {(page - 1) * size + 1} to {(page - 1) * size + rows.length} of {all.length}
+              {(page - 1) * size + 1} to {(page - 1) * size + rows.length} of {all.length}. Stopped payments first, then the longest wait.
             </p>
             {pages > 1 && (
               <nav aria-label="Pages" className="flex items-center gap-2">

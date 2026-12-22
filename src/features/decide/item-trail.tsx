@@ -32,9 +32,9 @@ export function ItemTrail({ claim, item, onOpenEntry }: { claim: ClaimFile; item
             <p className="text-sm text-muted-foreground">
               Letters in this file, none about this item:{" "}
               {letters.map((l, i) => (
-                <span key={l.id}>
-                  {i > 0 && ", "}
+                <span key={l.id} className="whitespace-nowrap">
                   <button type="button" className={LINK} onClick={() => onOpenEntry(l.id)}>{l.letterId}</button>
+                  {i < letters.length - 1 && ", "}
                 </span>
               ))}
             </p>

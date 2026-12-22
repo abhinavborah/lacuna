@@ -25,7 +25,7 @@ export function TraceQuote({ claim, entryId, quote, onOpen }: { claim: ClaimFile
   );
   return (
     <Popover>
-      <PopoverTrigger className="cursor-pointer rounded-sm text-left underline decoration-dotted underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+      <PopoverTrigger className="inline cursor-pointer rounded-sm text-left underline decoration-dotted underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
         {quote}
         <span className="sr-only">, show where entry {entryId} sits in the file</span>
       </PopoverTrigger>

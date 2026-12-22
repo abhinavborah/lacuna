@@ -1,6 +1,5 @@
 import { PageHeader } from "@/components/page-header";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import summary from "@/features/tests/summary.json";
 import { FirstTest } from "./first-test";
 import { letterTests } from "./letter-tests";
 import { LetterTestSection } from "./letter-test";
@@ -12,7 +11,7 @@ export default function Page() {
   return (
     <>
       <PageHeader title="Test results">
-        Lacuna against one plain prompt, on synthetic claims. Each set tests 12 different claims and counts ready letters. The first run used 8 claims and counted refusals found.
+        Lacuna against one plain prompt. Three sets of 12 synthetic claims the engine had never seen, with a plan written before each. The first run used 8 claims and counted refusals found.
       </PageHeader>
       <div className="flex w-full min-w-0 flex-col gap-8 px-4 pb-12 md:px-8">
         <TestHistory tests={tests} />
@@ -21,7 +20,7 @@ export default function Page() {
             {tests.map((t) => (
               <TabsTrigger key={t.id} value={t.id} className="flex-none px-3 py-1.5 text-base">{t.label}</TabsTrigger>
             ))}
-            <TabsTrigger value="first" className="flex-none px-3 py-1.5 text-base">First run, {summary.claims.length} claims</TabsTrigger>
+            <TabsTrigger value="first" className="flex-none px-3 py-1.5 text-base">First run</TabsTrigger>
           </TabsList>
           {tests.map((t) => (
             <TabsContent key={t.id} value={t.id} className="text-base">

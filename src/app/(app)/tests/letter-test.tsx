@@ -11,6 +11,14 @@ const KIND: Record<string, string> = {
   short_pay: "Paid in part, no reason",
   turned: "Approved first, refused later",
   two_names: "One item under two names",
+  amount_revised: "Amount changed before the no",
+  bundle_line: "One line covers many items",
+  claw_back: "Paid, then taken back",
+  conditional: "Yes only if, and the if failed",
+  late_entry: "Refusal entered long after",
+  multi_turn: "Yes and no more than once",
+  reason_replaced: "A new reason replaces the old",
+  three_names: "One item under three names",
 };
 const kindLabel = (k: string) => KIND[k] ?? k.replace(/_/g, " ");
 
@@ -54,7 +62,6 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
   const n = a.itemRuns;
   const runs = n / a.items;
   const ids = Object.keys(paired.readyByClaim.lacuna);
-  const perClaimN = n / ids.length;
   const la = sum(a.ready);
   const lb = sum(b.ready);
 
@@ -83,7 +90,7 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
     const x = paired.readyByClaim.lacuna[id];
     const y = paired.readyByClaim.plain[id];
     const [wa, wb] = better(x, y);
-    return { key: id, label: <Link className={LINK} href={`/claims/${id}`}>{id}</Link>, a: `${x} of ${perClaimN}`, b: `${y} of ${perClaimN}`, winA: wa, winB: wb };
+    return { key: id, label: <Link className={LINK} href={`/claims/${id}`}>{id}</Link>, a: String(x), b: String(y), winA: wa, winB: wb };
   });
   const behind = ids.filter((id) => paired.readyByClaim.plain[id] > paired.readyByClaim.lacuna[id]).length;
   const ahead = ids.filter((id) => paired.readyByClaim.plain[id] < paired.readyByClaim.lacuna[id]).length;
@@ -110,7 +117,7 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
         <AccordionItem value="claim">
           <AccordionTrigger summary={`${ids.length} claims. The plain prompt is ahead on ${behind}, Lacuna on ${ahead}.`}>By claim</AccordionTrigger>
           <AccordionContent>
-            <Compare rows={perClaim} first="Claim, ready letters" />
+            <Compare rows={perClaim} first={`Claim, ready letters in ${runs} runs`} />
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="measures">
