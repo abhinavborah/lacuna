@@ -94,7 +94,7 @@ export default function Landing() {
             </div>
             <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-1 text-sm text-muted-foreground tabular-nums">
               <li><strong className="font-medium text-foreground">{f.refusals}</strong> refusals with no letter</li>
-              <li><strong className="font-medium text-foreground">{f.read} of {f.claims}</strong> synthetic claims read</li>
+              <li><strong className="font-medium text-foreground">{f.read} of {f.claims}</strong> claims read</li>
               <li>longest wait <strong className="font-medium text-foreground">{f.longest} days</strong></li>
             </ul>
           </div>
@@ -180,9 +180,8 @@ export default function Landing() {
             <Link href="/worklist" className={cn(button, "bg-white text-ink focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </div>
         </div>
-        <p className="mt-20 text-sm text-white/75 tabular-nums">Synthetic claims.</p>
-        <div className="mt-4 flex flex-col justify-between gap-x-12 gap-y-4 border-t border-white/20 pt-6 text-sm leading-relaxed text-white/75 md:flex-row">
-          <p>Prototype. All claims are synthetic. Not legal advice.</p>
+        <div className="mt-20 flex flex-col justify-between gap-x-12 gap-y-4 border-t border-white/20 pt-6 text-sm leading-relaxed text-white/75 md:flex-row">
+          <p>Prototype. Not legal advice.</p>
           <nav aria-label="Footer" className="flex shrink-0 gap-6">
             {[["/worklist", "Worklist"], ["/record", "Record"], ["/tests", "Test results"]].map(([to, label]) => <Link key={to} href={to} className="rounded-sm underline-offset-4 outline-none hover:text-white hover:underline focus-visible:ring-3 focus-visible:ring-white/60">{label}</Link>)}
           </nav>

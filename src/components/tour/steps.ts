@@ -18,7 +18,7 @@ const TOURS: Record<string, TourStep[]> = {
     { on: "[data-tour=file]", title: "The claim file", body: "Open the full file to check any quote against its source." },
   ],
   tests: [
-    { on: main, title: "Test results", body: "This page compares Lacuna with a naive prompt on synthetic claims." },
+    { on: main, title: "Test results", body: "This page compares Lacuna with a naive prompt." },
     { on: "[data-tour=test-tabs]", title: "One test a tab", body: "Each tab is one test. The newest is first." },
     { on: "[data-tour=tests-result]", title: "One result", body: "What each method found and missed on the same claims." },
     { on: "[data-tour=tests-how]", title: "How the test was done", body: "What was read, what counts as ready, and the limits of the test." },
@@ -29,7 +29,7 @@ const TOURS: Record<string, TourStep[]> = {
     { on: "[data-tour=csv]", title: "Download", body: "Download the record as a CSV file." },
   ],
   import: [
-    { on: "[data-tour=sample]", title: "Try it with no typing", body: "Use a sample fills the form with a synthetic claim file. You can also paste a file or choose a .txt file." },
+    { on: "[data-tour=sample]", title: "Try it with no typing", body: "Use a sample fills the form with a sample claim file. You can also paste a file or choose a .txt file." },
     { on: "[data-tour=preview]", title: "Preview", body: "Each line shows here as an entry. A line that does not fit the format is marked, so you can fix it." },
     { on: "[data-tour=add-claim]", title: "Add the claim", body: "The claim page opens next. Press Read this claim there. A refusal with no letter then goes on the worklist." },
   ],

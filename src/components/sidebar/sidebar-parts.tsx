@@ -89,9 +89,6 @@ export function SideFooter({ onTour }: { onTour: () => void }) {
   const mac = useSyncExternalStore(() => () => {}, () => /Mac|iPhone|iPad/.test(navigator.platform), () => false);
   return (
     <>
-      <p className="px-2 text-xs leading-snug text-muted-foreground group-data-[collapsible=icon]:hidden">
-        Synthetic claims.
-      </p>
       <SidebarMenu className="gap-0.5">
         <SidebarMenuItem>
           <ThemeSwitch trigger={

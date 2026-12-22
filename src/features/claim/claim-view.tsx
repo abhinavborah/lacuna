@@ -96,7 +96,7 @@ export function ClaimView({ record }: { record: ClaimRecord }) {
                 <div id="item-list" className={cn("mt-2 md:mt-0 md:block", listOpen ? "block" : "hidden")}>
                   <ItemList items={items} selectedId={selected?.id ?? null} onSelect={select} />
                   <p className="mt-4 border-t px-3 pt-3 text-xs leading-relaxed text-muted-foreground tabular-nums" role="status">
-                    Lacuna counts days to {formatDate(file.runDate)}. The synthetic file sets this date, not today. {state.phase === "finished" && !running ? "Finished. " : ""}
+                    Lacuna counts days to {formatDate(file.runDate)}. The file sets this date, not today. {state.phase === "finished" && !running ? "Finished. " : ""}
                     {sourceLine(run, state.replay && state.phase === "finished")}
                   </p>
                   <p className="flex flex-wrap gap-x-4 gap-y-1 px-3 pt-2 text-xs">

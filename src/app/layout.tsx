@@ -12,7 +12,7 @@ const serif = Newsreader({ variable: "--font-newsreader", subsets: ["latin"], st
 
 export const metadata: Metadata = {
   title: { default: "Lacuna", template: "%s | Lacuna" },
-  description: "Finds the refusals in a claim file that never got a letter. Prototype with synthetic claims.",
+  description: "Finds the refusals in a claim file that never got a letter.",
   icons: { icon: { url: seal.src, type: "image/webp" } },
 };
 

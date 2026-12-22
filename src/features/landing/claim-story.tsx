@@ -72,7 +72,7 @@ export function ClaimStory({ entries, steps, gap }: { entries: StoryEntry[]; ste
         <div className="relative">
           <span className="paper absolute inset-0 rotate-[1.6deg] rounded-xl border opacity-70 shadow-md" />
           <div className="paper relative rounded-xl border px-9 pt-7 pb-9 shadow-(--shadow-sheet)">
-            <p className="flex justify-between border-b pb-3 text-sm text-muted-foreground"><span>Claim C-0412, smoke damage</span><span>Synthetic</span></p>
+            <p className="flex justify-between border-b pb-3 text-sm text-muted-foreground"><span>Claim C-0412, smoke damage</span><span>Example</span></p>
             <div className="mt-2">
               {entries.map((e) => {
                 const q = steps[at].quotes.find((x) => x.entry === e.id)?.quote;

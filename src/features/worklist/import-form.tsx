@@ -228,7 +228,7 @@ export function ImportForm() {
             </TabsContent>
 
             <TabsContent value="sample" className="grid gap-3">
-              <p className="text-muted-foreground">A synthetic claim: a kitchen pipe burst with {SAMPLE_COUNT} entries. It also fills in the claim details.</p>
+              <p className="text-muted-foreground">A sample claim: a kitchen pipe burst with {SAMPLE_COUNT} entries. It also fills in the claim details.</p>
               <pre className="overflow-x-auto rounded-lg border bg-muted/50 p-3 font-mono text-xs leading-relaxed">{SAMPLE.lines.split("\n").slice(0, 3).join("\n")}{"\n..."}</pre>
               <div><Button type="button" variant="outline" onClick={useSample}>Use this sample</Button></div>
             </TabsContent>
