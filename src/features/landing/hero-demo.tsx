@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Check, ChevronDown, CircleCheck, MousePointer2, Pause, Play } from "lucide-react";
 import type { ClaimFile, Item } from "@/contract";
 import { ItemList } from "@/features/claim/item-list";
+import { formatMoney } from "@/contract";
 import { ItemTrail } from "@/features/decide/item-trail";
 import { cn } from "@/lib/utils";
 
@@ -120,10 +121,11 @@ export function HeroDemo({ claim, items, itemId, letter, form, entryCount }: { e
               </div>
             </div>
           )}
-          <div className="flex flex-col gap-5 border-t bg-card p-5 lg:border-t-0 lg:border-l md:p-6">
+          <div className="flex flex-col gap-5 border-t bg-muted p-5 lg:border-t-0 lg:border-l md:p-6">
             <div key={step} className="rise flex flex-col gap-3 text-sm">
               {step === 0 && (
                 <>
+                  {item.amountOpen !== null && <p className="flex justify-between border-b pb-2"><span className="text-muted-foreground">Open amount</span><span className="font-medium tabular-nums">{formatMoney(item.amountOpen)}</span></p>}
                   <p className="flex justify-between border-b pb-2"><span className="text-muted-foreground">Days open</span><span className="font-medium tabular-nums">{item.days}</span></p>
                   <p className="text-amber-ink">May be late. Ask counsel.</p>
                   <p data-to="act" className={cn("grid h-11 place-items-center rounded-lg bg-primary text-base font-medium text-primary-foreground transition duration-150", click && FRAMES[frame].to === "act" && "scale-[0.97]")}>Write the letter</p>

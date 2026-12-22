@@ -7,7 +7,9 @@ import { byTime } from "@/features/claim/map-model";
 const short = (t: string) => (t.length > 140 ? `${t.slice(0, 140).trimEnd()}...` : t);
 
 /**
- * The marked words of a refusal. Click or press Enter to see where the entry sits in the file:
+ * The marked words of a refusal. The trigger is a span, not a button: a button is drawn inline-block,
+ * so a wrapped quote would jump to its own line and get one highlight box. The span keeps role and keys.
+ * Click or press Enter to see where the entry sits in the file:
  * its id and date, and the entry before and after it. It reads the file only, so there is no model call.
  */
 export function TraceQuote({ claim, entryId, quote, onOpen }: { claim: ClaimFile; entryId: string; quote: string; onOpen: (id: string) => void }) {
@@ -25,7 +27,7 @@ export function TraceQuote({ claim, entryId, quote, onOpen }: { claim: ClaimFile
   );
   return (
     <Popover>
-      <PopoverTrigger className="inline cursor-pointer rounded-sm text-left underline decoration-dotted underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+      <PopoverTrigger nativeButton={false} render={<span />} className="cursor-pointer rounded-sm underline decoration-dotted underline-offset-4 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
         {quote}
         <span className="sr-only">, show where entry {entryId} sits in the file</span>
       </PopoverTrigger>
