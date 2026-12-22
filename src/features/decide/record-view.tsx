@@ -15,7 +15,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import { ACTION_LABEL, ACTIONS } from "@/contract";
 import { api } from "@/lib/api";
 import { cn } from "@/lib/utils";
-import { formatTime, type RecordRow } from "./record-rows";
+import { formatWhen, type RecordRow } from "./record-rows";
 
 export function RecordView({ rows }: { rows: RecordRow[] }) {
   const router = useRouter();
@@ -102,43 +102,42 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
       ) : shown.length === 0 ? (
         <p className="py-8 text-center text-sm text-muted-foreground">No decision matches these filters.</p>
       ) : (
-        <Table>
-          <TableHeader>
-            <TableRow>
-              <TableHead>Time</TableHead>
-              <TableHead>Claim</TableHead>
-              <TableHead>Items</TableHead>
-              <TableHead>Action</TableHead>
-              <TableHead>Note</TableHead>
-            </TableRow>
-          </TableHeader>
-          <TableBody>
+        <div data-tour="decisions">
+          <ul className="divide-y rounded-xl border bg-card md:hidden">
             {shown.map((r) => (
-              <TableRow key={r.id}>
-                <TableCell className="tabular-nums whitespace-nowrap">{formatTime(r.createdAt)}</TableCell>
-                <TableCell>
-                  <Link href={`/claims/${r.claimId}?item=${r.itemIds[0]}`} className="rounded-sm text-link underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
-                    {r.claimId}
-                  </Link>
-                </TableCell>
-                <TableCell className="whitespace-normal">{r.itemNames.join(", ")}</TableCell>
-                <TableCell className="whitespace-nowrap">
-                  {r.letter ? (
-                    <Button variant="link" className="h-auto p-0" onClick={() => setOpen(r)} aria-label={`Open the letter for ${r.claimId}`}>
-                      {ACTION_LABEL[r.action]}
-                    </Button>
-                  ) : (
-                    ACTION_LABEL[r.action]
-                  )}
-                </TableCell>
-                <TableCell className="max-w-xs whitespace-normal text-muted-foreground">
-                  {r.example && <span className="mr-2 rounded-sm border px-1.5 py-0.5 text-xs font-medium text-foreground">Example</span>}
-                  {r.note || "None"}
-                </TableCell>
-              </TableRow>
+              <li key={r.id} className="flex flex-col gap-1 px-4 py-3 text-sm">
+                <p className="flex items-baseline justify-between gap-3">
+                  <span className="font-medium"><ActionCell row={r} onOpen={setOpen} /></span>
+                  <span className="shrink-0 text-xs text-muted-foreground tabular-nums">{formatWhen(r.createdAt)}</span>
+                </p>
+                <p>{r.itemNames.join(", ")}, <ClaimLink row={r} /></p>
+                <Note row={r} />
+              </li>
             ))}
-          </TableBody>
-        </Table>
+          </ul>
+          <Table className="hidden md:table">
+            <TableHeader>
+              <TableRow>
+                <TableHead>Time</TableHead>
+                <TableHead>Claim</TableHead>
+                <TableHead>Items</TableHead>
+                <TableHead>Action</TableHead>
+                <TableHead>Note</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              {shown.map((r) => (
+                <TableRow key={r.id}>
+                  <TableCell className="tabular-nums whitespace-nowrap">{formatWhen(r.createdAt)}</TableCell>
+                  <TableCell><ClaimLink row={r} /></TableCell>
+                  <TableCell className="whitespace-normal">{r.itemNames.join(", ")}</TableCell>
+                  <TableCell className="whitespace-nowrap"><ActionCell row={r} onOpen={setOpen} /></TableCell>
+                  <TableCell className="max-w-xs whitespace-normal"><Note row={r} /></TableCell>
+                </TableRow>
+              ))}
+            </TableBody>
+          </Table>
+        </div>
       )}
 
       <Sheet open={open !== null} onOpenChange={(o) => !o && setOpen(null)}>
@@ -146,7 +145,7 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
           <SheetHeader>
             <SheetTitle>Approved letter</SheetTitle>
             <SheetDescription>
-              {open?.claimId}, {open?.itemNames.join(", ")}. Recorded {open && formatTime(open.createdAt)}. This prototype sent nothing.
+              {open?.claimId}, {open?.itemNames.join(", ")}. Recorded {open && formatWhen(open.createdAt)}. This prototype sent nothing.
             </SheetDescription>
           </SheetHeader>
           <pre className="mx-4 mb-4 font-sans rounded-lg bg-sand px-3 py-2.5 text-sm leading-relaxed whitespace-pre-wrap">{open?.letter}</pre>
@@ -168,5 +167,32 @@ export function RecordView({ rows }: { rows: RecordRow[] }) {
         </AlertDialogContent>
       </AlertDialog>
     </div>
+  );
+}
+
+function ClaimLink({ row }: { row: RecordRow }) {
+  return (
+    <Link href={`/claims/${row.claimId}?item=${row.itemIds[0]}`} className="rounded-sm text-link underline underline-offset-2 outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+      {row.claimId}
+    </Link>
+  );
+}
+
+/** One weight for every action. An approved letter opens in a sheet. */
+function ActionCell({ row, onOpen }: { row: RecordRow; onOpen: (r: RecordRow) => void }) {
+  if (!row.letter) return <>{ACTION_LABEL[row.action]}</>;
+  return (
+    <Button variant="link" className="h-auto p-0 text-[length:inherit] font-[inherit] text-link underline underline-offset-2" onClick={() => onOpen(row)} aria-label={`Open the letter for ${row.claimId}`}>
+      {ACTION_LABEL[row.action]}
+    </Button>
+  );
+}
+
+function Note({ row }: { row: RecordRow }) {
+  return (
+    <p className="text-muted-foreground">
+      {row.example && <span className="mr-2 rounded-sm border px-1.5 py-0.5 text-xs font-medium text-foreground">Example</span>}
+      {row.note || "None"}
+    </p>
   );
 }

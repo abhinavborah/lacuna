@@ -10,7 +10,8 @@ import { savedRuns } from "@/runs";
 import summary from "@/features/tests/summary.json";
 import { ClaimStory, type Step } from "@/features/landing/claim-story";
 import { HeroDemo } from "@/features/landing/hero-demo";
-import { renderLetter } from "@/contract";
+import { applyDecisions, renderLetter } from "@/contract";
+import { exampleDecisions } from "@/db/examples";
 import { draftFromRules } from "@/engine/draft";
 import { cn } from "@/lib/utils";
 import { landingFacts } from "@/features/landing/facts";
@@ -49,7 +50,8 @@ export default function Landing() {
   const runs = savedRuns;
   const meals = runs.find((r) => r.claimId === "C-0412")!.items.find((i) => i.id === "meals")!;
   const hero = seedClaims.find((c) => c.id === HERO)!;
-  const heroItems = runs.find((r) => r.claimId === HERO)!.items;
+  // The same state the app starts from, so the demo agrees with the figures above it.
+  const heroItems = applyDecisions(runs.find((r) => r.claimId === HERO)!.items, exampleDecisions.filter((d) => d.claimId === HERO));
   const tile = heroItems.find((i) => i.id === HERO_ITEM)!;
   const wear = hero.policy.provisions.find((p) => p.id === "wear")!;
   const draft = draftFromRules(hero, [tile]);
@@ -176,7 +178,7 @@ export default function Landing() {
             <Link href="/worklist" className={cn(button, "bg-white text-foreground focus-visible:ring-white/60")}>Go to the app <ArrowRight aria-hidden className={arrow} /></Link>
           </div>
         </div>
-        <p className="mt-20 text-sm text-white/75 tabular-nums">Synthetic claims. Read by {f.model}. Last run {f.lastRun}.</p>
+        <p className="mt-20 text-sm text-white/75 tabular-nums">Synthetic claims.</p>
         <div className="mt-4 flex flex-col justify-between gap-x-12 gap-y-4 border-t border-white/20 pt-6 text-sm leading-relaxed text-white/75 md:flex-row">
           <p>Prototype. All claims are synthetic. Not legal advice.</p>
           <nav aria-label="Footer" className="flex shrink-0 gap-6">

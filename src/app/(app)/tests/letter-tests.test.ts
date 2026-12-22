@@ -9,7 +9,8 @@ describe("letter tests", () => {
   it("shows the newest test first", () => expect(tests[0].id).toBe("letters-fresh2"));
   it("reads the first 12 claim test from the data file", () => {
     expect(set1.title).toContain("12 new synthetic claims");
-    expect(set1.label).toBe("12 new claims");
+    expect(set1.label).toBe("Set 1");
+    expect(set2.label).toBe("Set 2 (newest)");
     expect(sum(set1.data.plain.ready)).toBe(345);
     expect(sum(set1.data.lacuna.ready)).toBe(316);
   });

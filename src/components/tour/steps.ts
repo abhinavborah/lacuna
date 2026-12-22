@@ -18,16 +18,20 @@ const TOURS: Record<string, TourStep[]> = {
     { on: "[data-tour=file]", title: "The claim file", body: "Open the full file to check any quote against its source." },
   ],
   tests: [
-    { title: "Test results", body: "This page compares Lacuna with one plain prompt on synthetic claims. The newest test is first." },
+    { on: main, title: "Test results", body: "This page compares Lacuna with one plain prompt on synthetic claims." },
+    { on: "[data-tour=test-tabs]", title: "One test a tab", body: "Each tab is one test. The newest is first." },
     { on: "[data-tour=tests-result]", title: "One result", body: "What each method found and missed on the same claims." },
+    { on: "[data-tour=tests-how]", title: "How the test was done", body: "What was read, what counts as ready, and the limits of the test." },
   ],
   record: [
     { on: main, title: "The record", body: "This page lists every decision, with the time and the note." },
-    { on: "#main table", title: "Decisions", body: "Each row is one decision. The record does not show that a letter was enough or on time." },
+    { on: "[data-tour=decisions]", title: "Decisions", body: "Each row is one decision. The record does not show that a letter was enough or on time." },
     { on: "[data-tour=csv]", title: "Download", body: "Download the record as a CSV file." },
   ],
   import: [
-    { title: "Add a claim", body: "Paste a claim file or choose a .txt file. After you add it, open the claim and press Read this claim. A refusal with no letter then goes on the worklist." },
+    { on: "[data-tour=sample]", title: "Try it with no typing", body: "Use a sample fills the form with a synthetic claim file. You can also paste a file or choose a .txt file." },
+    { on: "[data-tour=preview]", title: "Preview", body: "Each line shows here as an entry. A line that does not fit the format is marked, so you can fix it." },
+    { on: "[data-tour=add-claim]", title: "Add the claim", body: "The claim page opens next. Press Read this claim there. A refusal with no letter then goes on the worklist." },
   ],
 };
 

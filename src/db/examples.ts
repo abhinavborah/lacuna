@@ -7,9 +7,6 @@ import { savedRuns } from "@/runs";
 export const EXAMPLE_PREFIX = "example-";
 export const isExample = (id: string) => id.startsWith(EXAMPLE_PREFIX);
 
-/** A synthetic name, so nobody reads the examples as real use. */
-const REVIEWER = "Example reviewer";
-
 type Spec = { claimId: string; itemId: string; action: Action; note: string; at: string };
 
 // All before the saved runs (21 Dec 2026). None touches the item of the landing demo (C-0502, hall-bath-tile).
@@ -44,7 +41,8 @@ function build(s: Spec, n: number): Decision {
     claimId: s.claimId,
     itemIds: [s.itemId],
     action: s.action,
-    note: `${REVIEWER}: ${s.note || "Looked at it, not ready to decide."}`,
+    // The record marks each one with an "Example" chip, so the note needs no name.
+    note: s.note || "Looked at it, not ready to decide.",
     draft,
     seen: [{ itemId: item.id, name: item.name, answers: answersIn(item) }],
     createdAt: s.at,

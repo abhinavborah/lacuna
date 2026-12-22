@@ -52,7 +52,9 @@ export function ClaimsNav({ side }: { side: SummaryProp }) {
   if (!side.claims.length) return null;
   return (
     <SidebarGroup className="min-h-0 group-data-[collapsible=icon]:hidden">
-      <SidebarGroupLabel>Claims</SidebarGroupLabel>
+      <SidebarGroupLabel className="justify-between">
+        Claims <span aria-hidden className="font-normal">Needs a letter</span>
+      </SidebarGroupLabel>
       <SidebarGroupContent>
         <SidebarMenu className="gap-0.5" aria-label="Claims">
           {side.claims.map((c) => {
@@ -61,12 +63,12 @@ export function ClaimsNav({ side }: { side: SummaryProp }) {
             const said = c.needsLetter === null ? "not read yet" : plural(c.needsLetter, "item needs", "items need") + " a letter";
             return (
               <SidebarMenuItem key={c.id}>
-                <SidebarMenuButton size="sm" isActive={active} aria-current={active ? "page" : undefined} aria-label={`${c.id}, ${c.title}, ${said}`} title={`${c.id}, ${c.title}`} className="pr-9" render={<Link href={href} />}>
+                <SidebarMenuButton size="sm" isActive={active} aria-current={active ? "page" : undefined} aria-label={`${c.id}, ${c.title}, ${said}`} title={`${c.id}, ${c.title}, ${said}`} className={c.needsLetter === null ? "pr-16" : "pr-9"} render={<Link href={href} />}>
                   <span className="shrink-0 tabular-nums">{c.id}</span>
                   <span className="truncate text-sidebar-foreground/60">{c.title}</span>
                 </SidebarMenuButton>
                 <SidebarMenuBadge aria-hidden className={c.needsLetter ? "top-1 text-amber-ink peer-hover/menu-button:text-amber-ink peer-data-active/menu-button:text-amber-ink" : "top-1 text-muted-foreground"}>
-                  {c.needsLetter === null ? "New" : count(c.needsLetter)}
+                  {c.needsLetter === null ? "Not read" : count(c.needsLetter)}
                 </SidebarMenuBadge>
               </SidebarMenuItem>
             );
@@ -83,6 +85,7 @@ export function SideFooter({ onTour }: { onTour: () => void }) {
   const [taken, setTaken] = useState(false);
   const unseen = useSyncExternalStore(() => () => {}, () => { try { return !localStorage.getItem("lacuna-tour"); } catch { return false; } }, () => false);
   const hint = unseen && !taken;
+  const mac = useSyncExternalStore(() => () => {}, () => /Mac|iPhone|iPad/.test(navigator.platform), () => false);
   return (
     <>
       <p className="px-2 text-xs leading-snug text-muted-foreground group-data-[collapsible=icon]:hidden">
@@ -100,7 +103,7 @@ export function SideFooter({ onTour }: { onTour: () => void }) {
           <SidebarMenuButton tooltip="Expand sidebar (Ctrl or Cmd B)" onClick={toggleSidebar} aria-keyshortcuts="Control+B Meta+B">
             <PanelLeftClose strokeWidth={1.6} className="group-data-[collapsible=icon]:rotate-180" />
             <span className="group-data-[collapsible=icon]:hidden">Collapse</span>
-            <kbd className="ml-auto font-sans text-xs text-muted-foreground group-data-[collapsible=icon]:hidden">Ctrl B</kbd>
+            <kbd className="ml-auto font-sans text-xs text-muted-foreground group-data-[collapsible=icon]:hidden">{mac ? "Cmd B" : "Ctrl B"}</kbd>
           </SidebarMenuButton>
         </SidebarMenuItem>
       </SidebarMenu>

@@ -11,15 +11,15 @@ export default function Page() {
   return (
     <>
       <PageHeader title="Test results">
-        Lacuna against one plain prompt, on synthetic claims. One test at a time, the newest first.
+        Lacuna against one plain prompt, on synthetic claims. Set 1 and set 2 each test 12 different claims and count ready letters. The first run used 8 claims and counted refusals found.
       </PageHeader>
       <div className="flex w-full min-w-0 flex-col gap-10 px-4 pb-12 md:px-8">
         <Tabs defaultValue={tests[0]?.id ?? "first"} className="gap-5">
-          <TabsList variant="line" className="h-auto w-full justify-start gap-1 border-b pb-1.5">
+          <TabsList variant="line" data-tour="test-tabs" className="h-auto w-full justify-start gap-1 overflow-x-auto border-b pb-1.5 [scrollbar-width:none]">
             {tests.map((t) => (
               <TabsTrigger key={t.id} value={t.id} className="flex-none px-3 py-1.5 text-base">{t.label}</TabsTrigger>
             ))}
-            <TabsTrigger value="first" className="flex-none px-3 py-1.5 text-base">{summary.claims.length} claims, first test</TabsTrigger>
+            <TabsTrigger value="first" className="flex-none px-3 py-1.5 text-base">First run, {summary.claims.length} claims</TabsTrigger>
           </TabsList>
           {tests.map((t) => (
             <TabsContent key={t.id} value={t.id} className="text-base">

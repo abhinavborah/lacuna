@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { better, chanceWords, headline, pValue, range } from "./format";
+import { better, chanceAnswer, chanceWords, headline, pValue, range } from "./format";
 
 const r = { low: 0.5, high: 0.9 };
 describe("format", () => {
@@ -27,5 +27,13 @@ describe("plain words", () => {
     expect(better(3, 5)).toEqual([false, true]);
     expect(better(3, 5, false)).toEqual([true, false]);
     expect(better(4, 4)).toEqual([false, false]);
+  });
+});
+
+describe("chanceAnswer", () => {
+  it("says yes at or above 0.05 and unlikely below it", () => {
+    expect(chanceAnswer(0.7)).toBe("Yes, 70 in 100");
+    expect(chanceAnswer(0.033)).toBe("Unlikely, 3 in 100");
+    expect(chanceAnswer(0.0004)).toBe("Unlikely, under 1 in 100");
   });
 });

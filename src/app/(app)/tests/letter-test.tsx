@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { better, chanceWords, pValue } from "@/features/tests/format";
+import { better, chanceAnswer, chanceWords, pValue } from "@/features/tests/format";
 import { sum, type LetterTest } from "./letter-tests";
 import { Compare, Headline, LINK, METHODS, money, Stat, StatOne, type Row } from "./parts";
 
@@ -88,16 +88,15 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
   const behind = ids.filter((id) => paired.readyByClaim.plain[id] > paired.readyByClaim.lacuna[id]).length;
   const ahead = ids.filter((id) => paired.readyByClaim.plain[id] < paired.readyByClaim.lacuna[id]).length;
 
-  const [wl, wp] = better(la, lb);
-  const [fl, fp] = better(a.checks.found, b.checks.found);
-  const [cl, cp] = better(a.costUsd, b.costUsd, false);
+  // Bold marks a winner only where the test says the gap is unlikely to be chance.
+  const [wl, wp] = paired.p < 0.05 ? better(la, lb) : [false, false];
   return (
-    <section aria-label={test.title} className="flex min-w-0 flex-col gap-6 xl:grid xl:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] xl:items-start xl:gap-10">
+    <section aria-label={test.title} className="flex min-w-0 flex-col gap-6 xl:grid xl:grid-cols-[minmax(0,34rem)_minmax(0,46rem)] xl:items-start xl:justify-start xl:gap-10">
       <Headline title={test.title} verdict={letterHeadline(test)}>
         <Stat label={`Letters ready, of ${n}`} a={{ text: String(la), win: wl }} b={{ text: String(lb), win: wp }} />
-        <StatOne label="Sign flip test" value={`p = ${pValue(paired.p)}`} note={chanceWords(paired.p)} />
-        <Stat label={`Refusals found, of ${n}`} a={{ text: String(a.checks.found), win: fl }} b={{ text: String(b.checks.found), win: fp }} />
-        <Stat label="Cost of all runs" a={{ text: money(a.costUsd), win: cl }} b={{ text: money(b.costUsd), win: cp }} note={`${a.minutes} and ${b.minutes} minutes`} />
+        <StatOne label="Could it be chance?" value={chanceAnswer(paired.p)} note={`${chanceWords(paired.p)} Sign flip test, p = ${pValue(paired.p)}.`} />
+        <Stat label={`Refusals found, of ${n}`} a={{ text: String(a.checks.found) }} b={{ text: String(b.checks.found) }} />
+        <Stat label="Cost of all runs" a={{ text: money(a.costUsd) }} b={{ text: money(b.costUsd) }} note={`Time: Lacuna ${a.minutes} min, plain prompt ${b.minutes} min.`} />
       </Headline>
       <Accordion multiple>
         {kinds.length > 0 && (
@@ -120,7 +119,7 @@ export function LetterTestSection({ test }: { test: LetterTest }) {
             <Compare rows={measures} first="Measure" />
           </AccordionContent>
         </AccordionItem>
-        <AccordionItem value="how">
+        <AccordionItem value="how" data-tour="tests-how">
           <AccordionTrigger summary="What was read, what counts as ready, and the judge.">How the test was done and its limits</AccordionTrigger>
           <AccordionContent>
             <ul className="m-0 flex list-disc flex-col gap-1.5 px-4 pt-1 pb-4 pl-9 text-sm">

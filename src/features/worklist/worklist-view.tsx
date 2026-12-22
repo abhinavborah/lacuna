@@ -9,7 +9,8 @@ import { buttonVariants } from "@/components/ui/button";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { cn } from "@/lib/utils";
 import { ExportButton } from "./export-button";
-import { PAGE_SIZE, filterRows, rowsOf, sortRows, sortRowsBy, type SortColumn, summarize, toCsv, trayCounts } from "./logic";
+import { PageSize } from "./page-size";
+import { filterRows, rowsOf, sortRows, sortRowsBy, type SortColumn, summarize, toCsv, trayCounts } from "./logic";
 
 export type Params = { view?: string; tab?: string; q?: string; status?: string; state?: string; sort?: string; page?: string };
 
@@ -68,24 +69,24 @@ function ViewLinks({ p }: { p: Params }) {
   );
 }
 
-export function WorklistView({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
+export function WorklistView({ claims, p, size }: { claims: ClaimRecord[]; p: Params; size: number }) {
   const claimsView = p.view === "claims";
   return (
     <div className="space-y-5 pb-5">
       <Summary claims={claims} />
-      {claimsView ? <ClaimsTable claims={claims} p={p} /> : <ItemsTable claims={claims} p={p} />}
+      {claimsView ? <ClaimsTable claims={claims} p={p} /> : <><PageSize size={size} /><ItemsTable claims={claims} p={p} size={size} /></>}
     </div>
   );
 }
 
-function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
+function ItemsTable({ claims, p, size }: { claims: ClaimRecord[]; p: Params; size: number }) {
   const tray: Tray = TRAYS.find((t) => t === p.tab) ?? "needs_letter";
   const counts = trayCounts(claims);
   const q = p.q ?? "", status = p.status ?? "", state = p.state ?? "";
   const all = sortRowsBy(filterRows(rowsOf(claims, tray), { q, status, state }), p.sort);
-  const pages = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
+  const pages = Math.max(1, Math.ceil(all.length / size));
   const page = Math.min(Math.max(1, Number(p.page) || 1), pages);
-  const rows = all.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+  const rows = all.slice((page - 1) * size, page * size);
   const states = [...new Set(claims.map((c) => c.file.state))].sort();
   const fresh = Object.keys(p).length === 0; // rows arrive once, not after each sort or page change
   const base: Params = { tab: tray === "needs_letter" ? undefined : tray, q, status, state, sort: p.sort };
@@ -166,7 +167,7 @@ function ItemsTable({ claims, p }: { claims: ClaimRecord[]; p: Params }) {
           </div>
           <div className="flex flex-wrap items-center justify-between gap-2 px-4 text-sm text-muted-foreground md:px-8">
             <p className="tabular-nums" aria-live="polite">
-              {(page - 1) * PAGE_SIZE + 1} to {(page - 1) * PAGE_SIZE + rows.length} of {all.length}
+              {(page - 1) * size + 1} to {(page - 1) * size + rows.length} of {all.length}
             </p>
             {pages > 1 && (
               <nav aria-label="Pages" className="flex items-center gap-2">

@@ -5,6 +5,20 @@ export type Row = { item: Item; claim: ClaimRecord["file"] };
 export type Filters = { q: string; status: string; state: string };
 
 export const PAGE_SIZE = 6;
+export const ROWS_COOKIE = "worklist-rows";
+const MAX_PAGE_SIZE = 30;
+
+/** Rows that fit the window below the banner and filters (about 445 px), at 66 px a row. Phones keep 6. */
+export function pageSizeFor(width: number, height: number) {
+  if (width < 768) return PAGE_SIZE;
+  return Math.min(MAX_PAGE_SIZE, Math.max(PAGE_SIZE, Math.floor((height - 445) / 66)));
+}
+
+/** The page size from the cookie, or 6 when it is missing or not a sane number. */
+export function readPageSize(value: string | undefined) {
+  const n = Number(value);
+  return Number.isInteger(n) && n >= PAGE_SIZE && n <= MAX_PAGE_SIZE ? n : PAGE_SIZE;
+}
 
 export function rowsOf(claims: ClaimRecord[], tray: Tray): Row[] {
   return claims.flatMap((c) => c.items.filter((i) => i.tray === tray).map((item) => ({ item, claim: c.file })));
