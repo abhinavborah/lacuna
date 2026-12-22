@@ -1,0 +1,31 @@
+{
+  "claimId": "C-0904",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the Florida Department of Insurance for a review: [address] [telephone].",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [],
+  "engine": {
+    "groups": [],
+    "items": [
+      {
+        "id": "error",
+        "name": "Whole claim",
+        "tray": "error",
+        "whatHappened": "Entry E426 still holds a street address after masking. No model call was made.",
+        "events": [],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 0,
+  "outputTokens": 0,
+  "durationMs": 3
+}

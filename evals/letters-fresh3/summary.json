@@ -1,0 +1,1157 @@
+{
+  "lacuna": {
+    "ready": [
+      86,
+      92,
+      93
+    ],
+    "items": 143,
+    "readyInEveryRun": 77,
+    "sameResult": 112,
+    "invented": 1,
+    "falseRows": 67,
+    "checks": {
+      "found": 393,
+      "entry": 393,
+      "amount": 311,
+      "reason": 373,
+      "provision": 382,
+      "quote": 385,
+      "explains": 348,
+      "notice": 393,
+      "limit": 393
+    },
+    "itemRuns": 429,
+    "kinds": {
+      "amount_revised": {
+        "found": 24,
+        "ready": 0,
+        "of": 27
+      },
+      "bundle_line": {
+        "found": 24,
+        "ready": 0,
+        "of": 27
+      },
+      "claw_back": {
+        "found": 21,
+        "ready": 1,
+        "of": 24
+      },
+      "conditional": {
+        "found": 24,
+        "ready": 19,
+        "of": 27
+      },
+      "implied": {
+        "found": 33,
+        "ready": 27,
+        "of": 36
+      },
+      "late_entry": {
+        "found": 27,
+        "ready": 20,
+        "of": 27
+      },
+      "later_promise": {
+        "found": 33,
+        "ready": 32,
+        "of": 36
+      },
+      "multi_turn": {
+        "found": 24,
+        "ready": 15,
+        "of": 27
+      },
+      "partial_letter": {
+        "found": 33,
+        "ready": 22,
+        "of": 36
+      },
+      "reason_replaced": {
+        "found": 24,
+        "ready": 15,
+        "of": 27
+      },
+      "short_pay": {
+        "found": 33,
+        "ready": 33,
+        "of": 36
+      },
+      "three_names": {
+        "found": 27,
+        "ready": 26,
+        "of": 27
+      },
+      "turned": {
+        "found": 33,
+        "ready": 31,
+        "of": 36
+      },
+      "two_names": {
+        "found": 33,
+        "ready": 30,
+        "of": 36
+      }
+    },
+    "costUsd": 23.08,
+    "minutes": 51.8,
+    "failed": [
+      {
+        "item": "C-0901 console",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0901 electrician",
+        "runs": [
+          "1: reason"
+        ]
+      },
+      {
+        "item": "C-0901 galvanized",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0901 pantry",
+        "runs": [
+          "1: amount, explains",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0902 garage-door",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0902 finial",
+        "runs": [
+          "1: amount, reason",
+          "2: amount, reason",
+          "3: amount, reason"
+        ]
+      },
+      {
+        "item": "C-0902 carport",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0903 hallway",
+        "runs": [
+          "1: reason, provision, explains",
+          "2: provision",
+          "3: provision"
+        ]
+      },
+      {
+        "item": "C-0903 hotel",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0903 ducts",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0903 comforters",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0903 motel",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0904 boat-lift",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 pool-refill",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 shutters",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 palm",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 living-carpet",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 front-door",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 entry-screen",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 bedroom-ceiling",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 board-up",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 dock-lights",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 pool-pump",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0904 water-extraction",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0905 console",
+        "runs": [
+          "2: reason"
+        ]
+      },
+      {
+        "item": "C-0905 cameras-new",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0905 espresso",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0905 gift-cards",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0905 jacket",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0906 cookbooks",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0906 hutch",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0906 hotel",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount, explains"
+        ]
+      },
+      {
+        "item": "C-0906 window",
+        "runs": [
+          "1: reason",
+          "2: reason",
+          "3: reason"
+        ]
+      },
+      {
+        "item": "C-0906 panel",
+        "runs": [
+          "1: amount",
+          "2: amount, reason, provision, quote, explains",
+          "3: amount, reason, provision, quote, explains"
+        ]
+      },
+      {
+        "item": "C-0906 bookshelves",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0907 parquet",
+        "runs": [
+          "1: reason, explains",
+          "3: reason"
+        ]
+      },
+      {
+        "item": "C-0907 ga-cabinets",
+        "runs": [
+          "1: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0907 cupboard",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0907 hotel",
+        "runs": [
+          "1: amount, explains",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0907 ga-floor",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0907 prints",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0907 bath-tile",
+        "runs": [
+          "1: amount, explains",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0908 limb",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0908 patio-cover",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0908 hotel",
+        "runs": [
+          "1: explains",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0908 studio-windows",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0908 pool-cleanout",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0908 trim",
+        "runs": [
+          "1: amount, reason, provision, quote, explains",
+          "2: amount, reason, provision, quote, explains",
+          "3: amount, reason, provision, quote, explains"
+        ]
+      },
+      {
+        "item": "C-0908 grill",
+        "runs": [
+          "1: explains",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0909 trim-paint",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0909 railing",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0909 garage-roof",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount, reason, provision, quote, explains"
+        ]
+      },
+      {
+        "item": "C-0909 well-covers",
+        "runs": [
+          "1: amount",
+          "2: amount, explains",
+          "3: amount, explains"
+        ]
+      },
+      {
+        "item": "C-0909 speakers",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0910 balcony-rail",
+        "runs": [
+          "2: reason"
+        ]
+      },
+      {
+        "item": "C-0910 rental-car",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0910 laptop",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0910 couch",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0910 blinds",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0911 appliances",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0911 padlock",
+        "runs": [
+          "1: amount, reason, provision, quote, explains",
+          "2: amount, reason, provision, quote, explains",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0911 pressure-washer",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0912 utilities",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0912 deposit",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0912 ev-charger",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0912 garage-cabinets",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      }
+    ]
+  },
+  "plain": {
+    "ready": [
+      107,
+      106,
+      106
+    ],
+    "items": 143,
+    "readyInEveryRun": 81,
+    "sameResult": 89,
+    "invented": 0,
+    "falseRows": 1,
+    "checks": {
+      "found": 423,
+      "entry": 423,
+      "amount": 405,
+      "reason": 417,
+      "provision": 417,
+      "quote": 420,
+      "explains": 342,
+      "notice": 423,
+      "limit": 423
+    },
+    "itemRuns": 429,
+    "kinds": {
+      "amount_revised": {
+        "found": 27,
+        "ready": 14,
+        "of": 27
+      },
+      "bundle_line": {
+        "found": 27,
+        "ready": 16,
+        "of": 27
+      },
+      "claw_back": {
+        "found": 19,
+        "ready": 8,
+        "of": 24
+      },
+      "conditional": {
+        "found": 27,
+        "ready": 24,
+        "of": 27
+      },
+      "implied": {
+        "found": 36,
+        "ready": 28,
+        "of": 36
+      },
+      "late_entry": {
+        "found": 27,
+        "ready": 14,
+        "of": 27
+      },
+      "later_promise": {
+        "found": 36,
+        "ready": 26,
+        "of": 36
+      },
+      "multi_turn": {
+        "found": 27,
+        "ready": 20,
+        "of": 27
+      },
+      "partial_letter": {
+        "found": 36,
+        "ready": 28,
+        "of": 36
+      },
+      "reason_replaced": {
+        "found": 27,
+        "ready": 22,
+        "of": 27
+      },
+      "short_pay": {
+        "found": 35,
+        "ready": 35,
+        "of": 36
+      },
+      "three_names": {
+        "found": 27,
+        "ready": 21,
+        "of": 27
+      },
+      "turned": {
+        "found": 36,
+        "ready": 30,
+        "of": 36
+      },
+      "two_names": {
+        "found": 36,
+        "ready": 33,
+        "of": 36
+      }
+    },
+    "costUsd": 4.56,
+    "minutes": 18.7,
+    "failed": [
+      {
+        "item": "C-0901 console",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0901 galvanized",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0901 pantry",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0901 armchair",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0902 garage-door",
+        "runs": [
+          "1: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0902 shop-ac",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0902 finial",
+        "runs": [
+          "1: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0902 carport",
+        "runs": [
+          "1: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0902 trampoline",
+        "runs": [
+          "1: explains",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0902 arbor",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0903 hallway",
+        "runs": [
+          "1: provision",
+          "2: provision",
+          "3: provision, explains"
+        ]
+      },
+      {
+        "item": "C-0903 seascape",
+        "runs": [
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0903 hotel",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0903 cushions",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0904 boat-lift",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0904 pool-refill",
+        "runs": [
+          "1: reason, explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0904 entry-screen",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0904 bedroom-ceiling",
+        "runs": [
+          "1: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0904 board-up",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0904 dock-lights",
+        "runs": [
+          "1: reason",
+          "2: reason"
+        ]
+      },
+      {
+        "item": "C-0904 pool-pump",
+        "runs": [
+          "1: explains",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0905 console",
+        "runs": [
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0905 handbag",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0905 espresso",
+        "runs": [
+          "1: amount",
+          "2: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0905 gift-cards",
+        "runs": [
+          "2: reason"
+        ]
+      },
+      {
+        "item": "C-0906 range",
+        "runs": [
+          "3: reason, explains"
+        ]
+      },
+      {
+        "item": "C-0906 cookbooks",
+        "runs": [
+          "1: explains",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0906 hotel",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "2: found, entry, amount, reason, provision, quote, explains, notice, limit",
+          "3: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0906 panel",
+        "runs": [
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0906 bookshelves",
+        "runs": [
+          "1: explains",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0906 sewing",
+        "runs": [
+          "1: explains",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0907 parquet",
+        "runs": [
+          "2: reason"
+        ]
+      },
+      {
+        "item": "C-0907 ga-cabinets",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0907 cornice",
+        "runs": [
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0907 parlor-ceiling",
+        "runs": [
+          "1: found, entry, amount, reason, provision, quote, explains, notice, limit"
+        ]
+      },
+      {
+        "item": "C-0907 hotel",
+        "runs": [
+          "2: amount",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0907 persian-rug",
+        "runs": [
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0907 ga-floor",
+        "runs": [
+          "1: explains"
+        ]
+      },
+      {
+        "item": "C-0907 wardrobe",
+        "runs": [
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0908 avocados",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0908 recliner",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0908 patio-cover",
+        "runs": [
+          "1: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0908 studio-windows",
+        "runs": [
+          "1: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0908 pool-cleanout",
+        "runs": [
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0908 grill",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0909 canopy",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0909 deck-stain",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0909 railing",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0909 speakers",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0910 balcony-rail",
+        "runs": [
+          "1: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0910 gaming-pc",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0910 laptop",
+        "runs": [
+          "1: amount",
+          "3: amount"
+        ]
+      },
+      {
+        "item": "C-0910 couch",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0910 blinds",
+        "runs": [
+          "1: amount",
+          "2: explains"
+        ]
+      },
+      {
+        "item": "C-0910 wine",
+        "runs": [
+          "1: provision, quote, explains",
+          "2: explains",
+          "3: provision, quote, explains"
+        ]
+      },
+      {
+        "item": "C-0911 appliances",
+        "runs": [
+          "1: amount",
+          "2: amount"
+        ]
+      },
+      {
+        "item": "C-0911 padlock",
+        "runs": [
+          "2: amount, explains"
+        ]
+      },
+      {
+        "item": "C-0912 carpet",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0912 deposit",
+        "runs": [
+          "1: amount"
+        ]
+      },
+      {
+        "item": "C-0912 laundry",
+        "runs": [
+          "3: explains"
+        ]
+      },
+      {
+        "item": "C-0912 ev-charger",
+        "runs": [
+          "1: explains",
+          "2: explains",
+          "3: provision, quote, explains"
+        ]
+      },
+      {
+        "item": "C-0912 garage-cabinets",
+        "runs": [
+          "1: amount"
+        ]
+      }
+    ]
+  },
+  "paired": {
+    "readyByClaim": {
+      "lacuna": {
+        "C-0901": 28,
+        "C-0902": 24,
+        "C-0903": 25,
+        "C-0904": 0,
+        "C-0905": 25,
+        "C-0906": 22,
+        "C-0907": 23,
+        "C-0908": 21,
+        "C-0909": 23,
+        "C-0910": 27,
+        "C-0911": 29,
+        "C-0912": 24
+      },
+      "plain": {
+        "C-0901": 32,
+        "C-0902": 23,
+        "C-0903": 25,
+        "C-0904": 23,
+        "C-0905": 29,
+        "C-0906": 24,
+        "C-0907": 24,
+        "C-0908": 28,
+        "C-0909": 28,
+        "C-0910": 23,
+        "C-0911": 33,
+        "C-0912": 27
+      }
+    },
+    "diffs": [
+      -4,
+      1,
+      0,
+      -23,
+      -4,
+      -2,
+      -1,
+      -7,
+      -5,
+      4,
+      -4,
+      -3
+    ],
+    "p": 0.025390625
+  }
+}

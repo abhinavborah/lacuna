@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0907",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "GA kitchen cabinets",
+      "entryIds": [
+        "E75",
+        "E293"
+      ],
+      "quote": "Told PH that freeze isn't covered.",
+      "quoteEntryId": "E293",
+      "amount": 4100,
+      "reason": "The garden apartment was vacant with the heat off and the water not drained, and the damage came from frozen pipes.",
+      "provisionId": "FREEZE",
+      "provisionQuote": "We do not cover freezing of a plumbing system while the home or any unit of it is vacant",
+      "application": "The garden apartment was vacant, the heat was off and the water was not drained. The policy does not cover freezing of a plumbing system in a vacant unit, so the cabinets are not covered."
+    },
+    {
+      "name": "GA floors",
+      "entryIds": [
+        "E188",
+        "E199",
+        "E750"
+      ],
+      "quote": "GA was vacant with the heat off and the lines not drained, so still not covered.",
+      "quoteEntryId": "E750",
+      "amount": 2900,
+      "reason": "The water came from the garden apartment kitchen line that froze. The unit was vacant with the heat off and the lines not drained.",
+      "provisionId": "FREEZE",
+      "provisionQuote": "We do not cover freezing of a plumbing system while the home or any unit of it is vacant",
+      "application": "The floor damage came from a frozen kitchen line in a vacant unit with the heat off and the lines not drained. The policy does not cover freezing of a plumbing system in a vacant unit, so the floors are not covered."
+    },
+    {
+      "name": "Radiator cover",
+      "entryIds": [
+        "E75",
+        "E90",
+        "E724"
+      ],
+      "quote": "Radiator cover: OK from 2/3 is reversed.",
+      "quoteEntryId": "E724",
+      "amount": 560,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Persian rug cleaning",
+      "entryIds": [
+        "E143",
+        "E150",
+        "E263",
+        "E315",
+        "E338",
+        "E863"
+      ],
+      "quote": "Rug cleaner says that is what bled. Denied.",
+      "quoteEntryId": "E863",
+      "amount": 620,
+      "reason": "After washing, an old pet stain at the end of the rug shows through, and the rug cleaner says that is what bled.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "After the rug was washed, an old pet stain at the end showed through, and the rug cleaner says that is what bled. For that reason the cleaning is denied."
+    },
+    {
+      "name": "Dining room parquet",
+      "entryIds": [
+        "E165",
+        "E668"
+      ],
+      "quote": "Our scope stops at the parlor threshold where the water went.",
+      "quoteEntryId": "E668",
+      "amount": 3700,
+      "reason": "The dining room boards are dry and sound. The covered work stops at the parlor threshold where the water went.",
+      "provisionId": "MATCH",
+      "provisionQuote": "we do not pay to replace undamaged material in other rooms to make it match",
+      "application": "The dining room boards are dry and sound, so they are undamaged material in another room. The policy does not pay to replace such material to make it match."
+    },
+    {
+      "name": "Framed prints",
+      "entryIds": [
+        "E218",
+        "E225",
+        "E713",
+        "E825"
+      ],
+      "quote": "Framed prints: no gallery invoices came after 2 asks. Denied.",
+      "quoteEntryId": "E825",
+      "amount": 1150,
+      "reason": "The gallery invoices for the prints were asked for twice and never received.",
+      "provisionId": "RECORDS",
+      "provisionQuote": "You must send us the bills, invoices and records we ask for to support the amount you claim.",
+      "application": "We asked twice for the gallery invoices for the prints and did not receive them. The policy requires you to send the invoices we ask for to support the amount you claim."
+    },
+    {
+      "name": "Hall plaster cornice",
+      "entryIds": [
+        "E274",
+        "E368",
+        "E840"
+      ],
+      "quote": "Called PH: the hall cornice isn't covered.",
+      "quoteEntryId": "E840",
+      "amount": 2200,
+      "reason": "The plaster consultant says the cracks come from the building settling years ago.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "Our plaster consultant says the cracks in the hall cornice come from the building settling years ago. For that reason the cornice is not covered."
+    },
+    {
+      "name": "Pantry closet mold",
+      "entryIds": [
+        "E240",
+        "E788"
+      ],
+      "quote": "Food cupboard by the TF bath: black spotting is surface mold on the paint, not in the wall. No.",
+      "quoteEntryId": "E788",
+      "amount": 1100,
+      "reason": "The black spotting is surface mold on the paint, not hidden in the wall.",
+      "provisionId": "MOLD",
+      "provisionQuote": "We do not cover mold, fungus or wet rot, unless it is hidden within walls or ceilings",
+      "application": "The black spotting is mold on the surface of the paint, not hidden in the wall. The policy covers mold only when it is hidden within walls or ceilings."
+    },
+    {
+      "name": "TF bath tile",
+      "entryIds": [
+        "E349",
+        "E690",
+        "E799"
+      ],
+      "quote": "TF bath tile: only 1 wall was wet. The 3 dry walls are just for match. Denied.",
+      "quoteEntryId": "E799",
+      "amount": 3350,
+      "reason": "Only one wall was wet. The other 3 walls are dry and are included only to match.",
+      "provisionId": "MATCH",
+      "provisionQuote": "This also applies to undamaged walls or surfaces in the same room.",
+      "application": "Only one bath wall was wet, and the other 3 walls are dry and are included only to match. The policy does not pay to replace undamaged walls in the same room to make them match."
+    },
+    {
+      "name": "Wardrobe",
+      "entryIds": [
+        "E413",
+        "E675",
+        "E818"
+      ],
+      "quote": "Not owed.",
+      "quoteEntryId": "E818",
+      "amount": 2400,
+      "reason": "The water rings on the back panel are old. Fernwood dates them to a radiator leak years back.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": "The water rings on the back panel are old, and Fernwood dates them to a radiator leak years back. For that reason the wardrobe is not owed."
+    },
+    {
+      "name": "Parlor ceiling plaster",
+      "entryIds": [
+        "E113",
+        "E649"
+      ],
+      "quote": "Pmt: Brick Lane Plaster, parlor ceiling, $3,950.",
+      "quoteEntryId": "E649",
+      "amount": 4800,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Hotel stay",
+      "entryIds": [
+        "E124",
+        "E765"
+      ],
+      "quote": "Taking back 4 nights, $880, from the next payment.",
+      "quoteEntryId": "E765",
+      "amount": 1320,
+      "reason": "The drying log shows the TF bedroom was dry and usable from 1/27, so the policyholder could live there from day 2.",
+      "provisionId": "ALE",
+      "provisionQuote": "only while the part of the home where you live cannot be lived in",
+      "application": "The drying log shows the TF bedroom was dry and usable from 1/27. The policy pays living expense only while the part of the home where you live cannot be lived in."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the New York Department of Insurance for a review: [address] [telephone]",
+  "timeLimit": "There is a time limit to bring a lawsuit on this claim. The last date to sue is [date].",
+  "inputTokens": 49264,
+  "outputTokens": 4828,
+  "durationMs": 30288
+}

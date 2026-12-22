@@ -1,0 +1,192 @@
+{
+  "claimId": "C-0908",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Limb haul-off, lawn",
+      "entryIds": [
+        "E90",
+        "E274"
+      ],
+      "quote": "we won't be paying to haul the limb off the back lawn",
+      "quoteEntryId": "E274",
+      "amount": 950,
+      "reason": "The limb hit nothing and only landed on grass.",
+      "provisionId": "DEBRIS",
+      "provisionQuote": "We pay to remove a fallen tree only when it damages a covered structure.",
+      "application": "The limb landed on grass and hit nothing, so it did not damage a covered structure. The policy pays to remove a fallen tree only when it damages a covered structure."
+    },
+    {
+      "name": "Eucalyptus trim back",
+      "entryIds": [
+        "E218",
+        "E300",
+        "E315"
+      ],
+      "quote": "Inv 602: not paying the trim back line.",
+      "quoteEntryId": "E315",
+      "amount": 1100,
+      "reason": "Those limbs are still on a living tree and did not fall on anything.",
+      "provisionId": "DEBRIS",
+      "provisionQuote": "We pay to remove a fallen tree only when it damages a covered structure.",
+      "application": "The limbs are still on a living tree and did not fall on anything, so no covered structure was damaged by them. The policy pays to remove a fallen tree only when it damages a covered structure."
+    },
+    {
+      "name": "Greenhouse panels",
+      "entryIds": [
+        "E90",
+        "E124",
+        "E690",
+        "E713"
+      ],
+      "quote": "Lack of upkeep, still not covered.",
+      "quoteEntryId": "E713",
+      "amount": 1700,
+      "reason": "The panel clips were taken off last summer for venting and never put back, which is why the panels blew off.",
+      "provisionId": "UPKEEP",
+      "provisionQuote": "damage from lack of upkeep",
+      "application": "The panels blew off because the clips were removed and not put back, which is lack of upkeep. The policy does not cover damage from lack of upkeep."
+    },
+    {
+      "name": "Studio windows",
+      "entryIds": [
+        "E15",
+        "E113",
+        "E263",
+        "E368",
+        "E375",
+        "E649",
+        "E840"
+      ],
+      "quote": "Studio windows: denied.",
+      "quoteEntryId": "E840",
+      "amount": null,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Patio cover",
+      "entryIds": [
+        "E143",
+        "E150",
+        "E750"
+      ],
+      "quote": "Patio cover: pulling the approval.",
+      "quoteEntryId": "E750",
+      "amount": 3600,
+      "reason": "The posts were termite eaten at the base and the cover fell over from rot.",
+      "provisionId": "UPKEEP",
+      "provisionQuote": "deterioration",
+      "application": "The posts were eaten by termites at the base and the cover fell over from rot. The policy does not cover deterioration."
+    },
+    {
+      "name": "Avocado trees",
+      "entryIds": [
+        "E165",
+        "E675"
+      ],
+      "quote": "these stay with PH and the landscaper",
+      "quoteEntryId": "E675",
+      "amount": 1800,
+      "reason": "Trees are covered only for fire, lightning, explosion, theft and vandalism, and wind is not on that list.",
+      "provisionId": "TREES",
+      "provisionQuote": "We do not cover them for wind.",
+      "application": "The avocado trees were blown over by wind. The policy covers trees only for fire, lightning, explosion, theft and vandalism and does not cover them for wind."
+    },
+    {
+      "name": "Den recliner",
+      "entryIds": [
+        "E188",
+        "E743"
+      ],
+      "quote": "Not owed.",
+      "quoteEntryId": "E743",
+      "amount": 1350,
+      "reason": "Rain came in through a den window that was left open, and the roof and walls of the den were not damaged.",
+      "provisionId": "INSIDE",
+      "provisionQuote": "only if the wind first damages the roof or walls and lets the wind or rain in",
+      "application": "The rain came in through an open window, and the roof and walls of the den were not damaged. The policy covers wind loss to contents inside a building only if the wind first damages the roof or walls and lets the wind or rain in."
+    },
+    {
+      "name": "Pool cleanout",
+      "entryIds": [
+        "E225",
+        "E240",
+        "E765",
+        "E825"
+      ],
+      "quote": "Closed, nothing paid.",
+      "quoteEntryId": "E825",
+      "amount": 420,
+      "reason": "The pool service invoice was asked for twice and never received.",
+      "provisionId": "RECORDS",
+      "provisionQuote": "You must give us the records, receipts and invoices we ask for that show the amount of loss.",
+      "application": "We asked twice for the pool service invoice and did not receive it. The policy requires you to give us the invoices we ask for that show the amount of loss."
+    },
+    {
+      "name": "Outdoor TV",
+      "entryIds": [
+        "E338",
+        "E349",
+        "E788"
+      ],
+      "quote": "Outdoor TV: no.",
+      "quoteEntryId": "E788",
+      "amount": 1200,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Chimney cap short pay",
+      "entryIds": [
+        "E199",
+        "E668"
+      ],
+      "quote": "Pmt: Tarnstone Masonry, chimney cap and spark screen, $520.",
+      "quoteEntryId": "E668",
+      "amount": 740,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Outdoor grill",
+      "entryIds": [
+        "E799",
+        "E818"
+      ],
+      "quote": "the outdoor kitchen grill is a no: the firebox is rusted through, years of rain",
+      "quoteEntryId": "E799",
+      "amount": 1900,
+      "reason": "The firebox is rusted through from years of rain.",
+      "provisionId": "UPKEEP",
+      "provisionQuote": "We do not cover wear and tear, deterioration, or damage from lack of upkeep.",
+      "application": "The firebox was rusted through from years of rain. The policy does not cover wear and tear, deterioration, or damage from lack of upkeep."
+    },
+    {
+      "name": "Hotel stay",
+      "entryIds": [
+        "E68",
+        "E724"
+      ],
+      "quote": "Recovering the $690 from the next payment.",
+      "quoteEntryId": "E724",
+      "amount": 690,
+      "reason": "The 3 hotel nights were only for the utility power shutoff, and the house had no wind damage that made it unlivable.",
+      "provisionId": "POWER",
+      "provisionQuote": "including a planned power shutoff by the utility",
+      "application": "The hotel nights were needed only because the utility shut off the power. The policy does not cover loss from the failure of power off the residence premises, including a planned power shutoff by the utility."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to sue us on this claim. The last date to file suit is [date].",
+  "inputTokens": 46420,
+  "outputTokens": 4453,
+  "durationMs": 29904
+}

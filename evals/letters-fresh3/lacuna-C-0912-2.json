@@ -1,0 +1,2617 @@
+{
+  "claimId": "C-0912",
+  "method": "lacuna",
+  "run": 2,
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "If you want to start a lawsuit about this claim, there is a time limit. The last day is [date].",
+  "items": [
+    {
+      "name": "Rental utility bills",
+      "entryIds": [
+        "E114",
+        "E373"
+      ],
+      "quote": "the rental utilities are off the table",
+      "quoteEntryId": "E373",
+      "amount": null,
+      "reason": "PH suspended the home utility accounts on 4/8 while the house is empty, so the rental's bills replace them. No extra cost.",
+      "provisionId": "COSTS",
+      "provisionQuote": "The increase is your total cost less the costs you no longer have, such as your usual utility bills.",
+      "application": "You asked us to pay about $260 a month for the rental's utility bills. We pay only the increase in your living cost, and because you suspended the home utility accounts on 4/8 while the house is empty, the rental's bills replace those costs and add nothing extra. We therefore will not pay these bills as an additional living expense."
+    },
+    {
+      "name": "Garage wall cabinets",
+      "entryIds": [
+        "E114",
+        "E943",
+        "E1064"
+      ],
+      "quote": "Garage wall cabinets: denied.",
+      "quoteEntryId": "E1064",
+      "amount": 3100,
+      "reason": "PH hauled the burned cabinets to the dump on 4/9, before our inspection, nothing to look at.",
+      "provisionId": "KEEP",
+      "provisionQuote": "You must keep damaged property for our inspection",
+      "application": "You claimed the garage wall cabinets, quoted at $3,100 and later revised to $3,650. The policy requires you to keep damaged property for our inspection, and the burned cabinets were hauled to the dump on 4/9, before we could inspect them, so there was nothing for us to look at. We therefore deny this item."
+    },
+    {
+      "name": "Debris haul",
+      "entryIds": [
+        "E209",
+        "E905"
+      ],
+      "quote": "Tamarack Builders, fire debris haul, $2,150",
+      "quoteEntryId": "E905",
+      "amount": 2700,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Pottery kiln",
+      "entryIds": [
+        "E240",
+        "E918"
+      ],
+      "quote": "The homeowner form is the wrong pocket for it.",
+      "quoteEntryId": "E918",
+      "amount": 4300,
+      "reason": "It's the engine of PH's pottery sales, which puts it in the business column. The homeowner form is the wrong pocket for it.",
+      "provisionId": "SALES",
+      "provisionQuote": "We do not cover property held for sale or used for a business.",
+      "application": "You asked us to pay $4,300 for a new pottery kiln. The policy leaves out property used for a business, and because the kiln is what drives your pottery sales, it falls on the business side. We therefore will not pay for the kiln under this policy."
+    },
+    {
+      "name": "Freezer food",
+      "entryIds": [
+        "E253",
+        "E278",
+        "E1013"
+      ],
+      "quote": "Still not paying.",
+      "quoteEntryId": "E1013",
+      "amount": 650,
+      "reason": "PH threw the food out before our inspection and made no list of it, so there is nothing to check.",
+      "provisionId": "KEEP",
+      "provisionQuote": "You must keep damaged property for our inspection and send us the lists, bills and receipts we ask for.",
+      "application": "You claimed about $650 for the spoiled garage freezer food. The policy requires you to keep damaged property for our inspection and to send us the lists we ask for, and the food was thrown out before our inspection with no list made, so we have nothing to check. We therefore deny this item."
+    },
+    {
+      "name": "Dresser",
+      "entryIds": [
+        "E348",
+        "E1045"
+      ],
+      "quote": "We pay laminate like for like, not maple.",
+      "quoteEntryId": "E1045",
+      "amount": 1350,
+      "reason": "the old one was laminate on particleboard, the maple one is better wood. We pay laminate like for like, not maple.",
+      "provisionId": "SAME",
+      "provisionQuote": "We pay for like kind and quality, not for better or bigger.",
+      "application": "You asked for $1,350 for a solid maple dresser to replace the damaged one in the room over the garage. The old dresser was laminate on particleboard, and the policy pays for like kind and quality, not for better, so a maple dresser goes beyond what we pay. We therefore deny the maple price for this item."
+    },
+    {
+      "name": "Golf cart",
+      "entryIds": [
+        "E475",
+        "E494",
+        "E1095"
+      ],
+      "quote": "Golf cart: no. It's a motorized land vehicle.",
+      "quoteEntryId": "E1095",
+      "amount": 6200,
+      "reason": "It's a motorized land vehicle.",
+      "provisionId": "MOTOR",
+      "provisionQuote": "We do not cover motorized land vehicles.",
+      "application": "You asked for $6,200 for a used replacement of the golf cart that was in the garage. The policy leaves out motorized land vehicles, and a golf cart is one, so it is not covered. We therefore deny this item."
+    },
+    {
+      "name": "Garage rewiring",
+      "entryIds": [
+        "E525",
+        "E633"
+      ],
+      "quote": "Pmt: Gridline Electric inv 318, $2,700.",
+      "quoteEntryId": "E633",
+      "amount": 4550,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "EV charger",
+      "entryIds": [
+        "E525",
+        "E658"
+      ],
+      "quote": "Inv 318: EV charger not paid, there was no charger before the fire. That is a new addition.",
+      "quoteEntryId": "E658",
+      "amount": 4550,
+      "reason": "there was no charger before the fire. That is a new addition.",
+      "provisionId": "SAME",
+      "provisionQuote": "We pay for like kind and quality, not for better or bigger.",
+      "application": "Invoice 318 includes $1,850 for a new EV charger with installation. The policy pays to restore what you had in like kind and quality, not for something bigger or better, and because there was no charger before the fire, this is a new addition. We therefore did not pay this charge."
+    },
+    {
+      "name": "Temporary power pole",
+      "entryIds": [
+        "E525",
+        "E633"
+      ],
+      "quote": "Pmt: Gridline Electric inv 318, $2,700.",
+      "quoteEntryId": "E633",
+      "amount": 4550,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Rental deposit",
+      "entryIds": [
+        "E95",
+        "E950"
+      ],
+      "quote": "Taking the $3,000 back from the next ALE payment.",
+      "quoteEntryId": "E950",
+      "amount": null,
+      "reason": "landlord says the deposit goes back to PH at lease end, so it is not a cost to PH.",
+      "provisionId": "COSTS",
+      "provisionQuote": "The increase is your total cost less the costs you no longer have",
+      "application": "We paid $3,000 for your rental house deposit. We pay only the increase in your living cost, and because the landlord returns the deposit to you at lease end, it is not a cost to you. We will take the $3,000 back from your next living expense payment."
+    },
+    {
+      "name": "Bedroom carpet",
+      "entryIds": [
+        "E183",
+        "E190",
+        "E969"
+      ],
+      "quote": "Taking back the bedroom carpet approval.",
+      "quoteEntryId": "E969",
+      "amount": 1900,
+      "reason": "PH's own photos from 3/2026 show the carpet already pulled up for the planned remodel, bare subfloor before the fire.",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Tool chest and tools",
+      "entryIds": [
+        "E304",
+        "E335",
+        "E1038",
+        "E1108"
+      ],
+      "quote": "Closed unpaid.",
+      "quoteEntryId": "E1108",
+      "amount": 2400,
+      "reason": "the tool list with prices. list never came",
+      "provisionId": "KEEP",
+      "provisionQuote": "send us the lists, bills and receipts we ask for",
+      "application": "You claimed about $2,400 for the rolling tool chest and its tools. We told you we would pay once we received a list of the tools with prices, and the policy requires you to send the lists we ask for, but that list never came. We therefore closed this item unpaid."
+    },
+    {
+      "name": "Washer and dryer",
+      "entryIds": [
+        "E145",
+        "E158",
+        "E285",
+        "E443",
+        "E468",
+        "E1133"
+      ],
+      "quote": "Washer and dryer: denied.",
+      "quoteEntryId": "E1133",
+      "amount": 1800,
+      "reason": "PH had them scrapped before the 2nd inspection after our 5/6 email asked to keep them.",
+      "provisionId": "KEEP",
+      "provisionQuote": "You must keep damaged property for our inspection",
+      "application": "You claimed $1,800 for the washer and dryer. The policy requires you to keep damaged property for our inspection, and our 5/6 email asked you to keep them, yet they were scrapped before the second inspection. We therefore deny this item."
+    }
+  ],
+  "engine": {
+    "groups": [
+      {
+        "name": "Loss draft form",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E1",
+            "date": "2026-04-04",
+            "quote": "They want a loss draft form.",
+            "item": "loss draft form",
+            "reason": null,
+            "sent": {
+              "item": "loss draft form",
+              "quote": "They want a loss draft form."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Gate code",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E4",
+            "date": "2026-04-04",
+            "quote": "we need the gate code for in 3 days. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for in 3 days. Please send it to dispatch."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E27",
+            "date": "2026-04-05",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E77",
+            "date": "2026-04-07",
+            "quote": "we need the gate code for this afternoon",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for this afternoon"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E89",
+            "date": "2026-04-08",
+            "quote": "we need the gate code for end of this week",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for end of this week"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E112",
+            "date": "2026-04-09",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E116",
+            "date": "2026-04-10",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E138",
+            "date": "2026-04-12",
+            "quote": "we need the gate code for after the holiday. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for after the holiday. Please send it to dispatch."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E156",
+            "date": "2026-04-13",
+            "quote": "we need the gate code for after the holiday. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for after the holiday. Please send it to dispatch."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E162",
+            "date": "2026-04-14",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch.",
+            "item": "gate code",
+            "reason": null,
+            "sent": {
+              "item": "gate code",
+              "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Kitchen groceries",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E50",
+            "date": "2026-04-06",
+            "quote": "groceries in the kitchen are smoked, $210",
+            "item": "smoked groceries",
+            "reason": null,
+            "sent": {
+              "item": "smoked groceries",
+              "quote": "groceries in the kitchen are smoked, $210"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E63",
+            "date": "2026-04-07",
+            "quote": "Pmt: kitchen groceries, $210.",
+            "item": "kitchen groceries",
+            "reason": null,
+            "sent": {
+              "item": "kitchen groceries",
+              "quote": "Pmt: kitchen groceries, $210."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E475",
+            "date": "2026-05-08",
+            "quote": "Kitchen groceries: paid 4/7.",
+            "item": "kitchen groceries",
+            "reason": null,
+            "sent": {
+              "item": "kitchen groceries",
+              "quote": "Kitchen groceries: paid 4/7."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L2",
+            "entryId": "E475",
+            "quote": "Kitchen groceries: paid 4/7.",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Holiday decoration bins",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E88",
+            "date": "2026-04-08",
+            "quote": "PH can reuse them. Pass.",
+            "item": "holiday decoration bins",
+            "reason": "plastic bins, PH can reuse them",
+            "sent": {
+              "item": "holiday decoration bins",
+              "quote": "PH can reuse them. Pass."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E848",
+            "date": "2026-06-05",
+            "quote": "holiday decoration bins and contents, melted together in the rafters, $380",
+            "item": "holiday decoration bins",
+            "reason": null,
+            "sent": {
+              "item": "holiday decoration bins",
+              "quote": "holiday decoration bins and contents, melted together in the rafters, $380"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E855",
+            "date": "2026-06-08",
+            "quote": "Paying.",
+            "item": "holiday decoration bins",
+            "reason": null,
+            "sent": {
+              "item": "holiday decoration bins",
+              "quote": "Paying."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E855",
+            "date": "2026-06-08",
+            "quote": "My 4/8 note was wrong. Paying.",
+            "item": "holiday decorations",
+            "reason": "Fairview shows the bins and contents melted.",
+            "takesBackReason": true,
+            "sent": {
+              "item": "holiday decorations",
+              "quote": "My 4/8 note was wrong. Paying."
+            },
+            "route": "reader"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E874",
+            "date": "2026-06-09",
+            "quote": "Pmt: holiday decorations, $380.",
+            "item": "holiday decorations",
+            "reason": null,
+            "sent": {
+              "item": "holiday decorations",
+              "quote": "Pmt: holiday decorations, $380."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Rental deposit",
+        "events": [
+          {
+            "kind": "payment",
+            "entryId": "E95",
+            "date": "2026-04-09",
+            "quote": "ALE pmt: rental house deposit, $3,000.",
+            "item": "rental deposit",
+            "reason": null,
+            "sent": {
+              "item": "rental deposit",
+              "quote": "ALE pmt: rental house deposit, $3,000."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E950",
+            "date": "2026-06-17",
+            "quote": "Taking the $3,000 back from the next ALE payment.",
+            "item": "rental deposit",
+            "reason": "landlord says the deposit goes back to PH at lease end, so it is not a cost to PH.",
+            "sent": {
+              "item": "rental deposit",
+              "quote": "Taking the $3,000 back from the next ALE payment."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "SUV",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E114",
+            "date": "2026-04-10",
+            "quote": "the SUV in the garage is burned out, $18,500",
+            "item": "SUV",
+            "reason": null,
+            "sent": {
+              "item": "SUV",
+              "quote": "the SUV in the garage is burned out, $18,500"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E399",
+            "date": "2026-05-01",
+            "quote": "re your email of 4/10",
+            "item": "SUV",
+            "reason": null,
+            "sent": {
+              "item": "SUV",
+              "quote": "re your email of 4/10"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E399",
+            "date": "2026-05-01",
+            "quote": "SUV: the policy reads 'We do not cover motorized land vehicles.' Declined.",
+            "item": "SUV",
+            "reason": "the policy reads 'We do not cover motorized land vehicles.'",
+            "sent": {
+              "item": "SUV",
+              "quote": "SUV: the policy reads 'We do not cover motorized land vehicles.' Declined."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E399",
+            "quote": "SUV: the policy reads 'We do not cover motorized land vehicles.' Declined.",
+            "reason": "We do not cover motorized land vehicles."
+          }
+        ]
+      },
+      {
+        "name": "Beer fridge",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E114",
+            "date": "2026-04-10",
+            "quote": "full price for the beer fridge in the garage, $900",
+            "item": "beer fridge",
+            "reason": null,
+            "sent": {
+              "item": "beer fridge",
+              "quote": "full price for the beer fridge in the garage, $900"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E380",
+            "date": "2026-04-30",
+            "quote": "Pmt: garage beer fridge, actual cash value, $420.",
+            "item": "garage beer fridge",
+            "reason": null,
+            "sent": {
+              "item": "garage beer fridge",
+              "quote": "Pmt: garage beer fridge, actual cash value, $420."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E380",
+            "date": "2026-04-30",
+            "quote": "garage beer fridge, actual cash value, $420",
+            "item": "beer fridge",
+            "reason": null,
+            "sent": {
+              "item": "beer fridge",
+              "quote": "garage beer fridge, actual cash value, $420"
+            },
+            "route": "reader"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E399",
+            "date": "2026-05-01",
+            "quote": "We decline the other $480 until you buy the new fridge.",
+            "item": "garage beer fridge",
+            "reason": "Until you actually repair or replace the damaged property, we pay its actual cash value.",
+            "sent": {
+              "item": "garage beer fridge",
+              "quote": "We decline the other $480 until you buy the new fridge."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E399",
+            "quote": "We decline the other $480 until you buy the new fridge.",
+            "reason": "Until you actually repair or replace the damaged property, we pay its actual cash value."
+          }
+        ]
+      },
+      {
+        "name": "Third garage bay",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E114",
+            "date": "2026-04-10",
+            "quote": "while you rebuild, make the garage a 3 car, the extra bay is $24,000",
+            "item": "third garage bay",
+            "reason": null,
+            "sent": {
+              "item": "third garage bay",
+              "quote": "while you rebuild, make the garage a 3 car, the extra bay is $24,000"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E399",
+            "date": "2026-05-01",
+            "quote": "Third garage bay: the policy reads 'We pay for like kind and quality, not for better or bigger.' Declined.",
+            "item": "third garage bay",
+            "reason": "We pay for like kind and quality, not for better or bigger.",
+            "sent": {
+              "item": "third garage bay",
+              "quote": "Third garage bay: the policy reads 'We pay for like kind and quality, not for better or bigger.' Declined."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L1",
+            "entryId": "E399",
+            "quote": "Third garage bay: the policy reads 'We pay for like kind and quality, not for better or bigger.' Declined.",
+            "reason": "We pay for like kind and quality, not for better or bigger."
+          }
+        ]
+      },
+      {
+        "name": "Rental utility bills",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E114",
+            "date": "2026-04-10",
+            "quote": "the utility bills at the rental, about $260 a month",
+            "item": "rental utility bills",
+            "reason": null,
+            "sent": {
+              "item": "rental utility bills",
+              "quote": "the utility bills at the rental, about $260 a month"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E373",
+            "date": "2026-04-29",
+            "quote": "the rental utilities are off the table",
+            "item": "rental utilities",
+            "reason": "PH suspended the home utility accounts on 4/8 while the house is empty, so the rental's bills replace them. No extra cost.",
+            "sent": {
+              "item": "rental utilities",
+              "quote": "the rental utilities are off the table"
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Garage wall cabinets",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E114",
+            "date": "2026-04-10",
+            "quote": "the garage wall cabinets, $3,100 quote",
+            "item": "garage wall cabinets",
+            "reason": null,
+            "sent": {
+              "item": "garage wall cabinets",
+              "quote": "the garage wall cabinets, $3,100 quote"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E943",
+            "date": "2026-06-15",
+            "quote": "revised garage wall cabinet quote, 2 more uppers, $3,650",
+            "item": "garage cabinets",
+            "reason": null,
+            "sent": {
+              "item": "garage cabinets",
+              "quote": "revised garage wall cabinet quote, 2 more uppers, $3,650"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1064",
+            "date": "2026-07-02",
+            "quote": "Garage wall cabinets: denied.",
+            "item": "garage wall cabinets",
+            "reason": "PH hauled the burned cabinets to the dump on 4/9, before our inspection, nothing to look at.",
+            "sent": {
+              "item": "garage wall cabinets",
+              "quote": "Garage wall cabinets: denied."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Washer and dryer",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E145",
+            "date": "2026-04-13",
+            "quote": "Washer and dryer set is $1,800 for the same models.",
+            "item": "washer and dryer",
+            "reason": null,
+            "sent": {
+              "item": "washer and dryer",
+              "quote": "Washer and dryer set is $1,800 for the same models."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E158",
+            "date": "2026-04-14",
+            "quote": "Washer and dryer, laundry room: approved $1,800.",
+            "item": "washer and dryer",
+            "reason": null,
+            "sent": {
+              "item": "washer and dryer",
+              "quote": "Washer and dryer, laundry room: approved $1,800."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E285",
+            "date": "2026-04-23",
+            "quote": "Washer and dryer: hold. PH glazes pottery and washes studio towels in them. May be business use.",
+            "item": "washer and dryer",
+            "reason": null,
+            "sent": {
+              "item": "washer and dryer",
+              "quote": "Washer and dryer: hold. PH glazes pottery and washes studio towels in them. May be business use."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E443",
+            "date": "2026-05-05",
+            "quote": "Approval back on.",
+            "item": "washer and dryer",
+            "reason": null,
+            "sent": {
+              "item": "washer and dryer",
+              "quote": "Approval back on."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E468",
+            "date": "2026-05-06",
+            "quote": "please keep the burned washer and dryer until our 2nd inspection",
+            "item": "washer and dryer",
+            "reason": null,
+            "sent": {
+              "item": "washer and dryer",
+              "quote": "please keep the burned washer and dryer until our 2nd inspection"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1133",
+            "date": "2026-07-21",
+            "quote": "Washer and dryer: denied.",
+            "item": "washer and dryer",
+            "reason": "PH had them scrapped before the 2nd inspection after our 5/6 email asked to keep them.",
+            "sent": {
+              "item": "washer and dryer",
+              "quote": "Washer and dryer: denied."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Bedroom carpet",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E183",
+            "date": "2026-04-15",
+            "quote": "Bedroom over the garage needs new carpet, $1,900.",
+            "item": "bedroom carpet",
+            "reason": null,
+            "sent": {
+              "item": "bedroom carpet",
+              "quote": "Bedroom over the garage needs new carpet, $1,900."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E190",
+            "date": "2026-04-16",
+            "quote": "Bedroom carpet over garage: approved $1,900.",
+            "item": "bedroom carpet",
+            "reason": null,
+            "sent": {
+              "item": "bedroom carpet",
+              "quote": "Bedroom carpet over garage: approved $1,900."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E969",
+            "date": "2026-06-19",
+            "quote": "Taking back the bedroom carpet approval.",
+            "item": "bedroom carpet",
+            "reason": "PH's own photos from 3/2026 show the carpet already pulled up for the planned remodel, bare subfloor before the fire.",
+            "sent": {
+              "item": "bedroom carpet",
+              "quote": "Taking back the bedroom carpet approval."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Debris haul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E209",
+            "date": "2026-04-17",
+            "quote": "fire debris haul and dump fees, garage and laundry, $2,700",
+            "item": "debris haul",
+            "reason": null,
+            "sent": {
+              "item": "debris haul",
+              "quote": "fire debris haul and dump fees, garage and laundry, $2,700"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E905",
+            "date": "2026-06-10",
+            "quote": "Pmt: Tamarack Builders, fire debris haul, $2,150.",
+            "item": "fire debris haul",
+            "reason": null,
+            "sent": {
+              "item": "fire debris haul",
+              "quote": "Pmt: Tamarack Builders, fire debris haul, $2,150."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E905",
+            "date": "2026-06-10",
+            "quote": "Tamarack Builders, fire debris haul, $2,150",
+            "item": "debris haul",
+            "reason": null,
+            "sent": {
+              "item": "debris haul",
+              "quote": "Tamarack Builders, fire debris haul, $2,150"
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Pottery kiln",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E240",
+            "date": "2026-04-20",
+            "quote": "The pottery kiln in the garage is cracked through. New one is $4,300.",
+            "item": "pottery kiln",
+            "reason": null,
+            "sent": {
+              "item": "pottery kiln",
+              "quote": "The pottery kiln in the garage is cracked through. New one is $4,300."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E918",
+            "date": "2026-06-12",
+            "quote": "The homeowner form is the wrong pocket for it.",
+            "item": "kiln",
+            "reason": "It's the engine of PH's pottery sales, which puts it in the business column. The homeowner form is the wrong pocket for it.",
+            "sent": {
+              "item": "kiln",
+              "quote": "The homeowner form is the wrong pocket for it."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Freezer food",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E253",
+            "date": "2026-04-21",
+            "quote": "The garage freezer food all spoiled, about $650.",
+            "item": "freezer food",
+            "reason": null,
+            "sent": {
+              "item": "freezer food",
+              "quote": "The garage freezer food all spoiled, about $650."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E278",
+            "date": "2026-04-22",
+            "quote": "Garage freezer food: utility cut the power to the street after the fire. Not ours.",
+            "item": "garage freezer food",
+            "reason": "utility cut the power to the street after the fire",
+            "sent": {
+              "item": "garage freezer food",
+              "quote": "Garage freezer food: utility cut the power to the street after the fire. Not ours."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1013",
+            "date": "2026-06-24",
+            "quote": "Still not paying.",
+            "item": "freezer food",
+            "reason": "PH threw the food out before our inspection and made no list of it, so there is nothing to check.",
+            "takesBackReason": true,
+            "sent": {
+              "item": "freezer food",
+              "quote": "Still not paying."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Tool chest and tools",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E304",
+            "date": "2026-04-24",
+            "quote": "The rolling tool chest and all the tools in it are melted, about $2,400.",
+            "item": "tool chest and tools",
+            "reason": null,
+            "sent": {
+              "item": "tool chest and tools",
+              "quote": "The rolling tool chest and all the tools in it are melted, about $2,400."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E335",
+            "date": "2026-04-27",
+            "quote": "we'll pay the tools as soon as we get a list of the tools with prices",
+            "item": "tools",
+            "reason": null,
+            "sent": {
+              "item": "tools",
+              "quote": "we'll pay the tools as soon as we get a list of the tools with prices"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E335",
+            "date": "2026-04-27",
+            "quote": "we'll pay the tools as soon as we get a list of the tools with prices",
+            "item": "tool chest",
+            "reason": null,
+            "sent": {
+              "item": "tool chest",
+              "quote": "we'll pay the tools as soon as we get a list of the tools with prices"
+            },
+            "route": "reader"
+          },
+          {
+            "kind": "request",
+            "entryId": "E1038",
+            "date": "2026-06-26",
+            "quote": "still need the tool list with prices",
+            "item": "tool list",
+            "reason": null,
+            "sent": {
+              "item": "tool list",
+              "quote": "still need the tool list with prices"
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1108",
+            "date": "2026-07-14",
+            "quote": "Closed unpaid.",
+            "item": "tool chest",
+            "reason": "list never came",
+            "sent": {
+              "item": "tool chest",
+              "quote": "Closed unpaid."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Dresser",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E348",
+            "date": "2026-04-28",
+            "quote": "My daughter's dresser in the room over the garage is warped. Solid maple one is $1,350.",
+            "item": "dresser",
+            "reason": null,
+            "sent": {
+              "item": "dresser",
+              "quote": "My daughter's dresser in the room over the garage is warped. Solid maple one is $1,350."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1045",
+            "date": "2026-06-29",
+            "quote": "We pay laminate like for like, not maple. No.",
+            "item": "chest of drawers",
+            "reason": "the old one was laminate on particleboard, the maple one is better wood. We pay laminate like for like, not maple.",
+            "sent": {
+              "item": "chest of drawers",
+              "quote": "We pay laminate like for like, not maple. No."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1045",
+            "date": "2026-06-29",
+            "quote": "We pay laminate like for like, not maple.",
+            "item": "daughter's dresser",
+            "reason": "the old one was laminate on particleboard, the maple one is better wood. We pay laminate like for like, not maple.",
+            "sent": {
+              "item": "daughter's dresser",
+              "quote": "We pay laminate like for like, not maple."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Golf cart",
+        "events": [
+          {
+            "kind": "pending",
+            "entryId": "E475",
+            "date": "2026-05-08",
+            "quote": "Golf cart: still being reviewed, we will write to you about it.",
+            "item": "golf cart",
+            "reason": null,
+            "sent": {
+              "item": "golf cart",
+              "quote": "Golf cart: still being reviewed, we will write to you about it."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "request",
+            "entryId": "E494",
+            "date": "2026-05-11",
+            "quote": "The golf cart in the garage is gone, $6,200 for a used one like it.",
+            "item": "golf cart",
+            "reason": null,
+            "sent": {
+              "item": "golf cart",
+              "quote": "The golf cart in the garage is gone, $6,200 for a used one like it."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1095",
+            "date": "2026-07-08",
+            "quote": "Golf cart: no. It's a motorized land vehicle.",
+            "item": "golf cart",
+            "reason": "It's a motorized land vehicle.",
+            "sent": {
+              "item": "golf cart",
+              "quote": "Golf cart: no. It's a motorized land vehicle."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Garage rewiring",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E525",
+            "date": "2026-05-13",
+            "quote": "Rewire garage circuits $2,400.",
+            "item": "garage rewiring",
+            "reason": null,
+            "sent": {
+              "item": "garage rewiring",
+              "quote": "Rewire garage circuits $2,400."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E633",
+            "date": "2026-05-21",
+            "quote": "Pmt: Gridline Electric inv 318, $2,700.",
+            "item": "Gridline Electric invoice",
+            "reason": null,
+            "sent": {
+              "item": "Gridline Electric invoice",
+              "quote": "Pmt: Gridline Electric inv 318, $2,700."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E633",
+            "date": "2026-05-21",
+            "quote": "Pmt: Gridline Electric inv 318, $2,700.",
+            "item": "garage rewire",
+            "reason": null,
+            "sent": {
+              "item": "garage rewire",
+              "quote": "Pmt: Gridline Electric inv 318, $2,700."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "EV charger",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E525",
+            "date": "2026-05-13",
+            "quote": "New EV charger with install $1,850.",
+            "item": "EV charger",
+            "reason": null,
+            "sent": {
+              "item": "EV charger",
+              "quote": "New EV charger with install $1,850."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E658",
+            "date": "2026-05-21",
+            "quote": "Inv 318: EV charger not paid, there was no charger before the fire. That is a new addition.",
+            "item": "EV charger",
+            "reason": "there was no charger before the fire. That is a new addition.",
+            "sent": {
+              "item": "EV charger",
+              "quote": "Inv 318: EV charger not paid, there was no charger before the fire. That is a new addition."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E658",
+            "date": "2026-05-21",
+            "quote": "Inv 318: EV charger",
+            "item": "EV charger",
+            "reason": null,
+            "sent": {
+              "item": "EV charger",
+              "quote": "Inv 318: EV charger"
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Temporary power pole",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E525",
+            "date": "2026-05-13",
+            "quote": "Temporary power pole $300.",
+            "item": "temporary power pole",
+            "reason": null,
+            "sent": {
+              "item": "temporary power pole",
+              "quote": "Temporary power pole $300."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E633",
+            "date": "2026-05-21",
+            "quote": "Pmt: Gridline Electric inv 318, $2,700.",
+            "item": "temporary power pole",
+            "reason": null,
+            "sent": {
+              "item": "temporary power pole",
+              "quote": "Pmt: Gridline Electric inv 318, $2,700."
+            },
+            "route": "reader"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Kids' bikes",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E538",
+            "date": "2026-05-14",
+            "quote": "The kids' 2 bikes in the garage melted, $520.",
+            "item": "kids' bikes",
+            "reason": null,
+            "sent": {
+              "item": "kids' bikes",
+              "quote": "The kids' 2 bikes in the garage melted, $520."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E570",
+            "date": "2026-05-18",
+            "quote": "These are pedal bikes for 8 year olds. No motor. Receipts attached.",
+            "item": "kids' bikes",
+            "reason": null,
+            "sent": {
+              "item": "kids' bikes",
+              "quote": "These are pedal bikes for 8 year olds. No motor. Receipts attached."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E589",
+            "date": "2026-05-19",
+            "quote": "Bikes are pedal only. L3 wrong. Paying.",
+            "item": "bikes",
+            "reason": null,
+            "sent": {
+              "item": "bikes",
+              "quote": "Bikes are pedal only. L3 wrong. Paying."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E589",
+            "date": "2026-05-19",
+            "quote": "Paying.",
+            "item": "kids' bikes",
+            "reason": "Bikes are pedal only.",
+            "takesBackReason": true,
+            "sent": {
+              "item": "kids' bikes",
+              "quote": "Paying."
+            },
+            "route": "reader"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E620",
+            "date": "2026-05-20",
+            "quote": "Pmt: kids' bikes, $520.",
+            "item": "kids' bikes",
+            "reason": null,
+            "sent": {
+              "item": "kids' bikes",
+              "quote": "Pmt: kids' bikes, $520."
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L3",
+            "entryId": "E563",
+            "quote": "We decline the $520.",
+            "reason": "We do not cover motorized land vehicles."
+          }
+        ]
+      },
+      {
+        "name": "Work laptop",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E665",
+            "date": "2026-05-22",
+            "quote": "My work laptop was on the garage bench, $1,600.",
+            "item": "work laptop",
+            "reason": null,
+            "sent": {
+              "item": "work laptop",
+              "quote": "My work laptop was on the garage bench, $1,600."
+            },
+            "route": "both"
+          }
+        ],
+        "links": [
+          {
+            "letterId": "L4",
+            "entryId": "E684",
+            "quote": "We decline the $1,600.",
+            "reason": "your employer issued it and you use it for your job. The policy reads 'We do not cover property held for sale or used for a business.'"
+          }
+        ]
+      },
+      {
+        "name": "Garden tools",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E715",
+            "date": "2026-05-27",
+            "quote": "Garden tool set from the garage, quote $260",
+            "item": "garden tools",
+            "reason": null,
+            "sent": {
+              "item": "garden tools",
+              "quote": "Garden tool set from the garage, quote $260"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E728",
+            "date": "2026-05-28",
+            "quote": "asked PH which tools and if any were the neighbor's",
+            "item": "garden tools",
+            "reason": null,
+            "sent": {
+              "item": "garden tools",
+              "quote": "asked PH which tools and if any were the neighbor's"
+            },
+            "route": "both"
+          },
+          {
+            "kind": "request",
+            "entryId": "E728",
+            "date": "2026-05-28",
+            "quote": "asked PH which tools and if any were the neighbor's",
+            "item": "garden tools",
+            "reason": null,
+            "sent": {
+              "item": "garden tools",
+              "quote": "asked PH which tools and if any were the neighbor's"
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Dog crate",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E753",
+            "date": "2026-05-29",
+            "quote": "Dog crate from the laundry room, $130.",
+            "item": "dog crate",
+            "reason": null,
+            "sent": {
+              "item": "dog crate",
+              "quote": "Dog crate from the laundry room, $130."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E810",
+            "date": "2026-06-03",
+            "quote": "Take it off.",
+            "item": "dog crate",
+            "reason": null,
+            "sent": {
+              "item": "dog crate",
+              "quote": "Take it off."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Extension ladder",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E760",
+            "date": "2026-06-01",
+            "quote": "extension ladder in the garage bent from heat. $340.",
+            "item": "extension ladder",
+            "reason": null,
+            "sent": {
+              "item": "extension ladder",
+              "quote": "extension ladder in the garage bent from heat. $340."
+            },
+            "route": "both"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E779",
+            "date": "2026-06-02",
+            "quote": "Ladder: asked Fairview Contents to look.",
+            "item": "extension ladder",
+            "reason": null,
+            "sent": {
+              "item": "extension ladder",
+              "quote": "Ladder: asked [NAME_4] to look."
+            },
+            "route": "both"
+          }
+        ],
+        "links": []
+      },
+      {
+        "name": "Demo scope",
+        "events": [
+          {
+            "kind": "pending",
+            "entryId": "E1169",
+            "date": "2026-12-01",
+            "quote": "Review set for this afternoon.",
+            "item": "demo scope",
+            "reason": null,
+            "sent": {
+              "item": "demo scope",
+              "quote": "Review set for this afternoon."
+            },
+            "route": "windows"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E1172",
+            "date": "2026-12-03",
+            "quote": "Review set for early next week.",
+            "item": "demo scope",
+            "reason": null,
+            "sent": {
+              "item": "demo scope",
+              "quote": "Review set for early next week."
+            },
+            "route": "windows"
+          }
+        ],
+        "links": []
+      }
+    ],
+    "items": [
+      {
+        "id": "rental-utility-bills",
+        "name": "Rental utility bills",
+        "tray": "needs_letter",
+        "whatHappened": "Refused by phone, 29 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E114",
+            "date": "2026-04-10",
+            "quote": "the utility bills at the rental, about $260 a month"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E373",
+            "date": "2026-04-29",
+            "quote": "the rental utilities are off the table"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 254,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "PH suspended the home utility accounts on 4/8 while the house is empty, so the rental's bills replace them. No extra cost.",
+          "entryId": "E373"
+        }
+      },
+      {
+        "id": "garage-wall-cabinets",
+        "name": "Garage wall cabinets",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 2 Jul",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E114",
+            "date": "2026-04-10",
+            "quote": "the garage wall cabinets, $3,100 quote"
+          },
+          {
+            "kind": "request",
+            "entryId": "E943",
+            "date": "2026-06-15",
+            "quote": "revised garage wall cabinet quote, 2 more uppers, $3,650"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1064",
+            "date": "2026-07-02",
+            "quote": "Garage wall cabinets: denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 3100,
+        "amountPaid": null,
+        "amountOpen": 3100,
+        "days": 254,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "PH hauled the burned cabinets to the dump on 4/9, before our inspection, nothing to look at.",
+          "entryId": "E1064"
+        }
+      },
+      {
+        "id": "debris-haul",
+        "name": "Debris haul",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $2,150 of $2,700",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E209",
+            "date": "2026-04-17",
+            "quote": "fire debris haul and dump fees, garage and laundry, $2,700"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E905",
+            "date": "2026-06-10",
+            "quote": "Pmt: Tamarack Builders, fire debris haul, $2,150."
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E905",
+            "date": "2026-06-10",
+            "quote": "Tamarack Builders, fire debris haul, $2,150"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2700,
+        "amountPaid": 2150,
+        "amountOpen": 550,
+        "days": 247,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "pottery-kiln",
+        "name": "Pottery kiln",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 12 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E240",
+            "date": "2026-04-20",
+            "quote": "The pottery kiln in the garage is cracked through. New one is $4,300."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E918",
+            "date": "2026-06-12",
+            "quote": "The homeowner form is the wrong pocket for it."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4300,
+        "amountPaid": null,
+        "amountOpen": 4300,
+        "days": 244,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "It's the engine of PH's pottery sales, which puts it in the business column. The homeowner form is the wrong pocket for it.",
+          "entryId": "E918"
+        }
+      },
+      {
+        "id": "freezer-food",
+        "name": "Freezer food",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 22 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E253",
+            "date": "2026-04-21",
+            "quote": "The garage freezer food all spoiled, about $650."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E278",
+            "date": "2026-04-22",
+            "quote": "Garage freezer food: utility cut the power to the street after the fire. Not ours."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1013",
+            "date": "2026-06-24",
+            "quote": "Still not paying.",
+            "takesBackReason": true
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 650,
+        "amountPaid": null,
+        "amountOpen": 650,
+        "days": 243,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "PH threw the food out before our inspection and made no list of it, so there is nothing to check.",
+          "entryId": "E1013"
+        }
+      },
+      {
+        "id": "dresser",
+        "name": "Dresser",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 29 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E348",
+            "date": "2026-04-28",
+            "quote": "My daughter's dresser in the room over the garage is warped. Solid maple one is $1,350."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1045",
+            "date": "2026-06-29",
+            "quote": "We pay laminate like for like, not maple. No."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1045",
+            "date": "2026-06-29",
+            "quote": "We pay laminate like for like, not maple."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1350,
+        "amountPaid": null,
+        "amountOpen": 1350,
+        "days": 236,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "the old one was laminate on particleboard, the maple one is better wood. We pay laminate like for like, not maple.",
+          "entryId": "E1045"
+        }
+      },
+      {
+        "id": "golf-cart",
+        "name": "Golf cart",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 8 Jul",
+        "events": [
+          {
+            "kind": "pending",
+            "entryId": "E475",
+            "date": "2026-05-08",
+            "quote": "Golf cart: still being reviewed, we will write to you about it."
+          },
+          {
+            "kind": "request",
+            "entryId": "E494",
+            "date": "2026-05-11",
+            "quote": "The golf cart in the garage is gone, $6,200 for a used one like it."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1095",
+            "date": "2026-07-08",
+            "quote": "Golf cart: no. It's a motorized land vehicle."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 6200,
+        "amountPaid": null,
+        "amountOpen": 6200,
+        "days": 223,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "It's a motorized land vehicle.",
+          "entryId": "E1095"
+        }
+      },
+      {
+        "id": "garage-rewiring",
+        "name": "Garage rewiring",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $2,700 of $4,550",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E525",
+            "date": "2026-05-13",
+            "quote": "Rewire garage circuits $2,400."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E633",
+            "date": "2026-05-21",
+            "quote": "Pmt: Gridline Electric inv 318, $2,700."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E633",
+            "date": "2026-05-21",
+            "quote": "Pmt: Gridline Electric inv 318, $2,700."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4550,
+        "amountPaid": 2700,
+        "amountOpen": 1850,
+        "days": 221,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "ev-charger",
+        "name": "EV charger",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 21 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E525",
+            "date": "2026-05-13",
+            "quote": "New EV charger with install $1,850."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E658",
+            "date": "2026-05-21",
+            "quote": "Inv 318: EV charger not paid, there was no charger before the fire. That is a new addition."
+          },
+          {
+            "kind": "request",
+            "entryId": "E658",
+            "date": "2026-05-21",
+            "quote": "Inv 318: EV charger"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4550,
+        "amountPaid": null,
+        "amountOpen": 4550,
+        "days": 221,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "there was no charger before the fire. That is a new addition.",
+          "entryId": "E658"
+        }
+      },
+      {
+        "id": "temporary-power-pole",
+        "name": "Temporary power pole",
+        "tray": "needs_letter",
+        "whatHappened": "Paid $2,700 of $4,550",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E525",
+            "date": "2026-05-13",
+            "quote": "Temporary power pole $300."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E633",
+            "date": "2026-05-21",
+            "quote": "Pmt: Gridline Electric inv 318, $2,700."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 4550,
+        "amountPaid": 2700,
+        "amountOpen": 1850,
+        "days": 221,
+        "flags": [
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "rental-deposit",
+        "name": "Rental deposit",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 17 Jun, after it was paid",
+        "events": [
+          {
+            "kind": "payment",
+            "entryId": "E95",
+            "date": "2026-04-09",
+            "quote": "ALE pmt: rental house deposit, $3,000."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E950",
+            "date": "2026-06-17",
+            "quote": "Taking the $3,000 back from the next ALE payment."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 186,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "landlord says the deposit goes back to PH at lease end, so it is not a cost to PH.",
+          "entryId": "E950"
+        }
+      },
+      {
+        "id": "bedroom-carpet",
+        "name": "Bedroom carpet",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 19 Jun, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E183",
+            "date": "2026-04-15",
+            "quote": "Bedroom over the garage needs new carpet, $1,900."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E190",
+            "date": "2026-04-16",
+            "quote": "Bedroom carpet over garage: approved $1,900."
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E969",
+            "date": "2026-06-19",
+            "quote": "Taking back the bedroom carpet approval."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1900,
+        "amountPaid": null,
+        "amountOpen": 1900,
+        "days": 184,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 1,
+        "reason": {
+          "text": "PH's own photos from 3/2026 show the carpet already pulled up for the planned remodel, bare subfloor before the fire.",
+          "entryId": "E969"
+        }
+      },
+      {
+        "id": "tool-chest-and-tools",
+        "name": "Tool chest and tools",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 14 Jul, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E304",
+            "date": "2026-04-24",
+            "quote": "The rolling tool chest and all the tools in it are melted, about $2,400."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E335",
+            "date": "2026-04-27",
+            "quote": "we'll pay the tools as soon as we get a list of the tools with prices"
+          },
+          {
+            "kind": "approval",
+            "entryId": "E335",
+            "date": "2026-04-27",
+            "quote": "we'll pay the tools as soon as we get a list of the tools with prices"
+          },
+          {
+            "kind": "request",
+            "entryId": "E1038",
+            "date": "2026-06-26",
+            "quote": "still need the tool list with prices"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1108",
+            "date": "2026-07-14",
+            "quote": "Closed unpaid."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 2400,
+        "amountPaid": null,
+        "amountOpen": 2400,
+        "days": 159,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "list never came",
+          "entryId": "E1108"
+        }
+      },
+      {
+        "id": "washer-and-dryer",
+        "name": "Washer and dryer",
+        "tray": "needs_letter",
+        "whatHappened": "Refused in a note, 21 Jul, after it was approved",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E145",
+            "date": "2026-04-13",
+            "quote": "Washer and dryer set is $1,800 for the same models."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E158",
+            "date": "2026-04-14",
+            "quote": "Washer and dryer, laundry room: approved $1,800."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E285",
+            "date": "2026-04-23",
+            "quote": "Washer and dryer: hold. PH glazes pottery and washes studio towels in them. May be business use."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E443",
+            "date": "2026-05-05",
+            "quote": "Approval back on."
+          },
+          {
+            "kind": "request",
+            "entryId": "E468",
+            "date": "2026-05-06",
+            "quote": "please keep the burned washer and dryer until our 2nd inspection"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E1133",
+            "date": "2026-07-21",
+            "quote": "Washer and dryer: denied."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 1800,
+        "amountPaid": null,
+        "amountOpen": 1800,
+        "days": 152,
+        "flags": [
+          "turned",
+          "may_be_late",
+          "ask_counsel"
+        ],
+        "repeatCount": 2,
+        "reason": {
+          "text": "PH had them scrapped before the 2nd inspection after our 5/6 email asked to keep them.",
+          "entryId": "E1133"
+        }
+      },
+      {
+        "id": "loss-draft-form",
+        "name": "Loss draft form",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 4 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E1",
+            "date": "2026-04-04",
+            "quote": "They want a loss draft form."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 260,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "gate-code",
+        "name": "Gate code",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 14 Apr",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E4",
+            "date": "2026-04-04",
+            "quote": "we need the gate code for in 3 days. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E27",
+            "date": "2026-04-05",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E77",
+            "date": "2026-04-07",
+            "quote": "we need the gate code for this afternoon"
+          },
+          {
+            "kind": "request",
+            "entryId": "E89",
+            "date": "2026-04-08",
+            "quote": "we need the gate code for end of this week"
+          },
+          {
+            "kind": "request",
+            "entryId": "E112",
+            "date": "2026-04-09",
+            "quote": "we need the gate code for tomorrow. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E116",
+            "date": "2026-04-10",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E138",
+            "date": "2026-04-12",
+            "quote": "we need the gate code for after the holiday. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E156",
+            "date": "2026-04-13",
+            "quote": "we need the gate code for after the holiday. Please send it to dispatch."
+          },
+          {
+            "kind": "request",
+            "entryId": "E162",
+            "date": "2026-04-14",
+            "quote": "we need the gate code for this afternoon. Please send it to dispatch."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 260,
+        "flags": [],
+        "repeatCount": 9,
+        "reason": null
+      },
+      {
+        "id": "garden-tools",
+        "name": "Garden tools",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 28 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E715",
+            "date": "2026-05-27",
+            "quote": "Garden tool set from the garage, quote $260"
+          },
+          {
+            "kind": "pending",
+            "entryId": "E728",
+            "date": "2026-05-28",
+            "quote": "asked PH which tools and if any were the neighbor's"
+          },
+          {
+            "kind": "request",
+            "entryId": "E728",
+            "date": "2026-05-28",
+            "quote": "asked PH which tools and if any were the neighbor's"
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 260,
+        "amountPaid": null,
+        "amountOpen": 260,
+        "days": 207,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": null
+      },
+      {
+        "id": "extension-ladder",
+        "name": "Extension ladder",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 2 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E760",
+            "date": "2026-06-01",
+            "quote": "extension ladder in the garage bent from heat. $340."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E779",
+            "date": "2026-06-02",
+            "quote": "Ladder: asked Fairview Contents to look."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 340,
+        "amountPaid": null,
+        "amountOpen": 340,
+        "days": 202,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "demo-scope",
+        "name": "Demo scope",
+        "tray": "cannot_tell",
+        "whatHappened": "No answer after 3 Dec",
+        "events": [
+          {
+            "kind": "pending",
+            "entryId": "E1169",
+            "date": "2026-12-01",
+            "quote": "Review set for this afternoon."
+          },
+          {
+            "kind": "pending",
+            "entryId": "E1172",
+            "date": "2026-12-03",
+            "quote": "Review set for early next week."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": null,
+        "amountPaid": null,
+        "amountOpen": null,
+        "days": 19,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "suv",
+        "name": "SUV",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 1 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E114",
+            "date": "2026-04-10",
+            "quote": "the SUV in the garage is burned out, $18,500"
+          },
+          {
+            "kind": "request",
+            "entryId": "E399",
+            "date": "2026-05-01",
+            "quote": "re your email of 4/10"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E399",
+            "date": "2026-05-01",
+            "quote": "SUV: the policy reads 'We do not cover motorized land vehicles.' Declined."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E399",
+            "quote": "SUV: the policy reads 'We do not cover motorized land vehicles.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 18500,
+        "amountPaid": null,
+        "amountOpen": 18500,
+        "days": 254,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "We do not cover motorized land vehicles.",
+          "entryId": "E399"
+        }
+      },
+      {
+        "id": "third-garage-bay",
+        "name": "Third garage bay",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 1 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E114",
+            "date": "2026-04-10",
+            "quote": "while you rebuild, make the garage a 3 car, the extra bay is $24,000"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E399",
+            "date": "2026-05-01",
+            "quote": "Third garage bay: the policy reads 'We pay for like kind and quality, not for better or bigger.' Declined."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E399",
+            "quote": "Third garage bay: the policy reads 'We pay for like kind and quality, not for better or bigger.' Declined.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 24000,
+        "amountPaid": null,
+        "amountOpen": 24000,
+        "days": 254,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "We pay for like kind and quality, not for better or bigger.",
+          "entryId": "E399"
+        }
+      },
+      {
+        "id": "beer-fridge",
+        "name": "Beer fridge",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L1, 1 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E114",
+            "date": "2026-04-10",
+            "quote": "full price for the beer fridge in the garage, $900"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E380",
+            "date": "2026-04-30",
+            "quote": "Pmt: garage beer fridge, actual cash value, $420."
+          },
+          {
+            "kind": "part_payment",
+            "entryId": "E380",
+            "date": "2026-04-30",
+            "quote": "garage beer fridge, actual cash value, $420"
+          },
+          {
+            "kind": "refusal",
+            "entryId": "E399",
+            "date": "2026-05-01",
+            "quote": "We decline the other $480 until you buy the new fridge."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L1",
+            "entryId": "E399",
+            "quote": "We decline the other $480 until you buy the new fridge.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 900,
+        "amountPaid": 420,
+        "amountOpen": 480,
+        "days": 233,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "Until you actually repair or replace the damaged property, we pay its actual cash value.",
+          "entryId": "E399"
+        }
+      },
+      {
+        "id": "work-laptop",
+        "name": "Work laptop",
+        "tray": "letter_sent",
+        "whatHappened": "Refused in letter L4, 26 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E665",
+            "date": "2026-05-22",
+            "quote": "My work laptop was on the garage bench, $1,600."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L4",
+            "entryId": "E684",
+            "quote": "We decline the $1,600.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 1600,
+        "amountPaid": null,
+        "amountOpen": 1600,
+        "days": 212,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": {
+          "text": "your employer issued it and you use it for your job. The policy reads 'We do not cover property held for sale or used for a business.'",
+          "entryId": "E684"
+        }
+      },
+      {
+        "id": "kitchen-groceries",
+        "name": "Kitchen groceries",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 8 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E50",
+            "date": "2026-04-06",
+            "quote": "groceries in the kitchen are smoked, $210"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E63",
+            "date": "2026-04-07",
+            "quote": "Pmt: kitchen groceries, $210."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E475",
+            "date": "2026-05-08",
+            "quote": "Kitchen groceries: paid 4/7."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L2",
+            "entryId": "E475",
+            "quote": "Kitchen groceries: paid 4/7.",
+            "namesReason": false
+          }
+        ],
+        "amountAsked": 210,
+        "amountPaid": 210,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "holiday-decoration-bins",
+        "name": "Holiday decoration bins",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 9 Jun",
+        "events": [
+          {
+            "kind": "refusal",
+            "entryId": "E88",
+            "date": "2026-04-08",
+            "quote": "PH can reuse them. Pass."
+          },
+          {
+            "kind": "request",
+            "entryId": "E848",
+            "date": "2026-06-05",
+            "quote": "holiday decoration bins and contents, melted together in the rafters, $380"
+          },
+          {
+            "kind": "payment",
+            "entryId": "E855",
+            "date": "2026-06-08",
+            "quote": "Paying."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E855",
+            "date": "2026-06-08",
+            "quote": "My 4/8 note was wrong. Paying.",
+            "takesBackReason": true
+          },
+          {
+            "kind": "payment",
+            "entryId": "E874",
+            "date": "2026-06-09",
+            "quote": "Pmt: holiday decorations, $380."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 380,
+        "amountPaid": 380,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      },
+      {
+        "id": "kids-bikes",
+        "name": "Kids' bikes",
+        "tray": "closed",
+        "whatHappened": "Paid in full, 20 May",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E538",
+            "date": "2026-05-14",
+            "quote": "The kids' 2 bikes in the garage melted, $520."
+          },
+          {
+            "kind": "request",
+            "entryId": "E570",
+            "date": "2026-05-18",
+            "quote": "These are pedal bikes for 8 year olds. No motor. Receipts attached."
+          },
+          {
+            "kind": "payment",
+            "entryId": "E589",
+            "date": "2026-05-19",
+            "quote": "Bikes are pedal only. L3 wrong. Paying."
+          },
+          {
+            "kind": "approval",
+            "entryId": "E589",
+            "date": "2026-05-19",
+            "quote": "Paying.",
+            "takesBackReason": true
+          },
+          {
+            "kind": "payment",
+            "entryId": "E620",
+            "date": "2026-05-20",
+            "quote": "Pmt: kids' bikes, $520."
+          }
+        ],
+        "letterLinks": [
+          {
+            "letterId": "L3",
+            "entryId": "E563",
+            "quote": "We decline the $520.",
+            "namesReason": true
+          }
+        ],
+        "amountAsked": 520,
+        "amountPaid": 520,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 2,
+        "reason": {
+          "text": "We do not cover motorized land vehicles.",
+          "entryId": "E563"
+        }
+      },
+      {
+        "id": "dog-crate",
+        "name": "Dog crate",
+        "tray": "closed",
+        "whatHappened": "Withdrawn, 3 Jun",
+        "events": [
+          {
+            "kind": "request",
+            "entryId": "E753",
+            "date": "2026-05-29",
+            "quote": "Dog crate from the laundry room, $130."
+          },
+          {
+            "kind": "withdrawal",
+            "entryId": "E810",
+            "date": "2026-06-03",
+            "quote": "Take it off."
+          }
+        ],
+        "letterLinks": [],
+        "amountAsked": 130,
+        "amountPaid": null,
+        "amountOpen": 0,
+        "days": null,
+        "flags": [],
+        "repeatCount": 1,
+        "reason": null
+      }
+    ]
+  },
+  "inputTokens": 379041,
+  "outputTokens": 21300,
+  "durationMs": 84865
+}

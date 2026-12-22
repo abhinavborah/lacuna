@@ -1,0 +1,191 @@
+{
+  "claimId": "C-0905",
+  "method": "plain",
+  "run": 3,
+  "items": [
+    {
+      "name": "Gaming console",
+      "entryIds": [
+        "E10",
+        "E46",
+        "E210"
+      ],
+      "quote": "Told PH the console is not covered, a person PH let stay took it.",
+      "quoteEntryId": "E210",
+      "amount": 620,
+      "reason": "The console was taken by PH's nephew, who stayed at the house from 2/20 to 2/28, so a person PH let stay took it.",
+      "provisionId": "GUEST",
+      "provisionQuote": "We do not cover theft committed by a person who lives at the residence premises or by a person you let stay there.",
+      "application": "The policy does not cover theft by a person you let stay at the residence. Your nephew, who stayed at the house, took the console."
+    },
+    {
+      "name": "Steel watch",
+      "entryIds": [
+        "E46",
+        "E200"
+      ],
+      "quote": "The $1,500 jewelry bucket is all used up by the ring",
+      "quoteEntryId": "E200",
+      "amount": 2300,
+      "reason": "The $1,500 jewelry limit was used up by the payment for the diamond ring.",
+      "provisionId": "JEWELRY",
+      "provisionQuote": "We pay no more than $1,500 in total for theft of jewelry, watches, gems and furs.",
+      "application": "The policy limits the total payment for stolen jewelry and watches to $1,500. That amount was already paid for the ring, so nothing is left for the watch."
+    },
+    {
+      "name": "Camera kit",
+      "entryIds": [
+        "E60",
+        "E76",
+        "E126",
+        "E160",
+        "E176",
+        "E576"
+      ],
+      "quote": "Camera kit: no.",
+      "quoteEntryId": "E576",
+      "amount": 3850,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Turntable",
+      "entryIds": [
+        "E83",
+        "E96",
+        "E476"
+      ],
+      "quote": "Turntable: approval from 3/19 withdrawn.",
+      "quoteEntryId": "E476",
+      "amount": 650,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Ultrabook computer",
+      "entryIds": [
+        "E100",
+        "E533"
+      ],
+      "quote": "PH's employer's IT confirms it is theirs, issued to PH for work. Not PH's to claim.",
+      "quoteEntryId": "E533",
+      "amount": 1450,
+      "reason": "The employer's IT confirms the computer belongs to the employer and was issued to PH for work.",
+      "provisionId": "EMPLOYER",
+      "provisionQuote": "We do not cover property owned by your employer or furnished to you for your work.",
+      "application": "The policy does not cover property owned by your employer or furnished to you for work. Your employer's IT confirmed the computer is theirs and was issued to you for work."
+    },
+    {
+      "name": "Leather handbag",
+      "entryIds": [
+        "E133",
+        "E146",
+        "E496",
+        "E560"
+      ],
+      "quote": "Handbag: still nothing to show the purchase after 2 asks. Denied.",
+      "quoteEntryId": "E560",
+      "amount": 1200,
+      "reason": "After two requests, nothing has been given to show the purchase of the handbag.",
+      "provisionId": "PROOF",
+      "provisionQuote": "you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers",
+      "application": "The policy requires proof of ownership, such as receipts or bank records, when we ask for it. We asked twice for a receipt or card statement and did not receive one for the handbag."
+    },
+    {
+      "name": "Leather jacket",
+      "entryIds": [
+        "E150",
+        "E500",
+        "E510"
+      ],
+      "quote": "A person PH let stay took it. Not covered.",
+      "quoteEntryId": "E500",
+      "amount": 780,
+      "reason": "PH's sister says the nephew wore the coat out of the house when he left on 2/28, so a person PH let stay took it.",
+      "provisionId": "GUEST",
+      "provisionQuote": "We do not cover theft committed by a person who lives at the residence premises or by a person you let stay there.",
+      "application": "The policy does not cover theft by a person you let stay at the residence. Your sister says your nephew, who stayed at the house, took the coat when he left."
+    },
+    {
+      "name": "Drone",
+      "entryIds": [
+        "E183",
+        "E283",
+        "E546"
+      ],
+      "quote": "Drone: decline. The serial PH sent belongs to a different model than the one listed, so no proof PH owned this drone.",
+      "quoteEntryId": "E546",
+      "amount": 1100,
+      "reason": "The serial number sent belongs to a different model than the one listed, so there is no proof that PH owned this drone.",
+      "provisionId": "PROOF",
+      "provisionQuote": "you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers",
+      "application": "The policy requires proof of ownership, such as serial numbers. The serial number you sent belongs to a different model than the one listed, so it does not show you owned this drone."
+    },
+    {
+      "name": "Camera system",
+      "entryIds": [
+        "E196",
+        "E260",
+        "E276"
+      ],
+      "quote": "Inv 512: not paying the new camera system line.",
+      "quoteEntryId": "E276",
+      "amount": 1900,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Back door repair",
+      "entryIds": [
+        "E110",
+        "E450"
+      ],
+      "quote": "Pmt: Juniper Door Works, back door repair, $610.",
+      "quoteEntryId": "E450",
+      "amount": 860,
+      "reason": "",
+      "provisionId": null,
+      "provisionQuote": "",
+      "application": ""
+    },
+    {
+      "name": "Espresso machine",
+      "entryIds": [
+        "E226",
+        "E483",
+        "E550"
+      ],
+      "quote": "Espresso machine: no. Not on the PD list or the supplement, no receipt, no picture of it in the house.",
+      "quoteEntryId": "E550",
+      "amount": 1100,
+      "reason": "The espresso machine is not on the police report list or the supplement, and there is no receipt and no picture of it in the house.",
+      "provisionId": "PROOF",
+      "provisionQuote": "you must give us proof that you owned the property, such as receipts, bank records, photos or serial numbers",
+      "application": "The policy requires proof of ownership, such as receipts or photos. There is no receipt and no picture showing the espresso machine in the house."
+    },
+    {
+      "name": "Gift cards",
+      "entryIds": [
+        "E526"
+      ],
+      "quote": "the $150 in gift cards is a no, the $200 money limit already went to the cash",
+      "quoteEntryId": "E526",
+      "amount": 150,
+      "reason": "The $200 money limit was already used by the payment for the cash.",
+      "provisionId": "MONEY",
+      "provisionQuote": "We pay no more than $200 in total for money, bank notes, coins and gift cards.",
+      "application": "The policy limits the total payment for money and gift cards to $200. That amount was already paid for the cash, so nothing is left for the gift cards."
+    }
+  ],
+  "reviewNotice": "If you believe that all or part of this claim was wrongly denied or rejected, you may ask the California Department of Insurance for a review: Consumer Services Division, 300 South Spring Street, South Tower, Los Angeles, CA 90013, telephone 1-800-927-4357.",
+  "timeLimit": "There is a time limit to bring a lawsuit against us over this claim. The last date to sue is [date].",
+  "inputTokens": 33533,
+  "outputTokens": 4536,
+  "durationMs": 29590
+}
