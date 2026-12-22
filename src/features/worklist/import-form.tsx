@@ -26,7 +26,7 @@ const STATUS_ITEMS = [
   { value: "paid", label: "Paid" },
   { value: "closed", label: "Closed" },
 ];
-const EXAMPLE = "2027-02-04 | call | policyholder | Pipe burst in the kitchen wall.\n2027-02-06 | payment | system | Hotel paid, $1,120.";
+const EXAMPLE = "For example:\n2027-02-04 | call | policyholder | Pipe burst in the kitchen wall.\n2027-02-06 | payment | system | Hotel paid, $1,120.";
 
 const today = () => new Date().toLocaleDateString("en-CA");
 const SAMPLE_COUNT = SAMPLE.lines.split("\n").length;
@@ -35,7 +35,7 @@ function FormatHelp() {
   return (
     <>
       <p>One entry per line, four parts split by <code className="font-mono">|</code>.</p>
-      <p className="font-mono text-xs">date | kind | author | text</p>
+      <p className="font-mono text-sm">date | kind | author | text</p>
       <p><span className="font-medium">Kind:</span> note, call, email, letter, payment, invoice, system.</p>
       <p><span className="font-medium">Author:</span> adjuster, policyholder, vendor, system.</p>
     </>
@@ -118,7 +118,7 @@ export function ImportForm() {
           <div className="grid gap-4 sm:grid-cols-6">
             <Field className="sm:col-span-6" data-invalid={touched && !form.title.trim()}>
               <FieldLabel htmlFor={`${uid}-title`}>Title</FieldLabel>
-              <Input id={`${uid}-title`} value={form.title} onChange={set("title")} placeholder="Pipe burst, kitchen" aria-invalid={touched && !form.title.trim()} />
+              <Input id={`${uid}-title`} value={form.title} onChange={set("title")} placeholder="For example: Pipe burst, kitchen" className="placeholder:text-muted-foreground/70" aria-invalid={touched && !form.title.trim()} />
             </Field>
             <Field className="sm:col-span-3">
               <FieldLabel htmlFor={`${uid}-state`}>State</FieldLabel>
@@ -194,7 +194,7 @@ export function ImportForm() {
                 aria-invalid={problems.length > 0}
                 spellCheck={false}
                 rows={8}
-                className={cn("max-h-[28rem] min-h-44 overflow-y-auto font-mono text-[13px] leading-relaxed [field-sizing:content] md:text-[13px]", dragging && "border-ring bg-accent")}
+                className={cn("max-h-[28rem] min-h-44 overflow-y-auto font-mono text-[13px] leading-relaxed [field-sizing:content] placeholder:text-muted-foreground/70 md:text-[13px]", dragging && "border-ring bg-accent")}
                 placeholder={EXAMPLE}
               />
               <p id={`${uid}-count`} className="flex flex-wrap justify-between gap-x-4 text-sm text-muted-foreground tabular-nums" aria-live="polite">
