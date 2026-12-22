@@ -22,5 +22,9 @@ export function headline(nl: Side, plain: Side, p: number): string {
 export const chanceWords = (p: number) =>
   p < 0.01 ? "Chance alone gives a gap this large in fewer than 1 of 100 samples." : `Chance alone gives a gap this large in about ${Math.round(p * 100)} of 100 samples.`;
 
+/** The short answer to "Could it be chance?", with the same 0.05 line the headline uses. */
+export const chanceAnswer = (p: number) =>
+  p < 0.01 ? "Unlikely, under 1 in 100" : `${p < 0.05 ? "Unlikely" : "Yes"}, ${Math.round(p * 100)} in 100`;
+
 /** Which side is better. A tie marks neither. Weight shows it, never colour. */
 export const better = (a: number, b: number, higherIsBetter = true): [boolean, boolean] => (a === b ? [false, false] : higherIsBetter === a > b ? [true, false] : [false, true]);

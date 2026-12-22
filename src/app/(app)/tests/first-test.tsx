@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import summary from "@/features/tests/summary.json";
-import { better, chanceWords, headline, pValue, range } from "@/features/tests/format";
+import { better, chanceAnswer, chanceWords, headline, pValue, range } from "@/features/tests/format";
 import { Compare, Headline, LINK, money, Stat, StatOne, type Row } from "./parts";
 
 type Miss = { claimId: string; name: string; text: string };
@@ -77,18 +77,17 @@ export function FirstTest() {
       winB: wb,
     };
   });
-  const [fa, fb] = better(m.noletter.found, m.plain.found);
-  const [xa, xb] = better(m.noletter.falseRowCount, m.plain.falseRowCount, false);
-  const [ca, cb] = better(m.noletter.costUsd, m.plain.costUsd, false);
+  // Bold marks a winner only where the test says the gap is unlikely to be chance.
+  const [fa, fb] = p.p < 0.05 ? better(m.noletter.found, m.plain.found) : [false, false];
   const missed = nl.missed.length + pl.missed.length;
   const wrong = nl.falseRows.length + pl.falseRows.length;
   return (
     <section aria-label="First test" className="flex min-w-0 flex-col gap-6 xl:grid xl:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] xl:items-start xl:gap-10">
       <Headline title={`First test on ${claims.length} held-out claims`} verdict={headline(m.noletter, m.plain, p.p)}>
         <Stat label={`Refusals found, of ${m.noletter.n}`} a={{ text: String(m.noletter.found), win: fa }} b={{ text: String(m.plain.found), win: fb }} />
-        <StatOne label="McNemar test" value={`p = ${pValue(p.p)}`} note={`${chanceWords(p.p)} With so few differing items, this test cannot tell the two apart.`} />
-        <Stat label="False rows" a={{ text: String(m.noletter.falseRowCount), win: xa }} b={{ text: String(m.plain.falseRowCount), win: xb }} />
-        <Stat label="Cost" a={{ text: money(m.noletter.costUsd), win: ca }} b={{ text: money(m.plain.costUsd), win: cb }} note={`${m.noletter.seconds} and ${m.plain.seconds} seconds`} />
+        <StatOne label="Could it be chance?" value={chanceAnswer(p.p)} note={`${chanceWords(p.p)} With so few differing items, this test cannot tell the two apart. McNemar test, p = ${pValue(p.p)}.`} />
+        <Stat label="False rows" a={{ text: String(m.noletter.falseRowCount) }} b={{ text: String(m.plain.falseRowCount) }} />
+        <Stat label="Cost" a={{ text: money(m.noletter.costUsd) }} b={{ text: money(m.plain.costUsd) }} note={`Time: Lacuna ${m.noletter.seconds} s, plain prompt ${m.plain.seconds} s.`} />
       </Headline>
       <Accordion multiple>
         <AccordionItem value="claims">
