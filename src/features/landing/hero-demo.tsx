@@ -71,7 +71,7 @@ export function HeroDemo({ claim, items, itemId, letter, form, entryCount }: { e
                 type="button"
                 aria-current={n === step ? "step" : undefined}
                 onClick={() => { setClick(false); setFrame(START[n]); }}
-                className={cn("flex h-9 items-center gap-2 rounded-full px-3 text-sm font-medium outline-none transition-colors hover:bg-white/15 focus-visible:ring-3 focus-visible:ring-white/60 md:px-4", n === step && "bg-white text-foreground hover:bg-white")}
+                className={cn("flex h-9 items-center gap-2 rounded-full px-3 text-sm font-medium outline-none transition-colors hover:bg-white/15 focus-visible:ring-3 focus-visible:ring-white/60 md:px-4", n === step && "bg-white text-ink hover:bg-white")}
               >
                 <span className="tabular-nums opacity-60">{n + 1}</span>
                 <span className="md:hidden">{short}</span>

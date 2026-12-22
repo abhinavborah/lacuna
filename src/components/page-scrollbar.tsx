@@ -93,7 +93,7 @@ export function PageScrollbar() {
         onPointerUp={onPointerUp}
         onPointerCancel={onPointerUp}
       >
-        <div className="h-full w-1.5 rounded-full bg-[rgb(23_24_28/0.55)] shadow-[0_0_0_1px_rgb(255_255_255/0.4)]" />
+        <div className="h-full w-1.5 rounded-full bg-[rgb(23_24_28/0.55)] shadow-[0_0_0_1px_rgb(255_255_255/0.4)] dark:bg-[rgb(236_229_214/0.45)] dark:shadow-[0_0_0_1px_rgb(0_0_0/0.4)]" />
       </div>
     </div>
   )
