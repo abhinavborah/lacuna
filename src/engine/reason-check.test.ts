@@ -33,6 +33,9 @@ const claim: ClaimFile = {
     e("E15", "2025-03-02", "Dryer refused."),
     e("E16", "2025-03-03", "Dryer: vendor found lint fire in the vent."),
     e("E17", "2025-03-04", "Dryer refused again: it was not damaged by the fire."),
+    e("E18", "2025-03-10", "Rug replacement asked."),
+    e("E19", "2025-03-12", "Rug: the stain came out with one cleaning."),
+    e("E20", "2025-03-14", "Rug is clean and fine. No replacement. Told PH."),
   ],
 };
 const ev = (kind: ClaimEvent["kind"], entryId: string): ClaimEvent => ({ kind, entryId, date: claim.entries.find((x) => x.id === entryId)!.date, quote: "x" });
@@ -124,6 +127,12 @@ describe("reasonCheck", () => {
     ]).out;
     expect(out[1]).toBe(bookcase);
     expect(out[2].reason).toEqual({ text: "vendor found lint fire in the vent. it was not damaged by the fire", entryId: "E17" });
+  });
+
+  it("with no reason and no take-back, adds from the refusal's own entry and from the entry before it", async () => {
+    const rug = item("rug", [ev("request", "E18"), ev("refusal", "E20")], null);
+    const [r] = await check([{ itemId: "rug", add: [{ entryId: "E20", text: "Rug is clean and fine." }, { entryId: "E19", text: "the stain came out with one cleaning" }], notes: [] }], [rug]).out;
+    expect(r.reason).toEqual({ text: "the stain came out with one cleaning. Rug is clean and fine.", entryId: "E20" });
   });
 
   it("gives no reason when the whole reason was a note to staff", async () => {

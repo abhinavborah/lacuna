@@ -50,6 +50,8 @@ function dropNotes(reason: string, notes: string[]): string {
  * One model call for all needs_letter items: facts the reason leaves out, and parts of it that are notes to staff.
  * The model sees masked text only. Code keeps a new span only when it is word for word in an entry shown for the item,
  * that entry is dated on or after the item's last payment or approval, and it comes after the entry that took an older reason back.
+ * With no take-back, a span can come from the refusal's own entry or one before it, so an empty reason can be filled.
+ * The take-back entry itself stays shut: it often repeats the reason it withdraws.
  * A note is dropped only when it is word for word in the reason. On any failure the items come back unchanged.
  */
 export async function reasonCheck(claim: ClaimFile, items: Item[], masker: Masker, model: ModelClient): Promise<Item[]> {
